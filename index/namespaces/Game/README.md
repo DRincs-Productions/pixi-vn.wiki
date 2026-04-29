@@ -1,0 +1,26 @@
+[**@drincs/pixi-vn**](../../../README.md)
+
+***
+
+[@drincs/pixi-vn](../../../README.md) / [index](../../README.md) / Game
+
+# Game
+
+## Functions
+
+- [addOnError](functions/addOnError.md)
+- [addOnPreContinue](functions/addOnPreContinue.md)
+- [clear](functions/clear.md)
+- [exportGameState](functions/exportGameState.md)
+- [init](functions/init.md)
+- [jsonToGameState](functions/jsonToGameState.md)
+- [onEnd](functions/onEnd.md)
+- [~~onError~~](functions/onError.md)
+- [onLoadingLabel](functions/onLoadingLabel.md)
+- [onNavigate](functions/onNavigate.md)
+- [onStepEnd](functions/onStepEnd.md)
+- [onStepStart](functions/onStepStart.md)
+- [removeOnError](functions/removeOnError.md)
+- [removeOnPreContinue](functions/removeOnPreContinue.md)
+- [restoreGameState](functions/restoreGameState.md)
+- [start](functions/start.md)

@@ -1,0 +1,280 @@
+[**@drincs/pixi-vn**](../../README.md)
+
+***
+
+[@drincs/pixi-vn](../../README.md) / [index](../README.md) / Label
+
+# Class: Label\<T\>
+
+Defined in: [src/narration/classes/Label.ts:33](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/narration/classes/Label.ts#L33)
+
+Label is a class that contains a list of steps, which will be performed as the game continues.
+For Ren'py this is the equivalent of a label.
+
+## Example
+
+```typescript
+const START_LABEL_ID = "StartLabel"
+
+export const startLabel = newLabel(START_LABEL_ID,
+    [
+        (props) => {
+            canvas.clear()
+            narration.dialogue = { character: liam, text: "Which test do you want to perform?" }
+            narration.choices = [
+                newChoiceOption("Events Test", eventsTestLabel),
+                newChoiceOption("Show Image Test", showImageTest),
+            ]
+        },
+        (props) => narration.jump(START_LABEL_ID, props),
+    ]
+)
+
+narration.call(StartLabel)
+```
+
+## Extends
+
+- [`LabelAbstract`](LabelAbstract.md)\<`Label`\<`T`\>, `T`\>
+
+## Type Parameters
+
+### T
+
+`T` *extends* `object` = \{ \}
+
+## Constructors
+
+### Constructor
+
+> **new Label**\<`T`\>(`id`, `steps`, `props?`): `Label`\<`T`\>
+
+Defined in: [src/narration/classes/Label.ts:45](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/narration/classes/Label.ts#L45)
+
+#### Parameters
+
+##### id
+
+`string`
+
+is the id of the label
+
+##### steps
+
+[`StepLabelType`](../type-aliases/StepLabelType.md)\<`T`\>[] \| (() => [`StepLabelType`](../type-aliases/StepLabelType.md)\<`T`\>[])
+
+is the list of steps that the label will perform
+
+##### props?
+
+[`LabelProps`](../interfaces/LabelProps.md)\<`Label`\<`T`\>, `number`\>
+
+is the properties of the label
+
+#### Returns
+
+`Label`\<`T`\>
+
+#### Overrides
+
+[`LabelAbstract`](LabelAbstract.md).[`constructor`](LabelAbstract.md#constructor)
+
+## Properties
+
+### id
+
+> `readonly` **id**: `string`
+
+Defined in: [src/narration/classes/LabelAbstract.ts:23](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/narration/classes/LabelAbstract.ts#L23)
+
+Get the id of the label. This variable is used in the system to get the label by id, [RegisteredLabels.get](../namespaces/RegisteredLabels/functions/get.md)
+
+#### Inherited from
+
+[`LabelAbstract`](LabelAbstract.md).[`id`](LabelAbstract.md#id)
+
+## Accessors
+
+### onLoadingLabel
+
+#### Get Signature
+
+> **get** **onLoadingLabel**(): ((`stepId`, `label`) => `void` \| `Promise`\<`void`\>) \| `undefined`
+
+Defined in: [src/narration/classes/LabelAbstract.ts:61](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/narration/classes/LabelAbstract.ts#L61)
+
+Is a function that will be executed in [Label.onStepStart](#onstepstart) if the id of the step is 0
+and when the user laods a save file.
+When you load a save file, will be executed all onLoadingLabel functions of the [narration.openedLabels](../interfaces/NarrationManagerInterface.md#openedlabels).
+It is useful for example to make sure all images used have been cached
+
+##### Example
+
+```typescript
+newLabel("id", [], {
+    onLoadingLabel: async (stepId, label) => {
+        await Assets.load('path/to/image1.png')
+        await Assets.load('path/to/image2.png')
+    }
+})
+```
+
+##### Returns
+
+((`stepId`, `label`) => `void` \| `Promise`\<`void`\>) \| `undefined`
+
+Is a function that will be executed in [Label.onStepStart](#onstepstart) if the id of the step is 0
+and when the user laods a save file.
+When you load a save file, will be executed all onLoadingLabel functions of the [narration.openedLabels](../interfaces/NarrationManagerInterface.md#openedlabels).
+It is useful for example to make sure all images used have been cached
+
+#### Example
+
+```typescript
+newLabel("id", [], {
+    onLoadingLabel: async (stepId, label) => {
+        await Assets.load('path/to/image1.png')
+        await Assets.load('path/to/image2.png')
+    }
+})
+```
+
+#### Inherited from
+
+[`LabelAbstract`](LabelAbstract.md).[`onLoadingLabel`](LabelAbstract.md#onloadinglabel)
+
+***
+
+### onStepEnd
+
+#### Get Signature
+
+> **get** **onStepEnd**(): ((`stepId`, `label`) => `void` \| `Promise`\<`void`\>) \| `undefined`
+
+Defined in: [src/narration/classes/LabelAbstract.ts:68](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/narration/classes/LabelAbstract.ts#L68)
+
+Is a function that will be executed when the step ends.
+
+##### Returns
+
+((`stepId`, `label`) => `void` \| `Promise`\<`void`\>) \| `undefined`
+
+Is a function that will be executed when the step ends.
+
+#### Inherited from
+
+[`LabelAbstract`](LabelAbstract.md).[`onStepEnd`](LabelAbstract.md#onstepend)
+
+***
+
+### onStepStart
+
+#### Get Signature
+
+> **get** **onStepStart**(): ((`stepId`, `label`) => `void` \| `Promise`\<`void`\>) \| `undefined`
+
+Defined in: [src/narration/classes/LabelAbstract.ts:45](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/narration/classes/LabelAbstract.ts#L45)
+
+Is a function that will be executed before any step is executed.
+
+##### Returns
+
+((`stepId`, `label`) => `void` \| `Promise`\<`void`\>) \| `undefined`
+
+Is a function that will be executed before any step is executed.
+
+#### Inherited from
+
+[`LabelAbstract`](LabelAbstract.md).[`onStepStart`](LabelAbstract.md#onstepstart)
+
+***
+
+### stepCount
+
+#### Get Signature
+
+> **get** **stepCount**(): `number`
+
+Defined in: [src/narration/classes/Label.ts:34](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/narration/classes/Label.ts#L34)
+
+Get the number of steps in the label. This variable is used in the system to get the number of steps in the label.
+
+##### Returns
+
+`number`
+
+The number of steps in the label
+
+#### Overrides
+
+[`LabelAbstract`](LabelAbstract.md).[`stepCount`](LabelAbstract.md#stepcount)
+
+***
+
+### steps
+
+#### Get Signature
+
+> **get** **steps**(): [`StepLabelType`](../type-aliases/StepLabelType.md)\<`T`\>[]
+
+Defined in: [src/narration/classes/Label.ts:58](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/narration/classes/Label.ts#L58)
+
+Get the steps of the label.
+
+##### Returns
+
+[`StepLabelType`](../type-aliases/StepLabelType.md)\<`T`\>[]
+
+## Methods
+
+### getStepById()
+
+> **getStepById**(`stepId`): [`StepLabelType`](../type-aliases/StepLabelType.md)\<`T`\> \| `undefined`
+
+Defined in: [src/narration/classes/Label.ts:37](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/narration/classes/Label.ts#L37)
+
+Get the step by id
+
+#### Parameters
+
+##### stepId
+
+`number`
+
+Id of the step
+
+#### Returns
+
+[`StepLabelType`](../type-aliases/StepLabelType.md)\<`T`\> \| `undefined`
+
+The step or undefined if it does not exist
+
+#### Overrides
+
+[`LabelAbstract`](LabelAbstract.md).[`getStepById`](LabelAbstract.md#getstepbyid)
+
+***
+
+### getStepSha()
+
+> **getStepSha**(`index`): `string`
+
+Defined in: [src/narration/classes/Label.ts:65](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/narration/classes/Label.ts#L65)
+
+Get the sha of the step
+
+#### Parameters
+
+##### index
+
+`number`
+
+Index of the step
+
+#### Returns
+
+`string`
+
+#### Overrides
+
+[`LabelAbstract`](LabelAbstract.md).[`getStepSha`](LabelAbstract.md#getstepsha)
