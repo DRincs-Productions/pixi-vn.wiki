@@ -1,17 +1,17 @@
-[**@drincs/pixi-vn**](../../README.md)
+[**@drincs/pixi-vn**](../../index.md)
 
 ***
 
-[@drincs/pixi-vn](../../README.md) / [index](../README.md) / CanvasBaseInterface
+[@drincs/pixi-vn](../../index.md) / [index](../index.md) / CanvasBaseInterface
 
 # Interface: CanvasBaseInterface\<T2\>
 
-Defined in: [src/canvas/interfaces/CanvasBaseInterface.ts:5](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/canvas/interfaces/CanvasBaseInterface.ts#L5)
+Defined in: [src/canvas/interfaces/CanvasBaseInterface.ts:5](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/canvas/interfaces/CanvasBaseInterface.ts#L5)
 
 This class is used to create a canvas element to add into a Pixi Application.
 You can use [()](CanvasManagerInterface.md#add) to add this element into the application.
 This class should be implemented and the memory method should be overridden.
-You must use the [canvasComponentDecorator](../namespaces/RegisteredCanvasComponents/README.md) to register the canvas in the game.
+You must use the [canvasComponentDecorator](../namespaces/RegisteredCanvasComponents/index.md) to register the canvas in the game.
 In Ren'Py is a displayable.
 
 ## Example
@@ -2736,7 +2736,7 @@ If it belongs to a RenderLayer, it will be rendered from the RenderLayer's posit
 
 > **pixivnId**: `string` = `"canvas_element_id_not_set"`
 
-Defined in: [src/canvas/classes/CanvasBaseItem.ts:56](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/canvas/classes/CanvasBaseItem.ts#L56)
+Defined in: [src/canvas/classes/CanvasBaseItem.ts:56](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/canvas/classes/CanvasBaseItem.ts#L56)
 
 Get the id of the canvas element. This variable is used in the system to get the canvas element by id
 
@@ -3369,7 +3369,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:888
 
 > **get** **memory**(): `T2`
 
-Defined in: [src/canvas/classes/CanvasBaseItem.ts:37](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/canvas/classes/CanvasBaseItem.ts#L37)
+Defined in: [src/canvas/classes/CanvasBaseItem.ts:37](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/canvas/classes/CanvasBaseItem.ts#L37)
 
 This method return the memory of the canvas element.
 
@@ -6152,7 +6152,7 @@ sprite.setMask({ mask: null });
 
 > **setMemory**(`_value`): `void` \| `Promise`\<`void`\>
 
-Defined in: [src/canvas/classes/CanvasBaseItem.ts:47](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/canvas/classes/CanvasBaseItem.ts#L47)
+Defined in: [src/canvas/classes/CanvasBaseItem.ts:47](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/canvas/classes/CanvasBaseItem.ts#L47)
 
 This method set the memory of the canvas element.
 

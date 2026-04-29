@@ -1,12 +1,12 @@
-[**@drincs/pixi-vn**](../../README.md)
+[**@drincs/pixi-vn**](../../index.md)
 
 ***
 
-[@drincs/pixi-vn](../../README.md) / [index](../README.md) / DialogueInterface
+[@drincs/pixi-vn](../../index.md) / [index](../index.md) / DialogueInterface
 
 # Interface: DialogueInterface
 
-Defined in: [src/narration/interfaces/DialogueInterface.ts:3](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/narration/interfaces/DialogueInterface.ts#L3)
+Defined in: [src/narration/interfaces/DialogueInterface.ts:3](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/narration/interfaces/DialogueInterface.ts#L3)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/narration/interfaces/DialogueInterface.ts:3](https://github.com
 
 > `optional` **character?**: `string` \| `CharacterInterface`
 
-Defined in: [src/narration/interfaces/DialogueInterface.ts:11](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/narration/interfaces/DialogueInterface.ts#L11)
+Defined in: [src/narration/interfaces/DialogueInterface.ts:11](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/narration/interfaces/DialogueInterface.ts#L11)
 
 The id of the character that is speaking.
 
@@ -24,6 +24,6 @@ The id of the character that is speaking.
 
 > **text**: `string` \| `string`[]
 
-Defined in: [src/narration/interfaces/DialogueInterface.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/narration/interfaces/DialogueInterface.ts#L7)
+Defined in: [src/narration/interfaces/DialogueInterface.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/narration/interfaces/DialogueInterface.ts#L7)
 
 The text of the dialogue.

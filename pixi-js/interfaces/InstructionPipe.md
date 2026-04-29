@@ -1,8 +1,8 @@
-[**@drincs/pixi-vn**](../../README.md)
+[**@drincs/pixi-vn**](../../index.md)
 
 ***
 
-[@drincs/pixi-vn](../../README.md) / [pixi-js](../README.md) / InstructionPipe
+[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / InstructionPipe
 
 # Interface: InstructionPipe\<INSTRUCTION\>
 

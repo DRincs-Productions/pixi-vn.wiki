@@ -1,14 +1,14 @@
-[**@drincs/pixi-vn**](../../../../README.md)
+[**@drincs/pixi-vn**](../../../../index.md)
 
 ***
 
-[@drincs/pixi-vn](../../../../README.md) / [index](../../../README.md) / [RegisteredTickers](../README.md) / values
+[@drincs/pixi-vn](../../../../index.md) / [index](../../../index.md) / [RegisteredTickers](../index.md) / values
 
 # Function: values()
 
 > **values**(): (`args`, `options?`) => [`Ticker`](../../../interfaces/Ticker.md)\<`any`\>[]
 
-Defined in: [src/canvas/tickers/decorators/RegisteredTickers.ts:136](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/canvas/tickers/decorators/RegisteredTickers.ts#L136)
+Defined in: [src/canvas/tickers/decorators/RegisteredTickers.ts:136](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/canvas/tickers/decorators/RegisteredTickers.ts#L136)
 
 Get a list of all tickers registered.
 

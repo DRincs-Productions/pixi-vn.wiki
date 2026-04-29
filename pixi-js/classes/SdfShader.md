@@ -1,8 +1,8 @@
-[**@drincs/pixi-vn**](../../README.md)
+[**@drincs/pixi-vn**](../../index.md)
 
 ***
 
-[@drincs/pixi-vn](../../README.md) / [pixi-js](../README.md) / SdfShader
+[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / SdfShader
 
 # Class: SdfShader
 

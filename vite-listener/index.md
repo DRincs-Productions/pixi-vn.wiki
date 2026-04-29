@@ -1,8 +1,8 @@
-[**@drincs/pixi-vn**](../README.md)
+[**@drincs/pixi-vn**](../index.md)
 
 ***
 
-[@drincs/pixi-vn](../README.md) / vite-listener
+[@drincs/pixi-vn](../index.md) / vite-listener
 
 # vite-listener
 

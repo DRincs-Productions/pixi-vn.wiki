@@ -1,14 +1,14 @@
-[**@drincs/pixi-vn**](../../../../README.md)
+[**@drincs/pixi-vn**](../../../../index.md)
 
 ***
 
-[@drincs/pixi-vn](../../../../README.md) / [index](../../../README.md) / [Game](../README.md) / addOnPreContinue
+[@drincs/pixi-vn](../../../../index.md) / [index](../../../index.md) / [Game](../index.md) / addOnPreContinue
 
 # Function: addOnPreContinue()
 
 > **addOnPreContinue**(`handler`): `void`
 
-Defined in: [src/index.ts:436](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/index.ts#L436)
+Defined in: [src/index.ts:436](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/index.ts#L436)
 
 Register a handler to run immediately before a narration "continue" operation.
 Handlers are executed in registration order and may be async. Use

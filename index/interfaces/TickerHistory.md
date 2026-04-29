@@ -1,12 +1,12 @@
-[**@drincs/pixi-vn**](../../README.md)
+[**@drincs/pixi-vn**](../../index.md)
 
 ***
 
-[@drincs/pixi-vn](../../README.md) / [index](../README.md) / TickerHistory
+[@drincs/pixi-vn](../../index.md) / [index](../index.md) / TickerHistory
 
 # Interface: TickerHistory\<TArgs\>
 
-Defined in: [src/canvas/tickers/interfaces/TickerInfo.ts:19](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/canvas/tickers/interfaces/TickerInfo.ts#L19)
+Defined in: [src/canvas/tickers/interfaces/TickerInfo.ts:19](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/canvas/tickers/interfaces/TickerInfo.ts#L19)
 
 ## Type Parameters
 
@@ -20,7 +20,7 @@ Defined in: [src/canvas/tickers/interfaces/TickerInfo.ts:19](https://github.com/
 
 > **args**: `TArgs`
 
-Defined in: [src/canvas/tickers/interfaces/TickerInfo.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/canvas/tickers/interfaces/TickerInfo.ts#L21)
+Defined in: [src/canvas/tickers/interfaces/TickerInfo.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/canvas/tickers/interfaces/TickerInfo.ts#L21)
 
 ***
 
@@ -28,7 +28,7 @@ Defined in: [src/canvas/tickers/interfaces/TickerInfo.ts:21](https://github.com/
 
 > **canvasElementAliases**: `string`[]
 
-Defined in: [src/canvas/tickers/interfaces/TickerInfo.ts:25](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/canvas/tickers/interfaces/TickerInfo.ts#L25)
+Defined in: [src/canvas/tickers/interfaces/TickerInfo.ts:25](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/canvas/tickers/interfaces/TickerInfo.ts#L25)
 
 The aliases of the canvas elements that are connected to this ticker
 
@@ -38,7 +38,7 @@ The aliases of the canvas elements that are connected to this ticker
 
 > `optional` **duration?**: `number`
 
-Defined in: [src/canvas/tickers/interfaces/TickerInfo.ts:27](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/canvas/tickers/interfaces/TickerInfo.ts#L27)
+Defined in: [src/canvas/tickers/interfaces/TickerInfo.ts:27](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/canvas/tickers/interfaces/TickerInfo.ts#L27)
 
 ***
 
@@ -46,7 +46,7 @@ Defined in: [src/canvas/tickers/interfaces/TickerInfo.ts:27](https://github.com/
 
 > **id**: `string`
 
-Defined in: [src/canvas/tickers/interfaces/TickerInfo.ts:20](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/canvas/tickers/interfaces/TickerInfo.ts#L20)
+Defined in: [src/canvas/tickers/interfaces/TickerInfo.ts:20](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/canvas/tickers/interfaces/TickerInfo.ts#L20)
 
 ***
 
@@ -54,7 +54,7 @@ Defined in: [src/canvas/tickers/interfaces/TickerInfo.ts:20](https://github.com/
 
 > `optional` **paused?**: `boolean`
 
-Defined in: [src/canvas/tickers/interfaces/TickerInfo.ts:28](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/canvas/tickers/interfaces/TickerInfo.ts#L28)
+Defined in: [src/canvas/tickers/interfaces/TickerInfo.ts:28](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/canvas/tickers/interfaces/TickerInfo.ts#L28)
 
 ***
 
@@ -62,4 +62,4 @@ Defined in: [src/canvas/tickers/interfaces/TickerInfo.ts:28](https://github.com/
 
 > `optional` **priority?**: [`UPDATE_PRIORITY`](../../pixi-js/enumerations/UPDATE_PRIORITY.md)
 
-Defined in: [src/canvas/tickers/interfaces/TickerInfo.ts:26](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/canvas/tickers/interfaces/TickerInfo.ts#L26)
+Defined in: [src/canvas/tickers/interfaces/TickerInfo.ts:26](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/canvas/tickers/interfaces/TickerInfo.ts#L26)

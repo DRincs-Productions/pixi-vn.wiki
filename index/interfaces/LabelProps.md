@@ -1,12 +1,12 @@
-[**@drincs/pixi-vn**](../../README.md)
+[**@drincs/pixi-vn**](../../index.md)
 
 ***
 
-[@drincs/pixi-vn](../../README.md) / [index](../README.md) / LabelProps
+[@drincs/pixi-vn](../../index.md) / [index](../index.md) / LabelProps
 
 # Interface: LabelProps\<T, StepIdType\>
 
-Defined in: [src/narration/interfaces/LabelProps.ts:3](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/narration/interfaces/LabelProps.ts#L3)
+Defined in: [src/narration/interfaces/LabelProps.ts:3](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/narration/interfaces/LabelProps.ts#L3)
 
 ## Type Parameters
 
@@ -24,7 +24,7 @@ Defined in: [src/narration/interfaces/LabelProps.ts:3](https://github.com/DRincs
 
 > `optional` **onLoadingLabel?**: (`stepId`, `label`) => `void` \| `Promise`\<`void`\>
 
-Defined in: [src/narration/interfaces/LabelProps.ts:29](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/narration/interfaces/LabelProps.ts#L29)
+Defined in: [src/narration/interfaces/LabelProps.ts:29](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/narration/interfaces/LabelProps.ts#L29)
 
 Is a function that will be executed in [Label.onStepStart](../classes/Label.md#onstepstart) if the id of the step is 0
 and when the user laods a save file.
@@ -66,7 +66,7 @@ newLabel("id", [], {
 
 > `optional` **onStepEnd?**: (`stepId`, `label`) => `void` \| `Promise`\<`void`\>
 
-Defined in: [src/narration/interfaces/LabelProps.ts:36](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/narration/interfaces/LabelProps.ts#L36)
+Defined in: [src/narration/interfaces/LabelProps.ts:36](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/narration/interfaces/LabelProps.ts#L36)
 
 Is a function that will be executed when the step ends.
 
@@ -94,7 +94,7 @@ Label
 
 > `optional` **onStepStart?**: (`stepId`, `label`) => `void` \| `Promise`\<`void`\>
 
-Defined in: [src/narration/interfaces/LabelProps.ts:10](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/narration/interfaces/LabelProps.ts#L10)
+Defined in: [src/narration/interfaces/LabelProps.ts:10](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/narration/interfaces/LabelProps.ts#L10)
 
 Is a function that will be executed before any step is executed.
 

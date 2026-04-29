@@ -1,8 +1,8 @@
-[**@drincs/pixi-vn**](../../README.md)
+[**@drincs/pixi-vn**](../../index.md)
 
 ***
 
-[@drincs/pixi-vn](../../README.md) / [pixi-js](../README.md) / SHAPE\_PRIMITIVE
+[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / SHAPE\_PRIMITIVE
 
 # Type Alias: SHAPE\_PRIMITIVE
 

@@ -1,8 +1,8 @@
-[**@drincs/pixi-vn**](../../README.md)
+[**@drincs/pixi-vn**](../../index.md)
 
 ***
 
-[@drincs/pixi-vn](../../README.md) / [pixi-js](../README.md) / COLLAPSIBLE\_SPACES\_SET
+[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / COLLAPSIBLE\_SPACES\_SET
 
 # Variable: COLLAPSIBLE\_SPACES\_SET
 

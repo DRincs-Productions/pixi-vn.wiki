@@ -1,8 +1,8 @@
-[**@drincs/pixi-vn**](../../README.md)
+[**@drincs/pixi-vn**](../../index.md)
 
 ***
 
-[@drincs/pixi-vn](../../README.md) / [pixi-js](../README.md) / UNIFORM\_TYPES\_SINGLE
+[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / UNIFORM\_TYPES\_SINGLE
 
 # Type Alias: UNIFORM\_TYPES\_SINGLE
 

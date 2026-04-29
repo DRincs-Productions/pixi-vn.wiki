@@ -1,14 +1,14 @@
-[**@drincs/pixi-vn**](../../README.md)
+[**@drincs/pixi-vn**](../../index.md)
 
 ***
 
-[@drincs/pixi-vn](../../README.md) / [index](../README.md) / zoomIn
+[@drincs/pixi-vn](../../index.md) / [index](../index.md) / zoomIn
 
 # Function: zoomIn()
 
 > **zoomIn**(`alias`, `component?`, `props?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
 
-Defined in: [src/canvas/functions/canvas-transition.ts:545](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/canvas/functions/canvas-transition.ts#L545)
+Defined in: [src/canvas/functions/canvas-transition.ts:545](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/canvas/functions/canvas-transition.ts#L545)
 
 Show a image in the canvas with a zoom effect. The image is zoomed in from the center of the canvas.
 If there is a/more ticker(s) with the same alias, then the ticker(s) is/are paused.

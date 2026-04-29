@@ -1,10 +1,10 @@
-[**@drincs/pixi-vn**](../../../README.md)
+[**@drincs/pixi-vn**](../../../index.md)
 
 ***
 
-[@drincs/pixi-vn](../../../README.md) / [index](../../README.md) / RegisteredCharacters
+[@drincs/pixi-vn](../../../index.md) / [index](../../index.md) / RegisteredLabels
 
-# RegisteredCharacters
+# RegisteredLabels
 
 ## Functions
 

@@ -1,14 +1,14 @@
-[**@drincs/pixi-vn**](../../README.md)
+[**@drincs/pixi-vn**](../../index.md)
 
 ***
 
-[@drincs/pixi-vn](../../README.md) / [index](../README.md) / shakeEffect
+[@drincs/pixi-vn](../../index.md) / [index](../index.md) / shakeEffect
 
 # Function: shakeEffect()
 
 > **shakeEffect**(`alias`, `options?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
 
-Defined in: [src/canvas/functions/canvas-effect.ts:13](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/canvas/functions/canvas-effect.ts#L13)
+Defined in: [src/canvas/functions/canvas-effect.ts:13](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/canvas/functions/canvas-effect.ts#L13)
 
 Shake the canvas element.
 If there is a/more ticker(s) with the same alias, then the ticker(s) is/are paused.

@@ -1,12 +1,12 @@
-[**@drincs/pixi-vn**](../../README.md)
+[**@drincs/pixi-vn**](../../index.md)
 
 ***
 
-[@drincs/pixi-vn](../../README.md) / [index](../README.md) / NarrationManagerStatic
+[@drincs/pixi-vn](../../index.md) / [index](../index.md) / NarrationManagerStatic
 
 # Class: NarrationManagerStatic
 
-Defined in: [src/narration/NarrationManagerStatic.ts:26](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/narration/NarrationManagerStatic.ts#L26)
+Defined in: [src/narration/NarrationManagerStatic.ts:26](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/narration/NarrationManagerStatic.ts#L26)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/narration/NarrationManagerStatic.ts:26](https://github.com/DRin
 
 > `static` **\_stepCounter**: `number` = `0`
 
-Defined in: [src/narration/NarrationManagerStatic.ts:201](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/narration/NarrationManagerStatic.ts#L201)
+Defined in: [src/narration/NarrationManagerStatic.ts:201](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/narration/NarrationManagerStatic.ts#L201)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [src/narration/NarrationManagerStatic.ts:201](https://github.com/DRi
 
 > `static` **choiceMadeTemp**: `number` \| `undefined` = `undefined`
 
-Defined in: [src/narration/NarrationManagerStatic.ts:28](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/narration/NarrationManagerStatic.ts#L28)
+Defined in: [src/narration/NarrationManagerStatic.ts:28](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/narration/NarrationManagerStatic.ts#L28)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [src/narration/NarrationManagerStatic.ts:28](https://github.com/DRin
 
 > `static` **lastHistoryStep**: `Omit`\<[`HistoryStep`](../interfaces/HistoryStep.md), `"diff"`\> \| `null` = `null`
 
-Defined in: [src/narration/NarrationManagerStatic.ts:29](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/narration/NarrationManagerStatic.ts#L29)
+Defined in: [src/narration/NarrationManagerStatic.ts:29](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/narration/NarrationManagerStatic.ts#L29)
 
 ***
 
@@ -38,7 +38,7 @@ Defined in: [src/narration/NarrationManagerStatic.ts:29](https://github.com/DRin
 
 > `static` `optional` **onLoadingLabel?**: (`stepId`, `label`) => `void` \| `Promise`\<`void`\>
 
-Defined in: [src/narration/NarrationManagerStatic.ts:356](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/narration/NarrationManagerStatic.ts#L356)
+Defined in: [src/narration/NarrationManagerStatic.ts:356](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/narration/NarrationManagerStatic.ts#L356)
 
 #### Parameters
 
@@ -60,7 +60,7 @@ Defined in: [src/narration/NarrationManagerStatic.ts:356](https://github.com/DRi
 
 > `static` `optional` **onStepEnd?**: (`stepId`, `label`) => `void` \| `Promise`\<`void`\>
 
-Defined in: [src/narration/NarrationManagerStatic.ts:357](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/narration/NarrationManagerStatic.ts#L357)
+Defined in: [src/narration/NarrationManagerStatic.ts:357](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/narration/NarrationManagerStatic.ts#L357)
 
 #### Parameters
 
@@ -84,7 +84,7 @@ Defined in: [src/narration/NarrationManagerStatic.ts:357](https://github.com/DRi
 
 > **get** `static` **\_currentLabel**(): [`Label`](Label.md)\<\{ \}\> \| `undefined`
 
-Defined in: [src/narration/NarrationManagerStatic.ts:222](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/narration/NarrationManagerStatic.ts#L222)
+Defined in: [src/narration/NarrationManagerStatic.ts:222](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/narration/NarrationManagerStatic.ts#L222)
 
 ##### Returns
 
@@ -98,7 +98,7 @@ Defined in: [src/narration/NarrationManagerStatic.ts:222](https://github.com/DRi
 
 > **get** `static` **allChoicesMade**(): `ChoicesMadeType`[]
 
-Defined in: [src/narration/NarrationManagerStatic.ts:186](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/narration/NarrationManagerStatic.ts#L186)
+Defined in: [src/narration/NarrationManagerStatic.ts:186](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/narration/NarrationManagerStatic.ts#L186)
 
 is a list of all choices made by the player during the progression of the steps.
 
@@ -110,7 +110,7 @@ is a list of all choices made by the player during the progression of the steps.
 
 > **set** `static` **allChoicesMade**(`value`): `void`
 
-Defined in: [src/narration/NarrationManagerStatic.ts:194](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/narration/NarrationManagerStatic.ts#L194)
+Defined in: [src/narration/NarrationManagerStatic.ts:194](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/narration/NarrationManagerStatic.ts#L194)
 
 ##### Parameters
 
@@ -130,7 +130,7 @@ Defined in: [src/narration/NarrationManagerStatic.ts:194](https://github.com/DRi
 
 > **get** `static` **allOpenedLabels**(): `AllOpenedLabelsType`
 
-Defined in: [src/narration/NarrationManagerStatic.ts:34](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/narration/NarrationManagerStatic.ts#L34)
+Defined in: [src/narration/NarrationManagerStatic.ts:34](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/narration/NarrationManagerStatic.ts#L34)
 
 is a list of all labels that have been opened during the progression of the steps.
 the key is the label id and the biggest step opened.
@@ -143,7 +143,7 @@ the key is the label id and the biggest step opened.
 
 > **set** `static` **allOpenedLabels**(`value`): `void`
 
-Defined in: [src/narration/NarrationManagerStatic.ts:42](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/narration/NarrationManagerStatic.ts#L42)
+Defined in: [src/narration/NarrationManagerStatic.ts:42](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/narration/NarrationManagerStatic.ts#L42)
 
 ##### Parameters
 
@@ -163,7 +163,7 @@ Defined in: [src/narration/NarrationManagerStatic.ts:42](https://github.com/DRin
 
 > **get** `static` **currentLabelId**(): `string` \| `undefined`
 
-Defined in: [src/narration/NarrationManagerStatic.ts:231](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/narration/NarrationManagerStatic.ts#L231)
+Defined in: [src/narration/NarrationManagerStatic.ts:231](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/narration/NarrationManagerStatic.ts#L231)
 
 currentLabelId is the current label id that occurred during the progression of the steps.
 
@@ -179,7 +179,7 @@ currentLabelId is the current label id that occurred during the progression of t
 
 > **get** `static` **currentLabelStepIndex**(): `number` \| `null`
 
-Defined in: [src/narration/NarrationManagerStatic.ts:241](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/narration/NarrationManagerStatic.ts#L241)
+Defined in: [src/narration/NarrationManagerStatic.ts:241](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/narration/NarrationManagerStatic.ts#L241)
 
 ##### Returns
 
@@ -193,7 +193,7 @@ Defined in: [src/narration/NarrationManagerStatic.ts:241](https://github.com/DRi
 
 > **get** `static` **onStepStart**(): ((`stepId`, `label`) => `Promise`\<`void`[]\>) \| `undefined`
 
-Defined in: [src/narration/NarrationManagerStatic.ts:342](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/narration/NarrationManagerStatic.ts#L342)
+Defined in: [src/narration/NarrationManagerStatic.ts:342](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/narration/NarrationManagerStatic.ts#L342)
 
 ##### Returns
 
@@ -203,7 +203,7 @@ Defined in: [src/narration/NarrationManagerStatic.ts:342](https://github.com/DRi
 
 > **set** `static` **onStepStart**(`value`): `void`
 
-Defined in: [src/narration/NarrationManagerStatic.ts:336](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/narration/NarrationManagerStatic.ts#L336)
+Defined in: [src/narration/NarrationManagerStatic.ts:336](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/narration/NarrationManagerStatic.ts#L336)
 
 ##### Parameters
 
@@ -223,7 +223,7 @@ Defined in: [src/narration/NarrationManagerStatic.ts:336](https://github.com/DRi
 
 > **get** `static` **openedLabels**(): [`OpenedLabel`](../interfaces/OpenedLabel.md)[]
 
-Defined in: [src/narration/NarrationManagerStatic.ts:209](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/narration/NarrationManagerStatic.ts#L209)
+Defined in: [src/narration/NarrationManagerStatic.ts:209](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/narration/NarrationManagerStatic.ts#L209)
 
 ##### Returns
 
@@ -233,7 +233,7 @@ Defined in: [src/narration/NarrationManagerStatic.ts:209](https://github.com/DRi
 
 > **set** `static` **openedLabels**(`value`): `void`
 
-Defined in: [src/narration/NarrationManagerStatic.ts:212](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/narration/NarrationManagerStatic.ts#L212)
+Defined in: [src/narration/NarrationManagerStatic.ts:212](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/narration/NarrationManagerStatic.ts#L212)
 
 ##### Parameters
 
@@ -253,7 +253,7 @@ Defined in: [src/narration/NarrationManagerStatic.ts:212](https://github.com/DRi
 
 > **get** `static` **originalOpenedLabels**(): [`OpenedLabel`](../interfaces/OpenedLabel.md)[]
 
-Defined in: [src/narration/NarrationManagerStatic.ts:216](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/narration/NarrationManagerStatic.ts#L216)
+Defined in: [src/narration/NarrationManagerStatic.ts:216](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/narration/NarrationManagerStatic.ts#L216)
 
 ##### Returns
 
@@ -263,7 +263,7 @@ Defined in: [src/narration/NarrationManagerStatic.ts:216](https://github.com/DRi
 
 > **set** `static` **originalOpenedLabels**(`value`): `void`
 
-Defined in: [src/narration/NarrationManagerStatic.ts:219](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/narration/NarrationManagerStatic.ts#L219)
+Defined in: [src/narration/NarrationManagerStatic.ts:219](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/narration/NarrationManagerStatic.ts#L219)
 
 ##### Parameters
 
@@ -281,7 +281,7 @@ Defined in: [src/narration/NarrationManagerStatic.ts:219](https://github.com/DRi
 
 > `static` **addChoicesMade**(`label`, `stepIndex`, `stepSha`, `choiceMade`): `void`
 
-Defined in: [src/narration/NarrationManagerStatic.ts:268](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/narration/NarrationManagerStatic.ts#L268)
+Defined in: [src/narration/NarrationManagerStatic.ts:268](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/narration/NarrationManagerStatic.ts#L268)
 
 #### Parameters
 
@@ -311,7 +311,7 @@ Defined in: [src/narration/NarrationManagerStatic.ts:268](https://github.com/DRi
 
 > `static` **addLabelHistory**(`label`, `stepIndex`): `void`
 
-Defined in: [src/narration/NarrationManagerStatic.ts:259](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/narration/NarrationManagerStatic.ts#L259)
+Defined in: [src/narration/NarrationManagerStatic.ts:259](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/narration/NarrationManagerStatic.ts#L259)
 
 Add a label to the history.
 
@@ -339,7 +339,7 @@ The step index of the label.
 
 > `static` **getCurrentStepTimesCounter**(`nestedId?`): `number`
 
-Defined in: [src/narration/NarrationManagerStatic.ts:109](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/narration/NarrationManagerStatic.ts#L109)
+Defined in: [src/narration/NarrationManagerStatic.ts:109](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/narration/NarrationManagerStatic.ts#L109)
 
 #### Parameters
 
@@ -357,7 +357,7 @@ Defined in: [src/narration/NarrationManagerStatic.ts:109](https://github.com/DRi
 
 > `static` **getCurrentStepTimesCounterData**(`nestedId?`): `CurrentStepTimesCounterMemotyData` \| `null`
 
-Defined in: [src/narration/NarrationManagerStatic.ts:49](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/narration/NarrationManagerStatic.ts#L49)
+Defined in: [src/narration/NarrationManagerStatic.ts:49](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/narration/NarrationManagerStatic.ts#L49)
 
 #### Parameters
 
@@ -375,7 +375,7 @@ Defined in: [src/narration/NarrationManagerStatic.ts:49](https://github.com/DRin
 
 > `static` **getRandomNumber**(`min`, `max`, `options?`): `number` \| `undefined`
 
-Defined in: [src/narration/NarrationManagerStatic.ts:125](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/narration/NarrationManagerStatic.ts#L125)
+Defined in: [src/narration/NarrationManagerStatic.ts:125](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/narration/NarrationManagerStatic.ts#L125)
 
 #### Parameters
 
@@ -407,7 +407,7 @@ Defined in: [src/narration/NarrationManagerStatic.ts:125](https://github.com/DRi
 
 > `static` **increaseCurrentStepIndex**(): `void`
 
-Defined in: [src/narration/NarrationManagerStatic.ts:318](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/narration/NarrationManagerStatic.ts#L318)
+Defined in: [src/narration/NarrationManagerStatic.ts:318](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/narration/NarrationManagerStatic.ts#L318)
 
 Increase the current step index of the current label.
 
@@ -421,7 +421,7 @@ Increase the current step index of the current label.
 
 > `static` **increaseStepCounter**(): `void`
 
-Defined in: [src/narration/NarrationManagerStatic.ts:205](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/narration/NarrationManagerStatic.ts#L205)
+Defined in: [src/narration/NarrationManagerStatic.ts:205](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/narration/NarrationManagerStatic.ts#L205)
 
 Increase the last step index that occurred during the progression of the steps.
 
@@ -435,7 +435,7 @@ Increase the last step index that occurred during the progression of the steps.
 
 > `static` **pushNewLabel**(`label`): `void`
 
-Defined in: [src/narration/NarrationManagerStatic.ts:300](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/narration/NarrationManagerStatic.ts#L300)
+Defined in: [src/narration/NarrationManagerStatic.ts:300](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/narration/NarrationManagerStatic.ts#L300)
 
 Add a label to the history.
 
@@ -461,7 +461,7 @@ when the label is not found in the registered labels.
 
 > `static` **resetCurrentStepTimesCounter**(`nestedId?`): `void`
 
-Defined in: [src/narration/NarrationManagerStatic.ts:160](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/narration/NarrationManagerStatic.ts#L160)
+Defined in: [src/narration/NarrationManagerStatic.ts:160](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/narration/NarrationManagerStatic.ts#L160)
 
 #### Parameters
 

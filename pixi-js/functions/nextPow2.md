@@ -1,8 +1,8 @@
-[**@drincs/pixi-vn**](../../README.md)
+[**@drincs/pixi-vn**](../../index.md)
 
 ***
 
-[@drincs/pixi-vn](../../README.md) / [pixi-js](../README.md) / nextPow2
+[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / nextPow2
 
 # Function: nextPow2()
 

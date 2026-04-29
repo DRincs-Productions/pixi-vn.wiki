@@ -1,12 +1,12 @@
-[**@drincs/pixi-vn**](../../README.md)
+[**@drincs/pixi-vn**](../../index.md)
 
 ***
 
-[@drincs/pixi-vn](../../README.md) / [index](../README.md) / PixiError
+[@drincs/pixi-vn](../../index.md) / [index](../index.md) / PixiError
 
 # Class: PixiError
 
-Defined in: [src/core/PixiError.ts:5](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/core/PixiError.ts#L5)
+Defined in: [src/core/PixiError.ts:5](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/core/PixiError.ts#L5)
 
 ## Extends
 
@@ -18,7 +18,7 @@ Defined in: [src/core/PixiError.ts:5](https://github.com/DRincs-Productions/pixi
 
 > **new PixiError**(`code`, `message`): `PixiError`
 
-Defined in: [src/core/PixiError.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/core/PixiError.ts#L7)
+Defined in: [src/core/PixiError.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/core/PixiError.ts#L7)
 
 #### Parameters
 
@@ -42,7 +42,7 @@ Defined in: [src/core/PixiError.ts:7](https://github.com/DRincs-Productions/pixi
 
 > **new PixiError**(`code`, `message`, `type`, `data`, `parent?`): `PixiError`
 
-Defined in: [src/core/PixiError.ts:8](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/core/PixiError.ts#L8)
+Defined in: [src/core/PixiError.ts:8](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/core/PixiError.ts#L8)
 
 #### Parameters
 
@@ -80,7 +80,7 @@ Defined in: [src/core/PixiError.ts:8](https://github.com/DRincs-Productions/pixi
 
 > `optional` **canvasElementInfo?**: [`CanvasBaseItemMemory`](../interfaces/CanvasBaseItemMemory.md)
 
-Defined in: [src/core/PixiError.ts:32](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/core/PixiError.ts#L32)
+Defined in: [src/core/PixiError.ts:32](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/core/PixiError.ts#L32)
 
 ***
 
@@ -100,7 +100,7 @@ Defined in: node\_modules/typescript/lib/lib.es2022.error.d.ts:26
 
 > **code**: [`ErrorCodeType`](../type-aliases/ErrorCodeType.md)
 
-Defined in: [src/core/PixiError.ts:6](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/core/PixiError.ts#L6)
+Defined in: [src/core/PixiError.ts:6](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/core/PixiError.ts#L6)
 
 ***
 
@@ -132,7 +132,7 @@ Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1076
 
 > `optional` **parent?**: [`CanvasBaseItem`](CanvasBaseItem.md)\<`any`\>
 
-Defined in: [src/core/PixiError.ts:33](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/core/PixiError.ts#L33)
+Defined in: [src/core/PixiError.ts:33](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/core/PixiError.ts#L33)
 
 ***
 

@@ -6,7 +6,7 @@
 
 ## Modules
 
-- [index](index/README.md)
-- [pixi-js](pixi-js/README.md)
-- [vite](vite/README.md)
-- [vite-listener](vite-listener/README.md)
+- [index](index/index.md)
+- [pixi-js](pixi-js/index.md)
+- [vite](vite/index.md)
+- [vite-listener](vite-listener/index.md)

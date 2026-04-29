@@ -1,8 +1,8 @@
-[**@drincs/pixi-vn**](../../README.md)
+[**@drincs/pixi-vn**](../../index.md)
 
 ***
 
-[@drincs/pixi-vn](../../README.md) / [pixi-js](../README.md) / AssetExtensionAdvanced
+[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / AssetExtensionAdvanced
 
 # Interface: AssetExtensionAdvanced\<ASSET, PARSED_ASSET, UNLOAD_ASSET, CACHE_ASSET, META_DATA\>
 

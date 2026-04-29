@@ -1,8 +1,8 @@
-[**@drincs/pixi-vn**](../../README.md)
+[**@drincs/pixi-vn**](../../index.md)
 
 ***
 
-[@drincs/pixi-vn](../../README.md) / [pixi-js](../README.md) / RAD\_TO\_DEG
+[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / RAD\_TO\_DEG
 
 # Variable: RAD\_TO\_DEG
 

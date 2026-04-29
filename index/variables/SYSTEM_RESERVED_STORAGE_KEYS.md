@@ -1,14 +1,14 @@
-[**@drincs/pixi-vn**](../../README.md)
+[**@drincs/pixi-vn**](../../index.md)
 
 ***
 
-[@drincs/pixi-vn](../../README.md) / [index](../README.md) / SYSTEM\_RESERVED\_STORAGE\_KEYS
+[@drincs/pixi-vn](../../index.md) / [index](../index.md) / SYSTEM\_RESERVED\_STORAGE\_KEYS
 
 # Variable: SYSTEM\_RESERVED\_STORAGE\_KEYS
 
 > `const` **SYSTEM\_RESERVED\_STORAGE\_KEYS**: `object`
 
-Defined in: [src/constants.ts:42](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/constants.ts#L42)
+Defined in: [src/constants.ts:42](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/constants.ts#L42)
 
 ## Type Declaration
 

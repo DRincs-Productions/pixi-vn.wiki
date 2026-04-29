@@ -1,8 +1,8 @@
-[**@drincs/pixi-vn**](../../README.md)
+[**@drincs/pixi-vn**](../../index.md)
 
 ***
 
-[@drincs/pixi-vn](../../README.md) / [pixi-js](../README.md) / loadDDS
+[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / loadDDS
 
 # Variable: loadDDS
 

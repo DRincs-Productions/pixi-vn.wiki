@@ -1,14 +1,14 @@
-[**@drincs/pixi-vn**](../../README.md)
+[**@drincs/pixi-vn**](../../index.md)
 
 ***
 
-[@drincs/pixi-vn](../../README.md) / [vite](../README.md) / vitePluginPixivn
+[@drincs/pixi-vn](../../index.md) / [vite](../index.md) / vitePluginPixivn
 
 # Function: vitePluginPixivn()
 
 > **vitePluginPixivn**(): `Plugin`
 
-Defined in: [src/vite/plugins.ts:34](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/vite/plugins.ts#L34)
+Defined in: [src/vite/plugins.ts:34](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/vite/plugins.ts#L34)
 
 Vite plugin to handle pixi-vn related endpoints.
 This plugin only runs in development mode (serve).

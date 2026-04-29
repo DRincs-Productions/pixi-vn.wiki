@@ -1,8 +1,8 @@
-[**@drincs/pixi-vn**](../../README.md)
+[**@drincs/pixi-vn**](../../index.md)
 
 ***
 
-[@drincs/pixi-vn](../../README.md) / [pixi-js](../README.md) / BREAK\_AFTER\_CHARS\_SET
+[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / BREAK\_AFTER\_CHARS\_SET
 
 # Variable: BREAK\_AFTER\_CHARS\_SET
 

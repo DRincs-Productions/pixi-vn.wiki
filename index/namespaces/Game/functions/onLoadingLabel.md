@@ -1,14 +1,14 @@
-[**@drincs/pixi-vn**](../../../../README.md)
+[**@drincs/pixi-vn**](../../../../index.md)
 
 ***
 
-[@drincs/pixi-vn](../../../../README.md) / [index](../../../README.md) / [Game](../README.md) / onLoadingLabel
+[@drincs/pixi-vn](../../../../index.md) / [index](../../../index.md) / [Game](../index.md) / onLoadingLabel
 
 # Function: onLoadingLabel()
 
 > **onLoadingLabel**(`value`): `void`
 
-Defined in: [src/index.ts:400](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/index.ts#L400)
+Defined in: [src/index.ts:400](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/index.ts#L400)
 
 Is a function that will be executed in [Game.onStepStart](onStepStart.md) if the id of the step is 0
 and when the user laods a save file.

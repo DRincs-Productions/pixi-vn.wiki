@@ -1,8 +1,8 @@
-[**@drincs/pixi-vn**](../../README.md)
+[**@drincs/pixi-vn**](../../index.md)
 
 ***
 
-[@drincs/pixi-vn](../../README.md) / [pixi-js](../README.md) / EXT\_texture\_compression\_rgtc
+[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / EXT\_texture\_compression\_rgtc
 
 # Interface: EXT\_texture\_compression\_rgtc
 

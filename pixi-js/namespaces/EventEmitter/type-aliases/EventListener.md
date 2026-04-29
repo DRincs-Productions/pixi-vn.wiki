@@ -1,8 +1,8 @@
-[**@drincs/pixi-vn**](../../../../README.md)
+[**@drincs/pixi-vn**](../../../../index.md)
 
 ***
 
-[@drincs/pixi-vn](../../../../README.md) / [pixi-js](../../../README.md) / [EventEmitter](../README.md) / EventListener
+[@drincs/pixi-vn](../../../../index.md) / [pixi-js](../../../index.md) / [EventEmitter](../index.md) / EventListener
 
 # Type Alias: EventListener\<T, K\>
 

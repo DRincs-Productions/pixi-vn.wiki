@@ -1,8 +1,8 @@
-[**@drincs/pixi-vn**](../../README.md)
+[**@drincs/pixi-vn**](../../index.md)
 
 ***
 
-[@drincs/pixi-vn](../../README.md) / [pixi-js](../README.md) / Dict
+[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / Dict
 
 # Type Alias: Dict\<T\>
 

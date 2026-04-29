@@ -1,8 +1,8 @@
-[**@drincs/pixi-vn**](../../README.md)
+[**@drincs/pixi-vn**](../../index.md)
 
 ***
 
-[@drincs/pixi-vn](../../README.md) / [pixi-js](../README.md) / WGSL\_ALIGN\_SIZE\_DATA
+[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / WGSL\_ALIGN\_SIZE\_DATA
 
 # Variable: WGSL\_ALIGN\_SIZE\_DATA
 

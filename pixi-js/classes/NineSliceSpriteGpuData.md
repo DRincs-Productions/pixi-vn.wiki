@@ -1,8 +1,8 @@
-[**@drincs/pixi-vn**](../../README.md)
+[**@drincs/pixi-vn**](../../index.md)
 
 ***
 
-[@drincs/pixi-vn](../../README.md) / [pixi-js](../README.md) / NineSliceSpriteGpuData
+[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / NineSliceSpriteGpuData
 
 # Class: NineSliceSpriteGpuData
 

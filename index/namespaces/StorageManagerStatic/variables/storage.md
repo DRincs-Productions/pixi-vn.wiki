@@ -1,11 +1,11 @@
-[**@drincs/pixi-vn**](../../../../README.md)
+[**@drincs/pixi-vn**](../../../../index.md)
 
 ***
 
-[@drincs/pixi-vn](../../../../README.md) / [index](../../../README.md) / [StorageManagerStatic](../README.md) / storage
+[@drincs/pixi-vn](../../../../index.md) / [index](../../../index.md) / [StorageManagerStatic](../index.md) / storage
 
 # Variable: storage
 
 > `const` **storage**: [`CachedMap`](../../../classes/CachedMap.md)\<`string`, `any`\>
 
-Defined in: [src/storage/StorageManagerStatic.ts:8](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/storage/StorageManagerStatic.ts#L8)
+Defined in: [src/storage/StorageManagerStatic.ts:8](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/storage/StorageManagerStatic.ts#L8)

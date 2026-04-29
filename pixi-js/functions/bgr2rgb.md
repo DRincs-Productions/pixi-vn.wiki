@@ -1,8 +1,8 @@
-[**@drincs/pixi-vn**](../../README.md)
+[**@drincs/pixi-vn**](../../index.md)
 
 ***
 
-[@drincs/pixi-vn](../../README.md) / [pixi-js](../README.md) / bgr2rgb
+[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / bgr2rgb
 
 # Function: bgr2rgb()
 

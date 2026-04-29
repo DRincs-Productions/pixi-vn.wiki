@@ -1,14 +1,14 @@
-[**@drincs/pixi-vn**](../README.md)
+[**@drincs/pixi-vn**](../index.md)
 
 ***
 
-[@drincs/pixi-vn](../README.md) / pixi-js
+[@drincs/pixi-vn](../index.md) / pixi-js
 
 # pixi-js
 
 ## Other
 
-- [EventEmitter](namespaces/EventEmitter/README.md)
+- [EventEmitter](namespaces/EventEmitter/index.md)
 - [D3DFMT](enumerations/D3DFMT.md)
 - [DEPRECATED\_SCALE\_MODES](enumerations/DEPRECATED_SCALE_MODES.md)
 - [DEPRECATED\_WRAP\_MODES](enumerations/DEPRECATED_WRAP_MODES.md)

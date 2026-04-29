@@ -1,8 +1,8 @@
-[**@drincs/pixi-vn**](../../README.md)
+[**@drincs/pixi-vn**](../../index.md)
 
 ***
 
-[@drincs/pixi-vn](../../README.md) / [pixi-js](../README.md) / createUboSyncFunctionSTD40
+[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / createUboSyncFunctionSTD40
 
 # Function: createUboSyncFunctionSTD40()
 

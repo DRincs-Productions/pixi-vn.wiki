@@ -1,8 +1,8 @@
-[**@drincs/pixi-vn**](../../README.md)
+[**@drincs/pixi-vn**](../../index.md)
 
 ***
 
-[@drincs/pixi-vn](../../README.md) / [pixi-js](../README.md) / RenderPipe
+[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / RenderPipe
 
 # Interface: RenderPipe\<RENDERABLE\>
 

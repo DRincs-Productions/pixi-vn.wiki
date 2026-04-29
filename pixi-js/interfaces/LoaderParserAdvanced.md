@@ -1,8 +1,8 @@
-[**@drincs/pixi-vn**](../../README.md)
+[**@drincs/pixi-vn**](../../index.md)
 
 ***
 
-[@drincs/pixi-vn](../../README.md) / [pixi-js](../README.md) / LoaderParserAdvanced
+[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / LoaderParserAdvanced
 
 # Interface: LoaderParserAdvanced\<ASSET, PARSED_ASSET, UNLOAD_ASSET, META_DATA, CONFIG\>
 

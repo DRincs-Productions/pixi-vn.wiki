@@ -1,8 +1,8 @@
-[**@drincs/pixi-vn**](../../README.md)
+[**@drincs/pixi-vn**](../../index.md)
 
 ***
 
-[@drincs/pixi-vn](../../README.md) / [pixi-js](../README.md) / TEXTURE\_VIEW\_DIMENSIONS
+[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / TEXTURE\_VIEW\_DIMENSIONS
 
 # Type Alias: TEXTURE\_VIEW\_DIMENSIONS
 

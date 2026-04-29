@@ -1,8 +1,8 @@
-[**@drincs/pixi-vn**](../../README.md)
+[**@drincs/pixi-vn**](../../index.md)
 
 ***
 
-[@drincs/pixi-vn](../../README.md) / [index](../README.md) / MotionAnimationOptions
+[@drincs/pixi-vn](../../index.md) / [index](../index.md) / MotionAnimationOptions
 
 # Type Alias: MotionAnimationOptions
 

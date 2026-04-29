@@ -1,14 +1,14 @@
-[**@drincs/pixi-vn**](../../../../README.md)
+[**@drincs/pixi-vn**](../../../../index.md)
 
 ***
 
-[@drincs/pixi-vn](../../../../README.md) / [index](../../../README.md) / [RegisteredLabels](../README.md) / has
+[@drincs/pixi-vn](../../../../index.md) / [index](../../../index.md) / [RegisteredLabels](../index.md) / has
 
 # Function: has()
 
 > **has**(`id`): `boolean`
 
-Defined in: [src/narration/decorators/RegisteredLabels.ts:60](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/narration/decorators/RegisteredLabels.ts#L60)
+Defined in: [src/narration/decorators/RegisteredLabels.ts:60](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/narration/decorators/RegisteredLabels.ts#L60)
 
 Check if a label is registered
 

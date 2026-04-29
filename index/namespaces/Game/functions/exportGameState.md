@@ -1,14 +1,14 @@
-[**@drincs/pixi-vn**](../../../../README.md)
+[**@drincs/pixi-vn**](../../../../index.md)
 
 ***
 
-[@drincs/pixi-vn](../../../../README.md) / [index](../../../README.md) / [Game](../README.md) / exportGameState
+[@drincs/pixi-vn](../../../../index.md) / [index](../../../index.md) / [Game](../index.md) / exportGameState
 
 # Function: exportGameState()
 
 > **exportGameState**(): [`GameState`](../../../interfaces/GameState.md)
 
-Defined in: [src/index.ts:228](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/index.ts#L228)
+Defined in: [src/index.ts:228](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/index.ts#L228)
 
 Get all the game data. It can be used to save the game.
 

@@ -1,8 +1,8 @@
-[**@drincs/pixi-vn**](../../../README.md)
+[**@drincs/pixi-vn**](../../../index.md)
 
 ***
 
-[@drincs/pixi-vn](../../../README.md) / [index](../../README.md) / StorageManagerStatic
+[@drincs/pixi-vn](../../../index.md) / [index](../../index.md) / StorageManagerStatic
 
 # StorageManagerStatic
 

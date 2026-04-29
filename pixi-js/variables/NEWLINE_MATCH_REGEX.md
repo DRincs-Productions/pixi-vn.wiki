@@ -1,8 +1,8 @@
-[**@drincs/pixi-vn**](../../README.md)
+[**@drincs/pixi-vn**](../../index.md)
 
 ***
 
-[@drincs/pixi-vn](../../README.md) / [pixi-js](../README.md) / NEWLINE\_MATCH\_REGEX
+[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / NEWLINE\_MATCH\_REGEX
 
 # Variable: NEWLINE\_MATCH\_REGEX
 

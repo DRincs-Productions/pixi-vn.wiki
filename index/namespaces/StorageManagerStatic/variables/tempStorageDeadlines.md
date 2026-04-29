@@ -1,11 +1,11 @@
-[**@drincs/pixi-vn**](../../../../README.md)
+[**@drincs/pixi-vn**](../../../../index.md)
 
 ***
 
-[@drincs/pixi-vn](../../../../README.md) / [index](../../../README.md) / [StorageManagerStatic](../README.md) / tempStorageDeadlines
+[@drincs/pixi-vn](../../../../index.md) / [index](../../../index.md) / [StorageManagerStatic](../index.md) / tempStorageDeadlines
 
 # Variable: tempStorageDeadlines
 
 > `const` **tempStorageDeadlines**: `Map`\<`string`, `number`\>
 
-Defined in: [src/storage/StorageManagerStatic.ts:10](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/storage/StorageManagerStatic.ts#L10)
+Defined in: [src/storage/StorageManagerStatic.ts:10](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/storage/StorageManagerStatic.ts#L10)

@@ -1,12 +1,12 @@
-[**@drincs/pixi-vn**](../../README.md)
+[**@drincs/pixi-vn**](../../index.md)
 
 ***
 
-[@drincs/pixi-vn](../../README.md) / [index](../README.md) / CachedMap
+[@drincs/pixi-vn](../../index.md) / [index](../index.md) / CachedMap
 
 # Class: CachedMap\<K, V\>
 
-Defined in: [src/classes/CachedMap.ts:3](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/classes/CachedMap.ts#L3)
+Defined in: [src/classes/CachedMap.ts:3](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/classes/CachedMap.ts#L3)
 
 ## Type Parameters
 
@@ -28,7 +28,7 @@ Defined in: [src/classes/CachedMap.ts:3](https://github.com/DRincs-Productions/p
 
 > **new CachedMap**\<`K`, `V`\>(`options`): `CachedMap`\<`K`, `V`\>
 
-Defined in: [src/classes/CachedMap.ts:6](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/classes/CachedMap.ts#L6)
+Defined in: [src/classes/CachedMap.ts:6](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/classes/CachedMap.ts#L6)
 
 #### Parameters
 
@@ -48,7 +48,7 @@ Defined in: [src/classes/CachedMap.ts:6](https://github.com/DRincs-Productions/p
 
 > `readonly` **cache**: `LRUCache`\<`K`, `V`\>
 
-Defined in: [src/classes/CachedMap.ts:4](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/classes/CachedMap.ts#L4)
+Defined in: [src/classes/CachedMap.ts:4](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/classes/CachedMap.ts#L4)
 
 ***
 
@@ -56,7 +56,7 @@ Defined in: [src/classes/CachedMap.ts:4](https://github.com/DRincs-Productions/p
 
 > `readonly` **map**: `Map`\<`K`, `V`\>
 
-Defined in: [src/classes/CachedMap.ts:5](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/classes/CachedMap.ts#L5)
+Defined in: [src/classes/CachedMap.ts:5](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/classes/CachedMap.ts#L5)
 
 ## Accessors
 
@@ -66,7 +66,7 @@ Defined in: [src/classes/CachedMap.ts:5](https://github.com/DRincs-Productions/p
 
 > **get** **\[iterator\]**(): () => `MapIterator`\<\[`K`, `V`\]\>
 
-Defined in: [src/classes/CachedMap.ts:12](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/classes/CachedMap.ts#L12)
+Defined in: [src/classes/CachedMap.ts:12](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/classes/CachedMap.ts#L12)
 
 ##### Returns
 
@@ -90,7 +90,7 @@ Returns an iterable of entries in the map.
 
 > **get** **\[toStringTag\]**(): `string`
 
-Defined in: [src/classes/CachedMap.ts:15](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/classes/CachedMap.ts#L15)
+Defined in: [src/classes/CachedMap.ts:15](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/classes/CachedMap.ts#L15)
 
 ##### Returns
 
@@ -108,7 +108,7 @@ Defined in: [src/classes/CachedMap.ts:15](https://github.com/DRincs-Productions/
 
 > **get** **forEach**(): (`callbackfn`, `thisArg?`) => `void`
 
-Defined in: [src/classes/CachedMap.ts:29](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/classes/CachedMap.ts#L29)
+Defined in: [src/classes/CachedMap.ts:29](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/classes/CachedMap.ts#L29)
 
 Executes a provided function once per each key/value pair in the Map, in insertion order.
 
@@ -144,7 +144,7 @@ Executes a provided function once per each key/value pair in the Map, in inserti
 
 > **get** **size**(): `number`
 
-Defined in: [src/classes/CachedMap.ts:47](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/classes/CachedMap.ts#L47)
+Defined in: [src/classes/CachedMap.ts:47](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/classes/CachedMap.ts#L47)
 
 ##### Returns
 
@@ -162,7 +162,7 @@ the number of elements in the Map.
 
 > **clear**(): `void`
 
-Defined in: [src/classes/CachedMap.ts:18](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/classes/CachedMap.ts#L18)
+Defined in: [src/classes/CachedMap.ts:18](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/classes/CachedMap.ts#L18)
 
 #### Returns
 
@@ -178,7 +178,7 @@ Defined in: [src/classes/CachedMap.ts:18](https://github.com/DRincs-Productions/
 
 > **delete**(`key`): `boolean`
 
-Defined in: [src/classes/CachedMap.ts:22](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/classes/CachedMap.ts#L22)
+Defined in: [src/classes/CachedMap.ts:22](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/classes/CachedMap.ts#L22)
 
 #### Parameters
 
@@ -202,7 +202,7 @@ true if an element in the Map existed and has been removed, or false if the elem
 
 > **entries**(): `MapIterator`\<\[`K`, `V`\]\>
 
-Defined in: [src/classes/CachedMap.ts:50](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/classes/CachedMap.ts#L50)
+Defined in: [src/classes/CachedMap.ts:50](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/classes/CachedMap.ts#L50)
 
 Returns an iterable of key, value pairs for every entry in the map.
 
@@ -220,7 +220,7 @@ Returns an iterable of key, value pairs for every entry in the map.
 
 > **get**(`key`): `V` \| `undefined`
 
-Defined in: [src/classes/CachedMap.ts:32](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/classes/CachedMap.ts#L32)
+Defined in: [src/classes/CachedMap.ts:32](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/classes/CachedMap.ts#L32)
 
 Returns a specified element from the Map object. If the value that is associated to the provided key is an object, then you will get a reference to that object and any change made to that object will effectively modify it inside the Map.
 
@@ -246,7 +246,7 @@ Returns the element associated with the specified key. If no element is associat
 
 > **has**(`key`): `boolean`
 
-Defined in: [src/classes/CachedMap.ts:39](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/classes/CachedMap.ts#L39)
+Defined in: [src/classes/CachedMap.ts:39](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/classes/CachedMap.ts#L39)
 
 #### Parameters
 
@@ -270,7 +270,7 @@ boolean indicating whether an element with the specified key exists or not.
 
 > **keys**(): `MapIterator`\<`K`\>
 
-Defined in: [src/classes/CachedMap.ts:53](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/classes/CachedMap.ts#L53)
+Defined in: [src/classes/CachedMap.ts:53](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/classes/CachedMap.ts#L53)
 
 Returns an iterable of keys in the map
 
@@ -288,7 +288,7 @@ Returns an iterable of keys in the map
 
 > **set**(`key`, `value`): `this`
 
-Defined in: [src/classes/CachedMap.ts:42](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/classes/CachedMap.ts#L42)
+Defined in: [src/classes/CachedMap.ts:42](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/classes/CachedMap.ts#L42)
 
 Adds a new element with a specified key and value to the Map. If an element with the same key already exists, the element will be updated.
 
@@ -316,7 +316,7 @@ Adds a new element with a specified key and value to the Map. If an element with
 
 > **values**(): `MapIterator`\<`V`\>
 
-Defined in: [src/classes/CachedMap.ts:56](https://github.com/DRincs-Productions/pixi-vn/blob/813ff9b73315ac4104347e96283da0282e312af8/src/classes/CachedMap.ts#L56)
+Defined in: [src/classes/CachedMap.ts:56](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/classes/CachedMap.ts#L56)
 
 Returns an iterable of values in the map
 

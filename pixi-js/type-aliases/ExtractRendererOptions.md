@@ -1,8 +1,8 @@
-[**@drincs/pixi-vn**](../../README.md)
+[**@drincs/pixi-vn**](../../index.md)
 
 ***
 
-[@drincs/pixi-vn](../../README.md) / [pixi-js](../README.md) / ExtractRendererOptions
+[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / ExtractRendererOptions
 
 # Type Alias: ExtractRendererOptions\<T\>
 

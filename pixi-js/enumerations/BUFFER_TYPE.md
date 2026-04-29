@@ -1,8 +1,8 @@
-[**@drincs/pixi-vn**](../../README.md)
+[**@drincs/pixi-vn**](../../index.md)
 
 ***
 
-[@drincs/pixi-vn](../../README.md) / [pixi-js](../README.md) / BUFFER\_TYPE
+[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / BUFFER\_TYPE
 
 # Enumeration: BUFFER\_TYPE
 

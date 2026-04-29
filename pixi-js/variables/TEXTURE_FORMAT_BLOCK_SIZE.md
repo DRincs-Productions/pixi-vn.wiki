@@ -1,8 +1,8 @@
-[**@drincs/pixi-vn**](../../README.md)
+[**@drincs/pixi-vn**](../../index.md)
 
 ***
 
-[@drincs/pixi-vn](../../README.md) / [pixi-js](../README.md) / TEXTURE\_FORMAT\_BLOCK\_SIZE
+[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / TEXTURE\_FORMAT\_BLOCK\_SIZE
 
 # Variable: TEXTURE\_FORMAT\_BLOCK\_SIZE
 
