@@ -2,13 +2,13 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [index](../index.md) / addVideo
+[@drincs/pixi-vn](../../modules.md) / [index](../index.md) / addVideo
 
 # Function: addVideo()
 
 > **addVideo**(`alias`, `videoUrl?`, `options?`): [`VideoSprite`](../classes/VideoSprite.md)
 
-Defined in: [src/canvas/functions/video-utility.ts:25](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/canvas/functions/video-utility.ts#L25)
+Defined in: [src/canvas/functions/video-utility.ts:25](https://github.com/DRincs-Productions/pixi-vn/blob/1244ac092e06db2eea6c8d6fd31eb6102fbfa582/src/canvas/functions/video-utility.ts#L25)
 
 Add a video in the canvas.
 Is the same that [showVideo](showVideo.md), but the video is not shown.

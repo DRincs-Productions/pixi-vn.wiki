@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / ICanvasRenderingContext2DSettings
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / ICanvasRenderingContext2DSettings
 
 # Interface: ICanvasRenderingContext2DSettings
 

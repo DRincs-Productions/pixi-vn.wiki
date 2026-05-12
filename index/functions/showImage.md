@@ -2,13 +2,13 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [index](../index.md) / showImage
+[@drincs/pixi-vn](../../modules.md) / [index](../index.md) / showImage
 
 # Function: showImage()
 
 > **showImage**(`alias`, `imageUrl?`, `options?`): `Promise`\<[`ImageSprite`](../classes/ImageSprite.md)\<[`ImageSpriteMemory`](../interfaces/ImageSpriteMemory.md)\>\>
 
-Defined in: [src/canvas/functions/image-utility.ts:69](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/canvas/functions/image-utility.ts#L69)
+Defined in: [src/canvas/functions/image-utility.ts:69](https://github.com/DRincs-Productions/pixi-vn/blob/1244ac092e06db2eea6c8d6fd31eb6102fbfa582/src/canvas/functions/image-utility.ts#L69)
 
 Add and show a image in the canvas. This function is a combination of [addImage](addImage.md).
 

@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / ApplicationPlugin
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / ApplicationPlugin
 
 # Interface: ApplicationPlugin
 

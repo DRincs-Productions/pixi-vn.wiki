@@ -2,24 +2,43 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [vite](../index.md) / vitePluginPixivn
+[@drincs/pixi-vn](../../modules.md) / [vite](../index.md) / vitePluginPixivn
 
 # Function: vitePluginPixivn()
 
 > **vitePluginPixivn**(): `Plugin`
 
-Defined in: [src/vite/plugins.ts:34](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/vite/plugins.ts#L34)
+Defined in: [src/vite/plugins.ts:76](https://github.com/DRincs-Productions/pixi-vn/blob/1244ac092e06db2eea6c8d6fd31eb6102fbfa582/src/vite/plugins.ts#L76)
 
-Vite plugin to handle pixi-vn related endpoints.
-This plugin only runs in development mode (serve).
-Endpoints:
-- GET  /pixi-vn/characters       -> list of registered characters
-- POST /pixi-vn/characters       -> update the list of registered characters
-- GET  /pixi-vn/labels           -> list of registered labels
-- POST /pixi-vn/labels           -> update the list of registered labels
-- GET  /pixi-vn/assets/manifest  -> assets manifest
-- POST /pixi-vn/assets/manifest  -> update assets manifest
+Creates a Vite development server plugin for Pixi VN integration.
+
+This plugin provides four API endpoints to sync game state between the client
+and the development server. Only active in development mode (serve).
+
+**Endpoints:**
+- `GET  /__pixi-vn/characters` - Retrieve cached registered characters
+- `POST /__pixi-vn/characters` - Update registered characters from client
+- `GET  /__pixi-vn/labels` - Retrieve cached narration labels
+- `POST /__pixi-vn/labels` - Update narration labels from client
+- `GET  /__pixi-vn/assets/manifest` - Retrieve PIXI assets manifest
+- `POST /__pixi-vn/assets/manifest` - Update assets manifest from client
+- `GET  /__pixi-vn/canvas-options` - Retrieve canvas rendering options
+- `POST /__pixi-vn/canvas-options` - Update canvas options from client
 
 ## Returns
 
 `Plugin`
+
+Configured Vite plugin object
+
+## Example
+
+```typescript
+// vite.config.ts
+import { defineConfig } from 'vite';
+import { vitePluginPixivn } from '@drincs/pixi-vn/vite';
+
+export default defineConfig({
+  plugins: [vitePluginPixivn()],
+});
+```

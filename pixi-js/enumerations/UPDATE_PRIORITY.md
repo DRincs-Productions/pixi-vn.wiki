@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / UPDATE\_PRIORITY
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / UPDATE\_PRIORITY
 
 # Enumeration: UPDATE\_PRIORITY
 

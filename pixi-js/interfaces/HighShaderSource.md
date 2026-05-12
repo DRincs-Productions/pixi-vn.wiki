@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / HighShaderSource
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / HighShaderSource
 
 # Interface: HighShaderSource
 

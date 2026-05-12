@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / fastCopy
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / fastCopy
 
 # Function: fastCopy()
 

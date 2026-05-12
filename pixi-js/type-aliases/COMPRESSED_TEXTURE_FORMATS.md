@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / COMPRESSED\_TEXTURE\_FORMATS
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / COMPRESSED\_TEXTURE\_FORMATS
 
 # Type Alias: COMPRESSED\_TEXTURE\_FORMATS
 

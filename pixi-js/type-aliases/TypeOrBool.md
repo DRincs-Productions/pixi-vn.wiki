@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / TypeOrBool
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / TypeOrBool
 
 # Type Alias: TypeOrBool\<T\>
 

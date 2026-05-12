@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../index.md) / vite-listener
+[@drincs/pixi-vn](../modules.md) / vite-listener
 
 # vite-listener
 

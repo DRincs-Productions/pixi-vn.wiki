@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../index.md) / index
+[@drincs/pixi-vn](../modules.md) / index
 
 # index
 

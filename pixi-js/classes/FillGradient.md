@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / FillGradient
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / FillGradient
 
 # Class: FillGradient
 

@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / ALPHA\_MODES
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / ALPHA\_MODES
 
 # Type Alias: ALPHA\_MODES
 

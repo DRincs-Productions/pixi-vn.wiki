@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / Matrix
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / Matrix
 
 # Class: Matrix
 

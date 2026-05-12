@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / UNIFORM\_TYPES\_MAP
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / UNIFORM\_TYPES\_MAP
 
 # Variable: UNIFORM\_TYPES\_MAP
 

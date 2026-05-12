@@ -2,13 +2,13 @@
 
 ***
 
-[@drincs/pixi-vn](../../../../index.md) / [index](../../../index.md) / [StorageManagerStatic](../index.md) / getVariable
+[@drincs/pixi-vn](../../../../modules.md) / [index](../../../index.md) / [StorageRegistry](../index.md) / getVariable
 
 # Function: getVariable()
 
 > **getVariable**\<`T`\>(`prefix`, `key`): `T` \| `undefined`
 
-Defined in: [src/storage/StorageManagerStatic.ts:36](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/storage/StorageManagerStatic.ts#L36)
+Defined in: [src/storage/StorageRegistry.ts:40](https://github.com/DRincs-Productions/pixi-vn/blob/1244ac092e06db2eea6c8d6fd31eb6102fbfa582/src/storage/StorageRegistry.ts#L40)
 
 ## Type Parameters
 

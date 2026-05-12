@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / GL\_WRAP\_MODES
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / GL\_WRAP\_MODES
 
 # Enumeration: GL\_WRAP\_MODES
 

@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / NEWLINES\_SET
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / NEWLINES\_SET
 
 # Variable: NEWLINES\_SET
 

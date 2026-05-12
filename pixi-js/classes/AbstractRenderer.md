@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / AbstractRenderer
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / AbstractRenderer
 
 # Abstract Class: AbstractRenderer\<PIPES, OPTIONS, CANVAS\>
 

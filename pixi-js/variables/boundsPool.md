@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / boundsPool
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / boundsPool
 
 # Variable: boundsPool
 

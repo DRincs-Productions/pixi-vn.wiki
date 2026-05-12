@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / NineSliceSprite
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / NineSliceSprite
 
 # Class: NineSliceSprite
 

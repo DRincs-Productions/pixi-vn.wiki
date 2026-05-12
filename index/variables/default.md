@@ -2,13 +2,13 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [index](../index.md) / default
+[@drincs/pixi-vn](../../modules.md) / [index](../index.md) / default
 
 # Variable: default
 
 > **default**: `object`
 
-Defined in: [src/index.ts:444](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/index.ts#L444)
+Defined in: [src/index.ts:443](https://github.com/DRincs-Productions/pixi-vn/blob/1244ac092e06db2eea6c8d6fd31eb6102fbfa582/src/index.ts#L443)
 
 ## Type Declaration
 

@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / BREAKING\_SPACES
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / BREAKING\_SPACES
 
 # Variable: BREAKING\_SPACES
 

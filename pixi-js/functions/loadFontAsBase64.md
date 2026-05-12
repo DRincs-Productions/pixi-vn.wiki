@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / loadFontAsBase64
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / loadFontAsBase64
 
 # Function: loadFontAsBase64()
 

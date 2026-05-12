@@ -2,13 +2,13 @@
 
 ***
 
-[@drincs/pixi-vn](../../../../index.md) / [index](../../../index.md) / [Game](../index.md) / start
+[@drincs/pixi-vn](../../../../modules.md) / [index](../../../index.md) / [Game](../index.md) / start
 
 # Function: start()
 
 > **start**\<`T`\>(`label`, `props`): `Promise`\<[`StepLabelResultType`](../../../type-aliases/StepLabelResultType.md)\>
 
-Defined in: [src/index.ts:292](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/index.ts#L292)
+Defined in: [src/index.ts:291](https://github.com/DRincs-Productions/pixi-vn/blob/1244ac092e06db2eea6c8d6fd31eb6102fbfa582/src/index.ts#L291)
 
 Start the game with a label. This function will clear all the game data and start the narration from the specified label.
 

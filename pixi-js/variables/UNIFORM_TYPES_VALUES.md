@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / UNIFORM\_TYPES\_VALUES
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / UNIFORM\_TYPES\_VALUES
 
 # Variable: UNIFORM\_TYPES\_VALUES
 

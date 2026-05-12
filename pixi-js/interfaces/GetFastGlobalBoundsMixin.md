@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / GetFastGlobalBoundsMixin
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / GetFastGlobalBoundsMixin
 
 # Interface: GetFastGlobalBoundsMixin
 

@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / AbstractText
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / AbstractText
 
 # Abstract Class: AbstractText\<TEXT_STYLE, TEXT_STYLE_OPTIONS, TEXT_OPTIONS, GPU_DATA\>
 

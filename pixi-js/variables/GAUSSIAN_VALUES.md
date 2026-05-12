@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / GAUSSIAN\_VALUES
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / GAUSSIAN\_VALUES
 
 # Variable: GAUSSIAN\_VALUES
 

@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / COMPARE\_FUNCTION
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / COMPARE\_FUNCTION
 
 # Type Alias: COMPARE\_FUNCTION
 

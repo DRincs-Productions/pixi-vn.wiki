@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / getPo2TextureFromSource
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / getPo2TextureFromSource
 
 # Function: getPo2TextureFromSource()
 

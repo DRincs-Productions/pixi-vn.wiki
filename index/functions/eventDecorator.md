@@ -2,13 +2,13 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [index](../index.md) / eventDecorator
+[@drincs/pixi-vn](../../modules.md) / [index](../index.md) / eventDecorator
 
 # Function: eventDecorator()
 
 > **eventDecorator**(`name?`): (`_target`, `propertyKey`, `descriptor`) => `void`
 
-Defined in: [src/canvas/decorators/event-decorator.ts:29](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/canvas/decorators/event-decorator.ts#L29)
+Defined in: [src/canvas/decorators/event-decorator.ts:29](https://github.com/DRincs-Productions/pixi-vn/blob/1244ac092e06db2eea6c8d6fd31eb6102fbfa582/src/canvas/decorators/event-decorator.ts#L29)
 
 Is a decorator that register a event in the game.
 Is a required decorator for use the event in the game.

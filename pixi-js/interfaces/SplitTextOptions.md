@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / SplitTextOptions
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / SplitTextOptions
 
 # Interface: SplitTextOptions
 

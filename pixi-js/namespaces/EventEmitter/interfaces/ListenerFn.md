@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../../../index.md) / [pixi-js](../../../index.md) / [EventEmitter](../index.md) / ListenerFn
+[@drincs/pixi-vn](../../../../modules.md) / [pixi-js](../../../index.md) / [EventEmitter](../index.md) / ListenerFn
 
 # Interface: ListenerFn()\<Args\>
 

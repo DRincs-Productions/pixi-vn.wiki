@@ -2,11 +2,11 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [index](../index.md) / StepLabelProps
+[@drincs/pixi-vn](../../modules.md) / [index](../index.md) / StepLabelProps
 
 # Interface: StepLabelProps
 
-Defined in: [src/narration/interfaces/StepLabelProps.ts:15](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/narration/interfaces/StepLabelProps.ts#L15)
+Defined in: [src/narration/interfaces/StepLabelProps.ts:16](https://github.com/DRincs-Productions/pixi-vn/blob/1244ac092e06db2eea6c8d6fd31eb6102fbfa582/src/narration/interfaces/StepLabelProps.ts#L16)
 
 StepLabelPropsType is the type of the props that will be passed to the StepLabel.
 You can override this interface to add your own props.

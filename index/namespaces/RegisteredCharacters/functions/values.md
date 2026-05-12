@@ -2,13 +2,13 @@
 
 ***
 
-[@drincs/pixi-vn](../../../../index.md) / [index](../../../index.md) / [RegisteredCharacters](../index.md) / values
+[@drincs/pixi-vn](../../../../modules.md) / [index](../../../index.md) / [RegisteredCharacters](../index.md) / values
 
 # Function: values()
 
 > **values**\<`T`\>(): `T`[]
 
-Defined in: [src/characters/decorators/character-decorator.ts:65](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/characters/decorators/character-decorator.ts#L65)
+Defined in: [src/characters/decorators/character-decorator.ts:65](https://github.com/DRincs-Productions/pixi-vn/blob/1244ac092e06db2eea6c8d6fd31eb6102fbfa582/src/characters/decorators/character-decorator.ts#L65)
 
 is a function that returns all characters
 

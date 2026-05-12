@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / AssetExtensionAdvanced
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / AssetExtensionAdvanced
 
 # Interface: AssetExtensionAdvanced\<ASSET, PARSED_ASSET, UNLOAD_ASSET, CACHE_ASSET, META_DATA\>
 

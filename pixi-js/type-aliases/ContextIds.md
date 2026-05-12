@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / ContextIds
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / ContextIds
 
 # Type Alias: ContextIds
 

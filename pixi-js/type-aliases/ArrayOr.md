@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / ArrayOr
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / ArrayOr
 
 # Type Alias: ArrayOr\<T\>
 

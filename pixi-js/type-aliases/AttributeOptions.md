@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / AttributeOptions
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / AttributeOptions
 
 # Type Alias: AttributeOptions
 

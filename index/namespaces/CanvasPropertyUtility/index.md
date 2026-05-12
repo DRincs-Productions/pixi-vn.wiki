@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../../index.md) / [index](../../index.md) / CanvasPropertyUtility
+[@drincs/pixi-vn](../../../modules.md) / [index](../../index.md) / CanvasPropertyUtility
 
 # CanvasPropertyUtility
 

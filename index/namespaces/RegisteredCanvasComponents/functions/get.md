@@ -2,13 +2,13 @@
 
 ***
 
-[@drincs/pixi-vn](../../../../index.md) / [index](../../../index.md) / [RegisteredCanvasComponents](../index.md) / get
+[@drincs/pixi-vn](../../../../modules.md) / [index](../../../index.md) / [RegisteredCanvasComponents](../index.md) / get
 
 # Function: get()
 
 > **get**\<`T`\>(`canvasId`): `T` \| `undefined`
 
-Defined in: [src/canvas/decorators/canvas-element-decorator.ts:195](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/canvas/decorators/canvas-element-decorator.ts#L195)
+Defined in: [src/canvas/decorators/canvas-element-decorator.ts:195](https://github.com/DRincs-Productions/pixi-vn/blob/1244ac092e06db2eea6c8d6fd31eb6102fbfa582/src/canvas/decorators/canvas-element-decorator.ts#L195)
 
 Get a canvas component by the id.
 

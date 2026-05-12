@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / TEXTURE\_DIMENSIONS
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / TEXTURE\_DIMENSIONS
 
 # Type Alias: TEXTURE\_DIMENSIONS
 

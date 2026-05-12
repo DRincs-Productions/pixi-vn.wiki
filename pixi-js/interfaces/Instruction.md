@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / Instruction
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / Instruction
 
 # Interface: Instruction
 

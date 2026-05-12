@@ -2,13 +2,13 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [index](../index.md) / drawCanvasErrorHandler
+[@drincs/pixi-vn](../../modules.md) / [index](../index.md) / drawCanvasErrorHandler
 
 # Function: drawCanvasErrorHandler()
 
 > **drawCanvasErrorHandler**(): [`OnErrorHandler`](../type-aliases/OnErrorHandler.md)
 
-Defined in: [src/canvas/functions/error-handler.ts:12](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/canvas/functions/error-handler.ts#L12)
+Defined in: [src/canvas/functions/error-handler.ts:12](https://github.com/DRincs-Productions/pixi-vn/blob/1244ac092e06db2eea6c8d6fd31eb6102fbfa582/src/canvas/functions/error-handler.ts#L12)
 
 Canvas error handler: when a `PixiError` contains `canvasElementInfo`,
 draw a simple `ErrorGraphics` placeholder on the canvas so the scene

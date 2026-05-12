@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / UPDATE\_BLEND
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / UPDATE\_BLEND
 
 # Variable: UPDATE\_BLEND
 

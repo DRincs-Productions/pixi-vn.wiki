@@ -2,13 +2,13 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [index](../index.md) / setMemoryContainer
+[@drincs/pixi-vn](../../modules.md) / [index](../index.md) / setMemoryContainer
 
 # Function: setMemoryContainer()
 
 > **setMemoryContainer**\<`T`\>(`element`, `memory`, `options?`): `Promise`\<`void`\>
 
-Defined in: [src/canvas/decorators/canvas-element-decorator.ts:65](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/canvas/decorators/canvas-element-decorator.ts#L65)
+Defined in: [src/canvas/decorators/canvas-element-decorator.ts:65](https://github.com/DRincs-Productions/pixi-vn/blob/1244ac092e06db2eea6c8d6fd31eb6102fbfa582/src/canvas/decorators/canvas-element-decorator.ts#L65)
 
 ## Type Parameters
 

@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / preloadVideo
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / preloadVideo
 
 # Function: preloadVideo()
 

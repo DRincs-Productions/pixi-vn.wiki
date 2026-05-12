@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / GPUDataContainer
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / GPUDataContainer
 
 # Interface: GPUDataContainer\<GPU_DATA\>
 

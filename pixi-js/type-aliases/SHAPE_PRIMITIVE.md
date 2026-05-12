@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / SHAPE\_PRIMITIVE
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / SHAPE\_PRIMITIVE
 
 # Type Alias: SHAPE\_PRIMITIVE
 

@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / CLEAR\_OR\_BOOL
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / CLEAR\_OR\_BOOL
 
 # Type Alias: CLEAR\_OR\_BOOL
 

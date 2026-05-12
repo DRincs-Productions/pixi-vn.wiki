@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / WEBGL\_compressed\_texture\_pvrtc
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / WEBGL\_compressed\_texture\_pvrtc
 
 # Interface: WEBGL\_compressed\_texture\_pvrtc
 

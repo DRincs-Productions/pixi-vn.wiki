@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / MaskChannel
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / MaskChannel
 
 # Type Alias: MaskChannel
 

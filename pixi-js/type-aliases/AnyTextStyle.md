@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / AnyTextStyle
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / AnyTextStyle
 
 # Type Alias: AnyTextStyle
 

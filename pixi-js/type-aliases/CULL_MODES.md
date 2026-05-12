@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / CULL\_MODES
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / CULL\_MODES
 
 # Type Alias: CULL\_MODES
 

@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / WGSL\_TO\_STD40\_SIZE
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / WGSL\_TO\_STD40\_SIZE
 
 # Variable: WGSL\_TO\_STD40\_SIZE
 

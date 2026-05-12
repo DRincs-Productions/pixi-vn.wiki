@@ -2,11 +2,11 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [index](../index.md) / ShakeEffectProps
+[@drincs/pixi-vn](../../modules.md) / [index](../index.md) / ShakeEffectProps
 
 # Interface: ShakeEffectProps
 
-Defined in: [src/canvas/interfaces/effect-props.ts:4](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/canvas/interfaces/effect-props.ts#L4)
+Defined in: [src/canvas/interfaces/effect-props.ts:4](https://github.com/DRincs-Productions/pixi-vn/blob/1244ac092e06db2eea6c8d6fd31eb6102fbfa582/src/canvas/interfaces/effect-props.ts#L4)
 
 ## Extends
 
@@ -18,7 +18,7 @@ Defined in: [src/canvas/interfaces/effect-props.ts:4](https://github.com/DRincs-
 
 > `optional` **aliasToRemoveAfter?**: `string` \| `string`[]
 
-Defined in: [src/canvas/tickers/types/CommonTickerProps.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/canvas/tickers/types/CommonTickerProps.ts#L7)
+Defined in: [src/canvas/tickers/types/CommonTickerProps.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/1244ac092e06db2eea6c8d6fd31eb6102fbfa582/src/canvas/tickers/types/CommonTickerProps.ts#L7)
 
 The alias to remove after the effect is done
 
@@ -102,7 +102,7 @@ default.
 
 > `optional` **completeOnContinue?**: `boolean`
 
-Defined in: [src/canvas/interfaces/transition-props.ts:13](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/canvas/interfaces/transition-props.ts#L13)
+Defined in: [src/canvas/interfaces/transition-props.ts:13](https://github.com/DRincs-Productions/pixi-vn/blob/1244ac092e06db2eea6c8d6fd31eb6102fbfa582/src/canvas/interfaces/transition-props.ts#L13)
 
 If true, the transition will be completed before the next step.
 For example, if the transition is a dissolve transition, the "alpha" of the texture will be 1 before the next step.
@@ -220,7 +220,7 @@ default.
 
 > `optional` **forceCompleteBeforeNext?**: `boolean`
 
-Defined in: [src/canvas/interfaces/transition-props.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/canvas/interfaces/transition-props.ts#L7)
+Defined in: [src/canvas/interfaces/transition-props.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/1244ac092e06db2eea6c8d6fd31eb6102fbfa582/src/canvas/interfaces/transition-props.ts#L7)
 
 #### Deprecated
 
@@ -304,7 +304,7 @@ Maximum constraint. If set, the value will "bump" against this value (or immedia
 
 > `optional` **maxShockSize?**: `number`
 
-Defined in: [src/canvas/interfaces/effect-props.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/canvas/interfaces/effect-props.ts#L21)
+Defined in: [src/canvas/interfaces/effect-props.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/1244ac092e06db2eea6c8d6fd31eb6102fbfa582/src/canvas/interfaces/effect-props.ts#L21)
 
 The maximum size of the shock.
 For horizontal type, it is the maximum size of the x axis.
@@ -474,7 +474,7 @@ value and delta is smaller than `restDelta`. Set to `0.01` by default.
 
 > `optional` **shakeType?**: `"horizontal"` \| `"vertical"`
 
-Defined in: [src/canvas/interfaces/effect-props.ts:14](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/canvas/interfaces/effect-props.ts#L14)
+Defined in: [src/canvas/interfaces/effect-props.ts:14](https://github.com/DRincs-Productions/pixi-vn/blob/1244ac092e06db2eea6c8d6fd31eb6102fbfa582/src/canvas/interfaces/effect-props.ts#L14)
 
 The type of the shake effect
 
@@ -490,7 +490,7 @@ The type of the shake effect
 
 > `optional` **shocksNumber?**: `number`
 
-Defined in: [src/canvas/interfaces/effect-props.ts:9](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/canvas/interfaces/effect-props.ts#L9)
+Defined in: [src/canvas/interfaces/effect-props.ts:9](https://github.com/DRincs-Productions/pixi-vn/blob/1244ac092e06db2eea6c8d6fd31eb6102fbfa582/src/canvas/interfaces/effect-props.ts#L9)
 
 The number of shocks. **Must be at least 3**.
 
@@ -579,7 +579,7 @@ Set to `100` by default.
 
 > `optional` **tickerAliasToResume?**: `string` \| `string`[]
 
-Defined in: [src/canvas/tickers/types/CommonTickerProps.ts:17](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/canvas/tickers/types/CommonTickerProps.ts#L17)
+Defined in: [src/canvas/tickers/types/CommonTickerProps.ts:17](https://github.com/DRincs-Productions/pixi-vn/blob/1244ac092e06db2eea6c8d6fd31eb6102fbfa582/src/canvas/tickers/types/CommonTickerProps.ts#L17)
 
 The alias to resume after the effect is done
 
@@ -599,7 +599,7 @@ The alias to resume after the effect is done
 
 > `optional` **tickerIdToResume?**: `string` \| `string`[]
 
-Defined in: [src/canvas/tickers/types/CommonTickerProps.ts:22](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/canvas/tickers/types/CommonTickerProps.ts#L22)
+Defined in: [src/canvas/tickers/types/CommonTickerProps.ts:22](https://github.com/DRincs-Productions/pixi-vn/blob/1244ac092e06db2eea6c8d6fd31eb6102fbfa582/src/canvas/tickers/types/CommonTickerProps.ts#L22)
 
 The id of the ticker to resume after the effect is done
 

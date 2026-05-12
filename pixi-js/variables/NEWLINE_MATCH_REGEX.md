@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / NEWLINE\_MATCH\_REGEX
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / NEWLINE\_MATCH\_REGEX
 
 # Variable: NEWLINE\_MATCH\_REGEX
 

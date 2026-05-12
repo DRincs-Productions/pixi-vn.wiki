@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / SCALE\_MODES
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / SCALE\_MODES
 
 # ~~Variable: SCALE\_MODES~~
 

@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../../index.md) / [index](../../index.md) / RegisteredLabels
+[@drincs/pixi-vn](../../../modules.md) / [index](../../index.md) / RegisteredLabels
 
 # RegisteredLabels
 

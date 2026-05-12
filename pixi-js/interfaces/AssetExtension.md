@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / AssetExtension
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / AssetExtension
 
 # Interface: AssetExtension\<ASSET, META_DATA\>
 

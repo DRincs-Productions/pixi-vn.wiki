@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / isSafari
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / isSafari
 
 # Function: isSafari()
 

@@ -2,9 +2,12 @@
 
 ***
 
-[@drincs/pixi-vn](../../../index.md) / [index](../../index.md) / StorageManagerStatic
+[@drincs/pixi-vn](../../../modules.md) / [index](../../index.md) / StorageRegistry
 
-# StorageManagerStatic
+# StorageRegistry
+
+StorageRegistry  is a singleton namespace that holds global state for the storage system.
+**DO NOT** import this module directly; use `storage`.
 
 ## Variables
 

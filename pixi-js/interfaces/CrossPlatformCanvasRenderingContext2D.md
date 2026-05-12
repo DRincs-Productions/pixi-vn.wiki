@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / CrossPlatformCanvasRenderingContext2D
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / CrossPlatformCanvasRenderingContext2D
 
 # Interface: CrossPlatformCanvasRenderingContext2D
 

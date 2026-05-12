@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / AssetsClass
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / AssetsClass
 
 # Class: AssetsClass
 

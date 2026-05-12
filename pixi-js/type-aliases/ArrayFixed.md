@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / ArrayFixed
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / ArrayFixed
 
 # Type Alias: ArrayFixed\<T, L\>
 

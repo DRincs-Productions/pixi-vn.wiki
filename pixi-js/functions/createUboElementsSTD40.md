@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / createUboElementsSTD40
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / createUboElementsSTD40
 
 # Function: createUboElementsSTD40()
 

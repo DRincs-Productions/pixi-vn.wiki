@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / System
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / System
 
 # Interface: System\<INIT_OPTIONS, DESTROY_OPTIONS\>
 

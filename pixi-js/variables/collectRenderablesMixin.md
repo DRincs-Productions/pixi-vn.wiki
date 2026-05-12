@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / collectRenderablesMixin
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / collectRenderablesMixin
 
 # Variable: collectRenderablesMixin
 

@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / TEXTURE\_FORMAT\_BLOCK\_SIZE
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / TEXTURE\_FORMAT\_BLOCK\_SIZE
 
 # Variable: TEXTURE\_FORMAT\_BLOCK\_SIZE
 

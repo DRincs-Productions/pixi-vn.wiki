@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / ViewSystemOptions
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / ViewSystemOptions
 
 # Interface: ViewSystemOptions
 

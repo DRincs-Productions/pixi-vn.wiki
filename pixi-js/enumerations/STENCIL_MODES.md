@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / STENCIL\_MODES
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / STENCIL\_MODES
 
 # Enumeration: STENCIL\_MODES
 

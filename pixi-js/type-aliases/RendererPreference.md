@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / RendererPreference
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / RendererPreference
 
 # Type Alias: RendererPreference
 

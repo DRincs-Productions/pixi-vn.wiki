@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../index.md) / pixi-js
+[@drincs/pixi-vn](../modules.md) / pixi-js
 
 # pixi-js
 

@@ -2,13 +2,13 @@
 
 ***
 
-[@drincs/pixi-vn](../../../../index.md) / [index](../../../index.md) / [Game](../index.md) / onNavigate
+[@drincs/pixi-vn](../../../../modules.md) / [index](../../../index.md) / [Game](../index.md) / onNavigate
 
 # Function: onNavigate()
 
 > **onNavigate**(`value`): `void`
 
-Defined in: [src/index.ts:427](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/index.ts#L427)
+Defined in: [src/index.ts:426](https://github.com/DRincs-Productions/pixi-vn/blob/1244ac092e06db2eea6c8d6fd31eb6102fbfa582/src/index.ts#L426)
 
 Function to be executed when navigation is requested.
 

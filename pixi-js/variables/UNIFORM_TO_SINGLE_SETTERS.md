@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / UNIFORM\_TO\_SINGLE\_SETTERS
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / UNIFORM\_TO\_SINGLE\_SETTERS
 
 # Variable: UNIFORM\_TO\_SINGLE\_SETTERS
 

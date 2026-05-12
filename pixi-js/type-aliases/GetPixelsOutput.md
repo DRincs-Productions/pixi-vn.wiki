@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / GetPixelsOutput
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / GetPixelsOutput
 
 # Type Alias: GetPixelsOutput
 

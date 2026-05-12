@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / BLEND\_TO\_NPM
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / BLEND\_TO\_NPM
 
 # Variable: BLEND\_TO\_NPM
 

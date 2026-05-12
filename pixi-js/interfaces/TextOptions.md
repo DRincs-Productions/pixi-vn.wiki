@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / TextOptions
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / TextOptions
 
 # Interface: TextOptions\<TEXT_STYLE, TEXT_STYLE_OPTIONS\>
 

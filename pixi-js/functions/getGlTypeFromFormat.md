@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / getGlTypeFromFormat
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / getGlTypeFromFormat
 
 # Function: getGlTypeFromFormat()
 

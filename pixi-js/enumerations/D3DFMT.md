@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / D3DFMT
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / D3DFMT
 
 # Enumeration: D3DFMT
 

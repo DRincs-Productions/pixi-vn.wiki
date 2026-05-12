@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / EXT\_texture\_compression\_bptc
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / EXT\_texture\_compression\_bptc
 
 # Interface: EXT\_texture\_compression\_bptc
 

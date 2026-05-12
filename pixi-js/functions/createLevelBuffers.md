@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / createLevelBuffers
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / createLevelBuffers
 
 # Function: createLevelBuffers()
 

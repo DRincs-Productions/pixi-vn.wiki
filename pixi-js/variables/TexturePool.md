@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / TexturePool
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / TexturePool
 
 # Variable: TexturePool
 

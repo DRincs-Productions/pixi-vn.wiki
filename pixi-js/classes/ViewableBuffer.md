@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / ViewableBuffer
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / ViewableBuffer
 
 # Class: ViewableBuffer
 

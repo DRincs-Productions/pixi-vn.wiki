@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / DEG\_TO\_RAD
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / DEG\_TO\_RAD
 
 # Variable: DEG\_TO\_RAD
 

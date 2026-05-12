@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / UNIFORM\_TO\_ARRAY\_SETTERS
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / UNIFORM\_TO\_ARRAY\_SETTERS
 
 # Variable: UNIFORM\_TO\_ARRAY\_SETTERS
 

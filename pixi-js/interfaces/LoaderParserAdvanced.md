@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / LoaderParserAdvanced
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / LoaderParserAdvanced
 
 # Interface: LoaderParserAdvanced\<ASSET, PARSED_ASSET, UNLOAD_ASSET, META_DATA, CONFIG\>
 

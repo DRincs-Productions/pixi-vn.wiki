@@ -2,13 +2,13 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [index](../index.md) / addListenerHandler
+[@drincs/pixi-vn](../../modules.md) / [index](../index.md) / addListenerHandler
 
 # Function: addListenerHandler()
 
 > **addListenerHandler**\<`T`\>(`event`, `element`, `fn`): `boolean`
 
-Defined in: [src/canvas/components/ListenerExtension.ts:52](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/canvas/components/ListenerExtension.ts#L52)
+Defined in: [src/canvas/components/ListenerExtension.ts:52](https://github.com/DRincs-Productions/pixi-vn/blob/1244ac092e06db2eea6c8d6fd31eb6102fbfa582/src/canvas/components/ListenerExtension.ts#L52)
 
 ## Type Parameters
 

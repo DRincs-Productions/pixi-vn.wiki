@@ -2,13 +2,13 @@
 
 ***
 
-[@drincs/pixi-vn](../../../../index.md) / [index](../../../index.md) / [RegisteredCanvasComponents](../index.md) / add
+[@drincs/pixi-vn](../../../../modules.md) / [index](../../../index.md) / [RegisteredCanvasComponents](../index.md) / add
 
 # Function: add()
 
 > **add**\<`M`, `T`\>(`target`, `options?`): `void`
 
-Defined in: [src/canvas/decorators/canvas-element-decorator.ts:141](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/canvas/decorators/canvas-element-decorator.ts#L141)
+Defined in: [src/canvas/decorators/canvas-element-decorator.ts:141](https://github.com/DRincs-Productions/pixi-vn/blob/1244ac092e06db2eea6c8d6fd31eb6102fbfa582/src/canvas/decorators/canvas-element-decorator.ts#L141)
 
 Register a canvas component in the game.
 

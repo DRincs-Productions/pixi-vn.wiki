@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / detectMp4
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / detectMp4
 
 # Variable: detectMp4
 

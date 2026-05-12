@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / log2
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / log2
 
 # Function: log2()
 

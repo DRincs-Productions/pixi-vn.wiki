@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../../index.md) / [index](../../index.md) / SoundRegistry
+[@drincs/pixi-vn](../../../modules.md) / [index](../../index.md) / SoundRegistry
 
 # SoundRegistry
 

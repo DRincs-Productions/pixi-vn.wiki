@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / GL\_TARGETS
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / GL\_TARGETS
 
 # Enumeration: GL\_TARGETS
 

@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / DEPRECATED\_SCALE\_MODES
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / DEPRECATED\_SCALE\_MODES
 
 # Enumeration: DEPRECATED\_SCALE\_MODES
 

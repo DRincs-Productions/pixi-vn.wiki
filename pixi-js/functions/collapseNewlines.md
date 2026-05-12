@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / collapseNewlines
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / collapseNewlines
 
 # Function: collapseNewlines()
 

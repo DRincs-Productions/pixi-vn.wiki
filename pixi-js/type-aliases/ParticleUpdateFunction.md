@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / ParticleUpdateFunction
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / ParticleUpdateFunction
 
 # Type Alias: ParticleUpdateFunction
 

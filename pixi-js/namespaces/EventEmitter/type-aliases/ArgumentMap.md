@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../../../index.md) / [pixi-js](../../../index.md) / [EventEmitter](../index.md) / ArgumentMap
+[@drincs/pixi-vn](../../../../modules.md) / [pixi-js](../../../index.md) / [EventEmitter](../index.md) / ArgumentMap
 
 # Type Alias: ArgumentMap\<T\>
 

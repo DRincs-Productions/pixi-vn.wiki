@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / EXT\_texture\_compression\_rgtc
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / EXT\_texture\_compression\_rgtc
 
 # Interface: EXT\_texture\_compression\_rgtc
 

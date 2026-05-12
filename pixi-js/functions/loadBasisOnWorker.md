@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / loadBasisOnWorker
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / loadBasisOnWorker
 
 # Function: loadBasisOnWorker()
 

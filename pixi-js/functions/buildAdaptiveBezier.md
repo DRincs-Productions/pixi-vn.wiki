@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / buildAdaptiveBezier
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / buildAdaptiveBezier
 
 # Function: buildAdaptiveBezier()
 

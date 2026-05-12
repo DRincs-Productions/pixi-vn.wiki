@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / BLEND\_MODES
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / BLEND\_MODES
 
 # Type Alias: BLEND\_MODES
 

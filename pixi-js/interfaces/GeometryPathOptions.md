@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / GeometryPathOptions
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / GeometryPathOptions
 
 # Interface: GeometryPathOptions
 

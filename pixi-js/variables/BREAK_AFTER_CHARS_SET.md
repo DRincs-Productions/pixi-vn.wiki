@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / BREAK\_AFTER\_CHARS\_SET
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / BREAK\_AFTER\_CHARS\_SET
 
 # Variable: BREAK\_AFTER\_CHARS\_SET
 

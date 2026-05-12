@@ -2,13 +2,13 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [index](../index.md) / newCloseChoiceOption
+[@drincs/pixi-vn](../../modules.md) / [index](../index.md) / newCloseChoiceOption
 
 # Function: newCloseChoiceOption()
 
 > **newCloseChoiceOption**(`text`, `options?`): [`CloseChoiceOptionInterface`](../interfaces/CloseChoiceOptionInterface.md)
 
-Defined in: [src/narration/classes/CloseChoiceOption.ts:20](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/narration/classes/CloseChoiceOption.ts#L20)
+Defined in: [src/narration/classes/CloseChoiceOption.ts:20](https://github.com/DRincs-Productions/pixi-vn/blob/1244ac092e06db2eea6c8d6fd31eb6102fbfa582/src/narration/classes/CloseChoiceOption.ts#L20)
 
 Function to create a new choice menu option that will close the menu.
 

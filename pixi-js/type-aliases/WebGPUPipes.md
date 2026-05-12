@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / WebGPUPipes
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / WebGPUPipes
 
 # Type Alias: WebGPUPipes
 

@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / UNIFORM\_TYPES
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / UNIFORM\_TYPES
 
 # Type Alias: UNIFORM\_TYPES
 

@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / RenderGroupPipe
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / RenderGroupPipe
 
 # Class: RenderGroupPipe
 

@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / COLLAPSIBLE\_SPACES\_SET
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / COLLAPSIBLE\_SPACES\_SET
 
 # Variable: COLLAPSIBLE\_SPACES\_SET
 

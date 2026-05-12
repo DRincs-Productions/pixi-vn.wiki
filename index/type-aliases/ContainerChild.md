@@ -2,10 +2,10 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [index](../index.md) / ContainerChild
+[@drincs/pixi-vn](../../modules.md) / [index](../index.md) / ContainerChild
 
 # Type Alias: ContainerChild
 
 > **ContainerChild** = [`Container`](../../pixi-js/classes/Container.md) & [`CanvasBaseItem`](../classes/CanvasBaseItem.md)\<`any`\>
 
-Defined in: [src/canvas/types/ContainerChild.ts:4](https://github.com/DRincs-Productions/pixi-vn/blob/ed26ba365faaaa79122cf1967226d30e2adc2ddb/src/canvas/types/ContainerChild.ts#L4)
+Defined in: [src/canvas/types/ContainerChild.ts:4](https://github.com/DRincs-Productions/pixi-vn/blob/1244ac092e06db2eea6c8d6fd31eb6102fbfa582/src/canvas/types/ContainerChild.ts#L4)

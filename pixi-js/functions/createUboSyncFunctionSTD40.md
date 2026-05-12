@@ -2,7 +2,7 @@
 
 ***
 
-[@drincs/pixi-vn](../../index.md) / [pixi-js](../index.md) / createUboSyncFunctionSTD40
+[@drincs/pixi-vn](../../modules.md) / [pixi-js](../index.md) / createUboSyncFunctionSTD40
 
 # Function: createUboSyncFunctionSTD40()
 
