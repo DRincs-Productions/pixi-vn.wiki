@@ -8,7 +8,7 @@
 
 > **zoomIn**(`alias`, `component?`, `props?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
 
-Defined in: [src/canvas/functions/canvas-transition.ts:545](https://github.com/DRincs-Productions/pixi-vn/blob/1244ac092e06db2eea6c8d6fd31eb6102fbfa582/src/canvas/functions/canvas-transition.ts#L545)
+Defined in: [src/canvas/functions/canvas-transition.ts:545](https://github.com/DRincs-Productions/pixi-vn/blob/13d0bb23333eae9222039d18dd7c402a0e08b2a9/src/canvas/functions/canvas-transition.ts#L545)
 
 Show a image in the canvas with a zoom effect. The image is zoomed in from the center of the canvas.
 If there is a/more ticker(s) with the same alias, then the ticker(s) is/are paused.

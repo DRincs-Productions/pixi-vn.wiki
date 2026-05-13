@@ -8,7 +8,7 @@
 
 > **get**\<`T`\>(`tickerId`): `T` \| `undefined`
 
-Defined in: [src/canvas/tickers/decorators/RegisteredTickers.ts:83](https://github.com/DRincs-Productions/pixi-vn/blob/1244ac092e06db2eea6c8d6fd31eb6102fbfa582/src/canvas/tickers/decorators/RegisteredTickers.ts#L83)
+Defined in: [src/canvas/tickers/decorators/RegisteredTickers.ts:83](https://github.com/DRincs-Productions/pixi-vn/blob/13d0bb23333eae9222039d18dd7c402a0e08b2a9/src/canvas/tickers/decorators/RegisteredTickers.ts#L83)
 
 Get a ticker by the id.
 

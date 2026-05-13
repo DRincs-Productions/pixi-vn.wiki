@@ -8,4 +8,4 @@
 
 > `const` **default**: `__module`
 
-Defined in: [src/pixi-js/index.ts:15](https://github.com/DRincs-Productions/pixi-vn/blob/1244ac092e06db2eea6c8d6fd31eb6102fbfa582/src/pixi-js/index.ts#L15)
+Defined in: [src/pixi-js/index.ts:15](https://github.com/DRincs-Productions/pixi-vn/blob/13d0bb23333eae9222039d18dd7c402a0e08b2a9/src/pixi-js/index.ts#L15)
