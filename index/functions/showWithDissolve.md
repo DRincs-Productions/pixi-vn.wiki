@@ -8,7 +8,7 @@
 
 > **showWithDissolve**(`alias`, `component?`, `props?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
 
-Defined in: [src/canvas/functions/canvas-transition.ts:116](https://github.com/DRincs-Productions/pixi-vn/blob/5e0d54c95bb348c9641872531a9c74bf6144c042/src/canvas/functions/canvas-transition.ts#L116)
+Defined in: [src/canvas/functions/canvas-transition.ts:116](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/functions/canvas-transition.ts#L116)
 
 Show a image in the canvas with a disolve effect.
 Disolve effect is a effect that the image is shown with a fade in.

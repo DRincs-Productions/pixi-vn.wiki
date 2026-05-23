@@ -8,7 +8,7 @@
 
 > **moveOut**(`alias`, `props?`, `priority?`): `string`[] \| `undefined`
 
-Defined in: [src/canvas/functions/canvas-transition.ts:485](https://github.com/DRincs-Productions/pixi-vn/blob/5e0d54c95bb348c9641872531a9c74bf6144c042/src/canvas/functions/canvas-transition.ts#L485)
+Defined in: [src/canvas/functions/canvas-transition.ts:485](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/functions/canvas-transition.ts#L485)
 
 Remove a image from the canvas with a move effect. The image is moved from the x and y position of the image to outside the canvas.
 If there is a/more ticker(s) with the same alias, then the ticker(s) is/are paused.
