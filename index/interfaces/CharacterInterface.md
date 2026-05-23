@@ -6,7 +6,7 @@
 
 # Interface: CharacterInterface
 
-Defined in: [src/characters/interfaces/CharacterInterface.ts:59](https://github.com/DRincs-Productions/pixi-vn/blob/13d0bb23333eae9222039d18dd7c402a0e08b2a9/src/characters/interfaces/CharacterInterface.ts#L59)
+Defined in: [src/characters/interfaces/CharacterInterface.ts:56](https://github.com/DRincs-Productions/pixi-vn/blob/5e0d54c95bb348c9641872531a9c74bf6144c042/src/characters/interfaces/CharacterInterface.ts#L56)
 
 CharacterInterface is the interface that character must implement or extend.
 So if you want to create your own Character, you must override this interface, implement or extend it and extend the [CharacterStoredClass](../classes/CharacterStoredClass.md) class.
@@ -32,38 +32,35 @@ export class Character extends CharacterStoredClass implements CharacterInterfac
         this.defaultName = props.name
         this.defaultSurname = props.surname
         this.defaultAge = props.age
-        this._icon = props.icon
-        this._color = props.color
+        this.icon = props.icon
+        this.color = props.color
     }
-    private defaultName: string = ""
+    readonly defaultName: string = ""
     get name(): string {
         return this.getStorageProperty<string>("name") || this.defaultName
     }
     set name(value: string | undefined) {
-        this.setStorageProperty<string>("name", value)
+        this.setStorageProperty("name", value)
     }
-    private defaultSurname?: string
+    readonly defaultSurname?: string
     get surname(): string | undefined {
         return this.getStorageProperty<string>("surname") || this.defaultSurname
     }
     set surname(value: string | undefined) {
-        this.setStorageProperty<string>("surname", value)
+        this.setStorageProperty("surname", value)
     }
-    private defaultAge?: number | undefined
+    readonly defaultAge?: number | undefined
     get age(): number | undefined {
         return this.getStorageProperty<number>("age") || this.defaultAge
     }
     set age(value: number | undefined) {
-        this.setStorageProperty<number>("age", value)
+        this.setStorageProperty("age", value)
     }
-    private _icon?: string
+    readonly icon?: string
     get icon(): string | undefined {
         return this._icon
     }
-    private _color?: string | undefined
-    get color(): string | undefined {
-        return this._color
-    }
+    readonly color?: string | undefined
 }
 ```
 
@@ -73,6 +70,6 @@ export class Character extends CharacterStoredClass implements CharacterInterfac
 
 > **id**: `string`
 
-Defined in: [src/characters/interfaces/CharacterInterface.ts:63](https://github.com/DRincs-Productions/pixi-vn/blob/13d0bb23333eae9222039d18dd7c402a0e08b2a9/src/characters/interfaces/CharacterInterface.ts#L63)
+Defined in: [src/characters/interfaces/CharacterInterface.ts:60](https://github.com/DRincs-Productions/pixi-vn/blob/5e0d54c95bb348c9641872531a9c74bf6144c042/src/characters/interfaces/CharacterInterface.ts#L60)
 
 The id of the character. It must be unique.

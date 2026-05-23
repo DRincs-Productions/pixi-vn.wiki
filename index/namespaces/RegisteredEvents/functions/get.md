@@ -8,7 +8,7 @@
 
 > **get**(`name`): `SerializableEventHandler` \| `undefined`
 
-Defined in: [src/canvas/decorators/event-decorator.ts:56](https://github.com/DRincs-Productions/pixi-vn/blob/13d0bb23333eae9222039d18dd7c402a0e08b2a9/src/canvas/decorators/event-decorator.ts#L56)
+Defined in: [src/canvas/decorators/event-decorator.ts:56](https://github.com/DRincs-Productions/pixi-vn/blob/5e0d54c95bb348c9641872531a9c74bf6144c042/src/canvas/decorators/event-decorator.ts#L56)
 
 Get a event by the id.
 

@@ -8,7 +8,7 @@
 
 > **has**(`id`): `boolean`
 
-Defined in: [src/narration/decorators/RegisteredLabels.ts:60](https://github.com/DRincs-Productions/pixi-vn/blob/13d0bb23333eae9222039d18dd7c402a0e08b2a9/src/narration/decorators/RegisteredLabels.ts#L60)
+Defined in: [src/narration/decorators/RegisteredLabels.ts:60](https://github.com/DRincs-Productions/pixi-vn/blob/5e0d54c95bb348c9641872531a9c74bf6144c042/src/narration/decorators/RegisteredLabels.ts#L60)
 
 Check if a label is registered
 

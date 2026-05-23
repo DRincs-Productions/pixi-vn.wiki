@@ -6,7 +6,7 @@
 
 # Interface: ShakeEffectProps
 
-Defined in: [src/canvas/interfaces/effect-props.ts:4](https://github.com/DRincs-Productions/pixi-vn/blob/13d0bb23333eae9222039d18dd7c402a0e08b2a9/src/canvas/interfaces/effect-props.ts#L4)
+Defined in: [src/canvas/interfaces/effect-props.ts:4](https://github.com/DRincs-Productions/pixi-vn/blob/5e0d54c95bb348c9641872531a9c74bf6144c042/src/canvas/interfaces/effect-props.ts#L4)
 
 ## Extends
 
@@ -18,7 +18,7 @@ Defined in: [src/canvas/interfaces/effect-props.ts:4](https://github.com/DRincs-
 
 > `optional` **aliasToRemoveAfter?**: `string` \| `string`[]
 
-Defined in: [src/canvas/tickers/types/CommonTickerProps.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/13d0bb23333eae9222039d18dd7c402a0e08b2a9/src/canvas/tickers/types/CommonTickerProps.ts#L7)
+Defined in: [src/canvas/tickers/types/CommonTickerProps.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/5e0d54c95bb348c9641872531a9c74bf6144c042/src/canvas/tickers/types/CommonTickerProps.ts#L7)
 
 The alias to remove after the effect is done
 
@@ -38,7 +38,7 @@ The alias to remove after the effect is done
 
 > `optional` **autoplay?**: `boolean`
 
-Defined in: node\_modules/motion-dom/dist/index.d.ts:1860
+Defined in: node\_modules/motion-dom/dist/index.d.ts:2212
 
 #### Inherited from
 
@@ -50,7 +50,7 @@ Defined in: node\_modules/motion-dom/dist/index.d.ts:1860
 
 > `optional` **bounce?**: `number`
 
-Defined in: node\_modules/motion-dom/dist/index.d.ts:1689
+Defined in: node\_modules/motion-dom/dist/index.d.ts:2035
 
 `bounce` determines the "bounciness" of a spring animation.
 
@@ -70,7 +70,7 @@ Note: `bounce` and `duration` will be overridden if `stiffness`, `damping` or `m
 
 > `optional` **bounceDamping?**: `number`
 
-Defined in: node\_modules/motion-dom/dist/index.d.ts:1757
+Defined in: node\_modules/motion-dom/dist/index.d.ts:2109
 
 If `min` or `max` is set, this affects the damping of the bounce spring.
 If set to `0`, spring will oscillate indefinitely. Set to `10` by
@@ -86,7 +86,7 @@ default.
 
 > `optional` **bounceStiffness?**: `number`
 
-Defined in: node\_modules/motion-dom/dist/index.d.ts:1749
+Defined in: node\_modules/motion-dom/dist/index.d.ts:2101
 
 If `min` or `max` is set, this affects the stiffness of the bounce
 spring. Higher values will create more sudden movement. Set to `500` by
@@ -102,7 +102,7 @@ default.
 
 > `optional` **completeOnContinue?**: `boolean`
 
-Defined in: [src/canvas/interfaces/transition-props.ts:13](https://github.com/DRincs-Productions/pixi-vn/blob/13d0bb23333eae9222039d18dd7c402a0e08b2a9/src/canvas/interfaces/transition-props.ts#L13)
+Defined in: [src/canvas/interfaces/transition-props.ts:13](https://github.com/DRincs-Productions/pixi-vn/blob/5e0d54c95bb348c9641872531a9c74bf6144c042/src/canvas/interfaces/transition-props.ts#L13)
 
 If true, the transition will be completed before the next step.
 For example, if the transition is a dissolve transition, the "alpha" of the texture will be 1 before the next step.
@@ -123,10 +123,18 @@ true
 
 > `optional` **damping?**: `number`
 
-Defined in: node\_modules/motion-dom/dist/index.d.ts:1705
+Defined in: node\_modules/motion-dom/dist/index.d.ts:2055
 
 Strength of opposing force. If set to 0, spring will oscillate
 indefinitely. Set to `10` by default.
+
+#### Default
+
+```ts
+10
+
+@public
+```
 
 #### Inherited from
 
@@ -138,7 +146,7 @@ indefinitely. Set to `10` by default.
 
 > `optional` **delay?**: `number` \| `DynamicOption`\<`number`\>
 
-Defined in: node\_modules/motion-dom/dist/index.d.ts:1943
+Defined in: node\_modules/motion-dom/dist/index.d.ts:2343
 
 #### Inherited from
 
@@ -150,7 +158,7 @@ Defined in: node\_modules/motion-dom/dist/index.d.ts:1943
 
 > `optional` **delayChildren?**: `number` \| `DynamicOption`\<`number`\>
 
-Defined in: node\_modules/motion-dom/dist/index.d.ts:1799
+Defined in: node\_modules/motion-dom/dist/index.d.ts:2151
 
 When using variants, children animations will start after this duration
 (in seconds). You can add the `transition` property to both the `motion.div` and the
@@ -167,7 +175,7 @@ as it allows you to customize the delay per visual state.
 
 > `optional` **driver?**: `Driver`
 
-Defined in: node\_modules/motion-dom/dist/index.d.ts:1845
+Defined in: node\_modules/motion-dom/dist/index.d.ts:2197
 
 #### Inherited from
 
@@ -179,7 +187,7 @@ Defined in: node\_modules/motion-dom/dist/index.d.ts:1845
 
 > `optional` **duration?**: `number`
 
-Defined in: node\_modules/motion-dom/dist/index.d.ts:1859
+Defined in: node\_modules/motion-dom/dist/index.d.ts:2211
 
 The duration of the tween animation. Set to `0.3` by default, 0r `0.8` if animating a series of keyframes.
 
@@ -193,7 +201,7 @@ The duration of the tween animation. Set to `0.3` by default, 0r `0.8` if animat
 
 > `optional` **ease?**: `Easing` \| `Easing`[]
 
-Defined in: node\_modules/motion-dom/dist/index.d.ts:1830
+Defined in: node\_modules/motion-dom/dist/index.d.ts:2182
 
 #### Inherited from
 
@@ -205,7 +213,7 @@ Defined in: node\_modules/motion-dom/dist/index.d.ts:1830
 
 > `optional` **elapsed?**: `number`
 
-Defined in: node\_modules/motion-dom/dist/index.d.ts:1844
+Defined in: node\_modules/motion-dom/dist/index.d.ts:2196
 
 The duration of time already elapsed in the animation. Set to `0` by
 default.
@@ -220,7 +228,7 @@ default.
 
 > `optional` **forceCompleteBeforeNext?**: `boolean`
 
-Defined in: [src/canvas/interfaces/transition-props.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/13d0bb23333eae9222039d18dd7c402a0e08b2a9/src/canvas/interfaces/transition-props.ts#L7)
+Defined in: [src/canvas/interfaces/transition-props.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/5e0d54c95bb348c9641872531a9c74bf6144c042/src/canvas/interfaces/transition-props.ts#L7)
 
 #### Deprecated
 
@@ -236,7 +244,7 @@ Use [completeOnContinue](#completeoncontinue) instead.
 
 > `optional` **from?**: `any`
 
-Defined in: node\_modules/motion-dom/dist/index.d.ts:1862
+Defined in: node\_modules/motion-dom/dist/index.d.ts:2214
 
 #### Inherited from
 
@@ -248,7 +256,7 @@ Defined in: node\_modules/motion-dom/dist/index.d.ts:1862
 
 > `optional` **inherit?**: `boolean`
 
-Defined in: node\_modules/motion-dom/dist/index.d.ts:1869
+Defined in: node\_modules/motion-dom/dist/index.d.ts:2221
 
 If true, this transition will shallow-merge with its parent transition
 instead of replacing it. Inner keys win.
@@ -263,7 +271,7 @@ instead of replacing it. Inner keys win.
 
 > `optional` **isSync?**: `boolean`
 
-Defined in: node\_modules/motion-dom/dist/index.d.ts:1609
+Defined in: node\_modules/motion-dom/dist/index.d.ts:1955
 
 #### Inherited from
 
@@ -275,10 +283,18 @@ Defined in: node\_modules/motion-dom/dist/index.d.ts:1609
 
 > `optional` **mass?**: `number`
 
-Defined in: node\_modules/motion-dom/dist/index.d.ts:1712
+Defined in: node\_modules/motion-dom/dist/index.d.ts:2064
 
 Mass of the moving object. Higher values will result in more lethargic
 movement. Set to `1` by default.
+
+#### Default
+
+```ts
+1
+
+@public
+```
 
 #### Inherited from
 
@@ -290,7 +306,7 @@ movement. Set to `1` by default.
 
 > `optional` **max?**: `number`
 
-Defined in: node\_modules/motion-dom/dist/index.d.ts:1769
+Defined in: node\_modules/motion-dom/dist/index.d.ts:2121
 
 Maximum constraint. If set, the value will "bump" against this value (or immediately snap to it, if the initial animation value exceeds this value).
 
@@ -304,7 +320,7 @@ Maximum constraint. If set, the value will "bump" against this value (or immedia
 
 > `optional` **maxShockSize?**: `number`
 
-Defined in: [src/canvas/interfaces/effect-props.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/13d0bb23333eae9222039d18dd7c402a0e08b2a9/src/canvas/interfaces/effect-props.ts#L21)
+Defined in: [src/canvas/interfaces/effect-props.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/5e0d54c95bb348c9641872531a9c74bf6144c042/src/canvas/interfaces/effect-props.ts#L21)
 
 The maximum size of the shock.
 For horizontal type, it is the maximum size of the x axis.
@@ -322,7 +338,7 @@ For vertical type, it is the maximum size of the y axis.
 
 > `optional` **min?**: `number`
 
-Defined in: node\_modules/motion-dom/dist/index.d.ts:1763
+Defined in: node\_modules/motion-dom/dist/index.d.ts:2115
 
 Minimum constraint. If set, the value will "bump" against this value (or immediately spring to it if the animation starts as less than this value).
 
@@ -336,7 +352,7 @@ Minimum constraint. If set, the value will "bump" against this value (or immedia
 
 > `optional` **modifyTarget?**: (`v`) => `number`
 
-Defined in: node\_modules/motion-dom/dist/index.d.ts:1739
+Defined in: node\_modules/motion-dom/dist/index.d.ts:2091
 
 A function that receives the automatically-calculated target and returns a new one. Useful for snapping the target to a grid.
 
@@ -356,11 +372,30 @@ A function that receives the automatically-calculated target and returns a new o
 
 ***
 
+### path?
+
+> `optional` **path?**: `MotionPath` \| `MotionPath` & `ValueTransition`
+
+Defined in: node\_modules/motion-dom/dist/index.d.ts:2240
+
+The path the element travels between its old and new x/y positions.
+Slot in a path factory (e.g. `arc()`) to swap the default
+straight-line interpolation for something curved.
+
+Can be used in keyframe animations (`transition.path`) and layout
+animations (`transition.layout.path`), including with `useAnimate`.
+
+#### Inherited from
+
+`AnimationOptions.path`
+
+***
+
 ### power?
 
 > `optional` **power?**: `number`
 
-Defined in: node\_modules/motion-dom/dist/index.d.ts:1726
+Defined in: node\_modules/motion-dom/dist/index.d.ts:2078
 
 A higher power value equals a further target. Set to `0.8` by default.
 
@@ -374,7 +409,7 @@ A higher power value equals a further target. Set to `0.8` by default.
 
 > `optional` **reduceMotion?**: `boolean`
 
-Defined in: node\_modules/motion-dom/dist/index.d.ts:1953
+Defined in: node\_modules/motion-dom/dist/index.d.ts:2353
 
 Whether to reduce motion for transform/layout animations.
 
@@ -392,7 +427,7 @@ Whether to reduce motion for transform/layout animations.
 
 > `optional` **repeat?**: `number`
 
-Defined in: node\_modules/motion-dom/dist/index.d.ts:1620
+Defined in: node\_modules/motion-dom/dist/index.d.ts:1966
 
 The number of times to repeat the transition. Set to `Infinity` for perpetual repeating.
 
@@ -408,7 +443,7 @@ Without setting `repeatType`, this will loop the animation.
 
 > `optional` **repeatDelay?**: `number`
 
-Defined in: node\_modules/motion-dom/dist/index.d.ts:1639
+Defined in: node\_modules/motion-dom/dist/index.d.ts:1985
 
 When repeating an animation, `repeatDelay` will set the
 duration of the time to wait, in seconds, between each repetition.
@@ -423,7 +458,7 @@ duration of the time to wait, in seconds, between each repetition.
 
 > `optional` **repeatType?**: `RepeatType`
 
-Defined in: node\_modules/motion-dom/dist/index.d.ts:1632
+Defined in: node\_modules/motion-dom/dist/index.d.ts:1978
 
 How to repeat the animation. This can be either:
 
@@ -443,7 +478,7 @@ How to repeat the animation. This can be either:
 
 > `optional` **restDelta?**: `number`
 
-Defined in: node\_modules/motion-dom/dist/index.d.ts:1657
+Defined in: node\_modules/motion-dom/dist/index.d.ts:2003
 
 End animation if distance is below this value and speed is below
 `restSpeed`. When animation ends, spring gets "snapped" to. Set to
@@ -459,7 +494,7 @@ End animation if distance is below this value and speed is below
 
 > `optional` **restSpeed?**: `number`
 
-Defined in: node\_modules/motion-dom/dist/index.d.ts:1649
+Defined in: node\_modules/motion-dom/dist/index.d.ts:1995
 
 End animation if absolute speed (in units per second) drops below this
 value and delta is smaller than `restDelta`. Set to `0.01` by default.
@@ -474,7 +509,7 @@ value and delta is smaller than `restDelta`. Set to `0.01` by default.
 
 > `optional` **shakeType?**: `"horizontal"` \| `"vertical"`
 
-Defined in: [src/canvas/interfaces/effect-props.ts:14](https://github.com/DRincs-Productions/pixi-vn/blob/13d0bb23333eae9222039d18dd7c402a0e08b2a9/src/canvas/interfaces/effect-props.ts#L14)
+Defined in: [src/canvas/interfaces/effect-props.ts:14](https://github.com/DRincs-Productions/pixi-vn/blob/5e0d54c95bb348c9641872531a9c74bf6144c042/src/canvas/interfaces/effect-props.ts#L14)
 
 The type of the shake effect
 
@@ -490,7 +525,7 @@ The type of the shake effect
 
 > `optional` **shocksNumber?**: `number`
 
-Defined in: [src/canvas/interfaces/effect-props.ts:9](https://github.com/DRincs-Productions/pixi-vn/blob/13d0bb23333eae9222039d18dd7c402a0e08b2a9/src/canvas/interfaces/effect-props.ts#L9)
+Defined in: [src/canvas/interfaces/effect-props.ts:9](https://github.com/DRincs-Productions/pixi-vn/blob/5e0d54c95bb348c9641872531a9c74bf6144c042/src/canvas/interfaces/effect-props.ts#L9)
 
 The number of shocks. **Must be at least 3**.
 
@@ -502,11 +537,27 @@ The number of shocks. **Must be at least 3**.
 
 ***
 
+### skipAnimations?
+
+> `optional` **skipAnimations?**: `boolean`
+
+Defined in: node\_modules/motion-dom/dist/index.d.ts:2229
+
+If true, the animation skips straight to its final value instead of
+tweening. Used by `MotionConfig`'s `skipAnimations` to opt entire
+subtrees out of animation (e.g. for E2E screenshot stability).
+
+#### Inherited from
+
+`AnimationOptions.skipAnimations`
+
+***
+
 ### ~~staggerChildren?~~
 
 > `optional` **staggerChildren?**: `number`
 
-Defined in: node\_modules/motion-dom/dist/index.d.ts:1812
+Defined in: node\_modules/motion-dom/dist/index.d.ts:2164
 
 When using variants, animations of child components can be staggered by this
 duration (in seconds).
@@ -531,7 +582,7 @@ The calculated stagger delay will be added to `delayChildren`.
 
 > `optional` **staggerDirection?**: `number`
 
-Defined in: node\_modules/motion-dom/dist/index.d.ts:1821
+Defined in: node\_modules/motion-dom/dist/index.d.ts:2173
 
 The direction in which to stagger children.
 
@@ -552,7 +603,7 @@ staggers from the last to the first.
 
 > `optional` **startTime?**: `number`
 
-Defined in: node\_modules/motion-dom/dist/index.d.ts:1861
+Defined in: node\_modules/motion-dom/dist/index.d.ts:2213
 
 #### Inherited from
 
@@ -564,10 +615,18 @@ Defined in: node\_modules/motion-dom/dist/index.d.ts:1861
 
 > `optional` **stiffness?**: `number`
 
-Defined in: node\_modules/motion-dom/dist/index.d.ts:1698
+Defined in: node\_modules/motion-dom/dist/index.d.ts:2046
 
 Stiffness of the spring. Higher values will create more sudden movement.
 Set to `100` by default.
+
+#### Default
+
+```ts
+100
+
+@public
+```
 
 #### Inherited from
 
@@ -579,7 +638,7 @@ Set to `100` by default.
 
 > `optional` **tickerAliasToResume?**: `string` \| `string`[]
 
-Defined in: [src/canvas/tickers/types/CommonTickerProps.ts:17](https://github.com/DRincs-Productions/pixi-vn/blob/13d0bb23333eae9222039d18dd7c402a0e08b2a9/src/canvas/tickers/types/CommonTickerProps.ts#L17)
+Defined in: [src/canvas/tickers/types/CommonTickerProps.ts:17](https://github.com/DRincs-Productions/pixi-vn/blob/5e0d54c95bb348c9641872531a9c74bf6144c042/src/canvas/tickers/types/CommonTickerProps.ts#L17)
 
 The alias to resume after the effect is done
 
@@ -599,7 +658,7 @@ The alias to resume after the effect is done
 
 > `optional` **tickerIdToResume?**: `string` \| `string`[]
 
-Defined in: [src/canvas/tickers/types/CommonTickerProps.ts:22](https://github.com/DRincs-Productions/pixi-vn/blob/13d0bb23333eae9222039d18dd7c402a0e08b2a9/src/canvas/tickers/types/CommonTickerProps.ts#L22)
+Defined in: [src/canvas/tickers/types/CommonTickerProps.ts:22](https://github.com/DRincs-Productions/pixi-vn/blob/5e0d54c95bb348c9641872531a9c74bf6144c042/src/canvas/tickers/types/CommonTickerProps.ts#L22)
 
 The id of the ticker to resume after the effect is done
 
@@ -619,7 +678,7 @@ The id of the ticker to resume after the effect is done
 
 > `optional` **timeConstant?**: `number`
 
-Defined in: node\_modules/motion-dom/dist/index.d.ts:1733
+Defined in: node\_modules/motion-dom/dist/index.d.ts:2085
 
 Adjusting the time constant will change the duration of the
 deceleration, thereby affecting its feel. Set to `700` by default.
@@ -634,7 +693,7 @@ deceleration, thereby affecting its feel. Set to `700` by default.
 
 > `optional` **times?**: `number`[]
 
-Defined in: node\_modules/motion-dom/dist/index.d.ts:1831
+Defined in: node\_modules/motion-dom/dist/index.d.ts:2183
 
 #### Inherited from
 
@@ -646,7 +705,7 @@ Defined in: node\_modules/motion-dom/dist/index.d.ts:1831
 
 > `optional` **type?**: `AnimationGeneratorType`
 
-Defined in: node\_modules/motion-dom/dist/index.d.ts:1853
+Defined in: node\_modules/motion-dom/dist/index.d.ts:2205
 
 Type of animation to use.
 
@@ -664,7 +723,7 @@ Type of animation to use.
 
 > `optional` **velocity?**: `number`
 
-Defined in: node\_modules/motion-dom/dist/index.d.ts:1642
+Defined in: node\_modules/motion-dom/dist/index.d.ts:1988
 
 #### Inherited from
 
@@ -676,7 +735,7 @@ Defined in: node\_modules/motion-dom/dist/index.d.ts:1642
 
 > `optional` **visualDuration?**: `number`
 
-Defined in: node\_modules/motion-dom/dist/index.d.ts:1677
+Defined in: node\_modules/motion-dom/dist/index.d.ts:2023
 
 If visualDuration is set, this will override duration.
 
@@ -696,7 +755,7 @@ This makes it easier to edit a spring, as well as visually coordinate it with ot
 
 > `optional` **when?**: `string` \| `false`
 
-Defined in: node\_modules/motion-dom/dist/index.d.ts:1790
+Defined in: node\_modules/motion-dom/dist/index.d.ts:2142
 
 Describes the relationship between the transition and its children. Set
 to `false` by default.

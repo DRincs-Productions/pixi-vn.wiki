@@ -6,4 +6,4 @@
 
 # Interface: TickerArgs
 
-Defined in: [src/canvas/tickers/interfaces/TickerArgs.ts:2](https://github.com/DRincs-Productions/pixi-vn/blob/13d0bb23333eae9222039d18dd7c402a0e08b2a9/src/canvas/tickers/interfaces/TickerArgs.ts#L2)
+Defined in: [src/canvas/tickers/interfaces/TickerArgs.ts:2](https://github.com/DRincs-Productions/pixi-vn/blob/5e0d54c95bb348c9641872531a9c74bf6144c042/src/canvas/tickers/interfaces/TickerArgs.ts#L2)

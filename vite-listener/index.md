@@ -8,4 +8,5 @@
 
 ## Functions
 
+- [isViteDevelopmentMode](functions/isViteDevelopmentMode.md)
 - [setupPixivnViteData](functions/setupPixivnViteData.md)

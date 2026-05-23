@@ -6,6 +6,10 @@
 
 # vite
 
+## Interfaces
+
+- [VitePluginPixivnOptions](interfaces/VitePluginPixivnOptions.md)
+
 ## Variables
 
 - [PIXIVN\_DEV\_API\_ASSETS\_MANIFEST](variables/PIXIVN_DEV_API_ASSETS_MANIFEST.md)

@@ -6,9 +6,9 @@
 
 # Function: setupPixivnViteData()
 
-> **setupPixivnViteData**(): `void`
+> **setupPixivnViteData**(): `Promise`\<`void`\>
 
-Defined in: [src/vite-listener/plugins.ts:95](https://github.com/DRincs-Productions/pixi-vn/blob/13d0bb23333eae9222039d18dd7c402a0e08b2a9/src/vite-listener/plugins.ts#L95)
+Defined in: [src/vite-listener/plugins.ts:93](https://github.com/DRincs-Productions/pixi-vn/blob/5e0d54c95bb348c9641872531a9c74bf6144c042/src/vite-listener/plugins.ts#L93)
 
 Initializes Pixi VN development tools by syncing game state with the Vite dev server.
 Sends registered characters, labels, assets manifest, and canvas options.
@@ -20,7 +20,7 @@ typically in your client-side initialization code.
 
 ## Returns
 
-`void`
+`Promise`\<`void`\>
 
 ## Example
 
@@ -30,5 +30,5 @@ import { setupPixivnViteData } from '@drincs/pixi-vn/vite-listener';
 
 await Promise.all([import("@/content")]);
 // After game setup
-setupPixivnViteData();
+await setupPixivnViteData();
 ```
