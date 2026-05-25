@@ -6,7 +6,7 @@
 
 # Class: ImageContainer
 
-Defined in: [src/canvas/components/ImageContainer.ts:28](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/ImageContainer.ts#L28)
+Defined in: [src/canvas/components/ImageContainer.ts:28](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/ImageContainer.ts#L28)
 
 This class is a extension of the [Container](Container.md), it has the same properties and methods,
 but this container is composed only of [ImageSprite](ImageSprite.md) and introduces the [load](#load) functionality
@@ -31,7 +31,7 @@ but this container is composed only of [ImageSprite](ImageSprite.md) and introdu
 
 > **new ImageContainer**(`options?`, `textureAliases?`): `ImageContainer`
 
-Defined in: [src/canvas/components/ImageContainer.ts:29](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/ImageContainer.ts#L29)
+Defined in: [src/canvas/components/ImageContainer.ts:29](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/ImageContainer.ts#L29)
 
 #### Parameters
 
@@ -125,7 +125,7 @@ the second column of the local transformation matrix without a scale.
 
 ### \_pivot
 
-> **\_pivot**: [`ObservablePoint`](../../pixi-js/classes/ObservablePoint.md)
+> **\_pivot**: `ObservablePoint`
 
 Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:734
 
@@ -141,7 +141,7 @@ The pivot point of the container that it rotates around.
 
 ### \_position
 
-> **\_position**: [`ObservablePoint`](../../pixi-js/classes/ObservablePoint.md)
+> **\_position**: `ObservablePoint`
 
 Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:724
 
@@ -157,7 +157,7 @@ The coordinate of the object relative to the local coordinates of the parent.
 
 ### \_scale
 
-> **\_scale**: [`ObservablePoint`](../../pixi-js/classes/ObservablePoint.md)
+> **\_scale**: `ObservablePoint`
 
 Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:729
 
@@ -173,7 +173,7 @@ The scale factor of the object.
 
 ### \_skew
 
-> **\_skew**: [`ObservablePoint`](../../pixi-js/classes/ObservablePoint.md)
+> **\_skew**: `ObservablePoint`
 
 Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:745
 
@@ -259,7 +259,7 @@ container.accessible = true;
 
 #### Inherited from
 
-[`AccessibleOptions`](../../pixi-js/interfaces/AccessibleOptions.md).[`accessible`](../../pixi-js/interfaces/AccessibleOptions.md#accessible)
+[`Container`](Container.md).[`accessible`](Container.md#accessible)
 
 ***
 
@@ -291,7 +291,7 @@ sprite.accessible = true; // This will not work since accessibleChildren is fals
 
 #### Inherited from
 
-[`AccessibleOptions`](../../pixi-js/interfaces/AccessibleOptions.md).[`accessibleChildren`](../../pixi-js/interfaces/AccessibleOptions.md#accessiblechildren)
+[`Container`](Container.md).[`accessibleChildren`](Container.md#accessiblechildren)
 
 ***
 
@@ -321,13 +321,13 @@ container.accessibleHint = 'This is a container';
 
 #### Inherited from
 
-[`AccessibleOptions`](../../pixi-js/interfaces/AccessibleOptions.md).[`accessibleHint`](../../pixi-js/interfaces/AccessibleOptions.md#accessiblehint)
+[`Container`](Container.md).[`accessibleHint`](Container.md#accessiblehint)
 
 ***
 
 ### accessiblePointerEvents?
 
-> `optional` **accessiblePointerEvents?**: [`PointerEvents`](../../pixi-js/type-aliases/PointerEvents.md)
+> `optional` **accessiblePointerEvents?**: `PointerEvents`
 
 Defined in: node\_modules/pixi.js/lib/accessibility/accessibilityTarget.d.ts:100
 
@@ -352,7 +352,7 @@ container.accessiblePointerEvents = 'none'; // or 'auto', 'visiblePainted', etc.
 
 #### Inherited from
 
-[`AccessibleOptions`](../../pixi-js/interfaces/AccessibleOptions.md).[`accessiblePointerEvents`](../../pixi-js/interfaces/AccessibleOptions.md#accessiblepointerevents)
+[`Container`](Container.md).[`accessiblePointerEvents`](Container.md#accessiblepointerevents)
 
 ***
 
@@ -380,7 +380,7 @@ container.accessibleText = 'This is a container';
 
 #### Inherited from
 
-[`AccessibleOptions`](../../pixi-js/interfaces/AccessibleOptions.md).[`accessibleText`](../../pixi-js/interfaces/AccessibleOptions.md#accessibletext)
+[`Container`](Container.md).[`accessibleText`](Container.md#accessibletext)
 
 ***
 
@@ -409,7 +409,7 @@ container.accessibleTitle = 'My Container';
 
 #### Inherited from
 
-[`AccessibleOptions`](../../pixi-js/interfaces/AccessibleOptions.md).[`accessibleTitle`](../../pixi-js/interfaces/AccessibleOptions.md#accessibletitle)
+[`Container`](Container.md).[`accessibleTitle`](Container.md#accessibletitle)
 
 ***
 
@@ -440,7 +440,7 @@ container.accessibleType = 'button'; // or 'link', 'checkbox', etc.
 
 #### Inherited from
 
-[`AccessibleOptions`](../../pixi-js/interfaces/AccessibleOptions.md).[`accessibleType`](../../pixi-js/interfaces/AccessibleOptions.md#accessibletype)
+[`Container`](Container.md).[`accessibleType`](Container.md#accessibletype)
 
 ***
 
@@ -460,7 +460,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/childrenH
 
 ### boundsArea
 
-> **boundsArea**: [`Rectangle`](../../pixi-js/classes/Rectangle.md)
+> **boundsArea**: `Rectangle`
 
 Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:815
 
@@ -517,7 +517,7 @@ which can improve performance for complex static containers.
 
 ##### val
 
-`boolean` \| [`CacheAsTextureOptions`](../../pixi-js/interfaces/CacheAsTextureOptions.md)
+`boolean` \| `CacheAsTextureOptions`
 
 If true, enables caching with default options.
             If false, disables caching.
@@ -551,8 +551,8 @@ ui.updateCacheTexture(); // Update if contents change
 
 #### See
 
- - [Container#updateCacheTexture](../../pixi-js/classes/Container.md#updatecachetexture) For updating cached content
- - [Container#isCachedAsTexture](../../pixi-js/interfaces/CacheAsTextureMixin.md#iscachedastexture) For checking cache state
+ - [Container#updateCacheTexture](Container.md#updatecachetexture) For updating cached content
+ - [Container#isCachedAsTexture](VideoSprite.md#iscachedastexture) For checking cache state
 
 #### Inherited from
 
@@ -624,7 +624,7 @@ false
 
 #### Inherited from
 
-[`CullingMixinConstructor`](../../pixi-js/interfaces/CullingMixinConstructor.md).[`cullable`](../../pixi-js/interfaces/CullingMixinConstructor.md#cullable)
+[`Container`](Container.md).[`cullable`](Container.md#cullable)
 
 ***
 
@@ -666,13 +666,13 @@ true
 
 #### Inherited from
 
-[`CullingMixinConstructor`](../../pixi-js/interfaces/CullingMixinConstructor.md).[`cullableChildren`](../../pixi-js/interfaces/CullingMixinConstructor.md#cullablechildren)
+[`Container`](Container.md).[`cullableChildren`](Container.md#cullablechildren)
 
 ***
 
 ### cullArea?
 
-> `optional` **cullArea?**: [`Rectangle`](../../pixi-js/classes/Rectangle.md)
+> `optional` **cullArea?**: `Rectangle`
 
 Defined in: node\_modules/pixi.js/lib/culling/cullingMixin.d.ts:49
 
@@ -708,13 +708,13 @@ null
 
 #### Inherited from
 
-[`CullingMixinConstructor`](../../pixi-js/interfaces/CullingMixinConstructor.md).[`cullArea`](../../pixi-js/interfaces/CullingMixinConstructor.md#cullarea)
+[`Container`](Container.md).[`cullArea`](Container.md#cullarea)
 
 ***
 
 ### cursor?
 
-> `optional` **cursor?**: [`Cursor`](../../pixi-js/type-aliases/Cursor.md) \| `string` & `object`
+> `optional` **cursor?**: `Cursor` \| `string` & `object`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:187
 
@@ -810,7 +810,7 @@ false
 
 ### effects?
 
-> `optional` **effects?**: [`Effect`](../../pixi-js/interfaces/Effect.md)[]
+> `optional` **effects?**: `Effect`[]
 
 Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/effectsMixin.d.ts:183
 
@@ -826,7 +826,7 @@ todo Needs docs
 
 ### eventMode?
 
-> `optional` **eventMode?**: [`EventMode`](../../pixi-js/type-aliases/EventMode.md)
+> `optional` **eventMode?**: `EventMode`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:225
 
@@ -879,7 +879,7 @@ Performance tips:
 
 ### filterArea?
 
-> `optional` **filterArea?**: [`Rectangle`](../../pixi-js/classes/Rectangle.md)
+> `optional` **filterArea?**: `Rectangle`
 
 Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/effectsMixin.d.ts:178
 
@@ -908,8 +908,8 @@ container.filterArea = new Rectangle(
 
 #### See
 
- - [Container#filters](../../pixi-js/classes/Container.md#filters) For applying filters
- - [Rectangle](../../pixi-js/classes/Rectangle.md) For area definition
+ - [Container#filters](Container.md#filters) For applying filters
+ - [Rectangle](../variables/Rectangle.md) For area definition
 
 #### Inherited from
 
@@ -947,7 +947,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:780
 
 ### groupBlendMode
 
-> **groupBlendMode**: [`BLEND_MODES`](../../pixi-js/type-aliases/BLEND_MODES.md)
+> **groupBlendMode**: `BLEND_MODES`
 
 Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:788
 
@@ -989,7 +989,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:784
 
 ### groupTransform
 
-> `readonly` **groupTransform**: [`Matrix`](../../pixi-js/classes/Matrix.md)
+> `readonly` **groupTransform**: `Matrix`
 
 Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:705
 
@@ -1008,7 +1008,7 @@ Use this value when actually rendering things to the screen
 
 ### hitArea?
 
-> `optional` **hitArea?**: [`IHitArea`](../../pixi-js/interfaces/IHitArea.md) \| `null`
+> `optional` **hitArea?**: `IHitArea` \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:297
 
@@ -1068,7 +1068,7 @@ Setting it to false will disable all interaction events on this object.
 
 #### See
 
-[Container.eventMode](../../pixi-js/interfaces/FederatedOptions.md#eventmode)
+[Container.eventMode](VideoSprite.md#eventmode)
 
 #### Example
 
@@ -1143,8 +1143,8 @@ if (container.isCachedAsTexture) {
 
 #### See
 
- - [Container#cacheAsTexture](../../pixi-js/classes/Container.md#cacheastexture) For enabling caching
- - [Container#updateCacheTexture](../../pixi-js/classes/Container.md#updatecachetexture) For updating cache
+ - [Container#cacheAsTexture](Container.md#cacheastexture) For enabling caching
+ - [Container#updateCacheTexture](Container.md#updatecachetexture) For updating cache
 
 #### Inherited from
 
@@ -1214,7 +1214,7 @@ null
 
 #### Inherited from
 
-[`VideoSpriteMemory`](../interfaces/VideoSpriteMemory.md).[`label`](../interfaces/VideoSpriteMemory.md#label)
+[`ContainerMemory`](../interfaces/ContainerMemory.md).[`label`](../interfaces/ContainerMemory.md#label)
 
 ***
 
@@ -1248,7 +1248,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:778
 
 ### localBlendMode
 
-> **localBlendMode**: [`BLEND_MODES`](../../pixi-js/type-aliases/BLEND_MODES.md)
+> **localBlendMode**: `BLEND_MODES`
 
 Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:786
 
@@ -1295,7 +1295,7 @@ the first bit represents renderable (0 = not renderable, 1 = renderable) 0b001
 
 ### localTransform
 
-> `readonly` **localTransform**: [`Matrix`](../../pixi-js/classes/Matrix.md)
+> `readonly` **localTransform**: `Matrix`
 
 Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:688
 
@@ -1312,8 +1312,8 @@ console.log(localMatrix.toString());
 
 #### See
 
- - [Container#worldTransform](../../pixi-js/classes/Container.md#worldtransform) For global transform
- - [Container#groupTransform](../../pixi-js/classes/Container.md#grouptransform) For render group transform
+ - [Container#worldTransform](VideoSprite.md#worldtransform) For global transform
+ - [Container#groupTransform](VideoSprite.md#grouptransform) For render group transform
 
 #### Inherited from
 
@@ -1323,7 +1323,7 @@ console.log(localMatrix.toString());
 
 ### mask
 
-> **mask**: [`Mask`](../../pixi-js/type-aliases/Mask.md)
+> **mask**: `Mask`
 
 Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/effectsMixin.d.ts:254
 
@@ -1335,8 +1335,8 @@ object to the shape of the mask applied to it.
 > A mask of an object must be in the subtree of its parent.
 > Otherwise, `getLocalBounds` may calculate incorrect bounds, which makes the container's width and height wrong.
 
-Sprite masks read the red channel by default. Use [Container#setMask](../../pixi-js/interfaces/EffectsMixin.md#setmask) with `channel: 'alpha'`
-to read the alpha channel instead. See [MaskOptions#channel](../../pixi-js/interfaces/MaskOptions.md#channel) for details.
+Sprite masks read the red channel by default. Use [Container#setMask](VideoSprite.md#setmask) with `channel: 'alpha'`
+to read the alpha channel instead. See MaskOptions#channel for details.
 
 #### Example
 
@@ -1353,7 +1353,7 @@ sprite.mask = null;
 
  - Graphics For creating mask shapes
  - [Sprite](Sprite.md) For texture-based masks
- - [Container#setMask](../../pixi-js/interfaces/EffectsMixin.md#setmask) For advanced mask options including channel selection
+ - [Container#setMask](VideoSprite.md#setmask) For advanced mask options including channel selection
 
 #### Inherited from
 
@@ -1391,7 +1391,7 @@ null
 
 ### onclick?
 
-> `optional` **onclick?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **onclick?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:317
 
@@ -1430,7 +1430,7 @@ null
 
 > `readonly` **onEventsHandlers**: [`OnEventsHandlers`](../interfaces/OnEventsHandlers.md) = `{}`
 
-Defined in: [src/canvas/components/Container.ts:93](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Container.ts#L93)
+Defined in: [src/canvas/components/Container.ts:93](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Container.ts#L93)
 
 ListenerExtension
 
@@ -1442,7 +1442,7 @@ ListenerExtension
 
 ### onglobalmousemove?
 
-> `optional` **onglobalmousemove?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **onglobalmousemove?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:430
 
@@ -1490,7 +1490,7 @@ null
 
 ### onglobalpointermove?
 
-> `optional` **onglobalpointermove?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **onglobalpointermove?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:637
 
@@ -1536,7 +1536,7 @@ null
 
 ### onglobaltouchmove?
 
-> `optional` **onglobaltouchmove?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **onglobaltouchmove?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:947
 
@@ -1582,7 +1582,7 @@ null
 
 ### onmousedown?
 
-> `optional` **onmousedown?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **onmousedown?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:339
 
@@ -1621,7 +1621,7 @@ null
 
 ### onmouseenter?
 
-> `optional` **onmouseenter?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **onmouseenter?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:359
 
@@ -1658,7 +1658,7 @@ null
 
 ### onmouseleave?
 
-> `optional` **onmouseleave?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **onmouseleave?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:379
 
@@ -1695,7 +1695,7 @@ null
 
 ### onmousemove?
 
-> `optional` **onmousemove?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **onmousemove?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:401
 
@@ -1734,7 +1734,7 @@ null
 
 ### onmouseout?
 
-> `optional` **onmouseout?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **onmouseout?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:450
 
@@ -1771,7 +1771,7 @@ null
 
 ### onmouseover?
 
-> `optional` **onmouseover?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **onmouseover?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:470
 
@@ -1808,7 +1808,7 @@ null
 
 ### onmouseup?
 
-> `optional` **onmouseup?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **onmouseup?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:490
 
@@ -1845,7 +1845,7 @@ null
 
 ### onmouseupoutside?
 
-> `optional` **onmouseupoutside?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **onmouseupoutside?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:511
 
@@ -1883,7 +1883,7 @@ null
 
 ### onpointercancel?
 
-> `optional` **onpointercancel?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **onpointercancel?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:531
 
@@ -1920,7 +1920,7 @@ null
 
 ### onpointerdown?
 
-> `optional` **onpointerdown?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **onpointerdown?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:551
 
@@ -1957,7 +1957,7 @@ null
 
 ### onpointerenter?
 
-> `optional` **onpointerenter?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **onpointerenter?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:571
 
@@ -1994,7 +1994,7 @@ null
 
 ### onpointerleave?
 
-> `optional` **onpointerleave?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **onpointerleave?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:590
 
@@ -2030,7 +2030,7 @@ null
 
 ### onpointermove?
 
-> `optional` **onpointermove?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **onpointermove?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:610
 
@@ -2067,7 +2067,7 @@ null
 
 ### onpointerout?
 
-> `optional` **onpointerout?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **onpointerout?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:657
 
@@ -2104,7 +2104,7 @@ null
 
 ### onpointerover?
 
-> `optional` **onpointerover?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **onpointerover?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:677
 
@@ -2141,7 +2141,7 @@ null
 
 ### onpointertap?
 
-> `optional` **onpointertap?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **onpointertap?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:697
 
@@ -2178,7 +2178,7 @@ null
 
 ### onpointerup?
 
-> `optional` **onpointerup?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **onpointerup?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:717
 
@@ -2215,7 +2215,7 @@ null
 
 ### onpointerupoutside?
 
-> `optional` **onpointerupoutside?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **onpointerupoutside?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:738
 
@@ -2282,17 +2282,17 @@ The renderer instance
 
 #### See
 
-[Renderer](../../pixi-js/type-aliases/Renderer.md) For renderer capabilities
+Renderer For renderer capabilities
 
 #### Inherited from
 
-[`OnRenderMixinConstructor`](../../pixi-js/interfaces/OnRenderMixinConstructor.md).[`onRender`](../../pixi-js/interfaces/OnRenderMixinConstructor.md#onrender)
+[`ContainerMemory`](../interfaces/ContainerMemory.md).[`onRender`](../interfaces/ContainerMemory.md#onrender)
 
 ***
 
 ### onrightclick?
 
-> `optional` **onrightclick?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **onrightclick?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:758
 
@@ -2329,7 +2329,7 @@ null
 
 ### onrightdown?
 
-> `optional` **onrightdown?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **onrightdown?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:778
 
@@ -2366,7 +2366,7 @@ null
 
 ### onrightup?
 
-> `optional` **onrightup?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **onrightup?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:798
 
@@ -2403,7 +2403,7 @@ null
 
 ### onrightupoutside?
 
-> `optional` **onrightupoutside?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **onrightupoutside?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:819
 
@@ -2441,7 +2441,7 @@ null
 
 ### ontap?
 
-> `optional` **ontap?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **ontap?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:839
 
@@ -2478,7 +2478,7 @@ null
 
 ### ontouchcancel?
 
-> `optional` **ontouchcancel?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **ontouchcancel?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:859
 
@@ -2515,7 +2515,7 @@ null
 
 ### ontouchend?
 
-> `optional` **ontouchend?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **ontouchend?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:879
 
@@ -2552,7 +2552,7 @@ null
 
 ### ontouchendoutside?
 
-> `optional` **ontouchendoutside?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **ontouchendoutside?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:900
 
@@ -2590,7 +2590,7 @@ null
 
 ### ontouchmove?
 
-> `optional` **ontouchmove?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **ontouchmove?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:920
 
@@ -2627,7 +2627,7 @@ null
 
 ### ontouchstart?
 
-> `optional` **ontouchstart?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **ontouchstart?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:967
 
@@ -2664,7 +2664,7 @@ null
 
 ### onwheel?
 
-> `optional` **onwheel?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedWheelEvent`](../../pixi-js/classes/FederatedWheelEvent.md)\> \| `null`
+> `optional` **onwheel?**: `FederatedEventHandler`\<`FederatedWheelEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:989
 
@@ -2703,7 +2703,7 @@ null
 
 ### parent
 
-> `readonly` **parent**: [`Container`](../../pixi-js/classes/Container.md)\<[`ContainerChild`](../../pixi-js/type-aliases/ContainerChild.md)\> \| `null`
+> `readonly` **parent**: `Container`\<`ContainerChild`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:659
 
@@ -2737,7 +2737,7 @@ while (current.parent) {
 
 ### parentRenderLayer
 
-> `readonly` **parentRenderLayer**: [`RenderLayer`](../../pixi-js/classes/RenderLayer.md) \| `null`
+> `readonly` **parentRenderLayer**: `RenderLayer` \| `null`
 
 Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:672
 
@@ -2756,7 +2756,7 @@ If it belongs to a RenderLayer, it will be rendered from the RenderLayer's posit
 
 > `readonly` **pixivnId**: `string` = `CANVAS_IMAGE_CONTAINER_ID`
 
-Defined in: [src/canvas/components/ImageContainer.ts:65](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/ImageContainer.ts#L65)
+Defined in: [src/canvas/components/ImageContainer.ts:65](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/ImageContainer.ts#L65)
 
 Get the id of the canvas element. This variable is used in the system to get the canvas element by id
 
@@ -2768,7 +2768,7 @@ Get the id of the canvas element. This variable is used in the system to get the
 
 ### relativeGroupTransform
 
-> `readonly` **relativeGroupTransform**: [`Matrix`](../../pixi-js/classes/Matrix.md)
+> `readonly` **relativeGroupTransform**: `Matrix`
 
 Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:696
 
@@ -2827,7 +2827,7 @@ false
 
 #### Inherited from
 
-[`VideoSpriteMemory`](../interfaces/VideoSpriteMemory.md).[`sortableChildren`](../interfaces/VideoSpriteMemory.md#sortablechildren)
+[`ContainerMemory`](../interfaces/ContainerMemory.md).[`sortableChildren`](../interfaces/ContainerMemory.md#sortablechildren)
 
 ***
 
@@ -2853,8 +2853,8 @@ container.sortChildren();
 
 #### See
 
- - [Container#sortableChildren](../../pixi-js/classes/DOMContainer.md#sortablechildren) For enabling automatic sorting
- - [Container#zIndex](../../pixi-js/classes/DOMContainer.md#zindex) For setting child order
+ - [Container#sortableChildren](VideoSprite.md#sortablechildren) For enabling automatic sorting
+ - [Container#zIndex](VideoSprite.md#zindex) For setting child order
 
 #### Inherited from
 
@@ -2883,7 +2883,7 @@ false
 
 #### Inherited from
 
-[`VideoSpriteMemory`](../interfaces/VideoSpriteMemory.md).[`sortDirty`](../interfaces/VideoSpriteMemory.md#sortdirty)
+[`ContainerMemory`](../interfaces/ContainerMemory.md).[`sortDirty`](../interfaces/ContainerMemory.md#sortdirty)
 
 ***
 
@@ -2916,7 +2916,7 @@ sprite.tabIndex = 1;
 
 #### Inherited from
 
-[`AccessibleOptions`](../../pixi-js/interfaces/AccessibleOptions.md).[`tabIndex`](../../pixi-js/interfaces/AccessibleOptions.md#tabindex)
+[`Container`](Container.md).[`tabIndex`](Container.md#tabindex)
 
 ***
 
@@ -3002,8 +3002,8 @@ foreground.zIndex = 2;
 
 #### See
 
- - [Container#sortableChildren](../../pixi-js/classes/DOMContainer.md#sortablechildren) For enabling sorting
- - [Container#sortChildren](../../pixi-js/classes/Container.md#sortchildren) For manual sorting
+ - [Container#sortableChildren](VideoSprite.md#sortablechildren) For enabling sorting
+ - [Container#sortChildren](Container.md#sortchildren) For manual sorting
 
 #### Default
 
@@ -3013,7 +3013,7 @@ foreground.zIndex = 2;
 
 #### Inherited from
 
-[`VideoSpriteMemory`](../interfaces/VideoSpriteMemory.md).[`zIndex`](../interfaces/VideoSpriteMemory.md#zindex)
+[`ContainerMemory`](../interfaces/ContainerMemory.md).[`zIndex`](../interfaces/ContainerMemory.md#zindex)
 
 ***
 
@@ -3033,9 +3033,9 @@ Defined in: node\_modules/eventemitter3/index.d.ts:9
 
 #### Get Signature
 
-> **get** **align**(): `number` \| `Partial`\<[`PointData`](../../pixi-js/interfaces/PointData.md)\>
+> **get** **align**(): `number` \| `Partial`\<`PointData`\>
 
-Defined in: [src/canvas/components/Container.ts:160](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Container.ts#L160)
+Defined in: [src/canvas/components/Container.ts:160](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Container.ts#L160)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -3043,17 +3043,17 @@ For example:
 - if you set align to 0, the left end and a top end of the element will be in the left end and top end of the canvas.
 - if you set align to 1, the right end and a bottom end of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The [PixiContainer.pivot](../../pixi-js/classes/Container.md#pivot) field does not affect the alignment.
+**Important:** The [PixiContainer.pivot](VideoSprite.md#pivot) field does not affect the alignment.
 
 ##### Returns
 
-`number` \| `Partial`\<[`PointData`](../../pixi-js/interfaces/PointData.md)\>
+`number` \| `Partial`\<`PointData`\>
 
 #### Set Signature
 
 > **set** **align**(`value`): `void`
 
-Defined in: [src/canvas/components/Container.ts:148](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Container.ts#L148)
+Defined in: [src/canvas/components/Container.ts:148](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Container.ts#L148)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -3061,13 +3061,13 @@ For example:
 - if you set align to 0, the left end and a top end of the element will be in the left end and top end of the canvas.
 - if you set align to 1, the right end and a bottom end of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The [PixiContainer.pivot](../../pixi-js/classes/Container.md#pivot) field does not affect the alignment.
+**Important:** The [PixiContainer.pivot](VideoSprite.md#pivot) field does not affect the alignment.
 
 ##### Parameters
 
 ###### value
 
-`number` \| `Partial`\<[`PointData`](../../pixi-js/interfaces/PointData.md)\>
+`number` \| `Partial`\<`PointData`\>
 
 ##### Returns
 
@@ -3079,7 +3079,7 @@ For example:
 - if you set align to 0, the left end and a top end of the element will be in the left end and top end of the canvas.
 - if you set align to 1, the right end and a bottom end of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The [PixiContainer.pivot](../../pixi-js/classes/Container.md#pivot) field does not affect the alignment.
+**Important:** The [PixiContainer.pivot](VideoSprite.md#pivot) field does not affect the alignment.
 
 #### Inherited from
 
@@ -3120,8 +3120,8 @@ container.addChild(child);
 
 ##### See
 
- - [Container#visible](../../pixi-js/classes/Container.md#visible) For toggling visibility
- - [Container#renderable](../../pixi-js/classes/Container.md#renderable) For render control
+ - [Container#visible](VideoSprite.md#visible) For toggling visibility
+ - [Container#renderable](VideoSprite.md#renderable) For render control
 
 ##### Returns
 
@@ -3153,11 +3153,11 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1226
 
 #### Get Signature
 
-> **get** **anchor**(): [`PointData`](../../pixi-js/interfaces/PointData.md)
+> **get** **anchor**(): `PointData`
 
-Defined in: [src/canvas/components/Container.ts:119](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Container.ts#L119)
+Defined in: [src/canvas/components/Container.ts:119](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Container.ts#L119)
 
-The anchor sets the origin point of the imageContainer. The default value is taken from the [Texture](../../pixi-js/classes/Texture.md)
+The anchor sets the origin point of the imageContainer. The default value is taken from the [Texture](../variables/Texture.md)
 and passed to the constructor.
 
 The default is `(0,0)`, this means the imageContainer's origin is the top left.
@@ -3179,15 +3179,15 @@ imageContainer.anchor = 0.5;
 
 ##### Returns
 
-[`PointData`](../../pixi-js/interfaces/PointData.md)
+`PointData`
 
 #### Set Signature
 
 > **set** **anchor**(`value`): `void`
 
-Defined in: [src/canvas/components/Container.ts:124](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Container.ts#L124)
+Defined in: [src/canvas/components/Container.ts:124](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Container.ts#L124)
 
-The anchor sets the origin point of the imageContainer. The default value is taken from the [Texture](../../pixi-js/classes/Texture.md)
+The anchor sets the origin point of the imageContainer. The default value is taken from the [Texture](../variables/Texture.md)
 and passed to the constructor.
 
 The default is `(0,0)`, this means the imageContainer's origin is the top left.
@@ -3211,13 +3211,13 @@ imageContainer.anchor = 0.5;
 
 ###### value
 
-`number` \| [`PointData`](../../pixi-js/interfaces/PointData.md)
+`number` \| `PointData`
 
 ##### Returns
 
 `void`
 
-The anchor sets the origin point of the imageContainer. The default value is taken from the [Texture](../../pixi-js/classes/Texture.md)
+The anchor sets the origin point of the imageContainer. The default value is taken from the [Texture](../variables/Texture.md)
 and passed to the constructor.
 
 The default is `(0,0)`, this means the imageContainer's origin is the top left.
@@ -3304,7 +3304,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1009
 
 #### Get Signature
 
-> **get** **blendMode**(): [`BLEND_MODES`](../../pixi-js/type-aliases/BLEND_MODES.md)
+> **get** **blendMode**(): `BLEND_MODES`
 
 Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1289
 
@@ -3333,12 +3333,12 @@ sprite.blendMode = 'normal';     // Normal blending
 
 ##### See
 
- - [Container#alpha](../../pixi-js/classes/Container.md#alpha) For transparency
- - [Container#tint](../../pixi-js/classes/Container.md#tint) For color adjustments
+ - [Container#alpha](VideoSprite.md#alpha) For transparency
+ - [Container#tint](VideoSprite.md#tint) For color adjustments
 
 ##### Returns
 
-[`BLEND_MODES`](../../pixi-js/type-aliases/BLEND_MODES.md)
+`BLEND_MODES`
 
 #### Set Signature
 
@@ -3350,7 +3350,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1269
 
 ###### value
 
-[`BLEND_MODES`](../../pixi-js/type-aliases/BLEND_MODES.md)
+`BLEND_MODES`
 
 ##### Returns
 
@@ -3366,7 +3366,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1269
 
 #### Get Signature
 
-> **get** **filters**(): readonly [`Filter`](../../pixi-js/classes/Filter.md)[]
+> **get** **filters**(): readonly `Filter`[]
 
 Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/effectsMixin.d.ts:277
 
@@ -3385,11 +3385,11 @@ new Container({
 
 ##### See
 
-[Filter](../../pixi-js/classes/Filter.md) For filter base class
+Filter For filter base class
 
 ##### Returns
 
-readonly [`Filter`](../../pixi-js/classes/Filter.md)[]
+readonly `Filter`[]
 
 #### Set Signature
 
@@ -3420,13 +3420,13 @@ sprite.filters = null;
 
 ##### See
 
-[Filter](../../pixi-js/classes/Filter.md) For filter base class
+Filter For filter base class
 
 ##### Parameters
 
 ###### value
 
-[`Filter`](../../pixi-js/classes/Filter.md) \| [`Filter`](../../pixi-js/classes/Filter.md)[] \| `null` \| `undefined`
+`Filter` \| `Filter`[] \| `null` \| `undefined`
 
 ##### Returns
 
@@ -3444,7 +3444,7 @@ sprite.filters = null;
 
 > **get** **haveEmptyTexture**(): `boolean`
 
-Defined in: [src/canvas/components/ImageContainer.ts:105](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/ImageContainer.ts#L105)
+Defined in: [src/canvas/components/ImageContainer.ts:105](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/ImageContainer.ts#L105)
 
 Check if there is a child with the empty texture.
 
@@ -3571,7 +3571,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:888
 
 > **get** **loadIsStarted**(): `boolean`
 
-Defined in: [src/canvas/components/ImageContainer.ts:67](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/ImageContainer.ts#L67)
+Defined in: [src/canvas/components/ImageContainer.ts:67](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/ImageContainer.ts#L67)
 
 ##### Returns
 
@@ -3585,7 +3585,7 @@ Defined in: [src/canvas/components/ImageContainer.ts:67](https://github.com/DRin
 
 > **get** **memory**(): [`ImageContainerMemory`](../interfaces/ImageContainerMemory.md)
 
-Defined in: [src/canvas/components/ImageContainer.ts:52](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/ImageContainer.ts#L52)
+Defined in: [src/canvas/components/ImageContainer.ts:52](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/ImageContainer.ts#L52)
 
 This method return the memory of the canvas element.
 
@@ -3607,7 +3607,7 @@ when the method is not overridden in the subclass.
 
 #### Get Signature
 
-> **get** **origin**(): [`ObservablePoint`](../../pixi-js/classes/ObservablePoint.md)
+> **get** **origin**(): `ObservablePoint`
 
 Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1087
 
@@ -3629,7 +3629,7 @@ container.origin.set(0, 0);
 
 ##### Returns
 
-[`ObservablePoint`](../../pixi-js/classes/ObservablePoint.md)
+`ObservablePoint`
 
 #### Set Signature
 
@@ -3641,7 +3641,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1088
 
 ###### value
 
-`number` \| [`PointData`](../../pixi-js/interfaces/PointData.md)
+`number` \| `PointData`
 
 ##### Returns
 
@@ -3657,53 +3657,53 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1088
 
 #### Get Signature
 
-> **get** **percentagePosition**(): `number` \| `Partial`\<[`PointData`](../../pixi-js/interfaces/PointData.md)\>
+> **get** **percentagePosition**(): `number` \| `Partial`\<`PointData`\>
 
-Defined in: [src/canvas/components/Container.ts:231](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Container.ts#L231)
+Defined in: [src/canvas/components/Container.ts:231](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Container.ts#L231)
 
 is a way to set the position of the element in the canvas calculated in percentage.
-For example, if you set the [PixiContainer.pivot](../../pixi-js/classes/Container.md#pivot) to 0.5, and:
+For example, if you set the [PixiContainer.pivot](VideoSprite.md#pivot) to 0.5, and:
 - if you set percentagePosition to 0.5, the element will be in the center of the canvas.
 - If you set percentagePosition to 0, the center of the element will be in the left end and top end of the canvas.
 - If you set percentagePosition to 1, the center of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The [PixiContainer.pivot](../../pixi-js/classes/Container.md#pivot) field does affect the percentagePosition.
+**Important:** The [PixiContainer.pivot](VideoSprite.md#pivot) field does affect the percentagePosition.
 
 ##### Returns
 
-`number` \| `Partial`\<[`PointData`](../../pixi-js/interfaces/PointData.md)\>
+`number` \| `Partial`\<`PointData`\>
 
 #### Set Signature
 
 > **set** **percentagePosition**(`value`): `void`
 
-Defined in: [src/canvas/components/Container.ts:219](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Container.ts#L219)
+Defined in: [src/canvas/components/Container.ts:219](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Container.ts#L219)
 
 is a way to set the position of the element in the canvas calculated in percentage.
-For example, if you set the [PixiContainer.pivot](../../pixi-js/classes/Container.md#pivot) to 0.5, and:
+For example, if you set the [PixiContainer.pivot](VideoSprite.md#pivot) to 0.5, and:
 - if you set percentagePosition to 0.5, the element will be in the center of the canvas.
 - If you set percentagePosition to 0, the center of the element will be in the left end and top end of the canvas.
 - If you set percentagePosition to 1, the center of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The [PixiContainer.pivot](../../pixi-js/classes/Container.md#pivot) field does affect the percentagePosition.
+**Important:** The [PixiContainer.pivot](VideoSprite.md#pivot) field does affect the percentagePosition.
 
 ##### Parameters
 
 ###### value
 
-`number` \| `Partial`\<[`PointData`](../../pixi-js/interfaces/PointData.md)\>
+`number` \| `Partial`\<`PointData`\>
 
 ##### Returns
 
 `void`
 
 is a way to set the position of the element in the canvas calculated in percentage.
-For example, if you set the [PixiContainer.pivot](../../pixi-js/classes/Container.md#pivot) to 0.5, and:
+For example, if you set the [PixiContainer.pivot](VideoSprite.md#pivot) to 0.5, and:
 - if you set percentagePosition to 0.5, the element will be in the center of the canvas.
 - If you set percentagePosition to 0, the center of the element will be in the left end and top end of the canvas.
 - If you set percentagePosition to 1, the center of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The [PixiContainer.pivot](../../pixi-js/classes/Container.md#pivot) field does affect the percentagePosition.
+**Important:** The [PixiContainer.pivot](VideoSprite.md#pivot) field does affect the percentagePosition.
 
 #### Inherited from
 
@@ -3717,15 +3717,15 @@ For example, if you set the [PixiContainer.pivot](../../pixi-js/classes/Containe
 
 > **get** **percentageX**(): `number`
 
-Defined in: [src/canvas/components/Container.ts:245](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Container.ts#L245)
+Defined in: [src/canvas/components/Container.ts:245](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Container.ts#L245)
 
 is a way to set the position of the element in the canvas calculated in percentage.
-For example, if you set the [PixiContainer.pivot](../../pixi-js/classes/Container.md#pivot) to 0.5, and:
+For example, if you set the [PixiContainer.pivot](VideoSprite.md#pivot) to 0.5, and:
 - if you set percentagePosition to 0.5, the element will be in the center of the canvas.
 - If you set percentagePosition to 0, the center of the element will be in the left end and top end of the canvas.
 - If you set percentagePosition to 1, the center of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The [PixiContainer.pivot](../../pixi-js/classes/Container.md#pivot) field does affect the percentagePosition.
+**Important:** The [PixiContainer.pivot](VideoSprite.md#pivot) field does affect the percentagePosition.
 
 ##### Returns
 
@@ -3735,15 +3735,15 @@ For example, if you set the [PixiContainer.pivot](../../pixi-js/classes/Containe
 
 > **set** **percentageX**(`_value`): `void`
 
-Defined in: [src/canvas/components/Container.ts:237](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Container.ts#L237)
+Defined in: [src/canvas/components/Container.ts:237](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Container.ts#L237)
 
 is a way to set the position of the element in the canvas calculated in percentage.
-For example, if you set the [PixiContainer.pivot](../../pixi-js/classes/Container.md#pivot) to 0.5, and:
+For example, if you set the [PixiContainer.pivot](VideoSprite.md#pivot) to 0.5, and:
 - if you set percentagePosition to 0.5, the element will be in the center of the canvas.
 - If you set percentagePosition to 0, the center of the element will be in the left end and top end of the canvas.
 - If you set percentagePosition to 1, the center of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The [PixiContainer.pivot](../../pixi-js/classes/Container.md#pivot) field does affect the percentagePosition.
+**Important:** The [PixiContainer.pivot](VideoSprite.md#pivot) field does affect the percentagePosition.
 
 ##### Parameters
 
@@ -3756,12 +3756,12 @@ For example, if you set the [PixiContainer.pivot](../../pixi-js/classes/Containe
 `void`
 
 is a way to set the position of the element in the canvas calculated in percentage.
-For example, if you set the [PixiContainer.pivot](../../pixi-js/classes/Container.md#pivot) to 0.5, and:
+For example, if you set the [PixiContainer.pivot](VideoSprite.md#pivot) to 0.5, and:
 - if you set percentagePosition to 0.5, the element will be in the center of the canvas.
 - If you set percentagePosition to 0, the center of the element will be in the left end and top end of the canvas.
 - If you set percentagePosition to 1, the center of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The [PixiContainer.pivot](../../pixi-js/classes/Container.md#pivot) field does affect the percentagePosition.
+**Important:** The [PixiContainer.pivot](VideoSprite.md#pivot) field does affect the percentagePosition.
 
 #### Inherited from
 
@@ -3775,15 +3775,15 @@ For example, if you set the [PixiContainer.pivot](../../pixi-js/classes/Containe
 
 > **get** **percentageY**(): `number`
 
-Defined in: [src/canvas/components/Container.ts:256](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Container.ts#L256)
+Defined in: [src/canvas/components/Container.ts:256](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Container.ts#L256)
 
 is a way to set the position of the element in the canvas calculated in percentage.
-For example, if you set the [PixiContainer.pivot](../../pixi-js/classes/Container.md#pivot) to 0.5, and:
+For example, if you set the [PixiContainer.pivot](VideoSprite.md#pivot) to 0.5, and:
 - if you set percentagePosition to 0.5, the element will be in the center of the canvas.
 - If you set percentagePosition to 0, the center of the element will be in the left end and top end of the canvas.
 - If you set percentagePosition to 1, the center of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The [PixiContainer.pivot](../../pixi-js/classes/Container.md#pivot) field does affect the percentagePosition.
+**Important:** The [PixiContainer.pivot](VideoSprite.md#pivot) field does affect the percentagePosition.
 
 ##### Returns
 
@@ -3793,15 +3793,15 @@ For example, if you set the [PixiContainer.pivot](../../pixi-js/classes/Containe
 
 > **set** **percentageY**(`_value`): `void`
 
-Defined in: [src/canvas/components/Container.ts:248](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Container.ts#L248)
+Defined in: [src/canvas/components/Container.ts:248](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Container.ts#L248)
 
 is a way to set the position of the element in the canvas calculated in percentage.
-For example, if you set the [PixiContainer.pivot](../../pixi-js/classes/Container.md#pivot) to 0.5, and:
+For example, if you set the [PixiContainer.pivot](VideoSprite.md#pivot) to 0.5, and:
 - if you set percentagePosition to 0.5, the element will be in the center of the canvas.
 - If you set percentagePosition to 0, the center of the element will be in the left end and top end of the canvas.
 - If you set percentagePosition to 1, the center of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The [PixiContainer.pivot](../../pixi-js/classes/Container.md#pivot) field does affect the percentagePosition.
+**Important:** The [PixiContainer.pivot](VideoSprite.md#pivot) field does affect the percentagePosition.
 
 ##### Parameters
 
@@ -3814,12 +3814,12 @@ For example, if you set the [PixiContainer.pivot](../../pixi-js/classes/Containe
 `void`
 
 is a way to set the position of the element in the canvas calculated in percentage.
-For example, if you set the [PixiContainer.pivot](../../pixi-js/classes/Container.md#pivot) to 0.5, and:
+For example, if you set the [PixiContainer.pivot](VideoSprite.md#pivot) to 0.5, and:
 - if you set percentagePosition to 0.5, the element will be in the center of the canvas.
 - If you set percentagePosition to 0, the center of the element will be in the left end and top end of the canvas.
 - If you set percentagePosition to 1, the center of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The [PixiContainer.pivot](../../pixi-js/classes/Container.md#pivot) field does affect the percentagePosition.
+**Important:** The [PixiContainer.pivot](VideoSprite.md#pivot) field does affect the percentagePosition.
 
 #### Inherited from
 
@@ -3831,9 +3831,9 @@ For example, if you set the [PixiContainer.pivot](../../pixi-js/classes/Containe
 
 #### Get Signature
 
-> **get** **pivot**(): [`ObservablePoint`](../../pixi-js/classes/ObservablePoint.md)
+> **get** **pivot**(): `ObservablePoint`
 
-Defined in: [src/canvas/components/Container.ts:137](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Container.ts#L137)
+Defined in: [src/canvas/components/Container.ts:137](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Container.ts#L137)
 
 The center of rotation, scaling, and skewing for this display object in its local space.
 The `position` is the projection of `pivot` in the parent's local space.
@@ -3854,13 +3854,13 @@ container.rotation = Math.PI; // Rotates around center
 
 ##### Returns
 
-[`ObservablePoint`](../../pixi-js/classes/ObservablePoint.md)
+`ObservablePoint`
 
 #### Set Signature
 
 > **set** **pivot**(`value`): `void`
 
-Defined in: [src/canvas/components/Container.ts:140](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Container.ts#L140)
+Defined in: [src/canvas/components/Container.ts:140](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Container.ts#L140)
 
 The center of rotation, scaling, and skewing for this display object in its local space.
 The `position` is the projection of `pivot` in the parent's local space.
@@ -3883,7 +3883,7 @@ container.rotation = Math.PI; // Rotates around center
 
 ###### value
 
-[`ObservablePoint`](../../pixi-js/classes/ObservablePoint.md)
+`ObservablePoint`
 
 ##### Returns
 
@@ -3899,9 +3899,9 @@ container.rotation = Math.PI; // Rotates around center
 
 #### Get Signature
 
-> **get** **position**(): [`ObservablePoint`](../../pixi-js/classes/ObservablePoint.md)
+> **get** **position**(): `ObservablePoint`
 
-Defined in: [src/canvas/components/Container.ts:323](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Container.ts#L323)
+Defined in: [src/canvas/components/Container.ts:323](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Container.ts#L323)
 
 The coordinate of the object relative to the local coordinates of the parent.
 
@@ -3921,13 +3921,13 @@ container.position = { x: 50, y: 75 };
 
 ##### Returns
 
-[`ObservablePoint`](../../pixi-js/classes/ObservablePoint.md)
+`ObservablePoint`
 
 #### Set Signature
 
 > **set** **position**(`value`): `void`
 
-Defined in: [src/canvas/components/Container.ts:326](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Container.ts#L326)
+Defined in: [src/canvas/components/Container.ts:326](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Container.ts#L326)
 
 The coordinate of the object relative to the local coordinates of the parent.
 
@@ -3949,7 +3949,7 @@ container.position = { x: 50, y: 75 };
 
 ###### value
 
-[`ObservablePoint`](../../pixi-js/classes/ObservablePoint.md)
+`ObservablePoint`
 
 ##### Returns
 
@@ -3967,7 +3967,7 @@ container.position = { x: 50, y: 75 };
 
 > **get** **positionInfo**(): `object`
 
-Defined in: [src/canvas/components/Container.ts:267](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Container.ts#L267)
+Defined in: [src/canvas/components/Container.ts:267](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Container.ts#L267)
 
 ##### Returns
 
@@ -3989,7 +3989,7 @@ Defined in: [src/canvas/components/Container.ts:267](https://github.com/DRincs-P
 
 > **set** **positionInfo**(`value`): `void`
 
-Defined in: [src/canvas/components/Container.ts:277](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Container.ts#L277)
+Defined in: [src/canvas/components/Container.ts:277](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Container.ts#L277)
 
 ##### Parameters
 
@@ -4023,7 +4023,7 @@ Defined in: [src/canvas/components/Container.ts:277](https://github.com/DRincs-P
 
 > **get** **positionType**(): `"pixel"` \| `"percentage"` \| `"align"`
 
-Defined in: [src/canvas/components/Container.ts:259](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Container.ts#L259)
+Defined in: [src/canvas/components/Container.ts:259](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Container.ts#L259)
 
 ##### Returns
 
@@ -4063,8 +4063,8 @@ true
 
 ##### See
 
- - [Container#visible](../../pixi-js/classes/Container.md#visible) For skipping transform updates
- - [Container#alpha](../../pixi-js/classes/Container.md#alpha) For transparency
+ - [Container#visible](VideoSprite.md#visible) For skipping transform updates
+ - [Container#alpha](VideoSprite.md#alpha) For transparency
 
 ##### Returns
 
@@ -4154,7 +4154,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:985
 
 #### Get Signature
 
-> **get** **scale**(): [`ObservablePoint`](../../pixi-js/classes/ObservablePoint.md)
+> **get** **scale**(): `ObservablePoint`
 
 Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1071
 
@@ -4179,7 +4179,7 @@ container.setSize(200, 100); // Sets width to 200 and height to 100
 
 ##### Returns
 
-[`ObservablePoint`](../../pixi-js/classes/ObservablePoint.md)
+`ObservablePoint`
 
 #### Set Signature
 
@@ -4191,7 +4191,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1072
 
 ###### value
 
-`string` \| `number` \| [`PointData`](../../pixi-js/interfaces/PointData.md)
+`string` \| `number` \| `PointData`
 
 ##### Returns
 
@@ -4207,7 +4207,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1072
 
 #### Get Signature
 
-> **get** **skew**(): [`ObservablePoint`](../../pixi-js/classes/ObservablePoint.md)
+> **get** **skew**(): `ObservablePoint`
 
 Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1054
 
@@ -4250,7 +4250,7 @@ container.skew.set(0.2, 0.2); // Skew the rotated object
 
 ##### Returns
 
-[`ObservablePoint`](../../pixi-js/classes/ObservablePoint.md)
+`ObservablePoint`
 
 #### Set Signature
 
@@ -4262,7 +4262,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1055
 
 ###### value
 
-[`PointData`](../../pixi-js/interfaces/PointData.md)
+`PointData`
 
 ##### Returns
 
@@ -4278,16 +4278,16 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1055
 
 #### Get Signature
 
-> **get** **texture**(): [`Texture`](../../pixi-js/classes/Texture.md)\<[`TextureSource`](../../pixi-js/classes/TextureSource.md)\<`any`\>\>
+> **get** **texture**(): `Texture`\<`TextureSource`\<`any`\>\>
 
-Defined in: [src/canvas/components/ImageContainer.ts:94](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/ImageContainer.ts#L94)
+Defined in: [src/canvas/components/ImageContainer.ts:94](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/ImageContainer.ts#L94)
 
 The texture of the first child.
-If there is no child, it returns a new [Texture](../../pixi-js/classes/Texture.md).
+If there is no child, it returns a new [Texture](../variables/Texture.md).
 
 ##### Returns
 
-[`Texture`](../../pixi-js/classes/Texture.md)\<[`TextureSource`](../../pixi-js/classes/TextureSource.md)\<`any`\>\>
+`Texture`\<`TextureSource`\<`any`\>\>
 
 ***
 
@@ -4301,7 +4301,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1268
 
 The tint applied to the sprite.
 
-This can be any valid [ColorSource](../../pixi-js/type-aliases/ColorSource.md).
+This can be any valid ColorSource.
 
 ##### Example
 
@@ -4325,8 +4325,8 @@ container.tint = null;     // Also removes tint
 
 ##### See
 
- - [Container#alpha](../../pixi-js/classes/Container.md#alpha) For transparency
- - [Container#visible](../../pixi-js/classes/Container.md#visible) For visibility control
+ - [Container#alpha](VideoSprite.md#alpha) For transparency
+ - [Container#visible](VideoSprite.md#visible) For visibility control
 
 ##### Returns
 
@@ -4342,7 +4342,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1247
 
 ###### value
 
-[`ColorSource`](../../pixi-js/type-aliases/ColorSource.md)
+`ColorSource`
 
 ##### Returns
 
@@ -4381,8 +4381,8 @@ true
 
 ##### See
 
- - [Container#renderable](../../pixi-js/classes/Container.md#renderable) For render-only control
- - [Container#alpha](../../pixi-js/classes/Container.md#alpha) For transparency
+ - [Container#renderable](VideoSprite.md#renderable) For render-only control
+ - [Container#alpha](VideoSprite.md#alpha) For transparency
 
 ##### Returns
 
@@ -4462,7 +4462,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1103
 
 #### Get Signature
 
-> **get** **worldTransform**(): [`Matrix`](../../pixi-js/classes/Matrix.md)
+> **get** **worldTransform**(): `Matrix`
 
 Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:922
 
@@ -4480,11 +4480,11 @@ console.log(`World position: (${worldPos.tx}, ${worldPos.ty})`);
 
 ##### See
 
-[Container#localTransform](../../pixi-js/classes/Container.md#localtransform) For local space transform
+[Container#localTransform](VideoSprite.md#localtransform) For local space transform
 
 ##### Returns
 
-[`Matrix`](../../pixi-js/classes/Matrix.md)
+`Matrix`
 
 #### Inherited from
 
@@ -4498,7 +4498,7 @@ console.log(`World position: (${worldPos.tx}, ${worldPos.ty})`);
 
 > **get** **x**(): `number`
 
-Defined in: [src/canvas/components/Container.ts:331](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Container.ts#L331)
+Defined in: [src/canvas/components/Container.ts:331](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Container.ts#L331)
 
 The position of the container on the x axis relative to the local coordinates of the parent.
 
@@ -4519,7 +4519,7 @@ container.x = 100;
 
 > **set** **x**(`value`): `void`
 
-Defined in: [src/canvas/components/Container.ts:334](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Container.ts#L334)
+Defined in: [src/canvas/components/Container.ts:334](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Container.ts#L334)
 
 The position of the container on the x axis relative to the local coordinates of the parent.
 
@@ -4554,7 +4554,7 @@ container.x = 100;
 
 > **get** **xAlign**(): `number`
 
-Defined in: [src/canvas/components/Container.ts:188](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Container.ts#L188)
+Defined in: [src/canvas/components/Container.ts:188](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Container.ts#L188)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -4562,7 +4562,7 @@ For example:
 - if you set align to 0, the left end and a top end of the element will be in the left end and top end of the canvas.
 - if you set align to 1, the right end and a bottom end of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The [PixiContainer.pivot](../../pixi-js/classes/Container.md#pivot) field does not affect the alignment.
+**Important:** The [PixiContainer.pivot](VideoSprite.md#pivot) field does not affect the alignment.
 
 ##### Returns
 
@@ -4572,7 +4572,7 @@ For example:
 
 > **set** **xAlign**(`value`): `void`
 
-Defined in: [src/canvas/components/Container.ts:180](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Container.ts#L180)
+Defined in: [src/canvas/components/Container.ts:180](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Container.ts#L180)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -4580,7 +4580,7 @@ For example:
 - if you set align to 0, the left end and a top end of the element will be in the left end and top end of the canvas.
 - if you set align to 1, the right end and a bottom end of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The [PixiContainer.pivot](../../pixi-js/classes/Container.md#pivot) field does not affect the alignment.
+**Important:** The [PixiContainer.pivot](VideoSprite.md#pivot) field does not affect the alignment.
 
 ##### Parameters
 
@@ -4598,7 +4598,7 @@ For example:
 - if you set align to 0, the left end and a top end of the element will be in the left end and top end of the canvas.
 - if you set align to 1, the right end and a bottom end of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The [PixiContainer.pivot](../../pixi-js/classes/Container.md#pivot) field does not affect the alignment.
+**Important:** The [PixiContainer.pivot](VideoSprite.md#pivot) field does not affect the alignment.
 
 #### Inherited from
 
@@ -4612,7 +4612,7 @@ For example:
 
 > **get** **y**(): `number`
 
-Defined in: [src/canvas/components/Container.ts:339](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Container.ts#L339)
+Defined in: [src/canvas/components/Container.ts:339](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Container.ts#L339)
 
 The position of the container on the y axis relative to the local coordinates of the parent.
 
@@ -4633,7 +4633,7 @@ container.y = 200;
 
 > **set** **y**(`value`): `void`
 
-Defined in: [src/canvas/components/Container.ts:342](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Container.ts#L342)
+Defined in: [src/canvas/components/Container.ts:342](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Container.ts#L342)
 
 The position of the container on the y axis relative to the local coordinates of the parent.
 
@@ -4668,7 +4668,7 @@ container.y = 200;
 
 > **get** **yAlign**(): `number`
 
-Defined in: [src/canvas/components/Container.ts:207](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Container.ts#L207)
+Defined in: [src/canvas/components/Container.ts:207](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Container.ts#L207)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -4676,7 +4676,7 @@ For example:
 - if you set align to 0, the left end and a top end of the element will be in the left end and top end of the canvas.
 - if you set align to 1, the right end and a bottom end of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The [PixiContainer.pivot](../../pixi-js/classes/Container.md#pivot) field does not affect the alignment.
+**Important:** The [PixiContainer.pivot](VideoSprite.md#pivot) field does not affect the alignment.
 
 ##### Returns
 
@@ -4686,7 +4686,7 @@ For example:
 
 > **set** **yAlign**(`value`): `void`
 
-Defined in: [src/canvas/components/Container.ts:199](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Container.ts#L199)
+Defined in: [src/canvas/components/Container.ts:199](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Container.ts#L199)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -4694,7 +4694,7 @@ For example:
 - if you set align to 0, the left end and a top end of the element will be in the left end and top end of the canvas.
 - if you set align to 1, the right end and a bottom end of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The [PixiContainer.pivot](../../pixi-js/classes/Container.md#pivot) field does not affect the alignment.
+**Important:** The [PixiContainer.pivot](VideoSprite.md#pivot) field does not affect the alignment.
 
 ##### Parameters
 
@@ -4712,7 +4712,7 @@ For example:
 - if you set align to 0, the left end and a top end of the element will be in the left end and top end of the canvas.
 - if you set align to 1, the right end and a bottom end of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The [PixiContainer.pivot](../../pixi-js/classes/Container.md#pivot) field does not affect the alignment.
+**Important:** The [PixiContainer.pivot](VideoSprite.md#pivot) field does not affect the alignment.
 
 #### Inherited from
 
@@ -4741,13 +4741,13 @@ A flag indicating whether to consider render layers in the calculation.
 
 ##### bounds
 
-[`Bounds`](../../pixi-js/classes/Bounds.md)
+`Bounds`
 
 The bounds object to update with the calculated values.
 
 ##### currentLayer
 
-[`RenderLayer`](../../pixi-js/classes/RenderLayer.md)
+`RenderLayer`
 
 The current render layer being processed.
 
@@ -4920,7 +4920,7 @@ The listener callback or object.
 
 ###### options?
 
-[`AddListenerOptions`](../../pixi-js/type-aliases/AddListenerOptions.md)
+`AddListenerOptions`
 
 Listener options, used for capture phase.
 
@@ -4978,7 +4978,7 @@ Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:1073
 
 ###### options?
 
-[`AddListenerOptions`](../../pixi-js/type-aliases/AddListenerOptions.md)
+`AddListenerOptions`
 
 ##### Returns
 
@@ -5022,7 +5022,7 @@ Defined in: node\_modules/eventemitter3/index.d.ts:45
 
 #### Inherited from
 
-`Container.addListener`
+[`Container`](Container.md).[`addListener`](Container.md#addlistener)
 
 ***
 
@@ -5041,19 +5041,19 @@ This method decides whether to use a simple or advanced collection method based 
 
 ##### instructionSet
 
-[`InstructionSet`](../../pixi-js/classes/InstructionSet.md)
+`InstructionSet`
 
 The set of instructions to which the renderables will be added.
 
 ##### renderer
 
-[`Renderer`](../../pixi-js/type-aliases/Renderer.md)
+`Renderer`
 
 The renderer responsible for rendering the scene.
 
 ##### currentLayer
 
-[`RenderLayer`](../../pixi-js/classes/RenderLayer.md)
+`RenderLayer`
 
 The current render layer being processed.
 
@@ -5082,19 +5082,19 @@ This method iterates over the container's children and adds their renderables to
 
 ##### instructionSet
 
-[`InstructionSet`](../../pixi-js/classes/InstructionSet.md)
+`InstructionSet`
 
 The set of instructions to which the renderables will be added.
 
 ##### renderer
 
-[`Renderer`](../../pixi-js/type-aliases/Renderer.md)
+`Renderer`
 
 The renderer responsible for rendering the scene.
 
 ##### currentLayer
 
-[`RenderLayer`](../../pixi-js/classes/RenderLayer.md)
+`RenderLayer`
 
 The current render layer being processed.
 
@@ -5123,19 +5123,19 @@ This method handles additional effects and transformations that may be applied t
 
 ##### instructionSet
 
-[`InstructionSet`](../../pixi-js/classes/InstructionSet.md)
+`InstructionSet`
 
 The set of instructions to which the renderables will be added.
 
 ##### renderer
 
-[`Renderer`](../../pixi-js/type-aliases/Renderer.md)
+`Renderer`
 
 The renderer responsible for rendering the scene.
 
 ##### currentLayer
 
-[`RenderLayer`](../../pixi-js/classes/RenderLayer.md)
+`RenderLayer`
 
 The current render layer being processed.
 
@@ -5162,7 +5162,7 @@ Do not use a Container after calling `destroy`.
 
 ##### options?
 
-[`DestroyOptions`](../../pixi-js/type-aliases/DestroyOptions.md)
+`DestroyOptions`
 
 Options parameter. A boolean will act as if all options
  have been set to that value
@@ -5212,7 +5212,7 @@ This will disable the render group for this container.
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:1094
 
-Dispatch the event on this [Container](../../pixi-js/classes/Container.md) using the event's EventBoundary.
+Dispatch the event on this [Container](Container.md) using the event's EventBoundary.
 
 The target of the event is set to `this` and the `defaultPrevented` flag is cleared before dispatch.
 
@@ -5220,7 +5220,7 @@ The target of the event is set to `this` and the `defaultPrevented` flag is clea
 
 ##### e
 
-[`FederatedEvent`](../../pixi-js/classes/FederatedEvent.md)
+[`FederatedEvent`](../interfaces/FederatedEvent.md)
 
 The event to dispatch.
 
@@ -5228,7 +5228,7 @@ The event to dispatch.
 
 `boolean`
 
-Whether the [preventDefault](../../pixi-js/classes/FederatedEvent.md#preventdefault)() method was not invoked.
+Whether the [preventDefault](../interfaces/FederatedEvent.md#preventdefault)() method was not invoked.
 
 #### Example
 
@@ -5265,7 +5265,7 @@ Calls each of the listeners registered for a given event.
 
 ##### args
 
-...[`ArgumentMap`](../../pixi-js/namespaces/EventEmitter/type-aliases/ArgumentMap.md)\<[`ContainerEvents`](../../pixi-js/interfaces/ContainerEvents.md)\<[`ImageSprite`](ImageSprite.md)\<[`ImageSpriteMemory`](../interfaces/ImageSpriteMemory.md)\>\> & `AnyEvent`\>\[`Extract`\<`T`, keyof AnyEvent \| keyof ContainerEvents\<ImageSprite\<ImageSpriteMemory\>\>\>\]
+...`ArgumentMap`\<`ContainerEvents`\<[`ImageSprite`](ImageSprite.md)\<[`ImageSpriteMemory`](../interfaces/ImageSpriteMemory.md)\>\> & `AnyEvent`\>\[`Extract`\<`T`, keyof AnyEvent \| keyof ContainerEvents\<ImageSprite\<ImageSpriteMemory\>\>\>\]
 
 #### Returns
 
@@ -5273,7 +5273,7 @@ Calls each of the listeners registered for a given event.
 
 #### Inherited from
 
-`Container.emit`
+[`Container`](Container.md).[`emit`](Container.md#emit)
 
 ***
 
@@ -5314,13 +5314,13 @@ listeners.
 
 #### Inherited from
 
-`Container.eventNames`
+[`Container`](Container.md).[`eventNames`](Container.md#eventnames)
 
 ***
 
 ### getBounds()
 
-> **getBounds**(`skipUpdate?`, `bounds?`): [`Bounds`](../../pixi-js/classes/Bounds.md)
+> **getBounds**(`skipUpdate?`, `bounds?`): `Bounds`
 
 Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/measureMixin.d.ts:88
 
@@ -5339,13 +5339,13 @@ Setting to `true` will stop the transforms of the scene graph from
 
 ##### bounds?
 
-[`Bounds`](../../pixi-js/classes/Bounds.md)
+`Bounds`
 
 Optional bounds to store the result of the bounds calculation
 
 #### Returns
 
-[`Bounds`](../../pixi-js/classes/Bounds.md)
+`Bounds`
 
 The minimum axis-aligned rectangle in world space that fits around this object
 
@@ -5373,8 +5373,8 @@ const fastBounds = sprite.getBounds(true);
 
 #### See
 
- - [Container#getLocalBounds](../../pixi-js/interfaces/MeasureMixin.md#getlocalbounds) For untransformed bounds
- - [Bounds](../../pixi-js/classes/Bounds.md) For bounds properties
+ - [Container#getLocalBounds](VideoSprite.md#getlocalbounds) For untransformed bounds
+ - Bounds For bounds properties
 
 #### Inherited from
 
@@ -5444,7 +5444,7 @@ If index is out of bounds
 
 ### getChildByLabel()
 
-> **getChildByLabel**(`label`, `deep?`): [`Container`](../../pixi-js/classes/Container.md)\<[`ContainerChild`](../../pixi-js/type-aliases/ContainerChild.md)\> \| `null`
+> **getChildByLabel**(`label`, `deep?`): `Container`\<`ContainerChild`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/findMixin.d.ts:53
 
@@ -5467,7 +5467,7 @@ Whether to search recursively through children
 
 #### Returns
 
-[`Container`](../../pixi-js/classes/Container.md)\<[`ContainerChild`](../../pixi-js/type-aliases/ContainerChild.md)\> \| `null`
+`Container`\<`ContainerChild`\> \| `null`
 
 The first child with the specified label, or null if none found
 
@@ -5486,8 +5486,8 @@ const deepChild = container.getChildByLabel('powerup', true);
 
 #### See
 
- - [Container#getChildrenByLabel](../../pixi-js/classes/Container.md#getchildrenbylabel) For finding all matches
- - [Container#label](../../pixi-js/classes/DOMContainer.md#label) For setting labels
+ - [Container#getChildrenByLabel](Container.md#getchildrenbylabel) For finding all matches
+ - [Container#label](VideoSprite.md#label) For setting labels
 
 #### Inherited from
 
@@ -5497,7 +5497,7 @@ const deepChild = container.getChildByLabel('powerup', true);
 
 ### ~~getChildByName()~~
 
-> **getChildByName**(`label`, `deep?`): [`Container`](../../pixi-js/classes/Container.md)\<[`ContainerChild`](../../pixi-js/type-aliases/ContainerChild.md)\> \| `null`
+> **getChildByName**(`label`, `deep?`): `Container`\<`ContainerChild`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/findMixin.d.ts:32
 
@@ -5517,7 +5517,7 @@ Whether to search recursively
 
 #### Returns
 
-[`Container`](../../pixi-js/classes/Container.md)\<[`ContainerChild`](../../pixi-js/type-aliases/ContainerChild.md)\> \| `null`
+`Container`\<`ContainerChild`\> \| `null`
 
 The child with the specified name.
 
@@ -5589,7 +5589,7 @@ If child is not in this container
 
 ### getChildrenByLabel()
 
-> **getChildrenByLabel**(`label`, `deep?`, `out?`): [`Container`](../../pixi-js/classes/Container.md)\<[`ContainerChild`](../../pixi-js/type-aliases/ContainerChild.md)\>[]
+> **getChildrenByLabel**(`label`, `deep?`, `out?`): `Container`\<`ContainerChild`\>[]
 
 Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/findMixin.d.ts:74
 
@@ -5612,13 +5612,13 @@ Whether to search recursively through children
 
 ##### out?
 
-[`Container`](../../pixi-js/classes/Container.md)\<[`ContainerChild`](../../pixi-js/type-aliases/ContainerChild.md)\>[]
+`Container`\<`ContainerChild`\>[]
 
 Optional array to store matching children in
 
 #### Returns
 
-[`Container`](../../pixi-js/classes/Container.md)\<[`ContainerChild`](../../pixi-js/type-aliases/ContainerChild.md)\>[]
+`Container`\<`ContainerChild`\>[]
 
 An array of children with the specified label
 
@@ -5636,8 +5636,8 @@ container.getChildrenByLabel('button', true, buttons);
 
 #### See
 
- - [Container#getChildByLabel](../../pixi-js/classes/Container.md#getchildbylabel) For finding first match
- - [Container#label](../../pixi-js/classes/DOMContainer.md#label) For setting labels
+ - [Container#getChildByLabel](Container.md#getchildbylabel) For finding first match
+ - [Container#label](VideoSprite.md#label) For setting labels
 
 #### Inherited from
 
@@ -5647,7 +5647,7 @@ container.getChildrenByLabel('button', true, buttons);
 
 ### getFastGlobalBounds()
 
-> **getFastGlobalBounds**(`factorRenderLayers?`, `bounds?`): [`Bounds`](../../pixi-js/classes/Bounds.md)
+> **getFastGlobalBounds**(`factorRenderLayers?`, `bounds?`): `Bounds`
 
 Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/getFastGlobalBoundsMixin.d.ts:23
 
@@ -5668,13 +5668,13 @@ A flag indicating whether to consider render layers in the calculation.
 
 ##### bounds?
 
-[`Bounds`](../../pixi-js/classes/Bounds.md)
+`Bounds`
 
 The output bounds object to store the result. If not provided, a new one is created.
 
 #### Returns
 
-[`Bounds`](../../pixi-js/classes/Bounds.md)
+`Bounds`
 
 The computed bounds.
 
@@ -5728,7 +5728,7 @@ const cachedAlpha = container.getGlobalAlpha(true);
 
 ### getGlobalPosition()
 
-> **getGlobalPosition**(`point?`, `skipUpdate?`): [`Point`](../../pixi-js/classes/Point.md)
+> **getGlobalPosition**(`point?`, `skipUpdate?`): `Point`
 
 Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/toLocalGlobalMixin.d.ts:36
 
@@ -5738,7 +5738,7 @@ Returns the global position of the container, taking into account the container 
 
 ##### point?
 
-[`Point`](../../pixi-js/classes/Point.md)
+`Point`
 
 The optional point to write the global value to
 
@@ -5750,7 +5750,7 @@ Should we skip the update transform
 
 #### Returns
 
-[`Point`](../../pixi-js/classes/Point.md)
+`Point`
 
 The updated point
 
@@ -5771,8 +5771,8 @@ const fastPos = container.getGlobalPosition(undefined, true);
 
 #### See
 
- - [Container#toGlobal](../../pixi-js/interfaces/ToLocalGlobalMixin.md#toglobal) For converting specific points
- - [Container#toLocal](../../pixi-js/interfaces/ToLocalGlobalMixin.md#tolocal) For converting to local space
+ - [Container#toGlobal](VideoSprite.md#toglobal) For converting specific points
+ - [Container#toLocal](VideoSprite.md#tolocal) For converting to local space
 
 #### Inherited from
 
@@ -5822,7 +5822,7 @@ const cachedTint = container.getGlobalTint(true);
 
 ### getGlobalTransform()
 
-> **getGlobalTransform**(`matrix?`, `skipUpdate?`): [`Matrix`](../../pixi-js/classes/Matrix.md)
+> **getGlobalTransform**(`matrix?`, `skipUpdate?`): `Matrix`
 
 Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/getGlobalMixin.d.ts:56
 
@@ -5832,7 +5832,7 @@ Returns the global transform matrix of the container within the scene.
 
 ##### matrix?
 
-[`Matrix`](../../pixi-js/classes/Matrix.md)
+`Matrix`
 
 Optional matrix to store the result. If not provided, a new Matrix will be created.
 
@@ -5846,7 +5846,7 @@ Performance optimization flag:
 
 #### Returns
 
-[`Matrix`](../../pixi-js/classes/Matrix.md)
+`Matrix`
 
 The resulting transformation matrix (either the input matrix or a new one)
 
@@ -5872,7 +5872,7 @@ container.getGlobalTransform(existingMatrix);
 
 ### getLocalBounds()
 
-> **getLocalBounds**(): [`Bounds`](../../pixi-js/classes/Bounds.md)
+> **getLocalBounds**(): `Bounds`
 
 Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/measureMixin.d.ts:58
 
@@ -5881,7 +5881,7 @@ Uses cached values when possible for better performance.
 
 #### Returns
 
-[`Bounds`](../../pixi-js/classes/Bounds.md)
+`Bounds`
 
 The bounding area
 
@@ -5898,8 +5898,8 @@ console.log(bounds === cachedBounds); // true
 
 #### See
 
- - [Container#getBounds](../../pixi-js/interfaces/MeasureMixin.md#getbounds) For world space bounds
- - [Bounds](../../pixi-js/classes/Bounds.md) For bounds properties
+ - [Container#getBounds](VideoSprite.md#getbounds) For world space bounds
+ - Bounds For bounds properties
 
 #### Inherited from
 
@@ -5909,11 +5909,11 @@ console.log(bounds === cachedBounds); // true
 
 ### getSize()
 
-> **getSize**(`out?`): [`Size`](../../pixi-js/interfaces/Size.md)
+> **getSize**(`out?`): `Size`
 
 Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1136
 
-Retrieves the size of the container as a [Size][Size](../../pixi-js/interfaces/Size.md) object.
+Retrieves the size of the container as a [Size]Size object.
 
 This is faster than get the width and height separately.
 
@@ -5921,13 +5921,13 @@ This is faster than get the width and height separately.
 
 ##### out?
 
-[`Size`](../../pixi-js/interfaces/Size.md)
+`Size`
 
 Optional object to store the size in.
 
 #### Returns
 
-[`Size`](../../pixi-js/interfaces/Size.md)
+`Size`
 
 The size of the container.
 
@@ -5953,7 +5953,7 @@ container.getSize(reuseSize);
 
 > `protected` **importChildren**(`value`): `Promise`\<`void`\>
 
-Defined in: [src/canvas/components/Container.ts:83](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Container.ts#L83)
+Defined in: [src/canvas/components/Container.ts:83](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Container.ts#L83)
 
 #### Parameters
 
@@ -5991,7 +5991,7 @@ keyof AnyEvent \| keyof ContainerEvents\<ImageSprite\<ImageSpriteMemory\>\>
 
 #### Inherited from
 
-`Container.listenerCount`
+[`Container`](Container.md).[`listenerCount`](Container.md#listenercount)
 
 ***
 
@@ -6021,7 +6021,7 @@ Return the listeners registered for a given event.
 
 #### Inherited from
 
-`Container.listeners`
+[`Container`](Container.md).[`listeners`](Container.md#listeners)
 
 ***
 
@@ -6029,7 +6029,7 @@ Return the listeners registered for a given event.
 
 > **load**(): `Promise`\<`void`\>
 
-Defined in: [src/canvas/components/ImageContainer.ts:74](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/ImageContainer.ts#L74)
+Defined in: [src/canvas/components/ImageContainer.ts:74](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/ImageContainer.ts#L74)
 
 Load the children images.
 
@@ -6077,7 +6077,7 @@ Defined in: node\_modules/eventemitter3/index.d.ts:69
 
 #### Inherited from
 
-`Container.off`
+[`Container`](Container.md).[`off`](Container.md#off)
 
 ***
 
@@ -6085,7 +6085,7 @@ Defined in: node\_modules/eventemitter3/index.d.ts:69
 
 > **on**\<`T`\>(`event`, `fn`, `context?`): `this`
 
-Defined in: [src/canvas/components/Container.ts:94](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Container.ts#L94)
+Defined in: [src/canvas/components/Container.ts:94](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Container.ts#L94)
 
 Add a listener for a given event.
 
@@ -6153,7 +6153,7 @@ Add a one-time listener for a given event.
 
 #### Inherited from
 
-`Container.once`
+[`Container`](Container.md).[`once`](Container.md#once)
 
 ***
 
@@ -6161,7 +6161,7 @@ Add a one-time listener for a given event.
 
 > `protected` **reloadAnchor**(): `void`
 
-Defined in: [src/canvas/components/Container.ts:132](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Container.ts#L132)
+Defined in: [src/canvas/components/Container.ts:132](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Container.ts#L132)
 
 #### Returns
 
@@ -6177,7 +6177,7 @@ Defined in: [src/canvas/components/Container.ts:132](https://github.com/DRincs-P
 
 > `protected` **reloadPosition**(): `void`
 
-Defined in: [src/canvas/components/Container.ts:286](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Container.ts#L286)
+Defined in: [src/canvas/components/Container.ts:286](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Container.ts#L286)
 
 #### Returns
 
@@ -6209,7 +6209,7 @@ keyof AnyEvent \| keyof ContainerEvents\<ImageSprite\<ImageSpriteMemory\>\>
 
 #### Inherited from
 
-`Container.removeAllListeners`
+[`Container`](Container.md).[`removeAllListeners`](Container.md#removealllisteners)
 
 ***
 
@@ -6420,7 +6420,7 @@ The listener callback or object.
 
 ###### options?
 
-[`RemoveListenerOptions`](../../pixi-js/type-aliases/RemoveListenerOptions.md)
+`RemoveListenerOptions`
 
 The original listener options.
 This is required to deregister a capture phase listener.
@@ -6451,7 +6451,7 @@ Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:1083
 
 ###### options?
 
-[`RemoveListenerOptions`](../../pixi-js/type-aliases/RemoveListenerOptions.md)
+`RemoveListenerOptions`
 
 ##### Returns
 
@@ -6536,7 +6536,7 @@ Remove the listeners of a given event.
 
 #### Inherited from
 
-`Container.removeListener`
+[`Container`](Container.md).[`removeListener`](Container.md#removelistener)
 
 ***
 
@@ -6769,7 +6769,7 @@ Extracts position, scale, rotation, and skew from a transformation matrix.
 
 ##### matrix
 
-[`Matrix`](../../pixi-js/classes/Matrix.md)
+`Matrix`
 
 The matrix to use for updating the transform
 
@@ -6802,7 +6802,7 @@ container.setFromMatrix(Matrix.IDENTITY);
 #### See
 
  - [Container#updateTransform](Container.md#updatetransform) For property-based updates
- - [Matrix#decompose](../../pixi-js/classes/Matrix.md#decompose) For matrix decomposition details
+ - Matrix#decompose For matrix decomposition details
 
 #### Inherited from
 
@@ -6823,7 +6823,7 @@ Allows for more detailed control over masking behavior compared to the mask prop
 
 ##### options
 
-`Partial`\<[`MaskOptionsAndMask`](../../pixi-js/interfaces/MaskOptionsAndMask.md)\>
+`Partial`\<`MaskOptionsAndMask`\>
 
 Configuration options for the mask
 
@@ -6860,9 +6860,9 @@ sprite.setMask({ mask: null });
 
 #### See
 
- - [Container#mask](../../pixi-js/interfaces/EffectsMixin.md#mask) For simple masking
- - [MaskOptionsAndMask](../../pixi-js/interfaces/MaskOptionsAndMask.md) For full options API
- - [MaskOptions#channel](../../pixi-js/interfaces/MaskOptions.md#channel) For channel selection
+ - [Container#mask](VideoSprite.md#mask) For simple masking
+ - MaskOptionsAndMask For full options API
+ - MaskOptions#channel For channel selection
 
 #### Inherited from
 
@@ -6874,7 +6874,7 @@ sprite.setMask({ mask: null });
 
 > **setMemory**(`value`): `Promise`\<`void`\>
 
-Defined in: [src/canvas/components/ImageContainer.ts:59](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/ImageContainer.ts#L59)
+Defined in: [src/canvas/components/ImageContainer.ts:59](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/ImageContainer.ts#L59)
 
 This method set the memory of the canvas element.
 
@@ -6911,9 +6911,9 @@ This is more efficient than setting width and height separately as it only recal
 
 ##### value
 
-`number` \| [`Optional`](../../pixi-js/type-aliases/Optional.md)\<[`Size`](../../pixi-js/interfaces/Size.md), `"height"`\>
+`number` \| `Optional`\<`Size`, `"height"`\>
 
-This can be either a number or a [Size][Size](../../pixi-js/interfaces/Size.md) object.
+This can be either a number or a [Size]Size object.
 
 ##### height?
 
@@ -7022,13 +7022,13 @@ Takes into account the container hierarchy and transforms.
 
 ##### P
 
-`P` *extends* [`PointData`](../../pixi-js/interfaces/PointData.md) = [`Point`](../../pixi-js/classes/Point.md)
+`P` *extends* `PointData` = `Point`
 
 #### Parameters
 
 ##### position
 
-[`PointData`](../../pixi-js/interfaces/PointData.md)
+`PointData`
 
 The local point to convert
 
@@ -7071,8 +7071,8 @@ const fastPoint = container.toGlobal(
 
 #### See
 
- - [Container#toLocal](../../pixi-js/interfaces/ToLocalGlobalMixin.md#tolocal) For reverse conversion
- - [Container#getGlobalPosition](../../pixi-js/interfaces/ToLocalGlobalMixin.md#getglobalposition) For container position
+ - [Container#toLocal](VideoSprite.md#tolocal) For reverse conversion
+ - [Container#getGlobalPosition](VideoSprite.md#getglobalposition) For container position
 
 #### Inherited from
 
@@ -7093,19 +7093,19 @@ Converts coordinates from any coordinate space to this container's local coordin
 
 ##### P
 
-`P` *extends* [`PointData`](../../pixi-js/interfaces/PointData.md) = [`Point`](../../pixi-js/classes/Point.md)
+`P` *extends* `PointData` = `Point`
 
 #### Parameters
 
 ##### position
 
-[`PointData`](../../pixi-js/interfaces/PointData.md)
+`PointData`
 
 The world origin to calculate from
 
 ##### from?
 
-[`Container`](../../pixi-js/classes/Container.md)\<[`ContainerChild`](../../pixi-js/type-aliases/ContainerChild.md)\>
+`Container`\<`ContainerChild`\>
 
 The Container to calculate the global position from
 
@@ -7155,8 +7155,8 @@ const fastLocal = container.toLocal(
 
 #### See
 
- - [Container#toGlobal](../../pixi-js/interfaces/ToLocalGlobalMixin.md#toglobal) For reverse conversion
- - [Container#getGlobalPosition](../../pixi-js/interfaces/ToLocalGlobalMixin.md#getglobalposition) For container position
+ - [Container#toGlobal](VideoSprite.md#toglobal) For reverse conversion
+ - [Container#getGlobalPosition](VideoSprite.md#getglobalposition) For container position
 
 #### Inherited from
 
@@ -7195,7 +7195,7 @@ Allows partial updates of transform properties for optimized manipulation.
 
 ##### opts
 
-`Partial`\<[`UpdateTransformOptions`](../../pixi-js/interfaces/UpdateTransformOptions.md)\>
+`Partial`\<`UpdateTransformOptions`\>
 
 Transform options to update
 
@@ -7234,7 +7234,7 @@ button.updateTransform({
 #### See
 
  - [Container#setFromMatrix](Container.md#setfrommatrix) For matrix-based transforms
- - [Container#position](../../pixi-js/classes/Container.md#position) For direct position access
+ - [Container#position](../interfaces/CanvasBaseInterface.md#position) For direct position access
 
 #### Inherited from
 
@@ -7254,7 +7254,7 @@ Mixes all enumerable properties and methods from a source object to Container.
 
 ##### source
 
-[`Dict`](../../pixi-js/type-aliases/Dict.md)\<`any`\>
+`Dict`\<`any`\>
 
 The source of properties and methods to mix in.
 

@@ -8,7 +8,7 @@
 
 > **onLoadingLabel**(`value`): `void`
 
-Defined in: [src/index.ts:400](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/index.ts#L400)
+Defined in: [src/index.ts:400](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/index.ts#L400)
 
 Is a function that will be executed in [onStepStart](onStepStart.md) if the id of the step is 0
 and when the user laods a save file.

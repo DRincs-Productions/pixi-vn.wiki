@@ -8,7 +8,7 @@
 
 > **vitePluginPixivn**(`options?`): `Plugin`
 
-Defined in: [src/vite/plugins.ts:122](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/vite/plugins.ts#L122)
+Defined in: [src/vite/plugins.ts:122](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/vite/plugins.ts#L122)
 
 Creates a Vite plugin for Pixi'VN integration.
 

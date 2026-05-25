@@ -6,7 +6,7 @@
 
 # Interface: SoundPlayOptionsWithChannel
 
-Defined in: [src/sound/interfaces/SoundOptions.ts:58](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/sound/interfaces/SoundOptions.ts#L58)
+Defined in: [src/sound/interfaces/SoundOptions.ts:58](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/sound/interfaces/SoundOptions.ts#L58)
 
 ## Extends
 
@@ -30,7 +30,7 @@ Defined in: node\_modules/tone/build/esm/source/buffer/Player.d.ts:9
 
 > `optional` **channel?**: `string`
 
-Defined in: [src/sound/interfaces/SoundOptions.ts:64](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/sound/interfaces/SoundOptions.ts#L64)
+Defined in: [src/sound/interfaces/SoundOptions.ts:64](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/sound/interfaces/SoundOptions.ts#L64)
 
 The alias of the audio channel to play the sound on. If the channel does
 not exist it will be created automatically.
@@ -42,7 +42,7 @@ Defaults to `SoundManagerInterface.defaultChannelAlias` ("general").
 
 > `optional` **delay?**: `number`
 
-Defined in: [src/sound/interfaces/SoundOptions.ts:51](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/sound/interfaces/SoundOptions.ts#L51)
+Defined in: [src/sound/interfaces/SoundOptions.ts:51](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/sound/interfaces/SoundOptions.ts#L51)
 
 The delay in seconds before playback starts. If specified, playback is
 scheduled to begin after the delay has elapsed rather than starting
@@ -58,7 +58,7 @@ immediately in a paused state.
 
 > `optional` **elapsed?**: `number`
 
-Defined in: [src/sound/interfaces/SoundOptions.ts:55](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/sound/interfaces/SoundOptions.ts#L55)
+Defined in: [src/sound/interfaces/SoundOptions.ts:55](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/sound/interfaces/SoundOptions.ts#L55)
 
 The offset in seconds from the start of the sound at which to begin playback.
 
@@ -96,7 +96,7 @@ Defined in: node\_modules/tone/build/esm/source/buffer/Player.d.ts:14
 
 > `optional` **filters?**: `ToneAudioNode`\<`ToneWithContextOptions`\>[]
 
-Defined in: [src/sound/interfaces/SoundOptions.ts:34](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/sound/interfaces/SoundOptions.ts#L34)
+Defined in: [src/sound/interfaces/SoundOptions.ts:34](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/sound/interfaces/SoundOptions.ts#L34)
 
 A collection of audio filters/effects to apply to this sound.
 
@@ -168,7 +168,7 @@ Defined in: node\_modules/tone/build/esm/source/Source.d.ts:10
 
 > `optional` **muted?**: `boolean`
 
-Defined in: [src/sound/interfaces/SoundOptions.ts:42](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/sound/interfaces/SoundOptions.ts#L42)
+Defined in: [src/sound/interfaces/SoundOptions.ts:42](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/sound/interfaces/SoundOptions.ts#L42)
 
 #### Deprecated
 
@@ -208,7 +208,7 @@ Defined in: node\_modules/tone/build/esm/source/buffer/Player.d.ts:12
 
 > `optional` **speed?**: `number`
 
-Defined in: [src/sound/interfaces/SoundOptions.ts:38](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/sound/interfaces/SoundOptions.ts#L38)
+Defined in: [src/sound/interfaces/SoundOptions.ts:38](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/sound/interfaces/SoundOptions.ts#L38)
 
 #### Deprecated
 
@@ -224,7 +224,7 @@ Use [playbackRate](SoundOptions.md#playbackrate) instead.
 
 > `optional` **volume?**: `number`
 
-Defined in: [src/sound/interfaces/SoundOptions.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/sound/interfaces/SoundOptions.ts#L21)
+Defined in: [src/sound/interfaces/SoundOptions.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/sound/interfaces/SoundOptions.ts#L21)
 
 The volume of this sound in the linear range [0, 1], where 0 is silence
 and 1 is full volume.  This is converted to decibels internally before

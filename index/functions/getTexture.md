@@ -6,9 +6,9 @@
 
 # Function: getTexture()
 
-> **getTexture**(`textureAlias?`): `Promise`\<[`Texture`](../../pixi-js/classes/Texture.md)\<[`TextureSource`](../../pixi-js/classes/TextureSource.md)\<`any`\>\> \| `undefined`\>
+> **getTexture**(`textureAlias?`): `Promise`\<`Texture`\<`TextureSource`\<`any`\>\> \| `undefined`\>
 
-Defined in: [src/canvas/functions/texture-utility.ts:12](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/functions/texture-utility.ts#L12)
+Defined in: [src/canvas/functions/texture-utility.ts:12](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/functions/texture-utility.ts#L12)
 
 Get a texture from a url.
 
@@ -22,7 +22,7 @@ is the url of the file.
 
 ## Returns
 
-`Promise`\<[`Texture`](../../pixi-js/classes/Texture.md)\<[`TextureSource`](../../pixi-js/classes/TextureSource.md)\<`any`\>\> \| `undefined`\>
+`Promise`\<`Texture`\<`TextureSource`\<`any`\>\> \| `undefined`\>
 
 the texture of the image or video, or `undefined` when `textureAlias` is the `"EMPTY"` sentinel value.
 

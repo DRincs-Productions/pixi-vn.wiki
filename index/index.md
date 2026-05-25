@@ -8,76 +8,195 @@
 
 ## Other
 
-### AllFederatedEventMap
-
-Re-exports [AllFederatedEventMap](../pixi-js/type-aliases/AllFederatedEventMap.md)
-
-***
-
-### ApplicationOptions
-
-Re-exports [ApplicationOptions](../pixi-js/interfaces/ApplicationOptions.md)
-
-***
-
-### AssetsBundle
-
-Re-exports [AssetsBundle](../pixi-js/interfaces/AssetsBundle.md)
-
-***
-
-### AssetsManifest
-
-Re-exports [AssetsManifest](../pixi-js/interfaces/AssetsManifest.md)
-
-***
-
-### AssetSrc
-
-Re-exports [AssetSrc](../pixi-js/type-aliases/AssetSrc.md)
-
-***
-
-### FederatedEvent
-
-Re-exports [FederatedEvent](../pixi-js/classes/FederatedEvent.md)
-
-***
-
-### LoadParserName
-
-Re-exports [LoadParserName](../pixi-js/type-aliases/LoadParserName.md)
-
-***
-
-### ResolvedAsset
-
-Re-exports [ResolvedAsset](../pixi-js/interfaces/ResolvedAsset.md)
-
-***
-
-### ResolvedSrc
-
-Re-exports [ResolvedSrc](../pixi-js/interfaces/ResolvedSrc.md)
-
-***
-
-### TextureSourceLike
-
-Re-exports [TextureSourceLike](../pixi-js/type-aliases/TextureSourceLike.md)
-
-***
-
-### TickerValue
-
-Renames and re-exports [Ticker](../pixi-js/classes/Ticker.md)
-
-***
-
-### UnresolvedAsset
-
-Re-exports [UnresolvedAsset](../pixi-js/interfaces/UnresolvedAsset.md)
-
-## scene
-
+- [CanvasPropertyUtility](namespaces/CanvasPropertyUtility/index.md)
+- [Game](namespaces/Game/index.md)
+- [RegisteredCanvasComponents](namespaces/RegisteredCanvasComponents/index.md)
+- [RegisteredCharacters](namespaces/RegisteredCharacters/index.md)
+- [RegisteredEvents](namespaces/RegisteredEvents/index.md)
+- [RegisteredLabels](namespaces/RegisteredLabels/index.md)
+- [RegisteredTickers](namespaces/RegisteredTickers/index.md)
+- [SoundRegistry](namespaces/SoundRegistry/index.md)
+- [StorageRegistry](namespaces/StorageRegistry/index.md)
+- [CachedMap](classes/CachedMap.md)
+- [CanvasBaseItem](classes/CanvasBaseItem.md)
+- [CanvasManagerStatic](classes/CanvasManagerStatic.md)
+- [CharacterBaseModel](classes/CharacterBaseModel.md)
+- [CharacterStoredClass](classes/CharacterStoredClass.md)
+- [Container](classes/Container.md)
+- [GameUnifier](classes/GameUnifier.md)
+- [HistoryManagerStatic](classes/HistoryManagerStatic.md)
+- [ImageContainer](classes/ImageContainer.md)
+- [ImageSprite](classes/ImageSprite.md)
+- [Label](classes/Label.md)
+- [LabelAbstract](classes/LabelAbstract.md)
+- [NarrationManagerStatic](classes/NarrationManagerStatic.md)
+- [PixiError](classes/PixiError.md)
+- [Sprite](classes/Sprite.md)
+- [StoredClassModel](classes/StoredClassModel.md)
+- [Text](classes/Text.md)
+- [TickerBase](classes/TickerBase.md)
+- [VideoSprite](classes/VideoSprite.md)
+- [AdditionalPositionsExtension](interfaces/AdditionalPositionsExtension.md)
+- [AdditionalPositionsExtensionProps](interfaces/AdditionalPositionsExtensionProps.md)
+- [AnchorExtension](interfaces/AnchorExtension.md)
+- [AnchorExtensionProps](interfaces/AnchorExtensionProps.md)
+- [AssetMemory](interfaces/AssetMemory.md)
+- [AudioChannelInterface](interfaces/AudioChannelInterface.md)
+- [CanvasBaseInterface](interfaces/CanvasBaseInterface.md)
+- [CanvasBaseItemMemory](interfaces/CanvasBaseItemMemory.md)
+- [CanvasGameState](interfaces/CanvasGameState.md)
+- [CanvasManagerInterface](interfaces/CanvasManagerInterface.md)
+- [ChannelOptions](interfaces/ChannelOptions.md)
+- [CharacterEmotionId](interfaces/CharacterEmotionId.md)
+- [CharacterInterface](interfaces/CharacterInterface.md)
+- [ChoiceInterface](interfaces/ChoiceInterface.md)
+- [ChoiceOptionInterface](interfaces/ChoiceOptionInterface.md)
+- [CloseChoiceOptionInterface](interfaces/CloseChoiceOptionInterface.md)
+- [ContainerMemory](interfaces/ContainerMemory.md)
+- [ContainerOptions](interfaces/ContainerOptions.md)
+- [DialogueInterface](interfaces/DialogueInterface.md)
+- [ExportedSound](interfaces/ExportedSound.md)
+- [ExportedSoundPlay](interfaces/ExportedSoundPlay.md)
+- [GameState](interfaces/GameState.md)
+- [GameStepStateData](interfaces/GameStepStateData.md)
+- [HistoryGameState](interfaces/HistoryGameState.md)
+- [HistoryManagerInterface](interfaces/HistoryManagerInterface.md)
+- [HistoryStep](interfaces/HistoryStep.md)
+- [ImageContainerMemory](interfaces/ImageContainerMemory.md)
+- [ImageContainerOptions](interfaces/ImageContainerOptions.md)
+- [ImageSpriteMemory](interfaces/ImageSpriteMemory.md)
+- [ImageSpriteOptions](interfaces/ImageSpriteOptions.md)
+- [LabelProps](interfaces/LabelProps.md)
+- [ListenerExtension](interfaces/ListenerExtension.md)
+- [ListenerExtensionMemory](interfaces/ListenerExtensionMemory.md)
+- [MediaInterface](interfaces/MediaInterface.md)
+- [MoveInOutProps](interfaces/MoveInOutProps.md)
+- [NarrationGameState](interfaces/NarrationGameState.md)
+- [NarrationHistory](interfaces/NarrationHistory.md)
+- [NarrationManagerInterface](interfaces/NarrationManagerInterface.md)
+- [OnEventsHandlers](interfaces/OnEventsHandlers.md)
+- [OpenedLabel](interfaces/OpenedLabel.md)
+- [PushInOutProps](interfaces/PushInOutProps.md)
+- [ShakeEffectProps](interfaces/ShakeEffectProps.md)
+- [ShowWithDissolveTransitionProps](interfaces/ShowWithDissolveTransitionProps.md)
+- [ShowWithFadeTransitionProps](interfaces/ShowWithFadeTransitionProps.md)
+- [SoundGameState](interfaces/SoundGameState.md)
+- [SoundOptions](interfaces/SoundOptions.md)
+- [SoundPlay](interfaces/SoundPlay.md)
+- [SoundPlayOptions](interfaces/SoundPlayOptions.md)
+- [SoundPlayOptionsWithChannel](interfaces/SoundPlayOptionsWithChannel.md)
 - [SpriteBaseMemory](interfaces/SpriteBaseMemory.md)
+- [SpriteMemory](interfaces/SpriteMemory.md)
+- [SpriteOptions](interfaces/SpriteOptions.md)
+- [StepLabelProps](interfaces/StepLabelProps.md)
+- [StepLabelResult](interfaces/StepLabelResult.md)
+- [StorageExternalStoreHandler](interfaces/StorageExternalStoreHandler.md)
+- [StorageManagerInterface](interfaces/StorageManagerInterface.md)
+- [TextMemory](interfaces/TextMemory.md)
+- [TextOptions](interfaces/TextOptions.md)
+- [Ticker](interfaces/Ticker.md)
+- [TickerArgs](interfaces/TickerArgs.md)
+- [TickerHistory](interfaces/TickerHistory.md)
+- [TickerInfo](interfaces/TickerInfo.md)
+- [TickerProgrationExponential](interfaces/TickerProgrationExponential.md)
+- [TickerProgrationLinear](interfaces/TickerProgrationLinear.md)
+- [TickersSequence](interfaces/TickersSequence.md)
+- [TickerTimeoutHistory](interfaces/TickerTimeoutHistory.md)
+- [VideoSpriteMemory](interfaces/VideoSpriteMemory.md)
+- [VideoSpriteOptions](interfaces/VideoSpriteOptions.md)
+- [ZoomInOutProps](interfaces/ZoomInOutProps.md)
+- [CommonTickerProps](type-aliases/CommonTickerProps.md)
+- [ContainerChild](type-aliases/ContainerChild.md)
+- [ErrorCodeType](type-aliases/ErrorCodeType.md)
+- [HistoryChoiceMenuOption](type-aliases/HistoryChoiceMenuOption.md)
+- [InputInfo](type-aliases/InputInfo.md)
+- [LabelRunModeType](type-aliases/LabelRunModeType.md)
+- [LabelSteps](type-aliases/LabelSteps.md)
+- [Layer](type-aliases/Layer.md)
+- [MotionAnimationOptions](type-aliases/MotionAnimationOptions.md)
+- [OnErrorHandler](type-aliases/OnErrorHandler.md)
+- [PauseType](type-aliases/PauseType.md)
+- [RepeatType](type-aliases/RepeatType.md)
+- [StepLabelPropsType](type-aliases/StepLabelPropsType.md)
+- [StepLabelResultType](type-aliases/StepLabelResultType.md)
+- [StepLabelType](type-aliases/StepLabelType.md)
+- [StorageElementType](type-aliases/StorageElementType.md)
+- [StorageGameState](type-aliases/StorageGameState.md)
+- [StorageObjectType](type-aliases/StorageObjectType.md)
+- [StoredChoiceInterface](type-aliases/StoredChoiceInterface.md)
+- [StoredIndexedChoiceInterface](type-aliases/StoredIndexedChoiceInterface.md)
+- [TickerProgrationType](type-aliases/TickerProgrationType.md)
+- [Assets](variables/Assets.md)
+- [canvas](variables/canvas.md)
+- [CANVAS\_APP\_GAME\_LAYER\_ALIAS](variables/CANVAS_APP_GAME_LAYER_ALIAS.md)
+- [Color](variables/Color.md)
+- [default](variables/default.md)
+- [narration](variables/narration.md)
+- [PIXIVN\_VERSION](variables/PIXIVN_VERSION.md)
+- [Rectangle](variables/Rectangle.md)
+- [~~Repeat~~](variables/Repeat.md)
+- [sound](variables/sound.md)
+- [stepHistory](variables/stepHistory.md)
+- [storage](variables/storage.md)
+- [SYSTEM\_RESERVED\_STORAGE\_KEYS](variables/SYSTEM_RESERVED_STORAGE_KEYS.md)
+- [TextStyle](variables/TextStyle.md)
+- [Texture](variables/Texture.md)
+- [UPDATE\_PRIORITY](variables/UPDATE_PRIORITY.md)
+- [addImage](functions/addImage.md)
+- [addImageCointainer](functions/addImageCointainer.md)
+- [addListenerHandler](functions/addListenerHandler.md)
+- [addVideo](functions/addVideo.md)
+- [analizePositionsExtensionProps](functions/analizePositionsExtensionProps.md)
+- [canvasComponentDecorator](functions/canvasComponentDecorator.md)
+- [createExportableElement](functions/createExportableElement.md)
+- [drawCanvasErrorHandler](functions/drawCanvasErrorHandler.md)
+- [eventDecorator](functions/eventDecorator.md)
+- [getTexture](functions/getTexture.md)
+- [moveIn](functions/moveIn.md)
+- [moveOut](functions/moveOut.md)
+- [newChoiceOption](functions/newChoiceOption.md)
+- [newCloseChoiceOption](functions/newCloseChoiceOption.md)
+- [newLabel](functions/newLabel.md)
+- [~~Pause~~](functions/Pause.md)
+- [pushIn](functions/pushIn.md)
+- [pushOut](functions/pushOut.md)
+- [removeWithDissolve](functions/removeWithDissolve.md)
+- [removeWithFade](functions/removeWithFade.md)
+- [setMemoryContainer](functions/setMemoryContainer.md)
+- [shakeEffect](functions/shakeEffect.md)
+- [showImage](functions/showImage.md)
+- [showImageContainer](functions/showImageContainer.md)
+- [showText](functions/showText.md)
+- [showVideo](functions/showVideo.md)
+- [showWithDissolve](functions/showWithDissolve.md)
+- [showWithFade](functions/showWithFade.md)
+- [tickerDecorator](functions/tickerDecorator.md)
+- [zoomIn](functions/zoomIn.md)
+- [zoomOut](functions/zoomOut.md)
+
+## app
+
+- [ApplicationOptions](interfaces/ApplicationOptions.md)
+
+## assets
+
+- [AssetsBundle](interfaces/AssetsBundle.md)
+- [AssetsManifest](interfaces/AssetsManifest.md)
+- [ResolvedAsset](interfaces/ResolvedAsset.md)
+- [ResolvedSrc](interfaces/ResolvedSrc.md)
+- [UnresolvedAsset](interfaces/UnresolvedAsset.md)
+- [AssetSrc](type-aliases/AssetSrc.md)
+- [~~LoadParserName~~](type-aliases/LoadParserName.md)
+
+## events
+
+- [FederatedEvent](interfaces/FederatedEvent.md)
+- [AllFederatedEventMap](type-aliases/AllFederatedEventMap.md)
+
+## rendering
+
+- [TextureSourceLike](type-aliases/TextureSourceLike.md)
+
+## ticker
+
+- [TickerValue](interfaces/TickerValue.md)

@@ -6,7 +6,7 @@
 
 # Class: Text
 
-Defined in: [src/canvas/components/Text.ts:34](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Text.ts#L34)
+Defined in: [src/canvas/components/Text.ts:34](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Text.ts#L34)
 
 This class is a extension of the [PIXI.Text class](https://pixijs.com/8.x/examples/text/pixi-text), it has the same properties and methods,
 but it has the ability to be saved and loaded by the Pixi’VN library.
@@ -21,7 +21,7 @@ canvas.add("text", text);
 
 ## Extends
 
-- [`Text`](../../pixi-js/classes/Text.md)
+- `Text`
 
 ## Implements
 
@@ -35,7 +35,7 @@ canvas.add("text", text);
 
 > **new Text**(`options?`): `Text`
 
-Defined in: [src/canvas/components/Text.ts:38](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Text.ts#L38)
+Defined in: [src/canvas/components/Text.ts:38](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Text.ts#L38)
 
 #### Parameters
 
@@ -49,7 +49,7 @@ Defined in: [src/canvas/components/Text.ts:38](https://github.com/DRincs-Product
 
 #### Overrides
 
-[`Text`](../../pixi-js/classes/Text.md).[`constructor`](../../pixi-js/classes/Text.md#constructor)
+`PIXI.Text.constructor`
 
 ## Properties
 
@@ -61,7 +61,7 @@ Defined in: node\_modules/@pixi/devtools/global.d.ts:35
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`__devtoolIgnore`](../../pixi-js/classes/Text.md#__devtoolignore)
+`PIXI.Text.__devtoolIgnore`
 
 ***
 
@@ -73,7 +73,7 @@ Defined in: node\_modules/@pixi/devtools/global.d.ts:36
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`__devtoolIgnoreChildren`](../../pixi-js/classes/Text.md#__devtoolignorechildren)
+`PIXI.Text.__devtoolIgnoreChildren`
 
 ***
 
@@ -85,13 +85,13 @@ Defined in: node\_modules/@pixi/devtools/global.d.ts:37
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`__devtoolLocked`](../../pixi-js/classes/Text.md#__devtoollocked)
+`PIXI.Text.__devtoolLocked`
 
 ***
 
 ### \_anchor
 
-> **\_anchor**: [`ObservablePoint`](../../pixi-js/classes/ObservablePoint.md)
+> **\_anchor**: `ObservablePoint`
 
 Defined in: node\_modules/pixi.js/lib/scene/text/AbstractText.d.ts:241
 
@@ -99,7 +99,7 @@ Defined in: node\_modules/pixi.js/lib/scene/text/AbstractText.d.ts:241
 
 #### Inherited from
 
-[`AbstractText`](../../pixi-js/classes/AbstractText.md).[`_anchor`](../../pixi-js/classes/AbstractText.md#_anchor)
+`Text`.[`_anchor`](#_anchor)
 
 ***
 
@@ -113,19 +113,19 @@ Defined in: node\_modules/pixi.js/lib/scene/text/AbstractText.d.ts:245
 
 #### Inherited from
 
-[`AbstractText`](../../pixi-js/classes/AbstractText.md).[`_autoResolution`](../../pixi-js/classes/AbstractText.md#_autoresolution)
+`Text`.[`_autoResolution`](#_autoresolution)
 
 ***
 
 ### \_bounds
 
-> `protected` **\_bounds**: [`Bounds`](../../pixi-js/classes/Bounds.md)
+> `protected` **\_bounds**: `Bounds`
 
 Defined in: node\_modules/pixi.js/lib/scene/view/ViewContainer.d.ts:59
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`_bounds`](../../pixi-js/classes/Text.md#_bounds)
+`PIXI.Text._bounds`
 
 ***
 
@@ -137,7 +137,7 @@ Defined in: node\_modules/pixi.js/lib/scene/view/ViewContainer.d.ts:60
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`_boundsDirty`](../../pixi-js/classes/Text.md#_boundsdirty)
+`PIXI.Text._boundsDirty`
 
 ***
 
@@ -154,7 +154,7 @@ the first column of the local transformation matrix without a scale.
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`_cx`](../../pixi-js/classes/Text.md#_cx)
+`PIXI.Text._cx`
 
 ***
 
@@ -171,7 +171,7 @@ the second column of the local transformation matrix without a scale.
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`_cy`](../../pixi-js/classes/Text.md#_cy)
+`PIXI.Text._cy`
 
 ***
 
@@ -185,13 +185,13 @@ Defined in: node\_modules/pixi.js/lib/scene/text/AbstractText.d.ts:249
 
 #### Inherited from
 
-[`AbstractText`](../../pixi-js/classes/AbstractText.md).[`_didTextUpdate`](../../pixi-js/classes/AbstractText.md#_didtextupdate)
+`Text`.[`_didTextUpdate`](#_didtextupdate)
 
 ***
 
 ### \_gcData?
 
-> `optional` **\_gcData?**: [`GCData`](../../pixi-js/interfaces/GCData.md)
+> `optional` **\_gcData?**: `GCData`
 
 Defined in: node\_modules/pixi.js/lib/scene/view/ViewContainer.d.ts:54
 
@@ -199,7 +199,7 @@ Defined in: node\_modules/pixi.js/lib/scene/view/ViewContainer.d.ts:54
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`_gcData`](../../pixi-js/classes/Text.md#_gcdata)
+`PIXI.Text._gcData`
 
 ***
 
@@ -213,7 +213,7 @@ Defined in: node\_modules/pixi.js/lib/scene/view/ViewContainer.d.ts:58
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`_gcLastUsed`](../../pixi-js/classes/Text.md#_gclastused)
+`PIXI.Text._gcLastUsed`
 
 ***
 
@@ -227,7 +227,7 @@ Defined in: node\_modules/pixi.js/lib/scene/view/ViewContainer.d.ts:52
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`_gpuData`](../../pixi-js/classes/Text.md#_gpudata)
+`PIXI.Text._gpuData`
 
 ***
 
@@ -241,13 +241,13 @@ Defined in: node\_modules/pixi.js/lib/scene/view/ViewContainer.d.ts:50
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`_lastUsed`](../../pixi-js/classes/Text.md#_lastused)
+`PIXI.Text._lastUsed`
 
 ***
 
 ### \_pivot
 
-> **\_pivot**: [`ObservablePoint`](../../pixi-js/classes/ObservablePoint.md)
+> **\_pivot**: `ObservablePoint`
 
 Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:734
 
@@ -257,13 +257,13 @@ The pivot point of the container that it rotates around.
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`_pivot`](../../pixi-js/classes/Text.md#_pivot)
+`PIXI.Text._pivot`
 
 ***
 
 ### \_position
 
-> **\_position**: [`ObservablePoint`](../../pixi-js/classes/ObservablePoint.md)
+> **\_position**: `ObservablePoint`
 
 Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:724
 
@@ -273,7 +273,7 @@ The coordinate of the object relative to the local coordinates of the parent.
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`_position`](../../pixi-js/classes/Text.md#_position)
+`PIXI.Text._position`
 
 ***
 
@@ -287,7 +287,7 @@ Defined in: node\_modules/pixi.js/lib/scene/text/AbstractText.d.ts:243
 
 #### Inherited from
 
-[`AbstractText`](../../pixi-js/classes/AbstractText.md).[`_resolution`](../../pixi-js/classes/AbstractText.md#_resolution)
+`Text`.[`_resolution`](#_resolution)
 
 ***
 
@@ -301,13 +301,13 @@ Defined in: node\_modules/pixi.js/lib/scene/view/ViewContainer.d.ts:48
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`_roundPixels`](../../pixi-js/classes/Text.md#_roundpixels)
+`PIXI.Text._roundPixels`
 
 ***
 
 ### \_scale
 
-> **\_scale**: [`ObservablePoint`](../../pixi-js/classes/ObservablePoint.md)
+> **\_scale**: `ObservablePoint`
 
 Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:729
 
@@ -317,13 +317,13 @@ The scale factor of the object.
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`_scale`](../../pixi-js/classes/Text.md#_scale)
+`PIXI.Text._scale`
 
 ***
 
 ### \_skew
 
-> **\_skew**: [`ObservablePoint`](../../pixi-js/classes/ObservablePoint.md)
+> **\_skew**: `ObservablePoint`
 
 Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:745
 
@@ -333,13 +333,13 @@ The skew amount, on the x and y axis.
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`_skew`](../../pixi-js/classes/Text.md#_skew)
+`PIXI.Text._skew`
 
 ***
 
 ### \_style
 
-> **\_style**: [`TextStyle`](../../pixi-js/classes/TextStyle.md)
+> **\_style**: `TextStyle`
 
 Defined in: node\_modules/pixi.js/lib/scene/text/AbstractText.d.ts:247
 
@@ -347,7 +347,7 @@ Defined in: node\_modules/pixi.js/lib/scene/text/AbstractText.d.ts:247
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`_style`](../../pixi-js/classes/Text.md#_style)
+`PIXI.Text._style`
 
 ***
 
@@ -364,7 +364,7 @@ the first column of the local transformation matrix without a scale.
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`_sx`](../../pixi-js/classes/Text.md#_sx)
+`PIXI.Text._sx`
 
 ***
 
@@ -381,7 +381,7 @@ the second column of the local transformation matrix without a scale.
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`_sy`](../../pixi-js/classes/Text.md#_sy)
+`PIXI.Text._sy`
 
 ***
 
@@ -393,7 +393,7 @@ Defined in: node\_modules/pixi.js/lib/scene/text/AbstractText.d.ts:250
 
 #### Inherited from
 
-[`AbstractText`](../../pixi-js/classes/AbstractText.md).[`_text`](../../pixi-js/classes/AbstractText.md#_text)
+`Text`.[`_text`](#_text)
 
 ***
 
@@ -407,7 +407,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/sortMixin
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`_zIndex`](../../pixi-js/classes/Text.md#_zindex)
+`PIXI.Text._zIndex`
 
 ***
 
@@ -435,7 +435,7 @@ container.accessible = true;
 
 #### Inherited from
 
-[`AccessibleOptions`](../../pixi-js/interfaces/AccessibleOptions.md).[`accessible`](../../pixi-js/interfaces/AccessibleOptions.md#accessible)
+`PIXI.Text.accessible`
 
 ***
 
@@ -467,7 +467,7 @@ sprite.accessible = true; // This will not work since accessibleChildren is fals
 
 #### Inherited from
 
-[`AccessibleOptions`](../../pixi-js/interfaces/AccessibleOptions.md).[`accessibleChildren`](../../pixi-js/interfaces/AccessibleOptions.md#accessiblechildren)
+`PIXI.Text.accessibleChildren`
 
 ***
 
@@ -497,13 +497,13 @@ container.accessibleHint = 'This is a container';
 
 #### Inherited from
 
-[`AccessibleOptions`](../../pixi-js/interfaces/AccessibleOptions.md).[`accessibleHint`](../../pixi-js/interfaces/AccessibleOptions.md#accessiblehint)
+`PIXI.Text.accessibleHint`
 
 ***
 
 ### accessiblePointerEvents?
 
-> `optional` **accessiblePointerEvents?**: [`PointerEvents`](../../pixi-js/type-aliases/PointerEvents.md)
+> `optional` **accessiblePointerEvents?**: `PointerEvents`
 
 Defined in: node\_modules/pixi.js/lib/accessibility/accessibilityTarget.d.ts:100
 
@@ -528,7 +528,7 @@ container.accessiblePointerEvents = 'none'; // or 'auto', 'visiblePainted', etc.
 
 #### Inherited from
 
-[`AccessibleOptions`](../../pixi-js/interfaces/AccessibleOptions.md).[`accessiblePointerEvents`](../../pixi-js/interfaces/AccessibleOptions.md#accessiblepointerevents)
+`PIXI.Text.accessiblePointerEvents`
 
 ***
 
@@ -556,7 +556,7 @@ container.accessibleText = 'This is a container';
 
 #### Inherited from
 
-[`AccessibleOptions`](../../pixi-js/interfaces/AccessibleOptions.md).[`accessibleText`](../../pixi-js/interfaces/AccessibleOptions.md#accessibletext)
+`PIXI.Text.accessibleText`
 
 ***
 
@@ -585,7 +585,7 @@ container.accessibleTitle = 'My Container';
 
 #### Inherited from
 
-[`AccessibleOptions`](../../pixi-js/interfaces/AccessibleOptions.md).[`accessibleTitle`](../../pixi-js/interfaces/AccessibleOptions.md#accessibletitle)
+`PIXI.Text.accessibleTitle`
 
 ***
 
@@ -616,7 +616,7 @@ container.accessibleType = 'button'; // or 'link', 'checkbox', etc.
 
 #### Inherited from
 
-[`AccessibleOptions`](../../pixi-js/interfaces/AccessibleOptions.md).[`accessibleType`](../../pixi-js/interfaces/AccessibleOptions.md#accessibletype)
+`PIXI.Text.accessibleType`
 
 ***
 
@@ -630,7 +630,7 @@ Defined in: node\_modules/pixi.js/lib/scene/view/ViewContainer.d.ts:46
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`allowChildren`](../../pixi-js/classes/Text.md#allowchildren)
+`PIXI.Text.allowChildren`
 
 ***
 
@@ -644,7 +644,7 @@ If set to true, the resource will be garbage collected automatically when it is 
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`autoGarbageCollect`](../../pixi-js/classes/Text.md#autogarbagecollect)
+`PIXI.Text.autoGarbageCollect`
 
 ***
 
@@ -667,7 +667,7 @@ undefined - Falls back to TextureSource.defaultOptions.autoGenerateMipmaps
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`autoGenerateMipmaps`](../../pixi-js/classes/Text.md#autogeneratemipmaps)
+`PIXI.Text.autoGenerateMipmaps`
 
 ***
 
@@ -681,13 +681,13 @@ Defined in: node\_modules/pixi.js/lib/scene/text/AbstractText.d.ts:239
 
 #### Inherited from
 
-[`AbstractText`](../../pixi-js/classes/AbstractText.md).[`batched`](../../pixi-js/classes/AbstractText.md#batched)
+`Text`.[`batched`](#batched)
 
 ***
 
 ### boundsArea
 
-> **boundsArea**: [`Rectangle`](../../pixi-js/classes/Rectangle.md)
+> **boundsArea**: `Rectangle`
 
 Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:815
 
@@ -708,7 +708,7 @@ container.boundsArea = new Rectangle(0, 0, 500, 500);
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`boundsArea`](../../pixi-js/classes/Text.md#boundsarea)
+`PIXI.Text.boundsArea`
 
 ***
 
@@ -727,7 +727,7 @@ since 8.0.0
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`cacheAsBitmap`](../../pixi-js/classes/Text.md#cacheasbitmap)
+`PIXI.Text.cacheAsBitmap`
 
 ***
 
@@ -744,7 +744,7 @@ which can improve performance for complex static containers.
 
 ##### val
 
-`boolean` \| [`CacheAsTextureOptions`](../../pixi-js/interfaces/CacheAsTextureOptions.md)
+`boolean` \| `CacheAsTextureOptions`
 
 If true, enables caching with default options.
             If false, disables caching.
@@ -778,12 +778,12 @@ ui.updateCacheTexture(); // Update if contents change
 
 #### See
 
- - [Container#updateCacheTexture](../../pixi-js/classes/Container.md#updatecachetexture) For updating cached content
- - [Container#isCachedAsTexture](../../pixi-js/interfaces/CacheAsTextureMixin.md#iscachedastexture) For checking cache state
+ - [Container#updateCacheTexture](Container.md#updatecachetexture) For updating cached content
+ - [Container#isCachedAsTexture](VideoSprite.md#iscachedastexture) For checking cache state
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`cacheAsTexture`](../../pixi-js/classes/Text.md#cacheastexture)
+`PIXI.Text.cacheAsTexture`
 
 ***
 
@@ -797,13 +797,13 @@ Defined in: node\_modules/pixi.js/lib/scene/view/ViewContainer.d.ts:44
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`canBundle`](../../pixi-js/classes/Text.md#canbundle)
+`PIXI.Text.canBundle`
 
 ***
 
 ### children
 
-> `readonly` **children**: [`ContainerChild`](../../pixi-js/type-aliases/ContainerChild.md)[]
+> `readonly` **children**: `ContainerChild`[]
 
 Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:639
 
@@ -826,7 +826,7 @@ const lastChild = container.children[container.children.length - 1];
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`children`](../../pixi-js/classes/Text.md#children)
+`PIXI.Text.children`
 
 ***
 
@@ -865,7 +865,7 @@ false
 
 #### Inherited from
 
-[`CullingMixinConstructor`](../../pixi-js/interfaces/CullingMixinConstructor.md).[`cullable`](../../pixi-js/interfaces/CullingMixinConstructor.md#cullable)
+`PIXI.Text.cullable`
 
 ***
 
@@ -907,13 +907,13 @@ true
 
 #### Inherited from
 
-[`CullingMixinConstructor`](../../pixi-js/interfaces/CullingMixinConstructor.md).[`cullableChildren`](../../pixi-js/interfaces/CullingMixinConstructor.md#cullablechildren)
+`PIXI.Text.cullableChildren`
 
 ***
 
 ### cullArea?
 
-> `optional` **cullArea?**: [`Rectangle`](../../pixi-js/classes/Rectangle.md)
+> `optional` **cullArea?**: `Rectangle`
 
 Defined in: node\_modules/pixi.js/lib/culling/cullingMixin.d.ts:49
 
@@ -949,13 +949,13 @@ null
 
 #### Inherited from
 
-[`CullingMixinConstructor`](../../pixi-js/interfaces/CullingMixinConstructor.md).[`cullArea`](../../pixi-js/interfaces/CullingMixinConstructor.md#cullarea)
+`PIXI.Text.cullArea`
 
 ***
 
 ### cursor?
 
-> `optional` **cursor?**: [`Cursor`](../../pixi-js/type-aliases/Cursor.md) \| `string` & `object`
+> `optional` **cursor?**: `Cursor` \| `string` & `object`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:187
 
@@ -994,7 +994,7 @@ undefined
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`cursor`](../../pixi-js/classes/Text.md#cursor)
+`PIXI.Text.cursor`
 
 ***
 
@@ -1012,7 +1012,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/sortMixin
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`depthOfChildModified`](../../pixi-js/classes/Text.md#depthofchildmodified)
+`PIXI.Text.depthOfChildModified`
 
 ***
 
@@ -1045,13 +1045,13 @@ false
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`destroyed`](../../pixi-js/classes/Text.md#destroyed)
+`PIXI.Text.destroyed`
 
 ***
 
 ### effects?
 
-> `optional` **effects?**: [`Effect`](../../pixi-js/interfaces/Effect.md)[]
+> `optional` **effects?**: `Effect`[]
 
 Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/effectsMixin.d.ts:183
 
@@ -1061,13 +1061,13 @@ todo Needs docs
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`effects`](../../pixi-js/classes/Text.md#effects)
+`PIXI.Text.effects`
 
 ***
 
 ### eventMode?
 
-> `optional` **eventMode?**: [`EventMode`](../../pixi-js/type-aliases/EventMode.md)
+> `optional` **eventMode?**: `EventMode`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:225
 
@@ -1114,13 +1114,13 @@ Performance tips:
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`eventMode`](../../pixi-js/classes/Text.md#eventmode)
+`PIXI.Text.eventMode`
 
 ***
 
 ### filterArea?
 
-> `optional` **filterArea?**: [`Rectangle`](../../pixi-js/classes/Rectangle.md)
+> `optional` **filterArea?**: `Rectangle`
 
 Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/effectsMixin.d.ts:178
 
@@ -1149,12 +1149,12 @@ container.filterArea = new Rectangle(
 
 #### See
 
- - [Container#filters](../../pixi-js/classes/Container.md#filters) For applying filters
- - [Rectangle](../../pixi-js/classes/Rectangle.md) For area definition
+ - [Container#filters](Container.md#filters) For applying filters
+ - [Rectangle](../variables/Rectangle.md) For area definition
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`filterArea`](../../pixi-js/classes/Text.md#filterarea)
+`PIXI.Text.filterArea`
 
 ***
 
@@ -1168,7 +1168,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:798
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`globalDisplayStatus`](../../pixi-js/classes/Text.md#globaldisplaystatus)
+`PIXI.Text.globalDisplayStatus`
 
 ***
 
@@ -1182,13 +1182,13 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:780
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`groupAlpha`](../../pixi-js/classes/Text.md#groupalpha)
+`PIXI.Text.groupAlpha`
 
 ***
 
 ### groupBlendMode
 
-> **groupBlendMode**: [`BLEND_MODES`](../../pixi-js/type-aliases/BLEND_MODES.md)
+> **groupBlendMode**: `BLEND_MODES`
 
 Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:788
 
@@ -1196,7 +1196,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:788
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`groupBlendMode`](../../pixi-js/classes/Text.md#groupblendmode)
+`PIXI.Text.groupBlendMode`
 
 ***
 
@@ -1210,7 +1210,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:782
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`groupColor`](../../pixi-js/classes/Text.md#groupcolor)
+`PIXI.Text.groupColor`
 
 ***
 
@@ -1224,13 +1224,13 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:784
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`groupColorAlpha`](../../pixi-js/classes/Text.md#groupcoloralpha)
+`PIXI.Text.groupColorAlpha`
 
 ***
 
 ### groupTransform
 
-> `readonly` **groupTransform**: [`Matrix`](../../pixi-js/classes/Matrix.md)
+> `readonly` **groupTransform**: `Matrix`
 
 Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:705
 
@@ -1243,13 +1243,13 @@ Use this value when actually rendering things to the screen
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`groupTransform`](../../pixi-js/classes/Text.md#grouptransform)
+`PIXI.Text.groupTransform`
 
 ***
 
 ### hitArea?
 
-> `optional` **hitArea?**: [`IHitArea`](../../pixi-js/interfaces/IHitArea.md) \| `null`
+> `optional` **hitArea?**: `IHitArea` \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:297
 
@@ -1293,7 +1293,7 @@ sprite.hitArea = {
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`hitArea`](../../pixi-js/classes/Text.md#hitarea)
+`PIXI.Text.hitArea`
 
 ***
 
@@ -1309,7 +1309,7 @@ Setting it to false will disable all interaction events on this object.
 
 #### See
 
-[Container.eventMode](../../pixi-js/interfaces/FederatedOptions.md#eventmode)
+[Container.eventMode](VideoSprite.md#eventmode)
 
 #### Example
 
@@ -1321,7 +1321,7 @@ sprite.interactive = false; // Sets eventMode = 'passive'
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`interactive`](../../pixi-js/classes/Text.md#interactive)
+`PIXI.Text.interactive`
 
 ***
 
@@ -1361,7 +1361,7 @@ foreground.interactiveChildren = true;
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`interactiveChildren`](../../pixi-js/classes/Text.md#interactivechildren)
+`PIXI.Text.interactiveChildren`
 
 ***
 
@@ -1384,12 +1384,12 @@ if (container.isCachedAsTexture) {
 
 #### See
 
- - [Container#cacheAsTexture](../../pixi-js/classes/Container.md#cacheastexture) For enabling caching
- - [Container#updateCacheTexture](../../pixi-js/classes/Container.md#updatecachetexture) For updating cache
+ - [Container#cacheAsTexture](Container.md#cacheastexture) For enabling caching
+ - [Container#updateCacheTexture](Container.md#updatecachetexture) For updating cache
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`isCachedAsTexture`](../../pixi-js/classes/Text.md#iscachedastexture)
+`PIXI.Text.isCachedAsTexture`
 
 ***
 
@@ -1435,7 +1435,7 @@ sprite.isInteractive(); // false
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`isInteractive`](../../pixi-js/classes/Text.md#isinteractive)
+`PIXI.Text.isInteractive`
 
 ***
 
@@ -1455,7 +1455,7 @@ null
 
 #### Inherited from
 
-[`VideoSpriteMemory`](../interfaces/VideoSpriteMemory.md).[`label`](../interfaces/VideoSpriteMemory.md#label)
+[`ContainerMemory`](../interfaces/ContainerMemory.md).[`label`](../interfaces/ContainerMemory.md#label)
 
 ***
 
@@ -1469,7 +1469,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:829
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`layerParentId`](../../pixi-js/classes/Text.md#layerparentid)
+`PIXI.Text.layerParentId`
 
 ***
 
@@ -1483,13 +1483,13 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:778
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`localAlpha`](../../pixi-js/classes/Text.md#localalpha)
+`PIXI.Text.localAlpha`
 
 ***
 
 ### localBlendMode
 
-> **localBlendMode**: [`BLEND_MODES`](../../pixi-js/type-aliases/BLEND_MODES.md)
+> **localBlendMode**: `BLEND_MODES`
 
 Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:786
 
@@ -1497,7 +1497,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:786
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`localBlendMode`](../../pixi-js/classes/Text.md#localblendmode)
+`PIXI.Text.localBlendMode`
 
 ***
 
@@ -1511,7 +1511,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:776
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`localColor`](../../pixi-js/classes/Text.md#localcolor)
+`PIXI.Text.localColor`
 
 ***
 
@@ -1530,13 +1530,13 @@ the first bit represents renderable (0 = not renderable, 1 = renderable) 0b001
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`localDisplayStatus`](../../pixi-js/classes/Text.md#localdisplaystatus)
+`PIXI.Text.localDisplayStatus`
 
 ***
 
 ### localTransform
 
-> `readonly` **localTransform**: [`Matrix`](../../pixi-js/classes/Matrix.md)
+> `readonly` **localTransform**: `Matrix`
 
 Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:688
 
@@ -1553,18 +1553,18 @@ console.log(localMatrix.toString());
 
 #### See
 
- - [Container#worldTransform](../../pixi-js/classes/Container.md#worldtransform) For global transform
- - [Container#groupTransform](../../pixi-js/classes/Container.md#grouptransform) For render group transform
+ - [Container#worldTransform](VideoSprite.md#worldtransform) For global transform
+ - [Container#groupTransform](VideoSprite.md#grouptransform) For render group transform
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`localTransform`](../../pixi-js/classes/Text.md#localtransform)
+`PIXI.Text.localTransform`
 
 ***
 
 ### mask
 
-> **mask**: [`Mask`](../../pixi-js/type-aliases/Mask.md)
+> **mask**: `Mask`
 
 Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/effectsMixin.d.ts:254
 
@@ -1576,8 +1576,8 @@ object to the shape of the mask applied to it.
 > A mask of an object must be in the subtree of its parent.
 > Otherwise, `getLocalBounds` may calculate incorrect bounds, which makes the container's width and height wrong.
 
-Sprite masks read the red channel by default. Use [Container#setMask](../../pixi-js/interfaces/EffectsMixin.md#setmask) with `channel: 'alpha'`
-to read the alpha channel instead. See [MaskOptions#channel](../../pixi-js/interfaces/MaskOptions.md#channel) for details.
+Sprite masks read the red channel by default. Use [Container#setMask](VideoSprite.md#setmask) with `channel: 'alpha'`
+to read the alpha channel instead. See MaskOptions#channel for details.
 
 #### Example
 
@@ -1594,11 +1594,11 @@ sprite.mask = null;
 
  - Graphics For creating mask shapes
  - [Sprite](Sprite.md) For texture-based masks
- - [Container#setMask](../../pixi-js/interfaces/EffectsMixin.md#setmask) For advanced mask options including channel selection
+ - [Container#setMask](VideoSprite.md#setmask) For advanced mask options including channel selection
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`mask`](../../pixi-js/classes/Text.md#mask)
+`PIXI.Text.mask`
 
 ***
 
@@ -1626,13 +1626,13 @@ null
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`name`](../../pixi-js/classes/Text.md#name)
+`PIXI.Text.name`
 
 ***
 
 ### onclick?
 
-> `optional` **onclick?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **onclick?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:317
 
@@ -1663,7 +1663,7 @@ null
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`onclick`](../../pixi-js/classes/Text.md#onclick)
+`PIXI.Text.onclick`
 
 ***
 
@@ -1671,7 +1671,7 @@ null
 
 > `readonly` **onEventsHandlers**: [`OnEventsHandlers`](../interfaces/OnEventsHandlers.md) = `{}`
 
-Defined in: [src/canvas/components/Text.ts:63](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Text.ts#L63)
+Defined in: [src/canvas/components/Text.ts:63](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Text.ts#L63)
 
 #### Implementation of
 
@@ -1681,7 +1681,7 @@ Defined in: [src/canvas/components/Text.ts:63](https://github.com/DRincs-Product
 
 ### onglobalmousemove?
 
-> `optional` **onglobalmousemove?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **onglobalmousemove?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:430
 
@@ -1723,13 +1723,13 @@ null
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`onglobalmousemove`](../../pixi-js/classes/Text.md#onglobalmousemove)
+`PIXI.Text.onglobalmousemove`
 
 ***
 
 ### onglobalpointermove?
 
-> `optional` **onglobalpointermove?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **onglobalpointermove?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:637
 
@@ -1769,13 +1769,13 @@ null
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`onglobalpointermove`](../../pixi-js/classes/Text.md#onglobalpointermove)
+`PIXI.Text.onglobalpointermove`
 
 ***
 
 ### onglobaltouchmove?
 
-> `optional` **onglobaltouchmove?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **onglobaltouchmove?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:947
 
@@ -1815,13 +1815,13 @@ null
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`onglobaltouchmove`](../../pixi-js/classes/Text.md#onglobaltouchmove)
+`PIXI.Text.onglobaltouchmove`
 
 ***
 
 ### onmousedown?
 
-> `optional` **onmousedown?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **onmousedown?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:339
 
@@ -1854,13 +1854,13 @@ null
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`onmousedown`](../../pixi-js/classes/Text.md#onmousedown)
+`PIXI.Text.onmousedown`
 
 ***
 
 ### onmouseenter?
 
-> `optional` **onmouseenter?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **onmouseenter?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:359
 
@@ -1891,13 +1891,13 @@ null
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`onmouseenter`](../../pixi-js/classes/Text.md#onmouseenter)
+`PIXI.Text.onmouseenter`
 
 ***
 
 ### onmouseleave?
 
-> `optional` **onmouseleave?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **onmouseleave?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:379
 
@@ -1928,13 +1928,13 @@ null
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`onmouseleave`](../../pixi-js/classes/Text.md#onmouseleave)
+`PIXI.Text.onmouseleave`
 
 ***
 
 ### onmousemove?
 
-> `optional` **onmousemove?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **onmousemove?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:401
 
@@ -1967,13 +1967,13 @@ null
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`onmousemove`](../../pixi-js/classes/Text.md#onmousemove)
+`PIXI.Text.onmousemove`
 
 ***
 
 ### onmouseout?
 
-> `optional` **onmouseout?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **onmouseout?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:450
 
@@ -2004,13 +2004,13 @@ null
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`onmouseout`](../../pixi-js/classes/Text.md#onmouseout)
+`PIXI.Text.onmouseout`
 
 ***
 
 ### onmouseover?
 
-> `optional` **onmouseover?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **onmouseover?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:470
 
@@ -2041,13 +2041,13 @@ null
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`onmouseover`](../../pixi-js/classes/Text.md#onmouseover)
+`PIXI.Text.onmouseover`
 
 ***
 
 ### onmouseup?
 
-> `optional` **onmouseup?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **onmouseup?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:490
 
@@ -2078,13 +2078,13 @@ null
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`onmouseup`](../../pixi-js/classes/Text.md#onmouseup)
+`PIXI.Text.onmouseup`
 
 ***
 
 ### onmouseupoutside?
 
-> `optional` **onmouseupoutside?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **onmouseupoutside?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:511
 
@@ -2116,13 +2116,13 @@ null
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`onmouseupoutside`](../../pixi-js/classes/Text.md#onmouseupoutside)
+`PIXI.Text.onmouseupoutside`
 
 ***
 
 ### onpointercancel?
 
-> `optional` **onpointercancel?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **onpointercancel?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:531
 
@@ -2153,13 +2153,13 @@ null
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`onpointercancel`](../../pixi-js/classes/Text.md#onpointercancel)
+`PIXI.Text.onpointercancel`
 
 ***
 
 ### onpointerdown?
 
-> `optional` **onpointerdown?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **onpointerdown?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:551
 
@@ -2190,13 +2190,13 @@ null
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`onpointerdown`](../../pixi-js/classes/Text.md#onpointerdown)
+`PIXI.Text.onpointerdown`
 
 ***
 
 ### onpointerenter?
 
-> `optional` **onpointerenter?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **onpointerenter?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:571
 
@@ -2227,13 +2227,13 @@ null
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`onpointerenter`](../../pixi-js/classes/Text.md#onpointerenter)
+`PIXI.Text.onpointerenter`
 
 ***
 
 ### onpointerleave?
 
-> `optional` **onpointerleave?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **onpointerleave?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:590
 
@@ -2263,13 +2263,13 @@ null
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`onpointerleave`](../../pixi-js/classes/Text.md#onpointerleave)
+`PIXI.Text.onpointerleave`
 
 ***
 
 ### onpointermove?
 
-> `optional` **onpointermove?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **onpointermove?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:610
 
@@ -2300,13 +2300,13 @@ null
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`onpointermove`](../../pixi-js/classes/Text.md#onpointermove)
+`PIXI.Text.onpointermove`
 
 ***
 
 ### onpointerout?
 
-> `optional` **onpointerout?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **onpointerout?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:657
 
@@ -2337,13 +2337,13 @@ null
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`onpointerout`](../../pixi-js/classes/Text.md#onpointerout)
+`PIXI.Text.onpointerout`
 
 ***
 
 ### onpointerover?
 
-> `optional` **onpointerover?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **onpointerover?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:677
 
@@ -2374,13 +2374,13 @@ null
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`onpointerover`](../../pixi-js/classes/Text.md#onpointerover)
+`PIXI.Text.onpointerover`
 
 ***
 
 ### onpointertap?
 
-> `optional` **onpointertap?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **onpointertap?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:697
 
@@ -2411,13 +2411,13 @@ null
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`onpointertap`](../../pixi-js/classes/Text.md#onpointertap)
+`PIXI.Text.onpointertap`
 
 ***
 
 ### onpointerup?
 
-> `optional` **onpointerup?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **onpointerup?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:717
 
@@ -2448,13 +2448,13 @@ null
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`onpointerup`](../../pixi-js/classes/Text.md#onpointerup)
+`PIXI.Text.onpointerup`
 
 ***
 
 ### onpointerupoutside?
 
-> `optional` **onpointerupoutside?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **onpointerupoutside?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:738
 
@@ -2486,7 +2486,7 @@ null
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`onpointerupoutside`](../../pixi-js/classes/Text.md#onpointerupoutside)
+`PIXI.Text.onpointerupoutside`
 
 ***
 
@@ -2521,17 +2521,17 @@ The renderer instance
 
 #### See
 
-[Renderer](../../pixi-js/type-aliases/Renderer.md) For renderer capabilities
+Renderer For renderer capabilities
 
 #### Inherited from
 
-[`OnRenderMixinConstructor`](../../pixi-js/interfaces/OnRenderMixinConstructor.md).[`onRender`](../../pixi-js/interfaces/OnRenderMixinConstructor.md#onrender)
+[`ContainerMemory`](../interfaces/ContainerMemory.md).[`onRender`](../interfaces/ContainerMemory.md#onrender)
 
 ***
 
 ### onrightclick?
 
-> `optional` **onrightclick?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **onrightclick?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:758
 
@@ -2562,13 +2562,13 @@ null
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`onrightclick`](../../pixi-js/classes/Text.md#onrightclick)
+`PIXI.Text.onrightclick`
 
 ***
 
 ### onrightdown?
 
-> `optional` **onrightdown?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **onrightdown?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:778
 
@@ -2599,13 +2599,13 @@ null
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`onrightdown`](../../pixi-js/classes/Text.md#onrightdown)
+`PIXI.Text.onrightdown`
 
 ***
 
 ### onrightup?
 
-> `optional` **onrightup?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **onrightup?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:798
 
@@ -2636,13 +2636,13 @@ null
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`onrightup`](../../pixi-js/classes/Text.md#onrightup)
+`PIXI.Text.onrightup`
 
 ***
 
 ### onrightupoutside?
 
-> `optional` **onrightupoutside?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **onrightupoutside?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:819
 
@@ -2674,13 +2674,13 @@ null
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`onrightupoutside`](../../pixi-js/classes/Text.md#onrightupoutside)
+`PIXI.Text.onrightupoutside`
 
 ***
 
 ### ontap?
 
-> `optional` **ontap?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **ontap?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:839
 
@@ -2711,13 +2711,13 @@ null
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`ontap`](../../pixi-js/classes/Text.md#ontap)
+`PIXI.Text.ontap`
 
 ***
 
 ### ontouchcancel?
 
-> `optional` **ontouchcancel?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **ontouchcancel?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:859
 
@@ -2748,13 +2748,13 @@ null
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`ontouchcancel`](../../pixi-js/classes/Text.md#ontouchcancel)
+`PIXI.Text.ontouchcancel`
 
 ***
 
 ### ontouchend?
 
-> `optional` **ontouchend?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **ontouchend?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:879
 
@@ -2785,13 +2785,13 @@ null
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`ontouchend`](../../pixi-js/classes/Text.md#ontouchend)
+`PIXI.Text.ontouchend`
 
 ***
 
 ### ontouchendoutside?
 
-> `optional` **ontouchendoutside?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **ontouchendoutside?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:900
 
@@ -2823,13 +2823,13 @@ null
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`ontouchendoutside`](../../pixi-js/classes/Text.md#ontouchendoutside)
+`PIXI.Text.ontouchendoutside`
 
 ***
 
 ### ontouchmove?
 
-> `optional` **ontouchmove?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **ontouchmove?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:920
 
@@ -2860,13 +2860,13 @@ null
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`ontouchmove`](../../pixi-js/classes/Text.md#ontouchmove)
+`PIXI.Text.ontouchmove`
 
 ***
 
 ### ontouchstart?
 
-> `optional` **ontouchstart?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedPointerEvent`](../../pixi-js/classes/FederatedPointerEvent.md)\> \| `null`
+> `optional` **ontouchstart?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:967
 
@@ -2897,13 +2897,13 @@ null
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`ontouchstart`](../../pixi-js/classes/Text.md#ontouchstart)
+`PIXI.Text.ontouchstart`
 
 ***
 
 ### onwheel?
 
-> `optional` **onwheel?**: [`FederatedEventHandler`](../../pixi-js/type-aliases/FederatedEventHandler.md)\<[`FederatedWheelEvent`](../../pixi-js/classes/FederatedWheelEvent.md)\> \| `null`
+> `optional` **onwheel?**: `FederatedEventHandler`\<`FederatedWheelEvent`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:989
 
@@ -2936,13 +2936,13 @@ null
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`onwheel`](../../pixi-js/classes/Text.md#onwheel)
+`PIXI.Text.onwheel`
 
 ***
 
 ### parent
 
-> `readonly` **parent**: [`Container`](../../pixi-js/classes/Container.md)\<[`ContainerChild`](../../pixi-js/type-aliases/ContainerChild.md)\> \| `null`
+> `readonly` **parent**: `Container`\<`ContainerChild`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:659
 
@@ -2970,13 +2970,13 @@ while (current.parent) {
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`parent`](../../pixi-js/classes/Text.md#parent)
+`PIXI.Text.parent`
 
 ***
 
 ### parentRenderLayer
 
-> `readonly` **parentRenderLayer**: [`RenderLayer`](../../pixi-js/classes/RenderLayer.md) \| `null`
+> `readonly` **parentRenderLayer**: `RenderLayer` \| `null`
 
 Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:672
 
@@ -2987,7 +2987,7 @@ If it belongs to a RenderLayer, it will be rendered from the RenderLayer's posit
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`parentRenderLayer`](../../pixi-js/classes/Text.md#parentrenderlayer)
+`PIXI.Text.parentRenderLayer`
 
 ***
 
@@ -2995,7 +2995,7 @@ If it belongs to a RenderLayer, it will be rendered from the RenderLayer's posit
 
 > `readonly` **pixivnId**: `string` = `CANVAS_TEXT_ID`
 
-Defined in: [src/canvas/components/Text.ts:50](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Text.ts#L50)
+Defined in: [src/canvas/components/Text.ts:50](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Text.ts#L50)
 
 Get the id of the canvas element. This variable is used in the system to get the canvas element by id
 
@@ -3007,7 +3007,7 @@ Get the id of the canvas element. This variable is used in the system to get the
 
 ### relativeGroupTransform
 
-> `readonly` **relativeGroupTransform**: [`Matrix`](../../pixi-js/classes/Matrix.md)
+> `readonly` **relativeGroupTransform**: `Matrix`
 
 Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:696
 
@@ -3019,7 +3019,7 @@ If this container is is self a render group matrix will be relative to its paren
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`relativeGroupTransform`](../../pixi-js/classes/Text.md#relativegrouptransform)
+`PIXI.Text.relativeGroupTransform`
 
 ***
 
@@ -3033,7 +3033,7 @@ Defined in: node\_modules/pixi.js/lib/scene/text/Text.d.ts:151
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`renderPipeId`](../../pixi-js/classes/Text.md#renderpipeid)
+`PIXI.Text.renderPipeId`
 
 ***
 
@@ -3066,7 +3066,7 @@ false
 
 #### Inherited from
 
-[`VideoSpriteMemory`](../interfaces/VideoSpriteMemory.md).[`sortableChildren`](../interfaces/VideoSpriteMemory.md#sortablechildren)
+[`ContainerMemory`](../interfaces/ContainerMemory.md).[`sortableChildren`](../interfaces/ContainerMemory.md#sortablechildren)
 
 ***
 
@@ -3092,12 +3092,12 @@ container.sortChildren();
 
 #### See
 
- - [Container#sortableChildren](../../pixi-js/classes/DOMContainer.md#sortablechildren) For enabling automatic sorting
- - [Container#zIndex](../../pixi-js/classes/DOMContainer.md#zindex) For setting child order
+ - [Container#sortableChildren](VideoSprite.md#sortablechildren) For enabling automatic sorting
+ - [Container#zIndex](VideoSprite.md#zindex) For setting child order
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`sortChildren`](../../pixi-js/classes/Text.md#sortchildren)
+`PIXI.Text.sortChildren`
 
 ***
 
@@ -3122,7 +3122,7 @@ false
 
 #### Inherited from
 
-[`VideoSpriteMemory`](../interfaces/VideoSpriteMemory.md).[`sortDirty`](../interfaces/VideoSpriteMemory.md#sortdirty)
+[`ContainerMemory`](../interfaces/ContainerMemory.md).[`sortDirty`](../interfaces/ContainerMemory.md#sortdirty)
 
 ***
 
@@ -3155,13 +3155,13 @@ sprite.tabIndex = 1;
 
 #### Inherited from
 
-[`AccessibleOptions`](../../pixi-js/interfaces/AccessibleOptions.md).[`tabIndex`](../../pixi-js/interfaces/AccessibleOptions.md#tabindex)
+`PIXI.Text.tabIndex`
 
 ***
 
 ### textureStyle?
 
-> `optional` **textureStyle?**: [`TextureStyle`](../../pixi-js/classes/TextureStyle.md)
+> `optional` **textureStyle?**: `TextureStyle`
 
 Defined in: node\_modules/pixi.js/lib/scene/text/Text.d.ts:158
 
@@ -3173,7 +3173,7 @@ Optional texture style to use for the text.
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`textureStyle`](../../pixi-js/classes/Text.md#texturestyle)
+`PIXI.Text.textureStyle`
 
 ***
 
@@ -3189,7 +3189,7 @@ unique id for this container
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`uid`](../../pixi-js/classes/Text.md#uid)
+`PIXI.Text.uid`
 
 ***
 
@@ -3215,7 +3215,7 @@ container.updateCacheTexture();
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`updateCacheTexture`](../../pixi-js/classes/Text.md#updatecachetexture)
+`PIXI.Text.updateCacheTexture`
 
 ***
 
@@ -3229,7 +3229,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:674
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`updateTick`](../../pixi-js/classes/Text.md#updatetick)
+`PIXI.Text.updateTick`
 
 ***
 
@@ -3259,8 +3259,8 @@ foreground.zIndex = 2;
 
 #### See
 
- - [Container#sortableChildren](../../pixi-js/classes/DOMContainer.md#sortablechildren) For enabling sorting
- - [Container#sortChildren](../../pixi-js/classes/Container.md#sortchildren) For manual sorting
+ - [Container#sortableChildren](VideoSprite.md#sortablechildren) For enabling sorting
+ - [Container#sortChildren](Container.md#sortchildren) For manual sorting
 
 #### Default
 
@@ -3270,7 +3270,7 @@ foreground.zIndex = 2;
 
 #### Inherited from
 
-[`VideoSpriteMemory`](../interfaces/VideoSpriteMemory.md).[`zIndex`](../interfaces/VideoSpriteMemory.md#zindex)
+[`ContainerMemory`](../interfaces/ContainerMemory.md).[`zIndex`](../interfaces/ContainerMemory.md#zindex)
 
 ***
 
@@ -3282,7 +3282,7 @@ Defined in: node\_modules/eventemitter3/index.d.ts:9
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`prefixed`](../../pixi-js/classes/Text.md#prefixed)
+`PIXI.Text.prefixed`
 
 ## Accessors
 
@@ -3290,9 +3290,9 @@ Defined in: node\_modules/eventemitter3/index.d.ts:9
 
 #### Get Signature
 
-> **get** **align**(): `number` \| `Partial`\<[`PointData`](../../pixi-js/interfaces/PointData.md)\>
+> **get** **align**(): `number` \| `Partial`\<`PointData`\>
 
-Defined in: [src/canvas/components/Text.ts:103](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Text.ts#L103)
+Defined in: [src/canvas/components/Text.ts:103](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Text.ts#L103)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -3300,17 +3300,17 @@ For example:
 - if you set align to 0, the left end and a top end of the element will be in the left end and top end of the canvas.
 - if you set align to 1, the right end and a bottom end of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The [PixiContainer.pivot](../../pixi-js/classes/Container.md#pivot) field does not affect the alignment.
+**Important:** The [PixiContainer.pivot](VideoSprite.md#pivot) field does not affect the alignment.
 
 ##### Returns
 
-`number` \| `Partial`\<[`PointData`](../../pixi-js/interfaces/PointData.md)\>
+`number` \| `Partial`\<`PointData`\>
 
 #### Set Signature
 
 > **set** **align**(`value`): `void`
 
-Defined in: [src/canvas/components/Text.ts:91](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Text.ts#L91)
+Defined in: [src/canvas/components/Text.ts:91](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Text.ts#L91)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -3318,13 +3318,13 @@ For example:
 - if you set align to 0, the left end and a top end of the element will be in the left end and top end of the canvas.
 - if you set align to 1, the right end and a bottom end of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The [PixiContainer.pivot](../../pixi-js/classes/Container.md#pivot) field does not affect the alignment.
+**Important:** The [PixiContainer.pivot](VideoSprite.md#pivot) field does not affect the alignment.
 
 ##### Parameters
 
 ###### value
 
-`number` \| `Partial`\<[`PointData`](../../pixi-js/interfaces/PointData.md)\>
+`number` \| `Partial`\<`PointData`\>
 
 ##### Returns
 
@@ -3336,7 +3336,7 @@ For example:
 - if you set align to 0, the left end and a top end of the element will be in the left end and top end of the canvas.
 - if you set align to 1, the right end and a bottom end of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The [PixiContainer.pivot](../../pixi-js/classes/Container.md#pivot) field does not affect the alignment.
+**Important:** The [PixiContainer.pivot](VideoSprite.md#pivot) field does not affect the alignment.
 
 #### Implementation of
 
@@ -3377,8 +3377,8 @@ container.addChild(child);
 
 ##### See
 
- - [Container#visible](../../pixi-js/classes/Container.md#visible) For toggling visibility
- - [Container#renderable](../../pixi-js/classes/Container.md#renderable) For render control
+ - [Container#visible](VideoSprite.md#visible) For toggling visibility
+ - [Container#renderable](VideoSprite.md#renderable) For render control
 
 ##### Returns
 
@@ -3402,7 +3402,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1226
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`alpha`](../../pixi-js/classes/Text.md#alpha)
+`PIXI.Text.alpha`
 
 ***
 
@@ -3410,7 +3410,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1226
 
 #### Get Signature
 
-> **get** **anchor**(): [`ObservablePoint`](../../pixi-js/classes/ObservablePoint.md)
+> **get** **anchor**(): `ObservablePoint`
 
 Defined in: node\_modules/pixi.js/lib/scene/text/AbstractText.d.ts:278
 
@@ -3445,7 +3445,7 @@ const text3 = new Text({
 
 ##### Returns
 
-[`ObservablePoint`](../../pixi-js/classes/ObservablePoint.md)
+`ObservablePoint`
 
 #### Set Signature
 
@@ -3457,7 +3457,7 @@ Defined in: node\_modules/pixi.js/lib/scene/text/AbstractText.d.ts:279
 
 ###### value
 
-`number` \| [`PointData`](../../pixi-js/interfaces/PointData.md)
+`number` \| `PointData`
 
 ##### Returns
 
@@ -3465,7 +3465,7 @@ Defined in: node\_modules/pixi.js/lib/scene/text/AbstractText.d.ts:279
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`anchor`](../../pixi-js/classes/Text.md#anchor)
+`PIXI.Text.anchor`
 
 ***
 
@@ -3522,7 +3522,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1009
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`angle`](../../pixi-js/classes/Text.md#angle)
+`PIXI.Text.angle`
 
 ***
 
@@ -3530,7 +3530,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1009
 
 #### Get Signature
 
-> **get** **blendMode**(): [`BLEND_MODES`](../../pixi-js/type-aliases/BLEND_MODES.md)
+> **get** **blendMode**(): `BLEND_MODES`
 
 Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1289
 
@@ -3559,12 +3559,12 @@ sprite.blendMode = 'normal';     // Normal blending
 
 ##### See
 
- - [Container#alpha](../../pixi-js/classes/Container.md#alpha) For transparency
- - [Container#tint](../../pixi-js/classes/Container.md#tint) For color adjustments
+ - [Container#alpha](VideoSprite.md#alpha) For transparency
+ - [Container#tint](VideoSprite.md#tint) For color adjustments
 
 ##### Returns
 
-[`BLEND_MODES`](../../pixi-js/type-aliases/BLEND_MODES.md)
+`BLEND_MODES`
 
 #### Set Signature
 
@@ -3576,7 +3576,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1269
 
 ###### value
 
-[`BLEND_MODES`](../../pixi-js/type-aliases/BLEND_MODES.md)
+`BLEND_MODES`
 
 ##### Returns
 
@@ -3584,7 +3584,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1269
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`blendMode`](../../pixi-js/classes/Text.md#blendmode)
+`PIXI.Text.blendMode`
 
 ***
 
@@ -3592,7 +3592,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1269
 
 #### Get Signature
 
-> **get** **bounds**(): [`Bounds`](../../pixi-js/classes/Bounds.md)
+> **get** **bounds**(): `Bounds`
 
 Defined in: node\_modules/pixi.js/lib/scene/view/ViewContainer.d.ts:74
 
@@ -3610,19 +3610,17 @@ console.log(`Height: ${bounds.maxY - bounds.minY}`);
 
 ##### See
 
-[Bounds](../../pixi-js/classes/Bounds.md) For bounds operations
+Bounds For bounds operations
 
 ##### Returns
 
-[`Bounds`](../../pixi-js/classes/Bounds.md)
+`Bounds`
 
 The rectangular bounds of the view
 
-this is the AABB rectangle bounds of the view in local untransformed space.
-
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`bounds`](../../pixi-js/classes/Text.md#bounds)
+`PIXI.Text.bounds`
 
 ***
 
@@ -3630,7 +3628,7 @@ this is the AABB rectangle bounds of the view in local untransformed space.
 
 #### Get Signature
 
-> **get** **filters**(): readonly [`Filter`](../../pixi-js/classes/Filter.md)[]
+> **get** **filters**(): readonly `Filter`[]
 
 Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/effectsMixin.d.ts:277
 
@@ -3649,11 +3647,11 @@ new Container({
 
 ##### See
 
-[Filter](../../pixi-js/classes/Filter.md) For filter base class
+Filter For filter base class
 
 ##### Returns
 
-readonly [`Filter`](../../pixi-js/classes/Filter.md)[]
+readonly `Filter`[]
 
 #### Set Signature
 
@@ -3684,13 +3682,13 @@ sprite.filters = null;
 
 ##### See
 
-[Filter](../../pixi-js/classes/Filter.md) For filter base class
+Filter For filter base class
 
 ##### Parameters
 
 ###### value
 
-[`Filter`](../../pixi-js/classes/Filter.md) \| [`Filter`](../../pixi-js/classes/Filter.md)[] \| `null` \| `undefined`
+`Filter` \| `Filter`[] \| `null` \| `undefined`
 
 ##### Returns
 
@@ -3698,7 +3696,7 @@ sprite.filters = null;
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`filters`](../../pixi-js/classes/Text.md#filters)
+`PIXI.Text.filters`
 
 ***
 
@@ -3759,7 +3757,7 @@ container.setSize(100, 200);
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`height`](../../pixi-js/classes/Text.md#height)
+`PIXI.Text.height`
 
 ***
 
@@ -3781,7 +3779,7 @@ Whether or not the object should be rendered.
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`isRenderable`](../../pixi-js/classes/Text.md#isrenderable)
+`PIXI.Text.isRenderable`
 
 ***
 
@@ -3820,7 +3818,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:888
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`isRenderGroup`](../../pixi-js/classes/Text.md#isrendergroup)
+`PIXI.Text.isRenderGroup`
 
 ***
 
@@ -3830,7 +3828,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:888
 
 > **get** **memory**(): [`TextMemory`](../interfaces/TextMemory.md)
 
-Defined in: [src/canvas/components/Text.ts:51](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Text.ts#L51)
+Defined in: [src/canvas/components/Text.ts:51](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Text.ts#L51)
 
 This method return the memory of the canvas element.
 
@@ -3852,7 +3850,7 @@ when the method is not overridden in the subclass.
 
 #### Get Signature
 
-> **get** **origin**(): [`ObservablePoint`](../../pixi-js/classes/ObservablePoint.md)
+> **get** **origin**(): `ObservablePoint`
 
 Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1087
 
@@ -3874,7 +3872,7 @@ container.origin.set(0, 0);
 
 ##### Returns
 
-[`ObservablePoint`](../../pixi-js/classes/ObservablePoint.md)
+`ObservablePoint`
 
 #### Set Signature
 
@@ -3886,7 +3884,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1088
 
 ###### value
 
-`number` \| [`PointData`](../../pixi-js/interfaces/PointData.md)
+`number` \| `PointData`
 
 ##### Returns
 
@@ -3894,7 +3892,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1088
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`origin`](../../pixi-js/classes/Text.md#origin)
+`PIXI.Text.origin`
 
 ***
 
@@ -3902,53 +3900,53 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1088
 
 #### Get Signature
 
-> **get** **percentagePosition**(): `number` \| `Partial`\<[`PointData`](../../pixi-js/interfaces/PointData.md)\>
+> **get** **percentagePosition**(): `number` \| `Partial`\<`PointData`\>
 
-Defined in: [src/canvas/components/Text.ts:174](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Text.ts#L174)
+Defined in: [src/canvas/components/Text.ts:174](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Text.ts#L174)
 
 is a way to set the position of the element in the canvas calculated in percentage.
-For example, if you set the [PixiContainer.pivot](../../pixi-js/classes/Container.md#pivot) to 0.5, and:
+For example, if you set the [PixiContainer.pivot](VideoSprite.md#pivot) to 0.5, and:
 - if you set percentagePosition to 0.5, the element will be in the center of the canvas.
 - If you set percentagePosition to 0, the center of the element will be in the left end and top end of the canvas.
 - If you set percentagePosition to 1, the center of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The [PixiContainer.pivot](../../pixi-js/classes/Container.md#pivot) field does affect the percentagePosition.
+**Important:** The [PixiContainer.pivot](VideoSprite.md#pivot) field does affect the percentagePosition.
 
 ##### Returns
 
-`number` \| `Partial`\<[`PointData`](../../pixi-js/interfaces/PointData.md)\>
+`number` \| `Partial`\<`PointData`\>
 
 #### Set Signature
 
 > **set** **percentagePosition**(`value`): `void`
 
-Defined in: [src/canvas/components/Text.ts:162](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Text.ts#L162)
+Defined in: [src/canvas/components/Text.ts:162](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Text.ts#L162)
 
 is a way to set the position of the element in the canvas calculated in percentage.
-For example, if you set the [PixiContainer.pivot](../../pixi-js/classes/Container.md#pivot) to 0.5, and:
+For example, if you set the [PixiContainer.pivot](VideoSprite.md#pivot) to 0.5, and:
 - if you set percentagePosition to 0.5, the element will be in the center of the canvas.
 - If you set percentagePosition to 0, the center of the element will be in the left end and top end of the canvas.
 - If you set percentagePosition to 1, the center of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The [PixiContainer.pivot](../../pixi-js/classes/Container.md#pivot) field does affect the percentagePosition.
+**Important:** The [PixiContainer.pivot](VideoSprite.md#pivot) field does affect the percentagePosition.
 
 ##### Parameters
 
 ###### value
 
-`number` \| `Partial`\<[`PointData`](../../pixi-js/interfaces/PointData.md)\>
+`number` \| `Partial`\<`PointData`\>
 
 ##### Returns
 
 `void`
 
 is a way to set the position of the element in the canvas calculated in percentage.
-For example, if you set the [PixiContainer.pivot](../../pixi-js/classes/Container.md#pivot) to 0.5, and:
+For example, if you set the [PixiContainer.pivot](VideoSprite.md#pivot) to 0.5, and:
 - if you set percentagePosition to 0.5, the element will be in the center of the canvas.
 - If you set percentagePosition to 0, the center of the element will be in the left end and top end of the canvas.
 - If you set percentagePosition to 1, the center of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The [PixiContainer.pivot](../../pixi-js/classes/Container.md#pivot) field does affect the percentagePosition.
+**Important:** The [PixiContainer.pivot](VideoSprite.md#pivot) field does affect the percentagePosition.
 
 #### Implementation of
 
@@ -3962,15 +3960,15 @@ For example, if you set the [PixiContainer.pivot](../../pixi-js/classes/Containe
 
 > **get** **percentageX**(): `number`
 
-Defined in: [src/canvas/components/Text.ts:180](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Text.ts#L180)
+Defined in: [src/canvas/components/Text.ts:180](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Text.ts#L180)
 
 is a way to set the position of the element in the canvas calculated in percentage.
-For example, if you set the [PixiContainer.pivot](../../pixi-js/classes/Container.md#pivot) to 0.5, and:
+For example, if you set the [PixiContainer.pivot](VideoSprite.md#pivot) to 0.5, and:
 - if you set percentagePosition to 0.5, the element will be in the center of the canvas.
 - If you set percentagePosition to 0, the center of the element will be in the left end and top end of the canvas.
 - If you set percentagePosition to 1, the center of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The [PixiContainer.pivot](../../pixi-js/classes/Container.md#pivot) field does affect the percentagePosition.
+**Important:** The [PixiContainer.pivot](VideoSprite.md#pivot) field does affect the percentagePosition.
 
 ##### Returns
 
@@ -3980,15 +3978,15 @@ For example, if you set the [PixiContainer.pivot](../../pixi-js/classes/Containe
 
 > **set** **percentageX**(`_value`): `void`
 
-Defined in: [src/canvas/components/Text.ts:183](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Text.ts#L183)
+Defined in: [src/canvas/components/Text.ts:183](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Text.ts#L183)
 
 is a way to set the position of the element in the canvas calculated in percentage.
-For example, if you set the [PixiContainer.pivot](../../pixi-js/classes/Container.md#pivot) to 0.5, and:
+For example, if you set the [PixiContainer.pivot](VideoSprite.md#pivot) to 0.5, and:
 - if you set percentagePosition to 0.5, the element will be in the center of the canvas.
 - If you set percentagePosition to 0, the center of the element will be in the left end and top end of the canvas.
 - If you set percentagePosition to 1, the center of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The [PixiContainer.pivot](../../pixi-js/classes/Container.md#pivot) field does affect the percentagePosition.
+**Important:** The [PixiContainer.pivot](VideoSprite.md#pivot) field does affect the percentagePosition.
 
 ##### Parameters
 
@@ -4001,12 +3999,12 @@ For example, if you set the [PixiContainer.pivot](../../pixi-js/classes/Containe
 `void`
 
 is a way to set the position of the element in the canvas calculated in percentage.
-For example, if you set the [PixiContainer.pivot](../../pixi-js/classes/Container.md#pivot) to 0.5, and:
+For example, if you set the [PixiContainer.pivot](VideoSprite.md#pivot) to 0.5, and:
 - if you set percentagePosition to 0.5, the element will be in the center of the canvas.
 - If you set percentagePosition to 0, the center of the element will be in the left end and top end of the canvas.
 - If you set percentagePosition to 1, the center of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The [PixiContainer.pivot](../../pixi-js/classes/Container.md#pivot) field does affect the percentagePosition.
+**Important:** The [PixiContainer.pivot](VideoSprite.md#pivot) field does affect the percentagePosition.
 
 #### Implementation of
 
@@ -4020,15 +4018,15 @@ For example, if you set the [PixiContainer.pivot](../../pixi-js/classes/Containe
 
 > **get** **percentageY**(): `number`
 
-Defined in: [src/canvas/components/Text.ts:189](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Text.ts#L189)
+Defined in: [src/canvas/components/Text.ts:189](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Text.ts#L189)
 
 is a way to set the position of the element in the canvas calculated in percentage.
-For example, if you set the [PixiContainer.pivot](../../pixi-js/classes/Container.md#pivot) to 0.5, and:
+For example, if you set the [PixiContainer.pivot](VideoSprite.md#pivot) to 0.5, and:
 - if you set percentagePosition to 0.5, the element will be in the center of the canvas.
 - If you set percentagePosition to 0, the center of the element will be in the left end and top end of the canvas.
 - If you set percentagePosition to 1, the center of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The [PixiContainer.pivot](../../pixi-js/classes/Container.md#pivot) field does affect the percentagePosition.
+**Important:** The [PixiContainer.pivot](VideoSprite.md#pivot) field does affect the percentagePosition.
 
 ##### Returns
 
@@ -4038,15 +4036,15 @@ For example, if you set the [PixiContainer.pivot](../../pixi-js/classes/Containe
 
 > **set** **percentageY**(`_value`): `void`
 
-Defined in: [src/canvas/components/Text.ts:192](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Text.ts#L192)
+Defined in: [src/canvas/components/Text.ts:192](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Text.ts#L192)
 
 is a way to set the position of the element in the canvas calculated in percentage.
-For example, if you set the [PixiContainer.pivot](../../pixi-js/classes/Container.md#pivot) to 0.5, and:
+For example, if you set the [PixiContainer.pivot](VideoSprite.md#pivot) to 0.5, and:
 - if you set percentagePosition to 0.5, the element will be in the center of the canvas.
 - If you set percentagePosition to 0, the center of the element will be in the left end and top end of the canvas.
 - If you set percentagePosition to 1, the center of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The [PixiContainer.pivot](../../pixi-js/classes/Container.md#pivot) field does affect the percentagePosition.
+**Important:** The [PixiContainer.pivot](VideoSprite.md#pivot) field does affect the percentagePosition.
 
 ##### Parameters
 
@@ -4059,12 +4057,12 @@ For example, if you set the [PixiContainer.pivot](../../pixi-js/classes/Containe
 `void`
 
 is a way to set the position of the element in the canvas calculated in percentage.
-For example, if you set the [PixiContainer.pivot](../../pixi-js/classes/Container.md#pivot) to 0.5, and:
+For example, if you set the [PixiContainer.pivot](VideoSprite.md#pivot) to 0.5, and:
 - if you set percentagePosition to 0.5, the element will be in the center of the canvas.
 - If you set percentagePosition to 0, the center of the element will be in the left end and top end of the canvas.
 - If you set percentagePosition to 1, the center of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The [PixiContainer.pivot](../../pixi-js/classes/Container.md#pivot) field does affect the percentagePosition.
+**Important:** The [PixiContainer.pivot](VideoSprite.md#pivot) field does affect the percentagePosition.
 
 #### Implementation of
 
@@ -4076,7 +4074,7 @@ For example, if you set the [PixiContainer.pivot](../../pixi-js/classes/Containe
 
 #### Get Signature
 
-> **get** **pivot**(): [`ObservablePoint`](../../pixi-js/classes/ObservablePoint.md)
+> **get** **pivot**(): `ObservablePoint`
 
 Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1023
 
@@ -4099,7 +4097,7 @@ container.rotation = Math.PI; // Rotates around center
 
 ##### Returns
 
-[`ObservablePoint`](../../pixi-js/classes/ObservablePoint.md)
+`ObservablePoint`
 
 #### Set Signature
 
@@ -4111,7 +4109,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1024
 
 ###### value
 
-`number` \| [`PointData`](../../pixi-js/interfaces/PointData.md)
+`number` \| `PointData`
 
 ##### Returns
 
@@ -4119,7 +4117,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1024
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`pivot`](../../pixi-js/classes/Text.md#pivot)
+`PIXI.Text.pivot`
 
 ***
 
@@ -4127,9 +4125,9 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1024
 
 #### Get Signature
 
-> **get** **position**(): [`ObservablePoint`](../../pixi-js/classes/ObservablePoint.md)
+> **get** **position**(): `ObservablePoint`
 
-Defined in: [src/canvas/components/Text.ts:264](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Text.ts#L264)
+Defined in: [src/canvas/components/Text.ts:264](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Text.ts#L264)
 
 The coordinate of the object relative to the local coordinates of the parent.
 
@@ -4149,13 +4147,13 @@ container.position = { x: 50, y: 75 };
 
 ##### Returns
 
-[`ObservablePoint`](../../pixi-js/classes/ObservablePoint.md)
+`ObservablePoint`
 
 #### Set Signature
 
 > **set** **position**(`value`): `void`
 
-Defined in: [src/canvas/components/Text.ts:267](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Text.ts#L267)
+Defined in: [src/canvas/components/Text.ts:267](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Text.ts#L267)
 
 The coordinate of the object relative to the local coordinates of the parent.
 
@@ -4177,7 +4175,7 @@ container.position = { x: 50, y: 75 };
 
 ###### value
 
-[`ObservablePoint`](../../pixi-js/classes/ObservablePoint.md)
+`ObservablePoint`
 
 ##### Returns
 
@@ -4185,7 +4183,7 @@ container.position = { x: 50, y: 75 };
 
 #### Overrides
 
-[`Text`](../../pixi-js/classes/Text.md).[`position`](../../pixi-js/classes/Text.md#position)
+`PIXI.Text.position`
 
 ***
 
@@ -4195,7 +4193,7 @@ container.position = { x: 50, y: 75 };
 
 > **get** **positionInfo**(): `object`
 
-Defined in: [src/canvas/components/Text.ts:206](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Text.ts#L206)
+Defined in: [src/canvas/components/Text.ts:206](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Text.ts#L206)
 
 ##### Returns
 
@@ -4217,7 +4215,7 @@ Defined in: [src/canvas/components/Text.ts:206](https://github.com/DRincs-Produc
 
 > **set** **positionInfo**(`value`): `void`
 
-Defined in: [src/canvas/components/Text.ts:216](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Text.ts#L216)
+Defined in: [src/canvas/components/Text.ts:216](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Text.ts#L216)
 
 ##### Parameters
 
@@ -4251,7 +4249,7 @@ Defined in: [src/canvas/components/Text.ts:216](https://github.com/DRincs-Produc
 
 > **get** **positionType**(): `"pixel"` \| `"percentage"` \| `"align"`
 
-Defined in: [src/canvas/components/Text.ts:198](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Text.ts#L198)
+Defined in: [src/canvas/components/Text.ts:198](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Text.ts#L198)
 
 ##### Returns
 
@@ -4291,8 +4289,8 @@ true
 
 ##### See
 
- - [Container#visible](../../pixi-js/classes/Container.md#visible) For skipping transform updates
- - [Container#alpha](../../pixi-js/classes/Container.md#alpha) For transparency
+ - [Container#visible](VideoSprite.md#visible) For skipping transform updates
+ - [Container#alpha](VideoSprite.md#alpha) For transparency
 
 ##### Returns
 
@@ -4316,7 +4314,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1324
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`renderable`](../../pixi-js/classes/Text.md#renderable)
+`PIXI.Text.renderable`
 
 ***
 
@@ -4373,7 +4371,7 @@ null
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`resolution`](../../pixi-js/classes/Text.md#resolution)
+`PIXI.Text.resolution`
 
 ***
 
@@ -4431,7 +4429,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:985
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`rotation`](../../pixi-js/classes/Text.md#rotation)
+`PIXI.Text.rotation`
 
 ***
 
@@ -4482,7 +4480,7 @@ Whether or not to round the x/y position of the object.
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`roundPixels`](../../pixi-js/classes/Text.md#roundpixels)
+`PIXI.Text.roundPixels`
 
 ***
 
@@ -4490,7 +4488,7 @@ Whether or not to round the x/y position of the object.
 
 #### Get Signature
 
-> **get** **scale**(): [`ObservablePoint`](../../pixi-js/classes/ObservablePoint.md)
+> **get** **scale**(): `ObservablePoint`
 
 Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1071
 
@@ -4515,7 +4513,7 @@ container.setSize(200, 100); // Sets width to 200 and height to 100
 
 ##### Returns
 
-[`ObservablePoint`](../../pixi-js/classes/ObservablePoint.md)
+`ObservablePoint`
 
 #### Set Signature
 
@@ -4527,7 +4525,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1072
 
 ###### value
 
-`string` \| `number` \| [`PointData`](../../pixi-js/interfaces/PointData.md)
+`string` \| `number` \| `PointData`
 
 ##### Returns
 
@@ -4535,7 +4533,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1072
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`scale`](../../pixi-js/classes/Text.md#scale)
+`PIXI.Text.scale`
 
 ***
 
@@ -4543,7 +4541,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1072
 
 #### Get Signature
 
-> **get** **skew**(): [`ObservablePoint`](../../pixi-js/classes/ObservablePoint.md)
+> **get** **skew**(): `ObservablePoint`
 
 Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1054
 
@@ -4586,7 +4584,7 @@ container.skew.set(0.2, 0.2); // Skew the rotated object
 
 ##### Returns
 
-[`ObservablePoint`](../../pixi-js/classes/ObservablePoint.md)
+`ObservablePoint`
 
 #### Set Signature
 
@@ -4598,7 +4596,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1055
 
 ###### value
 
-[`PointData`](../../pixi-js/interfaces/PointData.md)
+`PointData`
 
 ##### Returns
 
@@ -4606,7 +4604,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1055
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`skew`](../../pixi-js/classes/Text.md#skew)
+`PIXI.Text.skew`
 
 ***
 
@@ -4686,7 +4684,7 @@ text.style = {
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`style`](../../pixi-js/classes/Text.md#style)
+`PIXI.Text.style`
 
 ***
 
@@ -4709,7 +4707,7 @@ Unique key for the instance
 
 #### Inherited from
 
-[`AbstractText`](../../pixi-js/classes/AbstractText.md).[`styleKey`](../../pixi-js/classes/AbstractText.md#stylekey)
+`Text`.[`styleKey`](#stylekey)
 
 ***
 
@@ -4768,7 +4766,7 @@ text.text = ''; // Clears the text
 
 ###### value
 
-[`TextString`](../../pixi-js/type-aliases/TextString.md)
+`TextString`
 
 ##### Returns
 
@@ -4776,7 +4774,7 @@ text.text = ''; // Clears the text
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`text`](../../pixi-js/classes/Text.md#text)
+`PIXI.Text.text`
 
 ***
 
@@ -4790,7 +4788,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1268
 
 The tint applied to the sprite.
 
-This can be any valid [ColorSource](../../pixi-js/type-aliases/ColorSource.md).
+This can be any valid ColorSource.
 
 ##### Example
 
@@ -4814,8 +4812,8 @@ container.tint = null;     // Also removes tint
 
 ##### See
 
- - [Container#alpha](../../pixi-js/classes/Container.md#alpha) For transparency
- - [Container#visible](../../pixi-js/classes/Container.md#visible) For visibility control
+ - [Container#alpha](VideoSprite.md#alpha) For transparency
+ - [Container#visible](VideoSprite.md#visible) For visibility control
 
 ##### Returns
 
@@ -4831,7 +4829,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1247
 
 ###### value
 
-[`ColorSource`](../../pixi-js/type-aliases/ColorSource.md)
+`ColorSource`
 
 ##### Returns
 
@@ -4839,7 +4837,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1247
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`tint`](../../pixi-js/classes/Text.md#tint)
+`PIXI.Text.tint`
 
 ***
 
@@ -4870,8 +4868,8 @@ true
 
 ##### See
 
- - [Container#renderable](../../pixi-js/classes/Container.md#renderable) For render-only control
- - [Container#alpha](../../pixi-js/classes/Container.md#alpha) For transparency
+ - [Container#renderable](VideoSprite.md#renderable) For render-only control
+ - [Container#alpha](VideoSprite.md#alpha) For transparency
 
 ##### Returns
 
@@ -4895,7 +4893,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1304
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`visible`](../../pixi-js/classes/Text.md#visible)
+`PIXI.Text.visible`
 
 ***
 
@@ -4956,7 +4954,7 @@ container.setSize(100, 100);
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`width`](../../pixi-js/classes/Text.md#width)
+`PIXI.Text.width`
 
 ***
 
@@ -4964,7 +4962,7 @@ container.setSize(100, 100);
 
 #### Get Signature
 
-> **get** **worldTransform**(): [`Matrix`](../../pixi-js/classes/Matrix.md)
+> **get** **worldTransform**(): `Matrix`
 
 Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:922
 
@@ -4982,15 +4980,15 @@ console.log(`World position: (${worldPos.tx}, ${worldPos.ty})`);
 
 ##### See
 
-[Container#localTransform](../../pixi-js/classes/Container.md#localtransform) For local space transform
+[Container#localTransform](VideoSprite.md#localtransform) For local space transform
 
 ##### Returns
 
-[`Matrix`](../../pixi-js/classes/Matrix.md)
+`Matrix`
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`worldTransform`](../../pixi-js/classes/Text.md#worldtransform)
+`PIXI.Text.worldTransform`
 
 ***
 
@@ -5000,7 +4998,7 @@ console.log(`World position: (${worldPos.tx}, ${worldPos.ty})`);
 
 > **get** **x**(): `number`
 
-Defined in: [src/canvas/components/Text.ts:272](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Text.ts#L272)
+Defined in: [src/canvas/components/Text.ts:272](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Text.ts#L272)
 
 The position of the container on the x axis relative to the local coordinates of the parent.
 
@@ -5021,7 +5019,7 @@ container.x = 100;
 
 > **set** **x**(`value`): `void`
 
-Defined in: [src/canvas/components/Text.ts:275](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Text.ts#L275)
+Defined in: [src/canvas/components/Text.ts:275](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Text.ts#L275)
 
 The position of the container on the x axis relative to the local coordinates of the parent.
 
@@ -5046,7 +5044,7 @@ container.x = 100;
 
 #### Overrides
 
-[`Text`](../../pixi-js/classes/Text.md).[`x`](../../pixi-js/classes/Text.md#x)
+`PIXI.Text.x`
 
 ***
 
@@ -5056,7 +5054,7 @@ container.x = 100;
 
 > **get** **xAlign**(): `number`
 
-Defined in: [src/canvas/components/Text.ts:131](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Text.ts#L131)
+Defined in: [src/canvas/components/Text.ts:131](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Text.ts#L131)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -5064,7 +5062,7 @@ For example:
 - if you set align to 0, the left end and a top end of the element will be in the left end and top end of the canvas.
 - if you set align to 1, the right end and a bottom end of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The [PixiContainer.pivot](../../pixi-js/classes/Container.md#pivot) field does not affect the alignment.
+**Important:** The [PixiContainer.pivot](VideoSprite.md#pivot) field does not affect the alignment.
 
 ##### Returns
 
@@ -5074,7 +5072,7 @@ For example:
 
 > **set** **xAlign**(`value`): `void`
 
-Defined in: [src/canvas/components/Text.ts:125](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Text.ts#L125)
+Defined in: [src/canvas/components/Text.ts:125](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Text.ts#L125)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -5082,7 +5080,7 @@ For example:
 - if you set align to 0, the left end and a top end of the element will be in the left end and top end of the canvas.
 - if you set align to 1, the right end and a bottom end of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The [PixiContainer.pivot](../../pixi-js/classes/Container.md#pivot) field does not affect the alignment.
+**Important:** The [PixiContainer.pivot](VideoSprite.md#pivot) field does not affect the alignment.
 
 ##### Parameters
 
@@ -5100,7 +5098,7 @@ For example:
 - if you set align to 0, the left end and a top end of the element will be in the left end and top end of the canvas.
 - if you set align to 1, the right end and a bottom end of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The [PixiContainer.pivot](../../pixi-js/classes/Container.md#pivot) field does not affect the alignment.
+**Important:** The [PixiContainer.pivot](VideoSprite.md#pivot) field does not affect the alignment.
 
 #### Implementation of
 
@@ -5114,7 +5112,7 @@ For example:
 
 > **get** **y**(): `number`
 
-Defined in: [src/canvas/components/Text.ts:280](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Text.ts#L280)
+Defined in: [src/canvas/components/Text.ts:280](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Text.ts#L280)
 
 The position of the container on the y axis relative to the local coordinates of the parent.
 
@@ -5135,7 +5133,7 @@ container.y = 200;
 
 > **set** **y**(`value`): `void`
 
-Defined in: [src/canvas/components/Text.ts:283](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Text.ts#L283)
+Defined in: [src/canvas/components/Text.ts:283](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Text.ts#L283)
 
 The position of the container on the y axis relative to the local coordinates of the parent.
 
@@ -5160,7 +5158,7 @@ container.y = 200;
 
 #### Overrides
 
-[`Text`](../../pixi-js/classes/Text.md).[`y`](../../pixi-js/classes/Text.md#y)
+`PIXI.Text.y`
 
 ***
 
@@ -5170,7 +5168,7 @@ container.y = 200;
 
 > **get** **yAlign**(): `number`
 
-Defined in: [src/canvas/components/Text.ts:149](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Text.ts#L149)
+Defined in: [src/canvas/components/Text.ts:149](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Text.ts#L149)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -5178,7 +5176,7 @@ For example:
 - if you set align to 0, the left end and a top end of the element will be in the left end and top end of the canvas.
 - if you set align to 1, the right end and a bottom end of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The [PixiContainer.pivot](../../pixi-js/classes/Container.md#pivot) field does not affect the alignment.
+**Important:** The [PixiContainer.pivot](VideoSprite.md#pivot) field does not affect the alignment.
 
 ##### Returns
 
@@ -5188,7 +5186,7 @@ For example:
 
 > **set** **yAlign**(`value`): `void`
 
-Defined in: [src/canvas/components/Text.ts:143](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Text.ts#L143)
+Defined in: [src/canvas/components/Text.ts:143](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Text.ts#L143)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -5196,7 +5194,7 @@ For example:
 - if you set align to 0, the left end and a top end of the element will be in the left end and top end of the canvas.
 - if you set align to 1, the right end and a bottom end of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The [PixiContainer.pivot](../../pixi-js/classes/Container.md#pivot) field does not affect the alignment.
+**Important:** The [PixiContainer.pivot](VideoSprite.md#pivot) field does not affect the alignment.
 
 ##### Parameters
 
@@ -5214,7 +5212,7 @@ For example:
 - if you set align to 0, the left end and a top end of the element will be in the left end and top end of the canvas.
 - if you set align to 1, the right end and a bottom end of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The [PixiContainer.pivot](../../pixi-js/classes/Container.md#pivot) field does not affect the alignment.
+**Important:** The [PixiContainer.pivot](VideoSprite.md#pivot) field does not affect the alignment.
 
 #### Implementation of
 
@@ -5243,13 +5241,13 @@ A flag indicating whether to consider render layers in the calculation.
 
 ##### bounds
 
-[`Bounds`](../../pixi-js/classes/Bounds.md)
+`Bounds`
 
 The bounds object to update with the calculated values.
 
 ##### currentLayer
 
-[`RenderLayer`](../../pixi-js/classes/RenderLayer.md)
+`RenderLayer`
 
 The current render layer being processed.
 
@@ -5259,7 +5257,7 @@ The current render layer being processed.
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`_getGlobalBoundsRecursive`](../../pixi-js/classes/Text.md#_getglobalboundsrecursive)
+`PIXI.Text._getGlobalBoundsRecursive`
 
 ***
 
@@ -5283,7 +5281,7 @@ An optional callback for when an item is touched
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`_onTouch`](../../pixi-js/classes/Text.md#_ontouch)
+`PIXI.Text._onTouch`
 
 ***
 
@@ -5300,7 +5298,7 @@ The children will be rendered as part of this container's display list.
 
 ##### U
 
-`U` *extends* [`ContainerChild`](../../pixi-js/type-aliases/ContainerChild.md)[]
+`U` *extends* `ContainerChild`[]
 
 #### Parameters
 
@@ -5337,7 +5335,7 @@ sprite.tint = 'red';
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`addChild`](../../pixi-js/classes/Text.md#addchild)
+`PIXI.Text.addChild`
 
 ***
 
@@ -5358,7 +5356,7 @@ a child is added from a different parent (or from no parent).
 
 ##### U
 
-`U` *extends* [`ContainerChild`](../../pixi-js/type-aliases/ContainerChild.md)
+`U` *extends* `ContainerChild`
 
 #### Parameters
 
@@ -5409,7 +5407,7 @@ If index is out of bounds
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`addChildAt`](../../pixi-js/classes/Text.md#addchildat)
+`PIXI.Text.addChildAt`
 
 ***
 
@@ -5446,7 +5444,7 @@ The listener callback or object.
 
 ###### options?
 
-[`AddListenerOptions`](../../pixi-js/type-aliases/AddListenerOptions.md)
+`AddListenerOptions`
 
 Listener options, used for capture phase.
 
@@ -5484,7 +5482,7 @@ button.parent.addEventListener('click', function blockClickOnce(e) {
 
 ##### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`addEventListener`](../../pixi-js/classes/Text.md#addeventlistener)
+`PIXI.Text.addEventListener`
 
 #### Call Signature
 
@@ -5504,7 +5502,7 @@ Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:1073
 
 ###### options?
 
-[`AddListenerOptions`](../../pixi-js/type-aliases/AddListenerOptions.md)
+`AddListenerOptions`
 
 ##### Returns
 
@@ -5512,7 +5510,7 @@ Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:1073
 
 ##### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`addEventListener`](../../pixi-js/classes/Text.md#addeventlistener)
+`PIXI.Text.addEventListener`
 
 ***
 
@@ -5567,19 +5565,19 @@ This method decides whether to use a simple or advanced collection method based 
 
 ##### instructionSet
 
-[`InstructionSet`](../../pixi-js/classes/InstructionSet.md)
+`InstructionSet`
 
 The set of instructions to which the renderables will be added.
 
 ##### renderer
 
-[`Renderer`](../../pixi-js/type-aliases/Renderer.md)
+`Renderer`
 
 The renderer responsible for rendering the scene.
 
 ##### currentLayer
 
-[`RenderLayer`](../../pixi-js/classes/RenderLayer.md)
+`RenderLayer`
 
 The current render layer being processed.
 
@@ -5589,7 +5587,7 @@ The current render layer being processed.
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`collectRenderables`](../../pixi-js/classes/Text.md#collectrenderables)
+`PIXI.Text.collectRenderables`
 
 ***
 
@@ -5607,19 +5605,19 @@ Collects renderables for the view container.
 
 ##### instructionSet
 
-[`InstructionSet`](../../pixi-js/classes/InstructionSet.md)
+`InstructionSet`
 
 The instruction set to collect renderables for.
 
 ##### renderer
 
-[`Renderer`](../../pixi-js/type-aliases/Renderer.md)
+`Renderer`
 
 The renderer to collect renderables for.
 
 ##### currentLayer
 
-[`RenderLayer`](../../pixi-js/classes/RenderLayer.md)
+`RenderLayer`
 
 The current render layer.
 
@@ -5629,7 +5627,7 @@ The current render layer.
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`collectRenderablesSimple`](../../pixi-js/classes/Text.md#collectrenderablessimple)
+`PIXI.Text.collectRenderablesSimple`
 
 ***
 
@@ -5648,19 +5646,19 @@ This method handles additional effects and transformations that may be applied t
 
 ##### instructionSet
 
-[`InstructionSet`](../../pixi-js/classes/InstructionSet.md)
+`InstructionSet`
 
 The set of instructions to which the renderables will be added.
 
 ##### renderer
 
-[`Renderer`](../../pixi-js/type-aliases/Renderer.md)
+`Renderer`
 
 The renderer responsible for rendering the scene.
 
 ##### currentLayer
 
-[`RenderLayer`](../../pixi-js/classes/RenderLayer.md)
+`RenderLayer`
 
 The current render layer being processed.
 
@@ -5670,7 +5668,7 @@ The current render layer being processed.
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`collectRenderablesWithEffects`](../../pixi-js/classes/Text.md#collectrenderableswitheffects)
+`PIXI.Text.collectRenderablesWithEffects`
 
 ***
 
@@ -5687,7 +5685,7 @@ Uses the text's bounds for hit testing.
 
 ##### point
 
-[`PointData`](../../pixi-js/interfaces/PointData.md)
+`PointData`
 
 The point to check in local coordinates
 
@@ -5712,7 +5710,7 @@ console.log('Point is inside:', contains);
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`containsPoint`](../../pixi-js/classes/Text.md#containspoint)
+`PIXI.Text.containsPoint`
 
 ***
 
@@ -5728,7 +5726,7 @@ Destroys this text renderable and optionally its style texture.
 
 ##### options?
 
-[`DestroyOptions`](../../pixi-js/type-aliases/DestroyOptions.md)
+`DestroyOptions`
 
 Options parameter. A boolean will act as if all options
  have been set to that value
@@ -5748,7 +5746,7 @@ text.destroy() // Destroys the text, but not its style
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`destroy`](../../pixi-js/classes/Text.md#destroy)
+`PIXI.Text.destroy`
 
 ***
 
@@ -5768,7 +5766,7 @@ This will disable the render group for this container.
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`disableRenderGroup`](../../pixi-js/classes/Text.md#disablerendergroup)
+`PIXI.Text.disableRenderGroup`
 
 ***
 
@@ -5778,7 +5776,7 @@ This will disable the render group for this container.
 
 Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:1094
 
-Dispatch the event on this [Container](../../pixi-js/classes/Container.md) using the event's EventBoundary.
+Dispatch the event on this [Container](Container.md) using the event's EventBoundary.
 
 The target of the event is set to `this` and the `defaultPrevented` flag is cleared before dispatch.
 
@@ -5786,7 +5784,7 @@ The target of the event is set to `this` and the `defaultPrevented` flag is clea
 
 ##### e
 
-[`FederatedEvent`](../../pixi-js/classes/FederatedEvent.md)
+[`FederatedEvent`](../interfaces/FederatedEvent.md)
 
 The event to dispatch.
 
@@ -5794,7 +5792,7 @@ The event to dispatch.
 
 `boolean`
 
-Whether the [preventDefault](../../pixi-js/classes/FederatedEvent.md#preventdefault)() method was not invoked.
+Whether the [preventDefault](../interfaces/FederatedEvent.md#preventdefault)() method was not invoked.
 
 #### Example
 
@@ -5805,7 +5803,7 @@ button.dispatchEvent(clickEvent);
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`dispatchEvent`](../../pixi-js/classes/Text.md#dispatchevent)
+`PIXI.Text.dispatchEvent`
 
 ***
 
@@ -5831,7 +5829,7 @@ Calls each of the listeners registered for a given event.
 
 ##### args
 
-...[`ArgumentMap`](../../pixi-js/namespaces/EventEmitter/type-aliases/ArgumentMap.md)\<[`ContainerEvents`](../../pixi-js/interfaces/ContainerEvents.md)\<[`ContainerChild`](../../pixi-js/type-aliases/ContainerChild.md)\> & `AnyEvent`\>\[`Extract`\<`T`, keyof ContainerEvents\<ContainerChild\> \| keyof AnyEvent\>\]
+...`ArgumentMap`\<`ContainerEvents`\<`ContainerChild`\> & `AnyEvent`\>\[`Extract`\<`T`, keyof ContainerEvents\<ContainerChild\> \| keyof AnyEvent\>\]
 
 #### Returns
 
@@ -5861,7 +5859,7 @@ The transform of the container will also be handled on the GPU rather than the C
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`enableRenderGroup`](../../pixi-js/classes/Text.md#enablerendergroup)
+`PIXI.Text.enableRenderGroup`
 
 ***
 
@@ -5886,7 +5884,7 @@ listeners.
 
 ### getBounds()
 
-> **getBounds**(`skipUpdate?`, `bounds?`): [`Bounds`](../../pixi-js/classes/Bounds.md)
+> **getBounds**(`skipUpdate?`, `bounds?`): `Bounds`
 
 Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/measureMixin.d.ts:88
 
@@ -5905,13 +5903,13 @@ Setting to `true` will stop the transforms of the scene graph from
 
 ##### bounds?
 
-[`Bounds`](../../pixi-js/classes/Bounds.md)
+`Bounds`
 
 Optional bounds to store the result of the bounds calculation
 
 #### Returns
 
-[`Bounds`](../../pixi-js/classes/Bounds.md)
+`Bounds`
 
 The minimum axis-aligned rectangle in world space that fits around this object
 
@@ -5939,12 +5937,12 @@ const fastBounds = sprite.getBounds(true);
 
 #### See
 
- - [Container#getLocalBounds](../../pixi-js/interfaces/MeasureMixin.md#getlocalbounds) For untransformed bounds
- - [Bounds](../../pixi-js/classes/Bounds.md) For bounds properties
+ - [Container#getLocalBounds](VideoSprite.md#getlocalbounds) For untransformed bounds
+ - Bounds For bounds properties
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`getBounds`](../../pixi-js/classes/Text.md#getbounds)
+`PIXI.Text.getBounds`
 
 ***
 
@@ -5960,7 +5958,7 @@ Returns the child at the specified index.
 
 ##### U
 
-`U` *extends* [`ContainerChild`](../../pixi-js/type-aliases/ContainerChild.md)
+`U` *extends* `ContainerChild`
 
 #### Parameters
 
@@ -6004,13 +6002,13 @@ If index is out of bounds
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`getChildAt`](../../pixi-js/classes/Text.md#getchildat)
+`PIXI.Text.getChildAt`
 
 ***
 
 ### getChildByLabel()
 
-> **getChildByLabel**(`label`, `deep?`): [`Container`](../../pixi-js/classes/Container.md)\<[`ContainerChild`](../../pixi-js/type-aliases/ContainerChild.md)\> \| `null`
+> **getChildByLabel**(`label`, `deep?`): `Container`\<`ContainerChild`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/findMixin.d.ts:53
 
@@ -6033,7 +6031,7 @@ Whether to search recursively through children
 
 #### Returns
 
-[`Container`](../../pixi-js/classes/Container.md)\<[`ContainerChild`](../../pixi-js/type-aliases/ContainerChild.md)\> \| `null`
+`Container`\<`ContainerChild`\> \| `null`
 
 The first child with the specified label, or null if none found
 
@@ -6052,18 +6050,18 @@ const deepChild = container.getChildByLabel('powerup', true);
 
 #### See
 
- - [Container#getChildrenByLabel](../../pixi-js/classes/Container.md#getchildrenbylabel) For finding all matches
- - [Container#label](../../pixi-js/classes/DOMContainer.md#label) For setting labels
+ - [Container#getChildrenByLabel](Container.md#getchildrenbylabel) For finding all matches
+ - [Container#label](VideoSprite.md#label) For setting labels
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`getChildByLabel`](../../pixi-js/classes/Text.md#getchildbylabel)
+`PIXI.Text.getChildByLabel`
 
 ***
 
 ### ~~getChildByName()~~
 
-> **getChildByName**(`label`, `deep?`): [`Container`](../../pixi-js/classes/Container.md)\<[`ContainerChild`](../../pixi-js/type-aliases/ContainerChild.md)\> \| `null`
+> **getChildByName**(`label`, `deep?`): `Container`\<`ContainerChild`\> \| `null`
 
 Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/findMixin.d.ts:32
 
@@ -6083,7 +6081,7 @@ Whether to search recursively
 
 #### Returns
 
-[`Container`](../../pixi-js/classes/Container.md)\<[`ContainerChild`](../../pixi-js/type-aliases/ContainerChild.md)\> \| `null`
+`Container`\<`ContainerChild`\> \| `null`
 
 The child with the specified name.
 
@@ -6097,7 +6095,7 @@ Container#getChildByLabel
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`getChildByName`](../../pixi-js/classes/Text.md#getchildbyname)
+`PIXI.Text.getChildByName`
 
 ***
 
@@ -6113,7 +6111,7 @@ Returns the index position of a child Container instance.
 
 ##### child
 
-[`ContainerChild`](../../pixi-js/type-aliases/ContainerChild.md)
+`ContainerChild`
 
 The Container instance to identify
 
@@ -6149,13 +6147,13 @@ If child is not in this container
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`getChildIndex`](../../pixi-js/classes/Text.md#getchildindex)
+`PIXI.Text.getChildIndex`
 
 ***
 
 ### getChildrenByLabel()
 
-> **getChildrenByLabel**(`label`, `deep?`, `out?`): [`Container`](../../pixi-js/classes/Container.md)\<[`ContainerChild`](../../pixi-js/type-aliases/ContainerChild.md)\>[]
+> **getChildrenByLabel**(`label`, `deep?`, `out?`): `Container`\<`ContainerChild`\>[]
 
 Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/findMixin.d.ts:74
 
@@ -6178,13 +6176,13 @@ Whether to search recursively through children
 
 ##### out?
 
-[`Container`](../../pixi-js/classes/Container.md)\<[`ContainerChild`](../../pixi-js/type-aliases/ContainerChild.md)\>[]
+`Container`\<`ContainerChild`\>[]
 
 Optional array to store matching children in
 
 #### Returns
 
-[`Container`](../../pixi-js/classes/Container.md)\<[`ContainerChild`](../../pixi-js/type-aliases/ContainerChild.md)\>[]
+`Container`\<`ContainerChild`\>[]
 
 An array of children with the specified label
 
@@ -6202,18 +6200,18 @@ container.getChildrenByLabel('button', true, buttons);
 
 #### See
 
- - [Container#getChildByLabel](../../pixi-js/classes/Container.md#getchildbylabel) For finding first match
- - [Container#label](../../pixi-js/classes/DOMContainer.md#label) For setting labels
+ - [Container#getChildByLabel](Container.md#getchildbylabel) For finding first match
+ - [Container#label](VideoSprite.md#label) For setting labels
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`getChildrenByLabel`](../../pixi-js/classes/Text.md#getchildrenbylabel)
+`PIXI.Text.getChildrenByLabel`
 
 ***
 
 ### getFastGlobalBounds()
 
-> **getFastGlobalBounds**(`factorRenderLayers?`, `bounds?`): [`Bounds`](../../pixi-js/classes/Bounds.md)
+> **getFastGlobalBounds**(`factorRenderLayers?`, `bounds?`): `Bounds`
 
 Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/getFastGlobalBoundsMixin.d.ts:23
 
@@ -6234,13 +6232,13 @@ A flag indicating whether to consider render layers in the calculation.
 
 ##### bounds?
 
-[`Bounds`](../../pixi-js/classes/Bounds.md)
+`Bounds`
 
 The output bounds object to store the result. If not provided, a new one is created.
 
 #### Returns
 
-[`Bounds`](../../pixi-js/classes/Bounds.md)
+`Bounds`
 
 The computed bounds.
 
@@ -6248,7 +6246,7 @@ The computed bounds.
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`getFastGlobalBounds`](../../pixi-js/classes/Text.md#getfastglobalbounds)
+`PIXI.Text.getFastGlobalBounds`
 
 ***
 
@@ -6288,13 +6286,13 @@ const cachedAlpha = container.getGlobalAlpha(true);
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`getGlobalAlpha`](../../pixi-js/classes/Text.md#getglobalalpha)
+`PIXI.Text.getGlobalAlpha`
 
 ***
 
 ### getGlobalPosition()
 
-> **getGlobalPosition**(`point?`, `skipUpdate?`): [`Point`](../../pixi-js/classes/Point.md)
+> **getGlobalPosition**(`point?`, `skipUpdate?`): `Point`
 
 Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/toLocalGlobalMixin.d.ts:36
 
@@ -6304,7 +6302,7 @@ Returns the global position of the container, taking into account the container 
 
 ##### point?
 
-[`Point`](../../pixi-js/classes/Point.md)
+`Point`
 
 The optional point to write the global value to
 
@@ -6316,7 +6314,7 @@ Should we skip the update transform
 
 #### Returns
 
-[`Point`](../../pixi-js/classes/Point.md)
+`Point`
 
 The updated point
 
@@ -6337,12 +6335,12 @@ const fastPos = container.getGlobalPosition(undefined, true);
 
 #### See
 
- - [Container#toGlobal](../../pixi-js/interfaces/ToLocalGlobalMixin.md#toglobal) For converting specific points
- - [Container#toLocal](../../pixi-js/interfaces/ToLocalGlobalMixin.md#tolocal) For converting to local space
+ - [Container#toGlobal](VideoSprite.md#toglobal) For converting specific points
+ - [Container#toLocal](VideoSprite.md#tolocal) For converting to local space
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`getGlobalPosition`](../../pixi-js/classes/Text.md#getglobalposition)
+`PIXI.Text.getGlobalPosition`
 
 ***
 
@@ -6382,13 +6380,13 @@ const cachedTint = container.getGlobalTint(true);
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`getGlobalTint`](../../pixi-js/classes/Text.md#getglobaltint)
+`PIXI.Text.getGlobalTint`
 
 ***
 
 ### getGlobalTransform()
 
-> **getGlobalTransform**(`matrix?`, `skipUpdate?`): [`Matrix`](../../pixi-js/classes/Matrix.md)
+> **getGlobalTransform**(`matrix?`, `skipUpdate?`): `Matrix`
 
 Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/getGlobalMixin.d.ts:56
 
@@ -6398,7 +6396,7 @@ Returns the global transform matrix of the container within the scene.
 
 ##### matrix?
 
-[`Matrix`](../../pixi-js/classes/Matrix.md)
+`Matrix`
 
 Optional matrix to store the result. If not provided, a new Matrix will be created.
 
@@ -6412,7 +6410,7 @@ Performance optimization flag:
 
 #### Returns
 
-[`Matrix`](../../pixi-js/classes/Matrix.md)
+`Matrix`
 
 The resulting transformation matrix (either the input matrix or a new one)
 
@@ -6432,13 +6430,13 @@ container.getGlobalTransform(existingMatrix);
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`getGlobalTransform`](../../pixi-js/classes/Text.md#getglobaltransform)
+`PIXI.Text.getGlobalTransform`
 
 ***
 
 ### getLocalBounds()
 
-> **getLocalBounds**(): [`Bounds`](../../pixi-js/classes/Bounds.md)
+> **getLocalBounds**(): `Bounds`
 
 Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/measureMixin.d.ts:58
 
@@ -6447,7 +6445,7 @@ Uses cached values when possible for better performance.
 
 #### Returns
 
-[`Bounds`](../../pixi-js/classes/Bounds.md)
+`Bounds`
 
 The bounding area
 
@@ -6464,35 +6462,35 @@ console.log(bounds === cachedBounds); // true
 
 #### See
 
- - [Container#getBounds](../../pixi-js/interfaces/MeasureMixin.md#getbounds) For world space bounds
- - [Bounds](../../pixi-js/classes/Bounds.md) For bounds properties
+ - [Container#getBounds](VideoSprite.md#getbounds) For world space bounds
+ - Bounds For bounds properties
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`getLocalBounds`](../../pixi-js/classes/Text.md#getlocalbounds)
+`PIXI.Text.getLocalBounds`
 
 ***
 
 ### getSize()
 
-> **getSize**(`out?`): [`Size`](../../pixi-js/interfaces/Size.md)
+> **getSize**(`out?`): `Size`
 
 Defined in: node\_modules/pixi.js/lib/scene/text/AbstractText.d.ts:426
 
-Retrieves the size of the Text as a [Size][Size](../../pixi-js/interfaces/Size.md) object based on the texture dimensions and scale.
+Retrieves the size of the Text as a [Size]Size object based on the texture dimensions and scale.
 This is faster than getting width and height separately as it only calculates the bounds once.
 
 #### Parameters
 
 ##### out?
 
-[`Size`](../../pixi-js/interfaces/Size.md)
+`Size`
 
 Optional object to store the size in, to avoid allocating a new object
 
 #### Returns
 
-[`Size`](../../pixi-js/interfaces/Size.md)
+`Size`
 
 The size of the Sprite
 
@@ -6520,7 +6518,7 @@ text.getSize(reuseSize);
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`getSize`](../../pixi-js/classes/Text.md#getsize)
+`PIXI.Text.getSize`
 
 ***
 
@@ -6622,7 +6620,7 @@ Defined in: node\_modules/eventemitter3/index.d.ts:69
 
 > **on**\<`T`\>(`event`, `fn`, `context?`): `this`
 
-Defined in: [src/canvas/components/Text.ts:64](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Text.ts#L64)
+Defined in: [src/canvas/components/Text.ts:64](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Text.ts#L64)
 
 Add a listener for a given event.
 
@@ -6712,7 +6710,7 @@ Defined in: node\_modules/pixi.js/lib/scene/text/AbstractText.d.ts:470
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`onViewUpdate`](../../pixi-js/classes/Text.md#onviewupdate)
+`PIXI.Text.onViewUpdate`
 
 ***
 
@@ -6720,7 +6718,7 @@ Defined in: node\_modules/pixi.js/lib/scene/text/AbstractText.d.ts:470
 
 > `protected` **reloadPosition**(): `void`
 
-Defined in: [src/canvas/components/Text.ts:225](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Text.ts#L225)
+Defined in: [src/canvas/components/Text.ts:225](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Text.ts#L225)
 
 #### Returns
 
@@ -6765,7 +6763,7 @@ When removing multiple children, events will be triggered for each child in sequ
 
 ##### U
 
-`U` *extends* [`ContainerChild`](../../pixi-js/type-aliases/ContainerChild.md)[]
+`U` *extends* `ContainerChild`[]
 
 #### Parameters
 
@@ -6802,7 +6800,7 @@ sprite.texture = newTexture;
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`removeChild`](../../pixi-js/classes/Text.md#removechild)
+`PIXI.Text.removeChild`
 
 ***
 
@@ -6818,7 +6816,7 @@ Removes a child from the specified index position.
 
 ##### U
 
-`U` *extends* [`ContainerChild`](../../pixi-js/type-aliases/ContainerChild.md)
+`U` *extends* `ContainerChild`
 
 #### Parameters
 
@@ -6862,13 +6860,13 @@ If index is out of bounds
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`removeChildAt`](../../pixi-js/classes/Text.md#removechildat)
+`PIXI.Text.removeChildAt`
 
 ***
 
 ### removeChildren()
 
-> **removeChildren**(`beginIndex?`, `endIndex?`): [`ContainerChild`](../../pixi-js/type-aliases/ContainerChild.md)[]
+> **removeChildren**(`beginIndex?`, `endIndex?`): `ContainerChild`[]
 
 Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/childrenHelperMixin.d.ts:37
 
@@ -6890,7 +6888,7 @@ The ending position. Default is container size
 
 #### Returns
 
-[`ContainerChild`](../../pixi-js/type-aliases/ContainerChild.md)[]
+`ContainerChild`[]
 
 List of removed children
 
@@ -6922,7 +6920,7 @@ If begin/end indexes are invalid
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`removeChildren`](../../pixi-js/classes/Text.md#removechildren)
+`PIXI.Text.removeChildren`
 
 ***
 
@@ -6959,7 +6957,7 @@ The listener callback or object.
 
 ###### options?
 
-[`RemoveListenerOptions`](../../pixi-js/type-aliases/RemoveListenerOptions.md)
+`RemoveListenerOptions`
 
 The original listener options.
 This is required to deregister a capture phase listener.
@@ -6970,7 +6968,7 @@ This is required to deregister a capture phase listener.
 
 ##### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`removeEventListener`](../../pixi-js/classes/Text.md#removeeventlistener)
+`PIXI.Text.removeEventListener`
 
 #### Call Signature
 
@@ -6990,7 +6988,7 @@ Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:1083
 
 ###### options?
 
-[`RemoveListenerOptions`](../../pixi-js/type-aliases/RemoveListenerOptions.md)
+`RemoveListenerOptions`
 
 ##### Returns
 
@@ -6998,7 +6996,7 @@ Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:1083
 
 ##### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`removeEventListener`](../../pixi-js/classes/Text.md#removeeventlistener)
+`PIXI.Text.removeEventListener`
 
 ***
 
@@ -7033,7 +7031,7 @@ if (sprite.parent) {
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`removeFromParent`](../../pixi-js/classes/Text.md#removefromparent)
+`PIXI.Text.removeFromParent`
 
 ***
 
@@ -7092,7 +7090,7 @@ This ensures that the visual position and rotation of the children remain the sa
 
 ##### U
 
-`U` *extends* [`ContainerChild`](../../pixi-js/type-aliases/ContainerChild.md)[]
+`U` *extends* `ContainerChild`[]
 
 #### Parameters
 
@@ -7129,7 +7127,7 @@ newContainer.reparentChild(...batch);
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`reparentChild`](../../pixi-js/classes/Text.md#reparentchild)
+`PIXI.Text.reparentChild`
 
 ***
 
@@ -7146,7 +7144,7 @@ This ensures that the visual position and rotation of the child remain the same 
 
 ##### U
 
-`U` *extends* [`ContainerChild`](../../pixi-js/type-aliases/ContainerChild.md)
+`U` *extends* `ContainerChild`
 
 #### Parameters
 
@@ -7189,7 +7187,7 @@ If index is out of bounds
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`reparentChildAt`](../../pixi-js/classes/Text.md#reparentchildat)
+`PIXI.Text.reparentChildAt`
 
 ***
 
@@ -7205,11 +7203,11 @@ Replace a child in the container with a new child. Copying the local transform f
 
 ##### U
 
-`U` *extends* [`ContainerChild`](../../pixi-js/type-aliases/ContainerChild.md)
+`U` *extends* `ContainerChild`
 
 ##### T
 
-`T` *extends* [`ContainerChild`](../../pixi-js/type-aliases/ContainerChild.md)
+`T` *extends* `ContainerChild`
 
 #### Parameters
 
@@ -7231,7 +7229,7 @@ The new child to add.
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`replaceChild`](../../pixi-js/classes/Text.md#replacechild)
+`PIXI.Text.replaceChild`
 
 ***
 
@@ -7247,7 +7245,7 @@ Changes the position of an existing child in the container.
 
 ##### child
 
-[`ContainerChild`](../../pixi-js/type-aliases/ContainerChild.md)
+`ContainerChild`
 
 The child Container instance to reposition
 
@@ -7291,7 +7289,7 @@ If child is not in container
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`setChildIndex`](../../pixi-js/classes/Text.md#setchildindex)
+`PIXI.Text.setChildIndex`
 
 ***
 
@@ -7308,7 +7306,7 @@ Extracts position, scale, rotation, and skew from a transformation matrix.
 
 ##### matrix
 
-[`Matrix`](../../pixi-js/classes/Matrix.md)
+`Matrix`
 
 The matrix to use for updating the transform
 
@@ -7341,11 +7339,11 @@ container.setFromMatrix(Matrix.IDENTITY);
 #### See
 
  - [Container#updateTransform](Container.md#updatetransform) For property-based updates
- - [Matrix#decompose](../../pixi-js/classes/Matrix.md#decompose) For matrix decomposition details
+ - Matrix#decompose For matrix decomposition details
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`setFromMatrix`](../../pixi-js/classes/Text.md#setfrommatrix)
+`PIXI.Text.setFromMatrix`
 
 ***
 
@@ -7362,7 +7360,7 @@ Allows for more detailed control over masking behavior compared to the mask prop
 
 ##### options
 
-`Partial`\<[`MaskOptionsAndMask`](../../pixi-js/interfaces/MaskOptionsAndMask.md)\>
+`Partial`\<`MaskOptionsAndMask`\>
 
 Configuration options for the mask
 
@@ -7399,13 +7397,13 @@ sprite.setMask({ mask: null });
 
 #### See
 
- - [Container#mask](../../pixi-js/interfaces/EffectsMixin.md#mask) For simple masking
- - [MaskOptionsAndMask](../../pixi-js/interfaces/MaskOptionsAndMask.md) For full options API
- - [MaskOptions#channel](../../pixi-js/interfaces/MaskOptions.md#channel) For channel selection
+ - [Container#mask](VideoSprite.md#mask) For simple masking
+ - MaskOptionsAndMask For full options API
+ - MaskOptions#channel For channel selection
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`setMask`](../../pixi-js/classes/Text.md#setmask)
+`PIXI.Text.setMask`
 
 ***
 
@@ -7413,7 +7411,7 @@ sprite.setMask({ mask: null });
 
 > **setMemory**(`value`): `Promise`\<`void`\>
 
-Defined in: [src/canvas/components/Text.ts:59](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/components/Text.ts#L59)
+Defined in: [src/canvas/components/Text.ts:59](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/components/Text.ts#L59)
 
 This method set the memory of the canvas element.
 
@@ -7450,9 +7448,9 @@ This is faster than setting width and height separately as it only recalculates 
 
 ##### value
 
-`number` \| [`Optional`](../../pixi-js/type-aliases/Optional.md)\<[`Size`](../../pixi-js/interfaces/Size.md), `"height"`\>
+`number` \| `Optional`\<`Size`, `"height"`\>
 
-This can be either a number or a [Size](../../pixi-js/interfaces/Size.md) object
+This can be either a number or a Size object
 
 ##### height?
 
@@ -7491,7 +7489,7 @@ text.setSize({
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`setSize`](../../pixi-js/classes/Text.md#setsize)
+`PIXI.Text.setSize`
 
 ***
 
@@ -7507,7 +7505,7 @@ Swaps the position of 2 Containers within this container.
 
 ##### U
 
-`U` *extends* [`ContainerChild`](../../pixi-js/type-aliases/ContainerChild.md)
+`U` *extends* `ContainerChild`
 
 #### Parameters
 
@@ -7559,7 +7557,7 @@ If either child is not in container
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`swapChildren`](../../pixi-js/classes/Text.md#swapchildren)
+`PIXI.Text.swapChildren`
 
 ***
 
@@ -7576,13 +7574,13 @@ Takes into account the container hierarchy and transforms.
 
 ##### P
 
-`P` *extends* [`PointData`](../../pixi-js/interfaces/PointData.md) = [`Point`](../../pixi-js/classes/Point.md)
+`P` *extends* `PointData` = `Point`
 
 #### Parameters
 
 ##### position
 
-[`PointData`](../../pixi-js/interfaces/PointData.md)
+`PointData`
 
 The local point to convert
 
@@ -7625,12 +7623,12 @@ const fastPoint = container.toGlobal(
 
 #### See
 
- - [Container#toLocal](../../pixi-js/interfaces/ToLocalGlobalMixin.md#tolocal) For reverse conversion
- - [Container#getGlobalPosition](../../pixi-js/interfaces/ToLocalGlobalMixin.md#getglobalposition) For container position
+ - [Container#toLocal](VideoSprite.md#tolocal) For reverse conversion
+ - [Container#getGlobalPosition](VideoSprite.md#getglobalposition) For container position
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`toGlobal`](../../pixi-js/classes/Text.md#toglobal)
+`PIXI.Text.toGlobal`
 
 ***
 
@@ -7647,19 +7645,19 @@ Converts coordinates from any coordinate space to this container's local coordin
 
 ##### P
 
-`P` *extends* [`PointData`](../../pixi-js/interfaces/PointData.md) = [`Point`](../../pixi-js/classes/Point.md)
+`P` *extends* `PointData` = `Point`
 
 #### Parameters
 
 ##### position
 
-[`PointData`](../../pixi-js/interfaces/PointData.md)
+`PointData`
 
 The world origin to calculate from
 
 ##### from?
 
-[`Container`](../../pixi-js/classes/Container.md)\<[`ContainerChild`](../../pixi-js/type-aliases/ContainerChild.md)\>
+`Container`\<`ContainerChild`\>
 
 The Container to calculate the global position from
 
@@ -7709,12 +7707,12 @@ const fastLocal = container.toLocal(
 
 #### See
 
- - [Container#toGlobal](../../pixi-js/interfaces/ToLocalGlobalMixin.md#toglobal) For reverse conversion
- - [Container#getGlobalPosition](../../pixi-js/interfaces/ToLocalGlobalMixin.md#getglobalposition) For container position
+ - [Container#toGlobal](VideoSprite.md#toglobal) For reverse conversion
+ - [Container#getGlobalPosition](VideoSprite.md#getglobalposition) For container position
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`toLocal`](../../pixi-js/classes/Text.md#tolocal)
+`PIXI.Text.toLocal`
 
 ***
 
@@ -7732,7 +7730,7 @@ Unloads the GPU data from the view.
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`unload`](../../pixi-js/classes/Text.md#unload)
+`PIXI.Text.unload`
 
 ***
 
@@ -7750,7 +7748,7 @@ Updates the local transform.
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`updateLocalTransform`](../../pixi-js/classes/Text.md#updatelocaltransform)
+`PIXI.Text.updateLocalTransform`
 
 ***
 
@@ -7767,7 +7765,7 @@ Allows partial updates of transform properties for optimized manipulation.
 
 ##### opts
 
-`Partial`\<[`UpdateTransformOptions`](../../pixi-js/interfaces/UpdateTransformOptions.md)\>
+`Partial`\<`UpdateTransformOptions`\>
 
 Transform options to update
 
@@ -7806,11 +7804,11 @@ button.updateTransform({
 #### See
 
  - [Container#setFromMatrix](Container.md#setfrommatrix) For matrix-based transforms
- - [Container#position](../../pixi-js/classes/Container.md#position) For direct position access
+ - [Container#position](../interfaces/CanvasBaseInterface.md#position) For direct position access
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`updateTransform`](../../pixi-js/classes/Text.md#updatetransform)
+`PIXI.Text.updateTransform`
 
 ***
 
@@ -7826,7 +7824,7 @@ Mixes all enumerable properties and methods from a source object to Container.
 
 ##### source
 
-[`Dict`](../../pixi-js/type-aliases/Dict.md)\<`any`\>
+`Dict`\<`any`\>
 
 The source of properties and methods to mix in.
 
@@ -7840,4 +7838,4 @@ since 8.8.0
 
 #### Inherited from
 
-[`Text`](../../pixi-js/classes/Text.md).[`mixin`](../../pixi-js/classes/Text.md#mixin)
+`PIXI.Text.mixin`

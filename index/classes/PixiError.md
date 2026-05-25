@@ -6,7 +6,7 @@
 
 # Class: PixiError
 
-Defined in: [src/core/PixiError.ts:5](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/core/PixiError.ts#L5)
+Defined in: [src/core/PixiError.ts:5](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/core/PixiError.ts#L5)
 
 ## Extends
 
@@ -18,7 +18,7 @@ Defined in: [src/core/PixiError.ts:5](https://github.com/DRincs-Productions/pixi
 
 > **new PixiError**(`code`, `message`): `PixiError`
 
-Defined in: [src/core/PixiError.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/core/PixiError.ts#L7)
+Defined in: [src/core/PixiError.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/core/PixiError.ts#L7)
 
 #### Parameters
 
@@ -42,7 +42,7 @@ Defined in: [src/core/PixiError.ts:7](https://github.com/DRincs-Productions/pixi
 
 > **new PixiError**(`code`, `message`, `type`, `data`, `parent?`): `PixiError`
 
-Defined in: [src/core/PixiError.ts:8](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/core/PixiError.ts#L8)
+Defined in: [src/core/PixiError.ts:8](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/core/PixiError.ts#L8)
 
 #### Parameters
 
@@ -60,7 +60,7 @@ Defined in: [src/core/PixiError.ts:8](https://github.com/DRincs-Productions/pixi
 
 ##### data
 
-[`CanvasBaseItemMemory`](../interfaces/CanvasBaseItemMemory.md) \| [`CanvasBaseItemMemory`](../interfaces/CanvasBaseItemMemory.md) & [`ContainerOptions`](../../pixi-js/interfaces/ContainerOptions.md)\<[`ContainerChild`](../../pixi-js/type-aliases/ContainerChild.md)\>
+[`CanvasBaseItemMemory`](../interfaces/CanvasBaseItemMemory.md) \| [`CanvasBaseItemMemory`](../interfaces/CanvasBaseItemMemory.md) & `ContainerOptions`\<`ContainerChild`\>
 
 ##### parent?
 
@@ -80,7 +80,7 @@ Defined in: [src/core/PixiError.ts:8](https://github.com/DRincs-Productions/pixi
 
 > `optional` **canvasElementInfo?**: [`CanvasBaseItemMemory`](../interfaces/CanvasBaseItemMemory.md)
 
-Defined in: [src/core/PixiError.ts:32](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/core/PixiError.ts#L32)
+Defined in: [src/core/PixiError.ts:32](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/core/PixiError.ts#L32)
 
 ***
 
@@ -100,7 +100,7 @@ Defined in: node\_modules/typescript/lib/lib.es2022.error.d.ts:26
 
 > **code**: [`ErrorCodeType`](../type-aliases/ErrorCodeType.md)
 
-Defined in: [src/core/PixiError.ts:6](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/core/PixiError.ts#L6)
+Defined in: [src/core/PixiError.ts:6](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/core/PixiError.ts#L6)
 
 ***
 
@@ -132,7 +132,7 @@ Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1076
 
 > `optional` **parent?**: [`CanvasBaseItem`](CanvasBaseItem.md)\<`any`\>
 
-Defined in: [src/core/PixiError.ts:33](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/core/PixiError.ts#L33)
+Defined in: [src/core/PixiError.ts:33](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/core/PixiError.ts#L33)
 
 ***
 

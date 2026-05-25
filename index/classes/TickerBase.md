@@ -6,7 +6,7 @@
 
 # Abstract Class: TickerBase\<TArgs\>
 
-Defined in: [src/canvas/tickers/classes/TickerBase.ts:44](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/tickers/classes/TickerBase.ts#L44)
+Defined in: [src/canvas/tickers/classes/TickerBase.ts:44](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/tickers/classes/TickerBase.ts#L44)
 
 A class is used to create a ticker element to add into a Pixi Application.
 You can use [()](../interfaces/CanvasManagerInterface.md#addticker) to add this element into the application.
@@ -59,7 +59,7 @@ The type of the arguments that you want to pass to the ticker.
 
 > **new TickerBase**\<`TArgs`\>(`args`, `options?`): `TickerBase`\<`TArgs`\>
 
-Defined in: [src/canvas/tickers/classes/TickerBase.ts:49](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/tickers/classes/TickerBase.ts#L49)
+Defined in: [src/canvas/tickers/classes/TickerBase.ts:49](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/tickers/classes/TickerBase.ts#L49)
 
 #### Parameters
 
@@ -111,7 +111,7 @@ undefined
 
 ###### priority?
 
-[`UPDATE_PRIORITY`](../../pixi-js/enumerations/UPDATE_PRIORITY.md)
+`UPDATE_PRIORITY`
 
 The priority of the ticker.
 
@@ -131,7 +131,7 @@ UPDATE_PRIORITY.NORMAL
 
 > `readonly` **alias**: `string`
 
-Defined in: [src/canvas/tickers/classes/TickerBase.ts:83](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/tickers/classes/TickerBase.ts#L83)
+Defined in: [src/canvas/tickers/classes/TickerBase.ts:83](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/tickers/classes/TickerBase.ts#L83)
 
 Get the alias of the ticker class. This variable is used in the system to get the ticker class by id, [RegisteredTickers.getInstance](../namespaces/RegisteredTickers/functions/getInstance.md)
 
@@ -145,7 +145,7 @@ Get the alias of the ticker class. This variable is used in the system to get th
 
 > **args**: `TArgs`
 
-Defined in: [src/canvas/tickers/classes/TickerBase.ts:85](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/tickers/classes/TickerBase.ts#L85)
+Defined in: [src/canvas/tickers/classes/TickerBase.ts:85](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/tickers/classes/TickerBase.ts#L85)
 
 Arguments to pass to the ticker
 
@@ -159,7 +159,7 @@ Arguments to pass to the ticker
 
 > **canvasElementAliases**: `string`[] = `[]`
 
-Defined in: [src/canvas/tickers/classes/TickerBase.ts:89](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/tickers/classes/TickerBase.ts#L89)
+Defined in: [src/canvas/tickers/classes/TickerBase.ts:89](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/tickers/classes/TickerBase.ts#L89)
 
 The aliases of the canvas elements that are connected to this ticker
 
@@ -173,7 +173,7 @@ The aliases of the canvas elements that are connected to this ticker
 
 > `optional` **duration?**: `number`
 
-Defined in: [src/canvas/tickers/classes/TickerBase.ts:86](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/tickers/classes/TickerBase.ts#L86)
+Defined in: [src/canvas/tickers/classes/TickerBase.ts:86](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/tickers/classes/TickerBase.ts#L86)
 
 Duration in seconds to run the ticker
 
@@ -187,7 +187,7 @@ Duration in seconds to run the ticker
 
 > `protected` `optional` **fnValue?**: () => `void`
 
-Defined in: [src/canvas/tickers/classes/TickerBase.ts:115](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/tickers/classes/TickerBase.ts#L115)
+Defined in: [src/canvas/tickers/classes/TickerBase.ts:115](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/tickers/classes/TickerBase.ts#L115)
 
 #### Returns
 
@@ -199,7 +199,7 @@ Defined in: [src/canvas/tickers/classes/TickerBase.ts:115](https://github.com/DR
 
 > `readonly` **id**: `string`
 
-Defined in: [src/canvas/tickers/classes/TickerBase.ts:84](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/tickers/classes/TickerBase.ts#L84)
+Defined in: [src/canvas/tickers/classes/TickerBase.ts:84](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/tickers/classes/TickerBase.ts#L84)
 
 The id of the ticker. Must be unique for each ticker instance.
 
@@ -211,9 +211,9 @@ The id of the ticker. Must be unique for each ticker instance.
 
 ### priority?
 
-> `optional` **priority?**: [`UPDATE_PRIORITY`](../../pixi-js/enumerations/UPDATE_PRIORITY.md)
+> `optional` **priority?**: `UPDATE_PRIORITY`
 
-Defined in: [src/canvas/tickers/classes/TickerBase.ts:87](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/tickers/classes/TickerBase.ts#L87)
+Defined in: [src/canvas/tickers/classes/TickerBase.ts:87](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/tickers/classes/TickerBase.ts#L87)
 
 Priority of the ticker
 
@@ -225,9 +225,9 @@ Priority of the ticker
 
 ### ticker
 
-> `protected` **ticker**: [`Ticker`](../../pixi-js/classes/Ticker.md)
+> `protected` **ticker**: [`TickerValue`](../interfaces/TickerValue.md)
 
-Defined in: [src/canvas/tickers/classes/TickerBase.ts:88](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/tickers/classes/TickerBase.ts#L88)
+Defined in: [src/canvas/tickers/classes/TickerBase.ts:88](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/tickers/classes/TickerBase.ts#L88)
 
 ## Accessors
 
@@ -237,7 +237,7 @@ Defined in: [src/canvas/tickers/classes/TickerBase.ts:88](https://github.com/DRi
 
 > **get** **paused**(): `boolean`
 
-Defined in: [src/canvas/tickers/classes/TickerBase.ts:140](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/tickers/classes/TickerBase.ts#L140)
+Defined in: [src/canvas/tickers/classes/TickerBase.ts:140](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/tickers/classes/TickerBase.ts#L140)
 
 Checks if the ticker is paused.
 
@@ -259,7 +259,7 @@ Checks if the ticker is paused.
 
 > **complete**(`_options?`): `void`
 
-Defined in: [src/canvas/tickers/classes/TickerBase.ts:116](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/tickers/classes/TickerBase.ts#L116)
+Defined in: [src/canvas/tickers/classes/TickerBase.ts:116](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/tickers/classes/TickerBase.ts#L116)
 
 Completes the animation and applies the final state.
 
@@ -285,7 +285,7 @@ Completes the animation and applies the final state.
 
 > `abstract` **fn**(`_ticker`, `_args`, `_alias`, `_tickerId`): `void`
 
-Defined in: [src/canvas/tickers/classes/TickerBase.ts:109](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/tickers/classes/TickerBase.ts#L109)
+Defined in: [src/canvas/tickers/classes/TickerBase.ts:109](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/tickers/classes/TickerBase.ts#L109)
 
 The method that will be called every frame.
 This method should be overridden and you can use [()](../interfaces/CanvasManagerInterface.md#add) to get the canvas element of the canvas, and edit them.
@@ -294,7 +294,7 @@ This method should be overridden and you can use [()](../interfaces/CanvasManage
 
 ##### \_ticker
 
-[`Ticker`](../../pixi-js/classes/Ticker.md)
+[`TickerValue`](../interfaces/TickerValue.md)
 
 The ticker that is calling this method
 
@@ -326,7 +326,7 @@ The id of the ticker. You can use this to get the ticker from the [canvas.curren
 
 > **pause**(): `void`
 
-Defined in: [src/canvas/tickers/classes/TickerBase.ts:134](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/tickers/classes/TickerBase.ts#L134)
+Defined in: [src/canvas/tickers/classes/TickerBase.ts:134](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/tickers/classes/TickerBase.ts#L134)
 
 Pauses the animation.
 
@@ -344,7 +344,7 @@ Pauses the animation.
 
 > **play**(): `void`
 
-Defined in: [src/canvas/tickers/classes/TickerBase.ts:137](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/tickers/classes/TickerBase.ts#L137)
+Defined in: [src/canvas/tickers/classes/TickerBase.ts:137](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/tickers/classes/TickerBase.ts#L137)
 
 Plays the animation.
 
@@ -362,7 +362,7 @@ Plays the animation.
 
 > **start**(): `void`
 
-Defined in: [src/canvas/tickers/classes/TickerBase.ts:127](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/tickers/classes/TickerBase.ts#L127)
+Defined in: [src/canvas/tickers/classes/TickerBase.ts:127](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/tickers/classes/TickerBase.ts#L127)
 
 Starts the ticker. This will start the ticker and begin the animation.
 
@@ -380,7 +380,7 @@ Starts the ticker. This will start the ticker and begin the animation.
 
 > **stop**(): `void`
 
-Defined in: [src/canvas/tickers/classes/TickerBase.ts:119](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/canvas/tickers/classes/TickerBase.ts#L119)
+Defined in: [src/canvas/tickers/classes/TickerBase.ts:119](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/canvas/tickers/classes/TickerBase.ts#L119)
 
 Stops the animation at its current state, and prevents it from resuming when the animation is played again.
 

@@ -8,7 +8,7 @@
 
 > **newLabel**\<`T`\>(`id`, `steps`, `props?`): [`Label`](../classes/Label.md)\<`T`\>
 
-Defined in: [src/narration/decorators/newLabel.ts:15](https://github.com/DRincs-Productions/pixi-vn/blob/ed0f0ca19c57c417ef4ad39b8f907aa4aee2e554/src/narration/decorators/newLabel.ts#L15)
+Defined in: [src/narration/decorators/newLabel.ts:15](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/narration/decorators/newLabel.ts#L15)
 
 Creates a new label and registers it in the system.
 **This function must be called at least once at system startup to register the label, otherwise the system cannot be used.**
@@ -25,19 +25,19 @@ Creates a new label and registers it in the system.
 
 `string`
 
-The id of the label, it must be unique
+A unique identifier. Used to reference the `label` in the game (must be unique).
 
 ### steps
 
 [`LabelSteps`](../type-aliases/LabelSteps.md)\<`T`\> \| (() => [`LabelSteps`](../type-aliases/LabelSteps.md)\<`T`\>)
 
-The steps of the label
+An array of functions to be executed in order. To create a dynamic array.
 
 ### props?
 
 [`LabelProps`](../interfaces/LabelProps.md)\<[`Label`](../classes/Label.md)\<`T`\>, `number`\>
 
-The properties of the label
+An object with the `label`'s options
 
 ## Returns
 
