@@ -8,7 +8,7 @@
 
 > `const` **systemPausedAliases**: `Set`\<`string`\>
 
-Defined in: [src/sound/SoundRegistry.ts:19](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/sound/SoundRegistry.ts#L19)
+Defined in: [src/sound/SoundRegistry.ts:19](https://github.com/DRincs-Productions/pixi-vn/blob/6a601da19e06d06e2e0428f9a91b48a739a35ed2/src/sound/SoundRegistry.ts#L19)
 
 Aliases of [mediaInstances](mediaInstances.md) that were paused by `pauseUnsavedAll`.
 Used by `resumeUnsavedAll` to only resume the instances it paused, leaving

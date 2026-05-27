@@ -6,7 +6,7 @@
 
 # Interface: SoundGameState
 
-Defined in: [src/sound/interfaces/SoundGameState.ts:24](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/sound/interfaces/SoundGameState.ts#L24)
+Defined in: [src/sound/interfaces/SoundGameState.ts:24](https://github.com/DRincs-Productions/pixi-vn/blob/6a601da19e06d06e2e0428f9a91b48a739a35ed2/src/sound/interfaces/SoundGameState.ts#L24)
 
 Interface exported sounds
 
@@ -16,7 +16,7 @@ Interface exported sounds
 
 > **mediaInstances**: `object`
 
-Defined in: [src/sound/interfaces/SoundGameState.ts:29](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/sound/interfaces/SoundGameState.ts#L29)
+Defined in: [src/sound/interfaces/SoundGameState.ts:29](https://github.com/DRincs-Productions/pixi-vn/blob/6a601da19e06d06e2e0428f9a91b48a739a35ed2/src/sound/interfaces/SoundGameState.ts#L29)
 
 #### Index Signature
 
@@ -28,7 +28,7 @@ Defined in: [src/sound/interfaces/SoundGameState.ts:29](https://github.com/DRinc
 
 > `optional` **soundsPlaying?**: `object`
 
-Defined in: [src/sound/interfaces/SoundGameState.ts:28](https://github.com/DRincs-Productions/pixi-vn/blob/998c1a75c5978f24c0dc137af5f42b90b2803967/src/sound/interfaces/SoundGameState.ts#L28)
+Defined in: [src/sound/interfaces/SoundGameState.ts:28](https://github.com/DRincs-Productions/pixi-vn/blob/6a601da19e06d06e2e0428f9a91b48a739a35ed2/src/sound/interfaces/SoundGameState.ts#L28)
 
 #### Index Signature
 
