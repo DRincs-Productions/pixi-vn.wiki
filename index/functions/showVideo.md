@@ -8,7 +8,7 @@
 
 > **showVideo**(`alias`, `videoUrl?`, `options?`): `Promise`\<[`VideoSprite`](../classes/VideoSprite.md)\>
 
-Defined in: [src/canvas/functions/video-utility.ts:69](https://github.com/DRincs-Productions/pixi-vn/blob/6a601da19e06d06e2e0428f9a91b48a739a35ed2/src/canvas/functions/video-utility.ts#L69)
+Defined in: [src/canvas/functions/video-utility.ts:69](https://github.com/DRincs-Productions/pixi-vn/blob/39a7ec544efdf8d6b87f5d9d47334141c222ac55/src/canvas/functions/video-utility.ts#L69)
 
 Add and show a video in the canvas. This function is a combination of [addVideo](addVideo.md).
 
@@ -44,7 +44,7 @@ when `videoUrl` is not provided and `alias` is not registered in the asset cache
 
 ## Example
 
-```typescript
+```ts
 let video1 = showVideo("video1", "https://pixijs.com/assets/video1.mp4")
 Assets.add({ alias: "video2", src: "https://pixijs.com/assets/video2.png" })
 let video2 = showVideo("video2")

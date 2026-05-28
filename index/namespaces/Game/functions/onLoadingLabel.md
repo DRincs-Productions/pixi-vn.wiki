@@ -8,7 +8,7 @@
 
 > **onLoadingLabel**(`value`): `void`
 
-Defined in: [src/index.ts:400](https://github.com/DRincs-Productions/pixi-vn/blob/6a601da19e06d06e2e0428f9a91b48a739a35ed2/src/index.ts#L400)
+Defined in: [src/index.ts:400](https://github.com/DRincs-Productions/pixi-vn/blob/39a7ec544efdf8d6b87f5d9d47334141c222ac55/src/index.ts#L400)
 
 Is a function that will be executed in [onStepStart](onStepStart.md) if the id of the step is 0
 and when the user laods a save file.
@@ -27,7 +27,7 @@ It is useful for example to make sure all images used have been cached
 
 ## Example
 
-```typescript
+```ts
 Game.onLoadingLabel(async (stepId, label) => {
     await Assets.load('path/to/image1.png')
     await Assets.load('path/to/image2.png')

@@ -8,7 +8,7 @@
 
 > **values**\<`T`\>(): `T`[]
 
-Defined in: [src/characters/decorators/character-decorator.ts:65](https://github.com/DRincs-Productions/pixi-vn/blob/6a601da19e06d06e2e0428f9a91b48a739a35ed2/src/characters/decorators/character-decorator.ts#L65)
+Defined in: [src/characters/decorators/character-decorator.ts:65](https://github.com/DRincs-Productions/pixi-vn/blob/39a7ec544efdf8d6b87f5d9d47334141c222ac55/src/characters/decorators/character-decorator.ts#L65)
 
 is a function that returns all characters
 
@@ -26,6 +26,6 @@ all characters
 
 ## Example
 
-```typescript
+```ts
 const allCharacters = RegisteredCharacters.values();
 ```

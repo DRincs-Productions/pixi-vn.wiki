@@ -8,7 +8,7 @@
 
 > **CommonTickerProps** = `object`
 
-Defined in: [src/canvas/tickers/types/CommonTickerProps.ts:2](https://github.com/DRincs-Productions/pixi-vn/blob/6a601da19e06d06e2e0428f9a91b48a739a35ed2/src/canvas/tickers/types/CommonTickerProps.ts#L2)
+Defined in: [src/canvas/tickers/types/CommonTickerProps.ts:2](https://github.com/DRincs-Productions/pixi-vn/blob/39a7ec544efdf8d6b87f5d9d47334141c222ac55/src/canvas/tickers/types/CommonTickerProps.ts#L2)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [src/canvas/tickers/types/CommonTickerProps.ts:2](https://github.com
 
 > `optional` **aliasToRemoveAfter?**: `string`[] \| `string`
 
-Defined in: [src/canvas/tickers/types/CommonTickerProps.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/6a601da19e06d06e2e0428f9a91b48a739a35ed2/src/canvas/tickers/types/CommonTickerProps.ts#L7)
+Defined in: [src/canvas/tickers/types/CommonTickerProps.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/39a7ec544efdf8d6b87f5d9d47334141c222ac55/src/canvas/tickers/types/CommonTickerProps.ts#L7)
 
 The alias to remove after the effect is done
 
@@ -32,7 +32,7 @@ The alias to remove after the effect is done
 
 > `optional` **completeOnContinue?**: `boolean`
 
-Defined in: [src/canvas/tickers/types/CommonTickerProps.ts:31](https://github.com/DRincs-Productions/pixi-vn/blob/6a601da19e06d06e2e0428f9a91b48a739a35ed2/src/canvas/tickers/types/CommonTickerProps.ts#L31)
+Defined in: [src/canvas/tickers/types/CommonTickerProps.ts:31](https://github.com/DRincs-Productions/pixi-vn/blob/39a7ec544efdf8d6b87f5d9d47334141c222ac55/src/canvas/tickers/types/CommonTickerProps.ts#L31)
 
 When true, calling [()](../interfaces/NarrationManagerInterface.md#continue) forces the current content to complete before advancing to the next narrative step.
 
@@ -48,7 +48,7 @@ false
 
 > `optional` **forceCompleteBeforeNext?**: `boolean`
 
-Defined in: [src/canvas/tickers/types/CommonTickerProps.ts:26](https://github.com/DRincs-Productions/pixi-vn/blob/6a601da19e06d06e2e0428f9a91b48a739a35ed2/src/canvas/tickers/types/CommonTickerProps.ts#L26)
+Defined in: [src/canvas/tickers/types/CommonTickerProps.ts:26](https://github.com/DRincs-Productions/pixi-vn/blob/39a7ec544efdf8d6b87f5d9d47334141c222ac55/src/canvas/tickers/types/CommonTickerProps.ts#L26)
 
 #### Deprecated
 
@@ -60,7 +60,7 @@ Use [completeOnContinue](#completeoncontinue) instead.
 
 > `optional` **startOnlyIfHaveTexture?**: `boolean`
 
-Defined in: [src/canvas/tickers/types/CommonTickerProps.ts:12](https://github.com/DRincs-Productions/pixi-vn/blob/6a601da19e06d06e2e0428f9a91b48a739a35ed2/src/canvas/tickers/types/CommonTickerProps.ts#L12)
+Defined in: [src/canvas/tickers/types/CommonTickerProps.ts:12](https://github.com/DRincs-Productions/pixi-vn/blob/39a7ec544efdf8d6b87f5d9d47334141c222ac55/src/canvas/tickers/types/CommonTickerProps.ts#L12)
 
 If true, the effect only starts if the canvas element have a texture
 
@@ -76,7 +76,7 @@ false
 
 > `optional` **tickerAliasToResume?**: `string`[] \| `string`
 
-Defined in: [src/canvas/tickers/types/CommonTickerProps.ts:17](https://github.com/DRincs-Productions/pixi-vn/blob/6a601da19e06d06e2e0428f9a91b48a739a35ed2/src/canvas/tickers/types/CommonTickerProps.ts#L17)
+Defined in: [src/canvas/tickers/types/CommonTickerProps.ts:17](https://github.com/DRincs-Productions/pixi-vn/blob/39a7ec544efdf8d6b87f5d9d47334141c222ac55/src/canvas/tickers/types/CommonTickerProps.ts#L17)
 
 The alias to resume after the effect is done
 
@@ -92,7 +92,7 @@ The alias to resume after the effect is done
 
 > `optional` **tickerIdToResume?**: `string`[] \| `string`
 
-Defined in: [src/canvas/tickers/types/CommonTickerProps.ts:22](https://github.com/DRincs-Productions/pixi-vn/blob/6a601da19e06d06e2e0428f9a91b48a739a35ed2/src/canvas/tickers/types/CommonTickerProps.ts#L22)
+Defined in: [src/canvas/tickers/types/CommonTickerProps.ts:22](https://github.com/DRincs-Productions/pixi-vn/blob/39a7ec544efdf8d6b87f5d9d47334141c222ac55/src/canvas/tickers/types/CommonTickerProps.ts#L22)
 
 The id of the ticker to resume after the effect is done
 

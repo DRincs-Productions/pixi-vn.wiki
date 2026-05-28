@@ -8,7 +8,7 @@
 
 > **get**\<`T`\>(`id`): `T` \| `undefined`
 
-Defined in: [src/characters/decorators/character-decorator.ts:17](https://github.com/DRincs-Productions/pixi-vn/blob/6a601da19e06d06e2e0428f9a91b48a739a35ed2/src/characters/decorators/character-decorator.ts#L17)
+Defined in: [src/characters/decorators/character-decorator.ts:17](https://github.com/DRincs-Productions/pixi-vn/blob/39a7ec544efdf8d6b87f5d9d47334141c222ac55/src/characters/decorators/character-decorator.ts#L17)
 
 is a function that returns the character by the id
 
@@ -34,6 +34,6 @@ the character
 
 ## Example
 
-```typescript
+```ts
 const liam = RegisteredCharacters.get('liam');
 ```

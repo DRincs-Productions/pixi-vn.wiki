@@ -8,7 +8,7 @@
 
 > **onNavigate**(`value`): `void`
 
-Defined in: [src/index.ts:427](https://github.com/DRincs-Productions/pixi-vn/blob/6a601da19e06d06e2e0428f9a91b48a739a35ed2/src/index.ts#L427)
+Defined in: [src/index.ts:427](https://github.com/DRincs-Productions/pixi-vn/blob/39a7ec544efdf8d6b87f5d9d47334141c222ac55/src/index.ts#L427)
 
 Function to be executed when navigation is requested.
 
@@ -24,7 +24,7 @@ Function to be executed when navigation is requested.
 
 ## Example
 
-```typescript
+```ts
 Game.onNavigate(async (path) => {
    // custom navigation logic
    window.history.pushState({}, "title", path)

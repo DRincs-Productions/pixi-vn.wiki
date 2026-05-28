@@ -8,7 +8,7 @@
 
 > **showImage**(`alias`, `imageUrl?`, `options?`): `Promise`\<[`ImageSprite`](../classes/ImageSprite.md)\<[`ImageSpriteMemory`](../interfaces/ImageSpriteMemory.md)\>\>
 
-Defined in: [src/canvas/functions/image-utility.ts:69](https://github.com/DRincs-Productions/pixi-vn/blob/6a601da19e06d06e2e0428f9a91b48a739a35ed2/src/canvas/functions/image-utility.ts#L69)
+Defined in: [src/canvas/functions/image-utility.ts:69](https://github.com/DRincs-Productions/pixi-vn/blob/39a7ec544efdf8d6b87f5d9d47334141c222ac55/src/canvas/functions/image-utility.ts#L69)
 
 Add and show a image in the canvas. This function is a combination of [addImage](addImage.md).
 
@@ -44,7 +44,7 @@ when `imageUrl` is not provided and `alias` is not registered in the asset cache
 
 ## Example
 
-```typescript
+```ts
 let bunny1 = showImage("bunny1", "https://pixijs.com/assets/bunny1.png")
 Assets.add({ alias: "bunny2", src: "https://pixijs.com/assets/bunny2.png" })
 let bunny2 = showImage("bunny2")

@@ -8,7 +8,7 @@
 
 > **values**(): [`LabelAbstract`](../../../classes/LabelAbstract.md)\<`any`, \{ \}, `number`\>[]
 
-Defined in: [src/narration/decorators/RegisteredLabels.ts:51](https://github.com/DRincs-Productions/pixi-vn/blob/6a601da19e06d06e2e0428f9a91b48a739a35ed2/src/narration/decorators/RegisteredLabels.ts#L51)
+Defined in: [src/narration/decorators/RegisteredLabels.ts:51](https://github.com/DRincs-Productions/pixi-vn/blob/39a7ec544efdf8d6b87f5d9d47334141c222ac55/src/narration/decorators/RegisteredLabels.ts#L51)
 
 Get a list of all labels registered.
 

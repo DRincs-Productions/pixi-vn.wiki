@@ -6,6 +6,6 @@
 
 # Variable: PIXIVN\_VERSION
 
-> **PIXIVN\_VERSION**: `string` = `"1.8.4"`
+> **PIXIVN\_VERSION**: `string` = `"1.8.5"`
 
-Defined in: [package.json:3](https://github.com/DRincs-Productions/pixi-vn/blob/6a601da19e06d06e2e0428f9a91b48a739a35ed2/package.json#L3)
+Defined in: [package.json:3](https://github.com/DRincs-Productions/pixi-vn/blob/39a7ec544efdf8d6b87f5d9d47334141c222ac55/package.json#L3)

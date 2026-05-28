@@ -8,7 +8,7 @@
 
 > **addOnError**(`value`): () => `void`
 
-Defined in: [src/index.ts:363](https://github.com/DRincs-Productions/pixi-vn/blob/6a601da19e06d06e2e0428f9a91b48a739a35ed2/src/index.ts#L363)
+Defined in: [src/index.ts:363](https://github.com/DRincs-Productions/pixi-vn/blob/39a7ec544efdf8d6b87f5d9d47334141c222ac55/src/index.ts#L363)
 
 Register an error handler. Multiple handlers can be registered; they
 will be executed in registration order.
@@ -27,7 +27,7 @@ You can also check if the error is an instance of [PixiError](../../../classes/P
 
 ## Example
 
-```typescript
+```ts
 // Register a synchronous error handler
 Game.addOnError((error, props) => {
    props.notify("An error occurred")

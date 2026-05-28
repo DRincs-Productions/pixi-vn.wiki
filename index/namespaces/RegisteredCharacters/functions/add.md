@@ -8,7 +8,7 @@
 
 > **add**(`character`): `void`
 
-Defined in: [src/characters/decorators/character-decorator.ts:44](https://github.com/DRincs-Productions/pixi-vn/blob/6a601da19e06d06e2e0428f9a91b48a739a35ed2/src/characters/decorators/character-decorator.ts#L44)
+Defined in: [src/characters/decorators/character-decorator.ts:44](https://github.com/DRincs-Productions/pixi-vn/blob/39a7ec544efdf8d6b87f5d9d47334141c222ac55/src/characters/decorators/character-decorator.ts#L44)
 
 Is a function that saves the character. If the character already exists, it will be overwritten.
 
@@ -26,7 +26,7 @@ is the character to save
 
 ## Example
 
-```typescript
+```ts
 export const liam = new CharacterBaseModel('liam', { name: 'Liam'});
 export const alice = new CharacterBaseModel('alice', { name: 'Alice'});
 RegisteredCharacters.add([liam, alice]);

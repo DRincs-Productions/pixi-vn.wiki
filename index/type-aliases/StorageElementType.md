@@ -8,6 +8,6 @@
 
 > **StorageElementType** = `StorageElementInternalType` \| `Record`\<`string` \| `number` \| `symbol`, `StorageElementInternalType`\> \| \{\[`key`: `string` \| `number` \| `symbol`\]: `StorageElementType`; \} \| [`StorageObjectType`](StorageObjectType.md)[] \| (`StorageElementPrimaryType` \| `StorageElementInternalType` \| `StorageElementType`)[] \| \{\[`key`: `string` \| `number` \| `symbol`\]: `NonFunctionStorage`; \}
 
-Defined in: [src/storage/types/StorageElementType.ts:25](https://github.com/DRincs-Productions/pixi-vn/blob/6a601da19e06d06e2e0428f9a91b48a739a35ed2/src/storage/types/StorageElementType.ts#L25)
+Defined in: [src/storage/types/StorageElementType.ts:25](https://github.com/DRincs-Productions/pixi-vn/blob/39a7ec544efdf8d6b87f5d9d47334141c222ac55/src/storage/types/StorageElementType.ts#L25)
 
 StorageElementType are all the types that can be stored in the storage

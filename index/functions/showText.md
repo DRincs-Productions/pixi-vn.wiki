@@ -8,7 +8,7 @@
 
 > **showText**(`alias`, `text`, `options?`): [`Text`](../classes/Text.md)
 
-Defined in: [src/canvas/functions/text-utility.ts:14](https://github.com/DRincs-Productions/pixi-vn/blob/6a601da19e06d06e2e0428f9a91b48a739a35ed2/src/canvas/functions/text-utility.ts#L14)
+Defined in: [src/canvas/functions/text-utility.ts:14](https://github.com/DRincs-Productions/pixi-vn/blob/39a7ec544efdf8d6b87f5d9d47334141c222ac55/src/canvas/functions/text-utility.ts#L14)
 
 Add and show a text in the canvas.
 
@@ -38,6 +38,6 @@ A promise that is resolved when the text is loaded.
 
 ## Example
 
-```typescript
+```ts
 let text = showText("text", "Hello World", { fontSize: 24, fill: "white" })
 ```
