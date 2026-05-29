@@ -8,7 +8,7 @@
 
 > **addVideo**(`alias`, `videoUrl?`, `options?`): [`VideoSprite`](../classes/VideoSprite.md)
 
-Defined in: [src/canvas/functions/video-utility.ts:25](https://github.com/DRincs-Productions/pixi-vn/blob/6122fc89f3a5acf4733bfde014fdb5247df8ccf5/src/canvas/functions/video-utility.ts#L25)
+Defined in: [src/canvas/functions/video-utility.ts:25](https://github.com/DRincs-Productions/pixi-vn/blob/97863093a2c176f328ffd99a01983ca2060a1fb2/src/canvas/functions/video-utility.ts#L25)
 
 Add a video in the canvas.
 Is the same that [showVideo](showVideo.md), but the video is not shown.

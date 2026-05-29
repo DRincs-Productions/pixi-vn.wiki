@@ -8,7 +8,7 @@
 
 > **jsonToGameState**(`json`): [`GameState`](../../../interfaces/GameState.md)
 
-Defined in: [src/index.ts:295](https://github.com/DRincs-Productions/pixi-vn/blob/6122fc89f3a5acf4733bfde014fdb5247df8ccf5/src/index.ts#L295)
+Defined in: [src/index.ts:295](https://github.com/DRincs-Productions/pixi-vn/blob/97863093a2c176f328ffd99a01983ca2060a1fb2/src/index.ts#L295)
 
 Convert a JSON string to a save data
 

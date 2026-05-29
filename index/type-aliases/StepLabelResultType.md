@@ -8,7 +8,7 @@
 
 > **StepLabelResultType** = `StepLabelResult` \| `void` \| `string`
 
-Defined in: [src/narration/types/StepLabelType.ts:15](https://github.com/DRincs-Productions/pixi-vn/blob/6122fc89f3a5acf4733bfde014fdb5247df8ccf5/src/narration/types/StepLabelType.ts#L15)
+Defined in: [src/narration/types/StepLabelType.ts:15](https://github.com/DRincs-Productions/pixi-vn/blob/97863093a2c176f328ffd99a01983ca2060a1fb2/src/narration/types/StepLabelType.ts#L15)
 
 Result of a [StepLabelType](StepLabelType.md) execution.
 

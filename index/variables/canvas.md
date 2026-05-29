@@ -8,4 +8,4 @@
 
 > `const` **canvas**: [`CanvasManagerInterface`](../interfaces/CanvasManagerInterface.md)
 
-Defined in: [src/canvas/index.ts:96](https://github.com/DRincs-Productions/pixi-vn/blob/6122fc89f3a5acf4733bfde014fdb5247df8ccf5/src/canvas/index.ts#L96)
+Defined in: [src/canvas/index.ts:96](https://github.com/DRincs-Productions/pixi-vn/blob/97863093a2c176f328ffd99a01983ca2060a1fb2/src/canvas/index.ts#L96)

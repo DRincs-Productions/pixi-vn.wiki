@@ -8,6 +8,6 @@
 
 > `const` **Repeat**: [`RepeatType`](../type-aliases/RepeatType.md) = `"repeat"`
 
-Defined in: [src/constants.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/6122fc89f3a5acf4733bfde014fdb5247df8ccf5/src/constants.ts#L7)
+Defined in: [src/constants.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/97863093a2c176f328ffd99a01983ca2060a1fb2/src/constants.ts#L7)
 
 ## Deprecated
