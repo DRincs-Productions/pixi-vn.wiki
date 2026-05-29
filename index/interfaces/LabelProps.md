@@ -6,7 +6,7 @@
 
 # Interface: LabelProps\<T, StepIdType\>
 
-Defined in: [src/narration/interfaces/LabelProps.ts:3](https://github.com/DRincs-Productions/pixi-vn/blob/cc970eb44e37780c344ae5de77b41cd3530df4e6/src/narration/interfaces/LabelProps.ts#L3)
+Defined in: [src/narration/interfaces/LabelProps.ts:3](https://github.com/DRincs-Productions/pixi-vn/blob/1d915c6e8bd384b3c397a8f9c3b4aac9aab51c79/src/narration/interfaces/LabelProps.ts#L3)
 
 ## Type Parameters
 
@@ -24,7 +24,7 @@ Defined in: [src/narration/interfaces/LabelProps.ts:3](https://github.com/DRincs
 
 > `optional` **onLoadingLabel?**: (`stepId`, `label`) => `void` \| `Promise`\<`void`\>
 
-Defined in: [src/narration/interfaces/LabelProps.ts:44](https://github.com/DRincs-Productions/pixi-vn/blob/cc970eb44e37780c344ae5de77b41cd3530df4e6/src/narration/interfaces/LabelProps.ts#L44)
+Defined in: [src/narration/interfaces/LabelProps.ts:44](https://github.com/DRincs-Productions/pixi-vn/blob/1d915c6e8bd384b3c397a8f9c3b4aac9aab51c79/src/narration/interfaces/LabelProps.ts#L44)
 
 Is a function that will be executed in [onStepStart](#onstepstart) if the id of the step is 0
 and when the user laods a save file.
@@ -37,13 +37,13 @@ It is useful for example to make sure all images used have been cached
 
 `StepIdType`
 
-Step id
+The index of the `step` being executed
 
 ##### label
 
 `T`
 
-Label
+The `label` being executed
 
 #### Returns
 
@@ -51,8 +51,8 @@ Label
 
 #### Example
 
-```ts
-newLabel("id", [], {
+```ts title="content/labels/start.label.ts"
+newLabel("start", [], {
     onLoadingLabel: async (stepId, label) => {
         await Assets.load('path/to/image1.png')
         await Assets.load('path/to/image2.png')
@@ -66,7 +66,7 @@ newLabel("id", [], {
 
 > `optional` **onStepEnd?**: (`stepId`, `label`) => `void` \| `Promise`\<`void`\>
 
-Defined in: [src/narration/interfaces/LabelProps.ts:65](https://github.com/DRincs-Productions/pixi-vn/blob/cc970eb44e37780c344ae5de77b41cd3530df4e6/src/narration/interfaces/LabelProps.ts#L65)
+Defined in: [src/narration/interfaces/LabelProps.ts:65](https://github.com/DRincs-Productions/pixi-vn/blob/1d915c6e8bd384b3c397a8f9c3b4aac9aab51c79/src/narration/interfaces/LabelProps.ts#L65)
 
 A function executed after each `step`. See more <DynamicLink href="/start/labels-advanced#onstepend">here</DynamicLink>.
 
@@ -76,13 +76,13 @@ A function executed after each `step`. See more <DynamicLink href="/start/labels
 
 `StepIdType`
 
-Step id
+The index of the `step` that ended
 
 ##### label
 
 `T`
 
-Label
+The `label` containing the `step`
 
 #### Returns
 
@@ -110,7 +110,7 @@ const startLabel = newLabel("start", [
 
 > `optional` **onStepStart?**: (`stepId`, `label`) => `void` \| `Promise`\<`void`\>
 
-Defined in: [src/narration/interfaces/LabelProps.ts:25](https://github.com/DRincs-Productions/pixi-vn/blob/cc970eb44e37780c344ae5de77b41cd3530df4e6/src/narration/interfaces/LabelProps.ts#L25)
+Defined in: [src/narration/interfaces/LabelProps.ts:25](https://github.com/DRincs-Productions/pixi-vn/blob/1d915c6e8bd384b3c397a8f9c3b4aac9aab51c79/src/narration/interfaces/LabelProps.ts#L25)
 
 A function executed before each `step`.
 
@@ -120,13 +120,13 @@ A function executed before each `step`.
 
 `StepIdType`
 
-Step id
+The index of the `step` being executed
 
 ##### label
 
 `T`
 
-Label
+The `label` containing the `step`
 
 #### Returns
 

@@ -652,7 +652,7 @@ The preferred renderer type(s).
 
 ### preferWebGLVersion?
 
-> `optional` **preferWebGLVersion?**: `1` \| `2`
+> `optional` **preferWebGLVersion?**: `2` \| `1`
 
 Defined in: node\_modules/pixi.js/lib/rendering/renderers/gl/context/GlContextSystem.d.ts:54
 
