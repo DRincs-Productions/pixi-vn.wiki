@@ -6,7 +6,7 @@
 
 # Interface: AnchorExtensionProps
 
-Defined in: [src/canvas/components/AnchorExtension.ts:3](https://github.com/DRincs-Productions/pixi-vn/blob/97863093a2c176f328ffd99a01983ca2060a1fb2/src/canvas/components/AnchorExtension.ts#L3)
+Defined in: [src/canvas/components/AnchorExtension.ts:3](https://github.com/DRincs-Productions/pixi-vn/blob/cc970eb44e37780c344ae5de77b41cd3530df4e6/src/canvas/components/AnchorExtension.ts#L3)
 
 ## Extended by
 
@@ -18,4 +18,4 @@ Defined in: [src/canvas/components/AnchorExtension.ts:3](https://github.com/DRin
 
 > `optional` **anchor?**: `number` \| `PointData`
 
-Defined in: [src/canvas/components/AnchorExtension.ts:4](https://github.com/DRincs-Productions/pixi-vn/blob/97863093a2c176f328ffd99a01983ca2060a1fb2/src/canvas/components/AnchorExtension.ts#L4)
+Defined in: [src/canvas/components/AnchorExtension.ts:4](https://github.com/DRincs-Productions/pixi-vn/blob/cc970eb44e37780c344ae5de77b41cd3530df4e6/src/canvas/components/AnchorExtension.ts#L4)

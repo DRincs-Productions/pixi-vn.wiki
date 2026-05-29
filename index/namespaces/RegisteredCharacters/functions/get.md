@@ -8,7 +8,7 @@
 
 > **get**\<`T`\>(`id`): `T` \| `undefined`
 
-Defined in: [src/characters/decorators/character-decorator.ts:17](https://github.com/DRincs-Productions/pixi-vn/blob/97863093a2c176f328ffd99a01983ca2060a1fb2/src/characters/decorators/character-decorator.ts#L17)
+Defined in: [src/characters/decorators/character-decorator.ts:17](https://github.com/DRincs-Productions/pixi-vn/blob/cc970eb44e37780c344ae5de77b41cd3530df4e6/src/characters/decorators/character-decorator.ts#L17)
 
 is a function that returns the character by the id
 
