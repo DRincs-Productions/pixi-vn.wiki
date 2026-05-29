@@ -8,4 +8,4 @@
 
 > **Layer** = `PixiContainer`\<`ContainerChild`\>
 
-Defined in: [src/canvas/components/Layer.ts:3](https://github.com/DRincs-Productions/pixi-vn/blob/39a7ec544efdf8d6b87f5d9d47334141c222ac55/src/canvas/components/Layer.ts#L3)
+Defined in: [src/canvas/components/Layer.ts:3](https://github.com/DRincs-Productions/pixi-vn/blob/6122fc89f3a5acf4733bfde014fdb5247df8ccf5/src/canvas/components/Layer.ts#L3)

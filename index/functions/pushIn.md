@@ -8,7 +8,7 @@
 
 > **pushIn**(`alias`, `component?`, `props?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
 
-Defined in: [src/canvas/functions/canvas-transition.ts:786](https://github.com/DRincs-Productions/pixi-vn/blob/39a7ec544efdf8d6b87f5d9d47334141c222ac55/src/canvas/functions/canvas-transition.ts#L786)
+Defined in: [src/canvas/functions/canvas-transition.ts:786](https://github.com/DRincs-Productions/pixi-vn/blob/6122fc89f3a5acf4733bfde014fdb5247df8ccf5/src/canvas/functions/canvas-transition.ts#L786)
 
 Show a image in the canvas with a push effect. The new image is pushed in from the inside of the canvas and the old image is pushed out to the outside of the canvas.
 If there is a/more ticker(s) with the same alias, then the ticker(s) is/are paused.

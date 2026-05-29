@@ -8,7 +8,7 @@
 
 > **values**(): (`args`, `options?`) => [`Ticker`](../../../interfaces/Ticker.md)\<`any`\>[]
 
-Defined in: [src/canvas/tickers/decorators/RegisteredTickers.ts:136](https://github.com/DRincs-Productions/pixi-vn/blob/39a7ec544efdf8d6b87f5d9d47334141c222ac55/src/canvas/tickers/decorators/RegisteredTickers.ts#L136)
+Defined in: [src/canvas/tickers/decorators/RegisteredTickers.ts:136](https://github.com/DRincs-Productions/pixi-vn/blob/6122fc89f3a5acf4733bfde014fdb5247df8ccf5/src/canvas/tickers/decorators/RegisteredTickers.ts#L136)
 
 Get a list of all tickers registered.
 
