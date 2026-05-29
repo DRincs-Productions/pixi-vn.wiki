@@ -6,7 +6,7 @@
 
 # Interface: VitePluginPixivnOptions
 
-Defined in: [src/vite/plugins.ts:43](https://github.com/DRincs-Productions/pixi-vn/blob/1d915c6e8bd384b3c397a8f9c3b4aac9aab51c79/src/vite/plugins.ts#L43)
+Defined in: [src/vite/plugins.ts:43](https://github.com/DRincs-Productions/pixi-vn/blob/f23b19de5082f4b4e25f9d3eca6e269b8cca5408/src/vite/plugins.ts#L43)
 
 Options for [vitePluginPixivn](../functions/vitePluginPixivn.md).
 
@@ -16,7 +16,7 @@ Options for [vitePluginPixivn](../functions/vitePluginPixivn.md).
 
 > `optional` **characters?**: `string` \| `string`[]
 
-Defined in: [src/vite/plugins.ts:69](https://github.com/DRincs-Productions/pixi-vn/blob/1d915c6e8bd384b3c397a8f9c3b4aac9aab51c79/src/vite/plugins.ts#L69)
+Defined in: [src/vite/plugins.ts:69](https://github.com/DRincs-Productions/pixi-vn/blob/f23b19de5082f4b4e25f9d3eca6e269b8cca5408/src/vite/plugins.ts#L69)
 
 Glob / path of module(s) whose side effects register characters via
 `RegisteredCharacters.add(...)`.
@@ -35,7 +35,7 @@ Use when characters are defined separately from other content.
 
 > `optional` **content?**: `string` \| `string`[]
 
-Defined in: [src/vite/plugins.ts:59](https://github.com/DRincs-Productions/pixi-vn/blob/1d915c6e8bd384b3c397a8f9c3b4aac9aab51c79/src/vite/plugins.ts#L59)
+Defined in: [src/vite/plugins.ts:59](https://github.com/DRincs-Productions/pixi-vn/blob/f23b19de5082f4b4e25f9d3eca6e269b8cca5408/src/vite/plugins.ts#L59)
 
 Glob / path of module(s) that set up all game content as side effects:
 characters, labels, hashtag-command handlers, text-replace handlers, etc.
@@ -64,7 +64,7 @@ All patterns are resolved relative to Vite `root`.
 
 > `optional` **labels?**: `string` \| `string`[]
 
-Defined in: [src/vite/plugins.ts:77](https://github.com/DRincs-Productions/pixi-vn/blob/1d915c6e8bd384b3c397a8f9c3b4aac9aab51c79/src/vite/plugins.ts#L77)
+Defined in: [src/vite/plugins.ts:77](https://github.com/DRincs-Productions/pixi-vn/blob/f23b19de5082f4b4e25f9d3eca6e269b8cca5408/src/vite/plugins.ts#L77)
 
 Glob / path of module(s) whose side effects register narration labels via
 `RegisteredLabels.register(...)`.

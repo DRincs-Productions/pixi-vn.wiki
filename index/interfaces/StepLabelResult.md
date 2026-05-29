@@ -6,7 +6,7 @@
 
 # Interface: StepLabelResult
 
-Defined in: [src/narration/interfaces/StepLabelResult.ts:18](https://github.com/DRincs-Productions/pixi-vn/blob/1d915c6e8bd384b3c397a8f9c3b4aac9aab51c79/src/narration/interfaces/StepLabelResult.ts#L18)
+Defined in: [src/narration/interfaces/StepLabelResult.ts:18](https://github.com/DRincs-Productions/pixi-vn/blob/f23b19de5082f4b4e25f9d3eca6e269b8cca5408/src/narration/interfaces/StepLabelResult.ts#L18)
 
 StepLabelResultType is the return type of the StepLabel function.
 It can be useful for returning to the information calling function to perform other operations that cannot be performed within the StepLabel.
