@@ -8,7 +8,7 @@
 
 > **pushOut**(`alias`, `props?`, `priority?`): `string`[] \| `undefined`
 
-Defined in: [src/canvas/functions/canvas-transition.ts:902](https://github.com/DRincs-Productions/pixi-vn/blob/f23b19de5082f4b4e25f9d3eca6e269b8cca5408/src/canvas/functions/canvas-transition.ts#L902)
+Defined in: [src/canvas/functions/canvas-transition.ts:902](https://github.com/DRincs-Productions/pixi-vn/blob/bf3a306975048b2bfe6d7400737f0e1bee2cf61d/src/canvas/functions/canvas-transition.ts#L902)
 
 Remove a image from the canvas with a push effect. The image is pushed out to the outside of the canvas.
 If there is a/more ticker(s) with the same alias, then the ticker(s) is/are paused.

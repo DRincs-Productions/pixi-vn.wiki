@@ -8,4 +8,4 @@
 
 > `const` **narration**: [`NarrationManagerInterface`](../interfaces/NarrationManagerInterface.md)
 
-Defined in: [src/narration/index.ts:34](https://github.com/DRincs-Productions/pixi-vn/blob/f23b19de5082f4b4e25f9d3eca6e269b8cca5408/src/narration/index.ts#L34)
+Defined in: [src/narration/index.ts:37](https://github.com/DRincs-Productions/pixi-vn/blob/bf3a306975048b2bfe6d7400737f0e1bee2cf61d/src/narration/index.ts#L37)
