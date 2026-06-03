@@ -6,7 +6,7 @@
 
 # Interface: AnchorExtension
 
-Defined in: [src/canvas/components/AnchorExtension.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/bf3a306975048b2bfe6d7400737f0e1bee2cf61d/src/canvas/components/AnchorExtension.ts#L7)
+Defined in: [src/canvas/components/AnchorExtension.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/d09e384fd9c79473fb86b5f7451464b85dc278f2/src/canvas/components/AnchorExtension.ts#L7)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/canvas/components/AnchorExtension.ts:7](https://github.com/DRin
 
 > **anchor**: `PointData`
 
-Defined in: [src/canvas/components/AnchorExtension.ts:25](https://github.com/DRincs-Productions/pixi-vn/blob/bf3a306975048b2bfe6d7400737f0e1bee2cf61d/src/canvas/components/AnchorExtension.ts#L25)
+Defined in: [src/canvas/components/AnchorExtension.ts:25](https://github.com/DRincs-Productions/pixi-vn/blob/d09e384fd9c79473fb86b5f7451464b85dc278f2/src/canvas/components/AnchorExtension.ts#L25)
 
 The anchor sets the origin point of the imageContainer. The default value is taken from the [Texture](../variables/Texture.md)
 and passed to the constructor.

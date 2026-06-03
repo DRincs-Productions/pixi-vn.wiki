@@ -11,9 +11,13 @@ Load the save data. If `navigate` is not provided, the function registered with 
 
 ## Param
 
+**data**
+
 The save data
 
 ## Param
+
+**navigate**
 
 Optional navigation function.
 
@@ -21,7 +25,7 @@ Optional navigation function.
 
 > **restoreGameState**(`data`): `Promise`\<`void`\>
 
-Defined in: [src/index.ts:238](https://github.com/DRincs-Productions/pixi-vn/blob/bf3a306975048b2bfe6d7400737f0e1bee2cf61d/src/index.ts#L238)
+Defined in: [src/index.ts:238](https://github.com/DRincs-Productions/pixi-vn/blob/d09e384fd9c79473fb86b5f7451464b85dc278f2/src/index.ts#L238)
 
 Load the save data
 
@@ -41,7 +45,7 @@ The save data
 
 > **restoreGameState**(`data`, `navigate`): `Promise`\<`void`\>
 
-Defined in: [src/index.ts:244](https://github.com/DRincs-Productions/pixi-vn/blob/bf3a306975048b2bfe6d7400737f0e1bee2cf61d/src/index.ts#L244)
+Defined in: [src/index.ts:244](https://github.com/DRincs-Productions/pixi-vn/blob/d09e384fd9c79473fb86b5f7451464b85dc278f2/src/index.ts#L244)
 
 ### Parameters
 

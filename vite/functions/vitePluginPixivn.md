@@ -8,7 +8,7 @@
 
 > **vitePluginPixivn**(`options?`): `Plugin`
 
-Defined in: [src/vite/plugins.ts:122](https://github.com/DRincs-Productions/pixi-vn/blob/bf3a306975048b2bfe6d7400737f0e1bee2cf61d/src/vite/plugins.ts#L122)
+Defined in: [src/vite/plugins.ts:169](https://github.com/DRincs-Productions/pixi-vn/blob/d09e384fd9c79473fb86b5f7451464b85dc278f2/src/vite/plugins.ts#L169)
 
 Creates a Vite plugin for Pixi'VN integration.
 
@@ -19,6 +19,26 @@ When [VitePluginPixivnOptions.content](../interfaces/VitePluginPixivnOptions.md#
 via Vite SSR at startup, populating `RegisteredCharacters`, `RegisteredLabels`, and any other
 singletons before downstream plugins (such as `vitePluginInk`) run — including during
 `vite build`.
+
+**Auto-generated type file**
+
+When [VitePluginPixivnOptions.typeFilePath](../interfaces/VitePluginPixivnOptions.md#typefilepath) is provided, the plugin writes a
+TypeScript declaration file that augments `PixivnCharacterIds` in `@drincs/pixi-vn/characters`
+and `PixivnLabelIds` in `@drincs/pixi-vn/narration` with all currently known IDs.
+This narrows `CharacterIdType` and `LabelIdType` from `string` to unions of known literals,
+giving compile-time safety for character lookups, `narration.call`, `narration.jump`, etc.
+
+The file is regenerated whenever the character or label set changes (content reload or
+external-label updates). It is **excluded from HMR** so regenerating it never triggers a page reload.
+
+**External label providers**
+
+Other Vite plugins can inject label IDs via the plugin API without needing to register
+them through SSR-loaded modules:
+- `api.setExternalLabels(providerId, labels)` — registers (or replaces) the label list for
+  the given provider and regenerates the type file.
+- `api.clearExternalLabels(providerId)` — removes all labels for the given provider and
+  regenerates the type file.
 
 **Dev-server HTTP endpoints**
 
@@ -33,7 +53,11 @@ singletons before downstream plugins (such as `vitePluginInk`) run — including
 
 **Plugin API** (consumed by `vitePluginInk`):
 - `api.contentLoaded` — `Promise<void>` that resolves once all content modules have finished
-  loading.  Await this before generating JSON files.
+  loading. Await this before generating JSON files.
+- `api.characters` — the list of registered characters (populated after `contentLoaded`).
+- `api.onReload(cb)` — register a callback that fires after every hot-content-reload.
+- `api.setExternalLabels(providerId, labels)` — add/replace labels from an external provider.
+- `api.clearExternalLabels(providerId)` — remove labels previously set for a provider.
 
 ## Parameters
 
@@ -58,7 +82,10 @@ import { vitePluginPixivn } from "@drincs/pixi-vn/vite";
 
 export default defineConfig({
   plugins: [
-    vitePluginPixivn({ content: "./src/content/index.ts" }),
+    vitePluginPixivn({
+      content: "./src/content/index.ts",
+      typeFilePath: "./src/pixi-vn.gen.d.ts",
+    }),
   ],
 });
 ```

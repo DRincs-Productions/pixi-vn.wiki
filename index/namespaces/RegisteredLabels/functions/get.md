@@ -6,9 +6,9 @@
 
 # Function: get()
 
-> **get**\<`T`\>(`id`): `T` \| `undefined`
+> **get**\<`T`, `T2`\>(`id`): `T` \| `undefined`
 
-Defined in: [src/narration/decorators/RegisteredLabels.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/bf3a306975048b2bfe6d7400737f0e1bee2cf61d/src/narration/decorators/RegisteredLabels.ts#L21)
+Defined in: [src/narration/decorators/RegisteredLabels.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/d09e384fd9c79473fb86b5f7451464b85dc278f2/src/narration/decorators/RegisteredLabels.ts#L21)
 
 Gets a label by its id
 
@@ -18,11 +18,15 @@ Gets a label by its id
 
 `T` = [`LabelAbstract`](../../../classes/LabelAbstract.md)\<`any`, \{ \}, `number`\>
 
+### T2
+
+`T2` *extends* `string` = `string`
+
 ## Parameters
 
 ### id
 
-`string`
+`T2`
 
 The id of the label
 

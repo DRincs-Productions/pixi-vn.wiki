@@ -8,7 +8,7 @@
 
 > **LabelSteps**\<`T`\> = \[[`StepLabelType`](StepLabelType.md)\<`T`\>, `...StepLabelType<Partial<T>>[]`\]
 
-Defined in: [src/narration/types/LabelSteps.ts:3](https://github.com/DRincs-Productions/pixi-vn/blob/bf3a306975048b2bfe6d7400737f0e1bee2cf61d/src/narration/types/LabelSteps.ts#L3)
+Defined in: [src/narration/types/LabelSteps.ts:3](https://github.com/DRincs-Productions/pixi-vn/blob/d09e384fd9c79473fb86b5f7451464b85dc278f2/src/narration/types/LabelSteps.ts#L3)
 
 ## Type Parameters
 

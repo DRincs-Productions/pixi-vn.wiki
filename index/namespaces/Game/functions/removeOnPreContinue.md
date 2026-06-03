@@ -8,7 +8,7 @@
 
 > **removeOnPreContinue**(`handler`): `void`
 
-Defined in: [src/index.ts:439](https://github.com/DRincs-Productions/pixi-vn/blob/bf3a306975048b2bfe6d7400737f0e1bee2cf61d/src/index.ts#L439)
+Defined in: [src/index.ts:439](https://github.com/DRincs-Productions/pixi-vn/blob/d09e384fd9c79473fb86b5f7451464b85dc278f2/src/index.ts#L439)
 
 ## Parameters
 

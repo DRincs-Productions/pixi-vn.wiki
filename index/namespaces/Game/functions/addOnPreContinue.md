@@ -8,7 +8,7 @@
 
 > **addOnPreContinue**(`handler`): `void`
 
-Defined in: [src/index.ts:436](https://github.com/DRincs-Productions/pixi-vn/blob/bf3a306975048b2bfe6d7400737f0e1bee2cf61d/src/index.ts#L436)
+Defined in: [src/index.ts:436](https://github.com/DRincs-Productions/pixi-vn/blob/d09e384fd9c79473fb86b5f7451464b85dc278f2/src/index.ts#L436)
 
 Register a handler to run immediately before a narration "continue" operation.
 Handlers are executed in registration order and may be async. Use

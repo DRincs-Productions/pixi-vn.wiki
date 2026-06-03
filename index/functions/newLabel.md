@@ -8,7 +8,7 @@
 
 > **newLabel**\<`T`\>(`id`, `steps`, `props?`): [`Label`](../classes/Label.md)\<`T`\>
 
-Defined in: [src/narration/decorators/newLabel.ts:15](https://github.com/DRincs-Productions/pixi-vn/blob/bf3a306975048b2bfe6d7400737f0e1bee2cf61d/src/narration/decorators/newLabel.ts#L15)
+Defined in: [src/narration/decorators/newLabel.ts:14](https://github.com/DRincs-Productions/pixi-vn/blob/d09e384fd9c79473fb86b5f7451464b85dc278f2/src/narration/decorators/newLabel.ts#L14)
 
 Creates a new label and registers it in the system.
 **This function must be called at least once at system startup to register the label, otherwise the system cannot be used.**

@@ -6,7 +6,7 @@
 
 # Interface: LabelProps\<T, StepIdType\>
 
-Defined in: [src/narration/interfaces/LabelProps.ts:3](https://github.com/DRincs-Productions/pixi-vn/blob/bf3a306975048b2bfe6d7400737f0e1bee2cf61d/src/narration/interfaces/LabelProps.ts#L3)
+Defined in: [src/narration/interfaces/LabelProps.ts:3](https://github.com/DRincs-Productions/pixi-vn/blob/d09e384fd9c79473fb86b5f7451464b85dc278f2/src/narration/interfaces/LabelProps.ts#L3)
 
 ## Type Parameters
 
@@ -24,7 +24,7 @@ Defined in: [src/narration/interfaces/LabelProps.ts:3](https://github.com/DRincs
 
 > `optional` **onLoadingLabel?**: (`stepId`, `label`) => `void` \| `Promise`\<`void`\>
 
-Defined in: [src/narration/interfaces/LabelProps.ts:44](https://github.com/DRincs-Productions/pixi-vn/blob/bf3a306975048b2bfe6d7400737f0e1bee2cf61d/src/narration/interfaces/LabelProps.ts#L44)
+Defined in: [src/narration/interfaces/LabelProps.ts:44](https://github.com/DRincs-Productions/pixi-vn/blob/d09e384fd9c79473fb86b5f7451464b85dc278f2/src/narration/interfaces/LabelProps.ts#L44)
 
 Is a function that will be executed in [onStepStart](#onstepstart) if the id of the step is 0
 and when the user laods a save file.
@@ -66,7 +66,7 @@ newLabel("start", [], {
 
 > `optional` **onStepEnd?**: (`stepId`, `label`) => `void` \| `Promise`\<`void`\>
 
-Defined in: [src/narration/interfaces/LabelProps.ts:65](https://github.com/DRincs-Productions/pixi-vn/blob/bf3a306975048b2bfe6d7400737f0e1bee2cf61d/src/narration/interfaces/LabelProps.ts#L65)
+Defined in: [src/narration/interfaces/LabelProps.ts:65](https://github.com/DRincs-Productions/pixi-vn/blob/d09e384fd9c79473fb86b5f7451464b85dc278f2/src/narration/interfaces/LabelProps.ts#L65)
 
 A function executed after each `step`. See more <DynamicLink href="/start/labels-advanced#onstepend">here</DynamicLink>.
 
@@ -110,7 +110,7 @@ const startLabel = newLabel("start", [
 
 > `optional` **onStepStart?**: (`stepId`, `label`) => `void` \| `Promise`\<`void`\>
 
-Defined in: [src/narration/interfaces/LabelProps.ts:25](https://github.com/DRincs-Productions/pixi-vn/blob/bf3a306975048b2bfe6d7400737f0e1bee2cf61d/src/narration/interfaces/LabelProps.ts#L25)
+Defined in: [src/narration/interfaces/LabelProps.ts:25](https://github.com/DRincs-Productions/pixi-vn/blob/d09e384fd9c79473fb86b5f7451464b85dc278f2/src/narration/interfaces/LabelProps.ts#L25)
 
 A function executed before each `step`.
 
