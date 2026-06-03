@@ -6,7 +6,7 @@
 
 # Interface: TickerTimeoutHistory
 
-Defined in: [src/canvas/tickers/interfaces/TickerTimeoutHistory.ts:1](https://github.com/DRincs-Productions/pixi-vn/blob/b0434700b05fd899dd4541e09961f74c474e280d/src/canvas/tickers/interfaces/TickerTimeoutHistory.ts#L1)
+Defined in: [src/canvas/tickers/interfaces/TickerTimeoutHistory.ts:1](https://github.com/DRincs-Productions/pixi-vn/blob/f6c330666dca94348a19a23f7c5ebd0f203c19e3/src/canvas/tickers/interfaces/TickerTimeoutHistory.ts#L1)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/canvas/tickers/interfaces/TickerTimeoutHistory.ts:1](https://gi
 
 > **aliases**: `string`[]
 
-Defined in: [src/canvas/tickers/interfaces/TickerTimeoutHistory.ts:2](https://github.com/DRincs-Productions/pixi-vn/blob/b0434700b05fd899dd4541e09961f74c474e280d/src/canvas/tickers/interfaces/TickerTimeoutHistory.ts#L2)
+Defined in: [src/canvas/tickers/interfaces/TickerTimeoutHistory.ts:2](https://github.com/DRincs-Productions/pixi-vn/blob/f6c330666dca94348a19a23f7c5ebd0f203c19e3/src/canvas/tickers/interfaces/TickerTimeoutHistory.ts#L2)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [src/canvas/tickers/interfaces/TickerTimeoutHistory.ts:2](https://gi
 
 > **canBeDeletedBeforeEnd**: `boolean`
 
-Defined in: [src/canvas/tickers/interfaces/TickerTimeoutHistory.ts:4](https://github.com/DRincs-Productions/pixi-vn/blob/b0434700b05fd899dd4541e09961f74c474e280d/src/canvas/tickers/interfaces/TickerTimeoutHistory.ts#L4)
+Defined in: [src/canvas/tickers/interfaces/TickerTimeoutHistory.ts:4](https://github.com/DRincs-Productions/pixi-vn/blob/f6c330666dca94348a19a23f7c5ebd0f203c19e3/src/canvas/tickers/interfaces/TickerTimeoutHistory.ts#L4)
 
 ***
 
@@ -30,4 +30,4 @@ Defined in: [src/canvas/tickers/interfaces/TickerTimeoutHistory.ts:4](https://gi
 
 > **ticker**: `string`
 
-Defined in: [src/canvas/tickers/interfaces/TickerTimeoutHistory.ts:3](https://github.com/DRincs-Productions/pixi-vn/blob/b0434700b05fd899dd4541e09961f74c474e280d/src/canvas/tickers/interfaces/TickerTimeoutHistory.ts#L3)
+Defined in: [src/canvas/tickers/interfaces/TickerTimeoutHistory.ts:3](https://github.com/DRincs-Productions/pixi-vn/blob/f6c330666dca94348a19a23f7c5ebd0f203c19e3/src/canvas/tickers/interfaces/TickerTimeoutHistory.ts#L3)

@@ -6,7 +6,7 @@
 
 # Class: CanvasManagerStatic
 
-Defined in: [src/canvas/CanvasManagerStatic.ts:19](https://github.com/DRincs-Productions/pixi-vn/blob/b0434700b05fd899dd4541e09961f74c474e280d/src/canvas/CanvasManagerStatic.ts#L19)
+Defined in: [src/canvas/CanvasManagerStatic.ts:19](https://github.com/DRincs-Productions/pixi-vn/blob/f6c330666dca94348a19a23f7c5ebd0f203c19e3/src/canvas/CanvasManagerStatic.ts#L19)
 
 This class is responsible for managing the canvas, the tickers, the events, and the window size and the children of the window.
 
@@ -16,7 +16,7 @@ This class is responsible for managing the canvas, the tickers, the events, and 
 
 > `readonly` `static` **\_currentTickers**: `Map`\<`string`, [`TickerInfo`](../interfaces/TickerInfo.md)\<`any`\>\>
 
-Defined in: [src/canvas/CanvasManagerStatic.ts:250](https://github.com/DRincs-Productions/pixi-vn/blob/b0434700b05fd899dd4541e09961f74c474e280d/src/canvas/CanvasManagerStatic.ts#L250)
+Defined in: [src/canvas/CanvasManagerStatic.ts:250](https://github.com/DRincs-Productions/pixi-vn/blob/f6c330666dca94348a19a23f7c5ebd0f203c19e3/src/canvas/CanvasManagerStatic.ts#L250)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/canvas/CanvasManagerStatic.ts:250](https://github.com/DRincs-Pr
 
 > `readonly` `static` **\_currentTickersSequence**: `Map`\<`string`, `Map`\<`string`, [`TickersSequence`](../interfaces/TickersSequence.md)\>\>
 
-Defined in: [src/canvas/CanvasManagerStatic.ts:251](https://github.com/DRincs-Productions/pixi-vn/blob/b0434700b05fd899dd4541e09961f74c474e280d/src/canvas/CanvasManagerStatic.ts#L251)
+Defined in: [src/canvas/CanvasManagerStatic.ts:251](https://github.com/DRincs-Productions/pixi-vn/blob/f6c330666dca94348a19a23f7c5ebd0f203c19e3/src/canvas/CanvasManagerStatic.ts#L251)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/canvas/CanvasManagerStatic.ts:251](https://github.com/DRincs-Pr
 
 > `readonly` `static` **\_currentTickersTimeouts**: `Map`\<`string`, [`TickerTimeoutHistory`](../interfaces/TickerTimeoutHistory.md)\>
 
-Defined in: [src/canvas/CanvasManagerStatic.ts:261](https://github.com/DRincs-Productions/pixi-vn/blob/b0434700b05fd899dd4541e09961f74c474e280d/src/canvas/CanvasManagerStatic.ts#L261)
+Defined in: [src/canvas/CanvasManagerStatic.ts:261](https://github.com/DRincs-Productions/pixi-vn/blob/f6c330666dca94348a19a23f7c5ebd0f203c19e3/src/canvas/CanvasManagerStatic.ts#L261)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [src/canvas/CanvasManagerStatic.ts:261](https://github.com/DRincs-Pr
 
 > `static` **\_isInitialized**: `boolean` = `false`
 
-Defined in: [src/canvas/CanvasManagerStatic.ts:51](https://github.com/DRincs-Productions/pixi-vn/blob/b0434700b05fd899dd4541e09961f74c474e280d/src/canvas/CanvasManagerStatic.ts#L51)
+Defined in: [src/canvas/CanvasManagerStatic.ts:51](https://github.com/DRincs-Productions/pixi-vn/blob/f6c330666dca94348a19a23f7c5ebd0f203c19e3/src/canvas/CanvasManagerStatic.ts#L51)
 
 ***
 
@@ -48,7 +48,7 @@ Defined in: [src/canvas/CanvasManagerStatic.ts:51](https://github.com/DRincs-Pro
 
 > `readonly` `static` **\_tickersToCompleteOnStepEnd**: `object`
 
-Defined in: [src/canvas/CanvasManagerStatic.ts:262](https://github.com/DRincs-Productions/pixi-vn/blob/b0434700b05fd899dd4541e09961f74c474e280d/src/canvas/CanvasManagerStatic.ts#L262)
+Defined in: [src/canvas/CanvasManagerStatic.ts:262](https://github.com/DRincs-Productions/pixi-vn/blob/f6c330666dca94348a19a23f7c5ebd0f203c19e3/src/canvas/CanvasManagerStatic.ts#L262)
 
 #### stepAlias
 
@@ -64,7 +64,7 @@ Defined in: [src/canvas/CanvasManagerStatic.ts:262](https://github.com/DRincs-Pr
 
 > `static` **canvasHeight**: `number` = `300`
 
-Defined in: [src/canvas/CanvasManagerStatic.ts:50](https://github.com/DRincs-Productions/pixi-vn/blob/b0434700b05fd899dd4541e09961f74c474e280d/src/canvas/CanvasManagerStatic.ts#L50)
+Defined in: [src/canvas/CanvasManagerStatic.ts:50](https://github.com/DRincs-Productions/pixi-vn/blob/f6c330666dca94348a19a23f7c5ebd0f203c19e3/src/canvas/CanvasManagerStatic.ts#L50)
 
 ***
 
@@ -72,7 +72,7 @@ Defined in: [src/canvas/CanvasManagerStatic.ts:50](https://github.com/DRincs-Pro
 
 > `static` **canvasWidth**: `number` = `300`
 
-Defined in: [src/canvas/CanvasManagerStatic.ts:49](https://github.com/DRincs-Productions/pixi-vn/blob/b0434700b05fd899dd4541e09961f74c474e280d/src/canvas/CanvasManagerStatic.ts#L49)
+Defined in: [src/canvas/CanvasManagerStatic.ts:49](https://github.com/DRincs-Productions/pixi-vn/blob/f6c330666dca94348a19a23f7c5ebd0f203c19e3/src/canvas/CanvasManagerStatic.ts#L49)
 
 ***
 
@@ -80,7 +80,7 @@ Defined in: [src/canvas/CanvasManagerStatic.ts:49](https://github.com/DRincs-Pro
 
 > `static` **htmlLayers**: `HTMLElement`[] = `[]`
 
-Defined in: [src/canvas/CanvasManagerStatic.ts:48](https://github.com/DRincs-Productions/pixi-vn/blob/b0434700b05fd899dd4541e09961f74c474e280d/src/canvas/CanvasManagerStatic.ts#L48)
+Defined in: [src/canvas/CanvasManagerStatic.ts:48](https://github.com/DRincs-Productions/pixi-vn/blob/f6c330666dca94348a19a23f7c5ebd0f203c19e3/src/canvas/CanvasManagerStatic.ts#L48)
 
 This is the div that have same size of the canvas.
 This is useful to put interface elements.
@@ -94,7 +94,7 @@ You can use React or other framework to put elements in this div.
 
 > **get** `static` **app**(): `Application`\<`Renderer`\>
 
-Defined in: [src/canvas/CanvasManagerStatic.ts:27](https://github.com/DRincs-Productions/pixi-vn/blob/b0434700b05fd899dd4541e09961f74c474e280d/src/canvas/CanvasManagerStatic.ts#L27)
+Defined in: [src/canvas/CanvasManagerStatic.ts:27](https://github.com/DRincs-Productions/pixi-vn/blob/f6c330666dca94348a19a23f7c5ebd0f203c19e3/src/canvas/CanvasManagerStatic.ts#L27)
 
 The Pixi.js application instance.
 
@@ -114,7 +114,7 @@ when the canvas has not been initialized yet (i.e. before calling `Game.init()`)
 
 > **get** `static` **childrenAliasesOrder**(): `string`[]
 
-Defined in: [src/canvas/CanvasManagerStatic.ts:218](https://github.com/DRincs-Productions/pixi-vn/blob/b0434700b05fd899dd4541e09961f74c474e280d/src/canvas/CanvasManagerStatic.ts#L218)
+Defined in: [src/canvas/CanvasManagerStatic.ts:218](https://github.com/DRincs-Productions/pixi-vn/blob/f6c330666dca94348a19a23f7c5ebd0f203c19e3/src/canvas/CanvasManagerStatic.ts#L218)
 
 The order of the elements in the canvas, is determined by the zIndex.
 
@@ -130,7 +130,7 @@ The order of the elements in the canvas, is determined by the zIndex.
 
 > **get** `static` **currentTickersSequence**(): `object`
 
-Defined in: [src/canvas/CanvasManagerStatic.ts:252](https://github.com/DRincs-Productions/pixi-vn/blob/b0434700b05fd899dd4541e09961f74c474e280d/src/canvas/CanvasManagerStatic.ts#L252)
+Defined in: [src/canvas/CanvasManagerStatic.ts:252](https://github.com/DRincs-Productions/pixi-vn/blob/f6c330666dca94348a19a23f7c5ebd0f203c19e3/src/canvas/CanvasManagerStatic.ts#L252)
 
 ##### Returns
 
@@ -144,7 +144,7 @@ Defined in: [src/canvas/CanvasManagerStatic.ts:252](https://github.com/DRincs-Pr
 
 > **get** `static` **currentTickersWithoutCreatedBySteps**(): `object`
 
-Defined in: [src/canvas/CanvasManagerStatic.ts:231](https://github.com/DRincs-Productions/pixi-vn/blob/b0434700b05fd899dd4541e09961f74c474e280d/src/canvas/CanvasManagerStatic.ts#L231)
+Defined in: [src/canvas/CanvasManagerStatic.ts:231](https://github.com/DRincs-Productions/pixi-vn/blob/f6c330666dca94348a19a23f7c5ebd0f203c19e3/src/canvas/CanvasManagerStatic.ts#L231)
 
 Edit Tickers Methods
 
@@ -160,7 +160,7 @@ Edit Tickers Methods
 
 > **get** `static` **gameLayer**(): `Container`\<`ContainerChild`\>
 
-Defined in: [src/canvas/CanvasManagerStatic.ts:34](https://github.com/DRincs-Productions/pixi-vn/blob/b0434700b05fd899dd4541e09961f74c474e280d/src/canvas/CanvasManagerStatic.ts#L34)
+Defined in: [src/canvas/CanvasManagerStatic.ts:34](https://github.com/DRincs-Productions/pixi-vn/blob/f6c330666dca94348a19a23f7c5ebd0f203c19e3/src/canvas/CanvasManagerStatic.ts#L34)
 
 ##### Returns
 
@@ -172,7 +172,7 @@ Defined in: [src/canvas/CanvasManagerStatic.ts:34](https://github.com/DRincs-Pro
 
 > `static` **addHtmlLayer**(`id`, `element`, `style?`): `HTMLDivElement`
 
-Defined in: [src/canvas/CanvasManagerStatic.ts:135](https://github.com/DRincs-Productions/pixi-vn/blob/b0434700b05fd899dd4541e09961f74c474e280d/src/canvas/CanvasManagerStatic.ts#L135)
+Defined in: [src/canvas/CanvasManagerStatic.ts:135](https://github.com/DRincs-Productions/pixi-vn/blob/f6c330666dca94348a19a23f7c5ebd0f203c19e3/src/canvas/CanvasManagerStatic.ts#L135)
 
 #### Parameters
 
@@ -198,7 +198,7 @@ Defined in: [src/canvas/CanvasManagerStatic.ts:135](https://github.com/DRincs-Pr
 
 > `static` **addTickerTimeoutInfo**(`aliases`, `ticker`, `timeout`, `canBeDeletedBeforeEnd`): `void`
 
-Defined in: [src/canvas/CanvasManagerStatic.ts:273](https://github.com/DRincs-Productions/pixi-vn/blob/b0434700b05fd899dd4541e09961f74c474e280d/src/canvas/CanvasManagerStatic.ts#L273)
+Defined in: [src/canvas/CanvasManagerStatic.ts:273](https://github.com/DRincs-Productions/pixi-vn/blob/f6c330666dca94348a19a23f7c5ebd0f203c19e3/src/canvas/CanvasManagerStatic.ts#L273)
 
 #### Parameters
 
@@ -228,7 +228,7 @@ Defined in: [src/canvas/CanvasManagerStatic.ts:273](https://github.com/DRincs-Pr
 
 > `static` **generateTickerId**(...`args`): `string`
 
-Defined in: [src/canvas/CanvasManagerStatic.ts:266](https://github.com/DRincs-Productions/pixi-vn/blob/b0434700b05fd899dd4541e09961f74c474e280d/src/canvas/CanvasManagerStatic.ts#L266)
+Defined in: [src/canvas/CanvasManagerStatic.ts:266](https://github.com/DRincs-Productions/pixi-vn/blob/f6c330666dca94348a19a23f7c5ebd0f203c19e3/src/canvas/CanvasManagerStatic.ts#L266)
 
 #### Parameters
 
@@ -246,7 +246,7 @@ Defined in: [src/canvas/CanvasManagerStatic.ts:266](https://github.com/DRincs-Pr
 
 > `static` **getHtmlLayer**(`id`): `HTMLElement` \| `undefined`
 
-Defined in: [src/canvas/CanvasManagerStatic.ts:160](https://github.com/DRincs-Productions/pixi-vn/blob/b0434700b05fd899dd4541e09961f74c474e280d/src/canvas/CanvasManagerStatic.ts#L160)
+Defined in: [src/canvas/CanvasManagerStatic.ts:160](https://github.com/DRincs-Productions/pixi-vn/blob/f6c330666dca94348a19a23f7c5ebd0f203c19e3/src/canvas/CanvasManagerStatic.ts#L160)
 
 #### Parameters
 
@@ -264,7 +264,7 @@ Defined in: [src/canvas/CanvasManagerStatic.ts:160](https://github.com/DRincs-Pr
 
 > `static` **init**(`element`, `options?`, `devtoolsOptions?`): `Promise`\<`void`\>
 
-Defined in: [src/canvas/CanvasManagerStatic.ts:53](https://github.com/DRincs-Productions/pixi-vn/blob/b0434700b05fd899dd4541e09961f74c474e280d/src/canvas/CanvasManagerStatic.ts#L53)
+Defined in: [src/canvas/CanvasManagerStatic.ts:53](https://github.com/DRincs-Productions/pixi-vn/blob/f6c330666dca94348a19a23f7c5ebd0f203c19e3/src/canvas/CanvasManagerStatic.ts#L53)
 
 #### Parameters
 
@@ -290,7 +290,7 @@ Defined in: [src/canvas/CanvasManagerStatic.ts:53](https://github.com/DRincs-Pro
 
 > `static` **removeHtmlLayer**(`id`): `void`
 
-Defined in: [src/canvas/CanvasManagerStatic.ts:151](https://github.com/DRincs-Productions/pixi-vn/blob/b0434700b05fd899dd4541e09961f74c474e280d/src/canvas/CanvasManagerStatic.ts#L151)
+Defined in: [src/canvas/CanvasManagerStatic.ts:151](https://github.com/DRincs-Productions/pixi-vn/blob/f6c330666dca94348a19a23f7c5ebd0f203c19e3/src/canvas/CanvasManagerStatic.ts#L151)
 
 #### Parameters
 
@@ -308,7 +308,7 @@ Defined in: [src/canvas/CanvasManagerStatic.ts:151](https://github.com/DRincs-Pr
 
 > `static` **removeTickerTimeout**(`timeout`): `void`
 
-Defined in: [src/canvas/CanvasManagerStatic.ts:294](https://github.com/DRincs-Productions/pixi-vn/blob/b0434700b05fd899dd4541e09961f74c474e280d/src/canvas/CanvasManagerStatic.ts#L294)
+Defined in: [src/canvas/CanvasManagerStatic.ts:294](https://github.com/DRincs-Productions/pixi-vn/blob/f6c330666dca94348a19a23f7c5ebd0f203c19e3/src/canvas/CanvasManagerStatic.ts#L294)
 
 #### Parameters
 
@@ -326,7 +326,7 @@ Defined in: [src/canvas/CanvasManagerStatic.ts:294](https://github.com/DRincs-Pr
 
 > `static` **removeTickerTimeoutInfo**(`timeout`): `void`
 
-Defined in: [src/canvas/CanvasManagerStatic.ts:288](https://github.com/DRincs-Productions/pixi-vn/blob/b0434700b05fd899dd4541e09961f74c474e280d/src/canvas/CanvasManagerStatic.ts#L288)
+Defined in: [src/canvas/CanvasManagerStatic.ts:288](https://github.com/DRincs-Productions/pixi-vn/blob/f6c330666dca94348a19a23f7c5ebd0f203c19e3/src/canvas/CanvasManagerStatic.ts#L288)
 
 #### Parameters
 
@@ -344,7 +344,7 @@ Defined in: [src/canvas/CanvasManagerStatic.ts:288](https://github.com/DRincs-Pr
 
 > `static` **removeTickerTimeoutsByAlias**(`alias`, `checkCanBeDeletedBeforeEnd`): `void`
 
-Defined in: [src/canvas/CanvasManagerStatic.ts:301](https://github.com/DRincs-Productions/pixi-vn/blob/b0434700b05fd899dd4541e09961f74c474e280d/src/canvas/CanvasManagerStatic.ts#L301)
+Defined in: [src/canvas/CanvasManagerStatic.ts:301](https://github.com/DRincs-Productions/pixi-vn/blob/f6c330666dca94348a19a23f7c5ebd0f203c19e3/src/canvas/CanvasManagerStatic.ts#L301)
 
 #### Parameters
 
