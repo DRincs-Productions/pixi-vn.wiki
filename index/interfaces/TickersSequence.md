@@ -6,7 +6,7 @@
 
 # Interface: TickersSequence
 
-Defined in: [src/canvas/tickers/interfaces/TickersSequence.ts:28](https://github.com/DRincs-Productions/pixi-vn/blob/d09e384fd9c79473fb86b5f7451464b85dc278f2/src/canvas/tickers/interfaces/TickersSequence.ts#L28)
+Defined in: [src/canvas/tickers/interfaces/TickersSequence.ts:28](https://github.com/DRincs-Productions/pixi-vn/blob/b0434700b05fd899dd4541e09961f74c474e280d/src/canvas/tickers/interfaces/TickersSequence.ts#L28)
 
 The steps of the tickers
 
@@ -16,7 +16,7 @@ The steps of the tickers
 
 > **currentStepNumber**: `number`
 
-Defined in: [src/canvas/tickers/interfaces/TickersSequence.ts:32](https://github.com/DRincs-Productions/pixi-vn/blob/d09e384fd9c79473fb86b5f7451464b85dc278f2/src/canvas/tickers/interfaces/TickersSequence.ts#L32)
+Defined in: [src/canvas/tickers/interfaces/TickersSequence.ts:32](https://github.com/DRincs-Productions/pixi-vn/blob/b0434700b05fd899dd4541e09961f74c474e280d/src/canvas/tickers/interfaces/TickersSequence.ts#L32)
 
 The step number
 
@@ -26,6 +26,6 @@ The step number
 
 > **steps**: (`"repeat"` \| [`PauseType`](../type-aliases/PauseType.md) \| `TickersStep`\<`any`\>)[]
 
-Defined in: [src/canvas/tickers/interfaces/TickersSequence.ts:36](https://github.com/DRincs-Productions/pixi-vn/blob/d09e384fd9c79473fb86b5f7451464b85dc278f2/src/canvas/tickers/interfaces/TickersSequence.ts#L36)
+Defined in: [src/canvas/tickers/interfaces/TickersSequence.ts:36](https://github.com/DRincs-Productions/pixi-vn/blob/b0434700b05fd899dd4541e09961f74c474e280d/src/canvas/tickers/interfaces/TickersSequence.ts#L36)
 
 The steps of the tickers

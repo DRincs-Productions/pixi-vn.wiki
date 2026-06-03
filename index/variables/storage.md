@@ -8,4 +8,4 @@
 
 > `const` **storage**: [`StorageManagerInterface`](../interfaces/StorageManagerInterface.md)
 
-Defined in: [src/storage/index.ts:12](https://github.com/DRincs-Productions/pixi-vn/blob/d09e384fd9c79473fb86b5f7451464b85dc278f2/src/storage/index.ts#L12)
+Defined in: [src/storage/index.ts:12](https://github.com/DRincs-Productions/pixi-vn/blob/b0434700b05fd899dd4541e09961f74c474e280d/src/storage/index.ts#L12)

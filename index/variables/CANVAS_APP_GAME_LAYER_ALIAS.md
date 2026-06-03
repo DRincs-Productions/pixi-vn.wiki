@@ -8,6 +8,6 @@
 
 > `const` **CANVAS\_APP\_GAME\_LAYER\_ALIAS**: `"__game_layer__"` = `"__game_layer__"`
 
-Defined in: [src/constants.ts:24](https://github.com/DRincs-Productions/pixi-vn/blob/d09e384fd9c79473fb86b5f7451464b85dc278f2/src/constants.ts#L24)
+Defined in: [src/constants.ts:24](https://github.com/DRincs-Productions/pixi-vn/blob/b0434700b05fd899dd4541e09961f74c474e280d/src/constants.ts#L24)
 
 Is a special alias to indicate the game layer.

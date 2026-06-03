@@ -8,4 +8,4 @@
 
 > **PIXIVN\_VERSION**: `string` = `"1.8.12"`
 
-Defined in: [package.json:3](https://github.com/DRincs-Productions/pixi-vn/blob/d09e384fd9c79473fb86b5f7451464b85dc278f2/package.json#L3)
+Defined in: [package.json:3](https://github.com/DRincs-Productions/pixi-vn/blob/b0434700b05fd899dd4541e09961f74c474e280d/package.json#L3)
