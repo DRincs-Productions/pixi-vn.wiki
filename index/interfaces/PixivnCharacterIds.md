@@ -6,7 +6,7 @@
 
 # Interface: PixivnCharacterIds
 
-Defined in: [src/characters/types/CharacterIdType.ts:26](https://github.com/DRincs-Productions/pixi-vn/blob/f6c330666dca94348a19a23f7c5ebd0f203c19e3/src/characters/types/CharacterIdType.ts#L26)
+Defined in: [src/characters/types/CharacterIdType.ts:26](https://github.com/DRincs-Productions/pixi-vn/blob/fa60b806ee2fdeb5990833a9328155582d99432f/src/characters/types/CharacterIdType.ts#L26)
 
 An empty interface that can be augmented via `declare module '@drincs/pixi-vn/characters'`
 to constrain the set of valid character IDs to a known union of string literals.

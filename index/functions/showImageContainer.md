@@ -8,7 +8,7 @@
 
 > **showImageContainer**(`alias`, `imageUrls`, `options?`): `Promise`\<[`ImageContainer`](../classes/ImageContainer.md)\>
 
-Defined in: [src/canvas/functions/image-container-utility.ts:44](https://github.com/DRincs-Productions/pixi-vn/blob/f6c330666dca94348a19a23f7c5ebd0f203c19e3/src/canvas/functions/image-container-utility.ts#L44)
+Defined in: [src/canvas/functions/image-container-utility.ts:44](https://github.com/DRincs-Productions/pixi-vn/blob/fa60b806ee2fdeb5990833a9328155582d99432f/src/canvas/functions/image-container-utility.ts#L44)
 
 Add a list of images in the container, after that, the images are added and shown in the canvas.
 

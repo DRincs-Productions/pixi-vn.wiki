@@ -8,7 +8,7 @@
 
 > **newChoiceOption**\<`T`\>(`text`, `label`, `props`, `options?`): [`ChoiceOptionInterface`](../interfaces/ChoiceOptionInterface.md)
 
-Defined in: [src/narration/classes/ChoiceMenuOption.ts:24](https://github.com/DRincs-Productions/pixi-vn/blob/f6c330666dca94348a19a23f7c5ebd0f203c19e3/src/narration/classes/ChoiceMenuOption.ts#L24)
+Defined in: [src/narration/classes/ChoiceMenuOption.ts:29](https://github.com/DRincs-Productions/pixi-vn/blob/fa60b806ee2fdeb5990833a9328155582d99432f/src/narration/classes/ChoiceMenuOption.ts#L29)
 
 Function to create a new choice menu option.
 
@@ -24,17 +24,25 @@ Function to create a new choice menu option.
 
 `string` \| `string`[]
 
+The text displayed in the choice menu.
+
 ### label
 
 `string` \| [`Label`](../classes/Label.md)\<`T`\> \| [`LabelAbstract`](../classes/LabelAbstract.md)\<`any`, `T`, `number`\>
+
+The `label` to call when the player selects the option.
 
 ### props
 
 `T`
 
+The properties passed to the `label`. If the `label` does not require parameters, pass an empty object `{}`.
+
 ### options?
 
 `ChoiceMenuOptionOptions`
+
+An object with the `choice`'s options
 
 ## Returns
 

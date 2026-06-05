@@ -430,7 +430,7 @@ Defined in: node\_modules/pixi.js/lib/rendering/RenderingMixins.d.ts:15
 
 > **forceFallbackAdapter**: `boolean`
 
-Defined in: node\_modules/pixi.js/lib/rendering/renderers/gpu/GpuDeviceSystem.d.ts:40
+Defined in: node\_modules/pixi.js/lib/rendering/renderers/gpu/GpuDeviceSystem.d.ts:41
 
 Force the use of the fallback adapter
 
@@ -510,7 +510,7 @@ The maximum time in milliseconds a resource can be unused before being garbage c
 
 > `optional` **gpu?**: `GPU`
 
-Defined in: node\_modules/pixi.js/lib/rendering/renderers/gpu/GpuDeviceSystem.d.ts:42
+Defined in: node\_modules/pixi.js/lib/rendering/renderers/gpu/GpuDeviceSystem.d.ts:43
 
 Using shared device and adaptor from other engine
 

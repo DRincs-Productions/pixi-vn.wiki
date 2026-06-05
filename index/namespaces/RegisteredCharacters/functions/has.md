@@ -8,7 +8,7 @@
 
 > **has**(`id`): `boolean`
 
-Defined in: [src/characters/decorators/RegisteredCharacters.ts:80](https://github.com/DRincs-Productions/pixi-vn/blob/f6c330666dca94348a19a23f7c5ebd0f203c19e3/src/characters/decorators/RegisteredCharacters.ts#L80)
+Defined in: [src/characters/decorators/RegisteredCharacters.ts:80](https://github.com/DRincs-Productions/pixi-vn/blob/fa60b806ee2fdeb5990833a9328155582d99432f/src/characters/decorators/RegisteredCharacters.ts#L80)
 
 Check if a character is registered.
 

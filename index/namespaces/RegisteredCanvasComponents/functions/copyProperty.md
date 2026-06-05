@@ -8,7 +8,7 @@
 
 > **copyProperty**\<`M`\>(`canvasId`, `component`, `source`): `Promise`\<`void`\>
 
-Defined in: [src/canvas/decorators/canvas-element-decorator.ts:237](https://github.com/DRincs-Productions/pixi-vn/blob/f6c330666dca94348a19a23f7c5ebd0f203c19e3/src/canvas/decorators/canvas-element-decorator.ts#L237)
+Defined in: [src/canvas/decorators/canvas-element-decorator.ts:237](https://github.com/DRincs-Productions/pixi-vn/blob/fa60b806ee2fdeb5990833a9328155582d99432f/src/canvas/decorators/canvas-element-decorator.ts#L237)
 
 ## Type Parameters
 
