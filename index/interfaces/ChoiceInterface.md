@@ -6,7 +6,7 @@
 
 # Interface: ChoiceInterface
 
-Defined in: [src/narration/interfaces/ChoiceInterface.ts:6](https://github.com/DRincs-Productions/pixi-vn/blob/4679935712680da030deb88cc5bc3ff6504e3a7f/src/narration/interfaces/ChoiceInterface.ts#L6)
+Defined in: [src/narration/interfaces/ChoiceInterface.ts:6](https://github.com/DRincs-Productions/pixi-vn/blob/3855d578381903b7152e53812ea967d328f6dbe7/src/narration/interfaces/ChoiceInterface.ts#L6)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/narration/interfaces/ChoiceInterface.ts:6](https://github.com/D
 
 > `optional` **autoSelect?**: `boolean`
 
-Defined in: [src/narration/interfaces/ChoiceInterface.ts:30](https://github.com/DRincs-Productions/pixi-vn/blob/4679935712680da030deb88cc5bc3ff6504e3a7f/src/narration/interfaces/ChoiceInterface.ts#L30)
+Defined in: [src/narration/interfaces/ChoiceInterface.ts:30](https://github.com/DRincs-Productions/pixi-vn/blob/3855d578381903b7152e53812ea967d328f6dbe7/src/narration/interfaces/ChoiceInterface.ts#L30)
 
 If this is true and if is the only choice, it will be automatically selected, and call/jump to the label.
 
@@ -24,7 +24,7 @@ If this is true and if is the only choice, it will be automatically selected, an
 
 > `optional` **closeCurrentLabel?**: `boolean`
 
-Defined in: [src/narration/interfaces/ChoiceInterface.ts:34](https://github.com/DRincs-Productions/pixi-vn/blob/4679935712680da030deb88cc5bc3ff6504e3a7f/src/narration/interfaces/ChoiceInterface.ts#L34)
+Defined in: [src/narration/interfaces/ChoiceInterface.ts:34](https://github.com/DRincs-Productions/pixi-vn/blob/3855d578381903b7152e53812ea967d328f6dbe7/src/narration/interfaces/ChoiceInterface.ts#L34)
 
 If true, the current label will be closed
 
@@ -34,7 +34,7 @@ If true, the current label will be closed
 
 > **label**: `string`
 
-Defined in: [src/narration/interfaces/ChoiceInterface.ts:14](https://github.com/DRincs-Productions/pixi-vn/blob/4679935712680da030deb88cc5bc3ff6504e3a7f/src/narration/interfaces/ChoiceInterface.ts#L14)
+Defined in: [src/narration/interfaces/ChoiceInterface.ts:14](https://github.com/DRincs-Productions/pixi-vn/blob/3855d578381903b7152e53812ea967d328f6dbe7/src/narration/interfaces/ChoiceInterface.ts#L14)
 
 Label Id to be opened when the option is selected
 
@@ -44,7 +44,7 @@ Label Id to be opened when the option is selected
 
 > `optional` **oneTime?**: `boolean`
 
-Defined in: [src/narration/interfaces/ChoiceInterface.ts:22](https://github.com/DRincs-Productions/pixi-vn/blob/4679935712680da030deb88cc5bc3ff6504e3a7f/src/narration/interfaces/ChoiceInterface.ts#L22)
+Defined in: [src/narration/interfaces/ChoiceInterface.ts:22](https://github.com/DRincs-Productions/pixi-vn/blob/3855d578381903b7152e53812ea967d328f6dbe7/src/narration/interfaces/ChoiceInterface.ts#L22)
 
 If this is true, the choice can only be made once.
 
@@ -54,7 +54,7 @@ If this is true, the choice can only be made once.
 
 > `optional` **onlyHaveNoChoice?**: `boolean`
 
-Defined in: [src/narration/interfaces/ChoiceInterface.ts:26](https://github.com/DRincs-Productions/pixi-vn/blob/4679935712680da030deb88cc5bc3ff6504e3a7f/src/narration/interfaces/ChoiceInterface.ts#L26)
+Defined in: [src/narration/interfaces/ChoiceInterface.ts:26](https://github.com/DRincs-Productions/pixi-vn/blob/3855d578381903b7152e53812ea967d328f6dbe7/src/narration/interfaces/ChoiceInterface.ts#L26)
 
 If this is true, the choice can see only if there are no other choices. For example, all choices are one-time choices and they are already selected.
 
@@ -64,7 +64,7 @@ If this is true, the choice can see only if there are no other choices. For exam
 
 > `optional` **props?**: [`StorageObjectType`](../type-aliases/StorageObjectType.md)
 
-Defined in: [src/narration/interfaces/ChoiceInterface.ts:38](https://github.com/DRincs-Productions/pixi-vn/blob/4679935712680da030deb88cc5bc3ff6504e3a7f/src/narration/interfaces/ChoiceInterface.ts#L38)
+Defined in: [src/narration/interfaces/ChoiceInterface.ts:38](https://github.com/DRincs-Productions/pixi-vn/blob/3855d578381903b7152e53812ea967d328f6dbe7/src/narration/interfaces/ChoiceInterface.ts#L38)
 
 Properties to be passed to the label and olther parameters that you can use when get all the choice menu options.
 
@@ -74,7 +74,7 @@ Properties to be passed to the label and olther parameters that you can use when
 
 > **text**: `string` \| `string`[]
 
-Defined in: [src/narration/interfaces/ChoiceInterface.ts:10](https://github.com/DRincs-Productions/pixi-vn/blob/4679935712680da030deb88cc5bc3ff6504e3a7f/src/narration/interfaces/ChoiceInterface.ts#L10)
+Defined in: [src/narration/interfaces/ChoiceInterface.ts:10](https://github.com/DRincs-Productions/pixi-vn/blob/3855d578381903b7152e53812ea967d328f6dbe7/src/narration/interfaces/ChoiceInterface.ts#L10)
 
 Text to be displayed in the menu
 
@@ -84,6 +84,6 @@ Text to be displayed in the menu
 
 > **type**: `"close"` \| [`LabelRunModeType`](../type-aliases/LabelRunModeType.md)
 
-Defined in: [src/narration/interfaces/ChoiceInterface.ts:18](https://github.com/DRincs-Productions/pixi-vn/blob/4679935712680da030deb88cc5bc3ff6504e3a7f/src/narration/interfaces/ChoiceInterface.ts#L18)
+Defined in: [src/narration/interfaces/ChoiceInterface.ts:18](https://github.com/DRincs-Productions/pixi-vn/blob/3855d578381903b7152e53812ea967d328f6dbe7/src/narration/interfaces/ChoiceInterface.ts#L18)
 
 Type of the label to be opened

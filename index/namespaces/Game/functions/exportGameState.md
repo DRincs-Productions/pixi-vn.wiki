@@ -8,7 +8,7 @@
 
 > **exportGameState**(): [`GameState`](../../../interfaces/GameState.md)
 
-Defined in: [src/index.ts:218](https://github.com/DRincs-Productions/pixi-vn/blob/4679935712680da030deb88cc5bc3ff6504e3a7f/src/index.ts#L218)
+Defined in: [src/index.ts:218](https://github.com/DRincs-Productions/pixi-vn/blob/3855d578381903b7152e53812ea967d328f6dbe7/src/index.ts#L218)
 
 Get all the game data. It can be used to save the game.
 
