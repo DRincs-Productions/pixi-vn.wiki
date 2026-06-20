@@ -6,7 +6,7 @@
 
 # Interface: NarrationGameState
 
-Defined in: [src/narration/interfaces/NarrationGameState.ts:6](https://github.com/DRincs-Productions/pixi-vn/blob/3855d578381903b7152e53812ea967d328f6dbe7/src/narration/interfaces/NarrationGameState.ts#L6)
+Defined in: [src/narration/interfaces/NarrationGameState.ts:6](https://github.com/DRincs-Productions/pixi-vn/blob/7ee33ff7070f223cf2f8dba4fdd65ca469cc8bef/src/narration/interfaces/NarrationGameState.ts#L6)
 
 Interface exported step data
 
@@ -16,7 +16,7 @@ Interface exported step data
 
 > **openedLabels**: [`OpenedLabel`](OpenedLabel.md)[]
 
-Defined in: [src/narration/interfaces/NarrationGameState.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/3855d578381903b7152e53812ea967d328f6dbe7/src/narration/interfaces/NarrationGameState.ts#L7)
+Defined in: [src/narration/interfaces/NarrationGameState.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/7ee33ff7070f223cf2f8dba4fdd65ca469cc8bef/src/narration/interfaces/NarrationGameState.ts#L7)
 
 ***
 
@@ -24,4 +24,4 @@ Defined in: [src/narration/interfaces/NarrationGameState.ts:7](https://github.co
 
 > **stepCounter**: `number`
 
-Defined in: [src/narration/interfaces/NarrationGameState.ts:8](https://github.com/DRincs-Productions/pixi-vn/blob/3855d578381903b7152e53812ea967d328f6dbe7/src/narration/interfaces/NarrationGameState.ts#L8)
+Defined in: [src/narration/interfaces/NarrationGameState.ts:8](https://github.com/DRincs-Productions/pixi-vn/blob/7ee33ff7070f223cf2f8dba4fdd65ca469cc8bef/src/narration/interfaces/NarrationGameState.ts#L8)

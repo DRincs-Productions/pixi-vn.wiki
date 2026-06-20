@@ -8,7 +8,7 @@
 
 > **getFlag**(`key`): `boolean`
 
-Defined in: [src/storage/StorageRegistry.ts:68](https://github.com/DRincs-Productions/pixi-vn/blob/3855d578381903b7152e53812ea967d328f6dbe7/src/storage/StorageRegistry.ts#L68)
+Defined in: [src/storage/StorageRegistry.ts:68](https://github.com/DRincs-Productions/pixi-vn/blob/7ee33ff7070f223cf2f8dba4fdd65ca469cc8bef/src/storage/StorageRegistry.ts#L68)
 
 ## Parameters
 

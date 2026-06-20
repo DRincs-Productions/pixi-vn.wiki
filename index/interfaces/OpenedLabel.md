@@ -6,7 +6,7 @@
 
 # Interface: OpenedLabel
 
-Defined in: [src/narration/interfaces/OpenedLabel.ts:3](https://github.com/DRincs-Productions/pixi-vn/blob/3855d578381903b7152e53812ea967d328f6dbe7/src/narration/interfaces/OpenedLabel.ts#L3)
+Defined in: [src/narration/interfaces/OpenedLabel.ts:3](https://github.com/DRincs-Productions/pixi-vn/blob/7ee33ff7070f223cf2f8dba4fdd65ca469cc8bef/src/narration/interfaces/OpenedLabel.ts#L3)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/narration/interfaces/OpenedLabel.ts:3](https://github.com/DRinc
 
 > **currentStepIndex**: `number`
 
-Defined in: [src/narration/interfaces/OpenedLabel.ts:5](https://github.com/DRincs-Productions/pixi-vn/blob/3855d578381903b7152e53812ea967d328f6dbe7/src/narration/interfaces/OpenedLabel.ts#L5)
+Defined in: [src/narration/interfaces/OpenedLabel.ts:5](https://github.com/DRincs-Productions/pixi-vn/blob/7ee33ff7070f223cf2f8dba4fdd65ca469cc8bef/src/narration/interfaces/OpenedLabel.ts#L5)
 
 ***
 
@@ -22,4 +22,4 @@ Defined in: [src/narration/interfaces/OpenedLabel.ts:5](https://github.com/DRinc
 
 > **label**: `string`
 
-Defined in: [src/narration/interfaces/OpenedLabel.ts:4](https://github.com/DRincs-Productions/pixi-vn/blob/3855d578381903b7152e53812ea967d328f6dbe7/src/narration/interfaces/OpenedLabel.ts#L4)
+Defined in: [src/narration/interfaces/OpenedLabel.ts:4](https://github.com/DRincs-Productions/pixi-vn/blob/7ee33ff7070f223cf2f8dba4fdd65ca469cc8bef/src/narration/interfaces/OpenedLabel.ts#L4)

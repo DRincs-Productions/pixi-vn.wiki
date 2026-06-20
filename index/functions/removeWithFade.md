@@ -8,7 +8,7 @@
 
 > **removeWithFade**(`alias`, `props?`, `priority?`): `string`[] \| `undefined`
 
-Defined in: [src/canvas/functions/canvas-transition.ts:336](https://github.com/DRincs-Productions/pixi-vn/blob/3855d578381903b7152e53812ea967d328f6dbe7/src/canvas/functions/canvas-transition.ts#L336)
+Defined in: [src/canvas/functions/canvas-transition.ts:336](https://github.com/DRincs-Productions/pixi-vn/blob/7ee33ff7070f223cf2f8dba4fdd65ca469cc8bef/src/canvas/functions/canvas-transition.ts#L336)
 
 Remove a image from the canvas with a fade effect.
 Fade effect is a effect that the image is removed with a fade out.

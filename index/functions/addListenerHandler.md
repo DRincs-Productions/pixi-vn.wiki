@@ -8,7 +8,7 @@
 
 > **addListenerHandler**\<`T`\>(`event`, `element`, `fn`): `boolean`
 
-Defined in: [src/canvas/components/ListenerExtension.ts:52](https://github.com/DRincs-Productions/pixi-vn/blob/3855d578381903b7152e53812ea967d328f6dbe7/src/canvas/components/ListenerExtension.ts#L52)
+Defined in: [src/canvas/components/ListenerExtension.ts:52](https://github.com/DRincs-Productions/pixi-vn/blob/7ee33ff7070f223cf2f8dba4fdd65ca469cc8bef/src/canvas/components/ListenerExtension.ts#L52)
 
 ## Type Parameters
 

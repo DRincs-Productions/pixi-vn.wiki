@@ -8,4 +8,4 @@
 
 > **ErrorCodeType** = `"obsolete_save"` \| `"unknown_element"` \| `"unregistered_element"` \| `"unregistered_asset"` \| `"not_json_serializable"` \| `"not_implemented"` \| `"invalid_usage"` \| `"unhandled_error"`
 
-Defined in: [src/core/ErrorCodeType.ts:1](https://github.com/DRincs-Productions/pixi-vn/blob/3855d578381903b7152e53812ea967d328f6dbe7/src/core/ErrorCodeType.ts#L1)
+Defined in: [src/core/ErrorCodeType.ts:1](https://github.com/DRincs-Productions/pixi-vn/blob/7ee33ff7070f223cf2f8dba4fdd65ca469cc8bef/src/core/ErrorCodeType.ts#L1)

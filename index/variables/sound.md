@@ -8,6 +8,6 @@
 
 > `const` **sound**: `SoundManagerInterface`
 
-Defined in: [src/sound/index.ts:25](https://github.com/DRincs-Productions/pixi-vn/blob/3855d578381903b7152e53812ea967d328f6dbe7/src/sound/index.ts#L25)
+Defined in: [src/sound/index.ts:25](https://github.com/DRincs-Productions/pixi-vn/blob/7ee33ff7070f223cf2f8dba4fdd65ca469cc8bef/src/sound/index.ts#L25)
 
 The singleton sound manager instance. Use this to play and manage sounds in your game.
