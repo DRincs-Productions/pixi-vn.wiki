@@ -8,7 +8,7 @@
 
 > **showWithFade**(`alias`, `component?`, `props?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
 
-Defined in: [src/canvas/functions/canvas-transition.ts:243](https://github.com/DRincs-Productions/pixi-vn/blob/fa60b806ee2fdeb5990833a9328155582d99432f/src/canvas/functions/canvas-transition.ts#L243)
+Defined in: [src/canvas/functions/canvas-transition.ts:243](https://github.com/DRincs-Productions/pixi-vn/blob/4679935712680da030deb88cc5bc3ff6504e3a7f/src/canvas/functions/canvas-transition.ts#L243)
 
 Show a image in the canvas with a fade effect.
 Fade effect is a effect that the image is shown with a fade in.

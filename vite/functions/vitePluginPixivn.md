@@ -8,7 +8,7 @@
 
 > **vitePluginPixivn**(`options?`): `Plugin`
 
-Defined in: [src/vite/plugins.ts:169](https://github.com/DRincs-Productions/pixi-vn/blob/fa60b806ee2fdeb5990833a9328155582d99432f/src/vite/plugins.ts#L169)
+Defined in: [src/vite/plugins.ts:181](https://github.com/DRincs-Productions/pixi-vn/blob/4679935712680da030deb88cc5bc3ff6504e3a7f/src/vite/plugins.ts#L181)
 
 Creates a Vite plugin for Pixi'VN integration.
 
@@ -30,6 +30,13 @@ giving compile-time safety for character lookups, `narration.call`, `narration.j
 
 The file is regenerated whenever the character or label set changes (content reload or
 external-label updates). It is **excluded from HMR** so regenerating it never triggers a page reload.
+
+**Auto-generated list file**
+
+When VitePluginPixivnOptions.listFilePath is provided, the plugin writes a
+TypeScript file that exports runtime `as const` arrays of all currently known IDs:
+`characterIds` and `labelIds`. These arrays can be used for runtime validation
+(e.g. `z.enum(characterIds)`) and are regenerated on the same triggers as the type file.
 
 **External label providers**
 

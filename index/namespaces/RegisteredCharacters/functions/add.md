@@ -6,19 +6,19 @@
 
 # Function: add()
 
-> **add**(`character`): `void`
+> **add**(...`characters`): `void`
 
-Defined in: [src/characters/decorators/RegisteredCharacters.ts:50](https://github.com/DRincs-Productions/pixi-vn/blob/fa60b806ee2fdeb5990833a9328155582d99432f/src/characters/decorators/RegisteredCharacters.ts#L50)
+Defined in: [src/characters/decorators/RegisteredCharacters.ts:51](https://github.com/DRincs-Productions/pixi-vn/blob/4679935712680da030deb88cc5bc3ff6504e3a7f/src/characters/decorators/RegisteredCharacters.ts#L51)
 
 Is a function that saves the character. If the character already exists, it will be overwritten.
 
 ## Parameters
 
-### character
+### characters
 
-`CharacterInterface` \| `CharacterInterface`[]
+...(`CharacterInterface` \| `CharacterInterface`[])[]
 
-is the character to save
+is the character(s) to save
 
 ## Returns
 
@@ -29,5 +29,6 @@ is the character to save
 ```ts
 export const liam = new CharacterBaseModel('liam', { name: 'Liam'});
 export const alice = new CharacterBaseModel('alice', { name: 'Alice'});
+RegisteredCharacters.add(liam, alice);
 RegisteredCharacters.add([liam, alice]);
 ```

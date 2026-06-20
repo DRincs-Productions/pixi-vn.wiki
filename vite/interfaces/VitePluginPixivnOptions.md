@@ -6,7 +6,7 @@
 
 # Interface: VitePluginPixivnOptions
 
-Defined in: [src/vite/plugins.ts:44](https://github.com/DRincs-Productions/pixi-vn/blob/fa60b806ee2fdeb5990833a9328155582d99432f/src/vite/plugins.ts#L44)
+Defined in: [src/vite/plugins.ts:44](https://github.com/DRincs-Productions/pixi-vn/blob/4679935712680da030deb88cc5bc3ff6504e3a7f/src/vite/plugins.ts#L44)
 
 Options for [vitePluginPixivn](../functions/vitePluginPixivn.md).
 
@@ -16,7 +16,7 @@ Options for [vitePluginPixivn](../functions/vitePluginPixivn.md).
 
 > `optional` **characters?**: `string` \| `string`[]
 
-Defined in: [src/vite/plugins.ts:70](https://github.com/DRincs-Productions/pixi-vn/blob/fa60b806ee2fdeb5990833a9328155582d99432f/src/vite/plugins.ts#L70)
+Defined in: [src/vite/plugins.ts:70](https://github.com/DRincs-Productions/pixi-vn/blob/4679935712680da030deb88cc5bc3ff6504e3a7f/src/vite/plugins.ts#L70)
 
 Glob / path of module(s) whose side effects register characters via
 `RegisteredCharacters.add(...)`.
@@ -35,7 +35,7 @@ Use when characters are defined separately from other content.
 
 > `optional` **content?**: `string` \| `string`[]
 
-Defined in: [src/vite/plugins.ts:60](https://github.com/DRincs-Productions/pixi-vn/blob/fa60b806ee2fdeb5990833a9328155582d99432f/src/vite/plugins.ts#L60)
+Defined in: [src/vite/plugins.ts:60](https://github.com/DRincs-Productions/pixi-vn/blob/4679935712680da030deb88cc5bc3ff6504e3a7f/src/vite/plugins.ts#L60)
 
 Glob / path of module(s) that set up all game content as side effects:
 characters, labels, hashtag-command handlers, text-replace handlers, etc.
@@ -64,7 +64,7 @@ All patterns are resolved relative to Vite `root`.
 
 > `optional` **labels?**: `string` \| `string`[]
 
-Defined in: [src/vite/plugins.ts:78](https://github.com/DRincs-Productions/pixi-vn/blob/fa60b806ee2fdeb5990833a9328155582d99432f/src/vite/plugins.ts#L78)
+Defined in: [src/vite/plugins.ts:78](https://github.com/DRincs-Productions/pixi-vn/blob/4679935712680da030deb88cc5bc3ff6504e3a7f/src/vite/plugins.ts#L78)
 
 Glob / path of module(s) whose side effects register narration labels via
 `RegisteredLabels.register(...)`.
@@ -81,16 +81,21 @@ Glob / path of module(s) whose side effects register narration labels via
 
 > `optional` **typeFilePath?**: `string`
 
-Defined in: [src/vite/plugins.ts:97](https://github.com/DRincs-Productions/pixi-vn/blob/fa60b806ee2fdeb5990833a9328155582d99432f/src/vite/plugins.ts#L97)
+Defined in: [src/vite/plugins.ts:102](https://github.com/DRincs-Productions/pixi-vn/blob/4679935712680da030deb88cc5bc3ff6504e3a7f/src/vite/plugins.ts#L102)
 
-Path to the auto-generated TypeScript declaration file that augments
-`PixivnCharacterIds` (in `@drincs/pixi-vn/characters`) and `PixivnLabelIds`
-(in `@drincs/pixi-vn/narration`) with all currently known IDs.
+Path to the auto-generated TypeScript file that combines compile-time type
+augmentations and runtime `as const` arrays for all currently known entity IDs.
 
 When provided, the plugin generates (or overwrites) this file:
 - after all content modules have been loaded at startup,
 - after every hot-reload of a watched content file,
 - whenever `api.setExternalLabels` or `api.clearExternalLabels` is called.
+
+The generated file contains:
+- `declare module` augmentations for `PixivnCharacterIds` and `PixivnLabelIds`,
+  narrowing `CharacterIdType` / `LabelIdType` to unions of known string literals.
+- `export const characterIds` and `export const labelIds` as `as const` arrays,
+  usable at runtime for validation (e.g. `z.enum(characterIds)`).
 
 The generated file is **excluded from HMR** so that updating it never
 triggers a full-page reload.
@@ -100,5 +105,5 @@ The path may be absolute or relative to Vite `root`.
 #### Example
 
 ```ts
-"./src/pixi-vn.gen.d.ts"
+"./src/pixi-vn.keys.gen.ts"
 ```
