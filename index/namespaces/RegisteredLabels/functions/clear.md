@@ -8,7 +8,7 @@
 
 > **clear**(): `void`
 
-Defined in: [src/narration/decorators/RegisteredLabels.ts:73](https://github.com/DRincs-Productions/pixi-vn/blob/7ee33ff7070f223cf2f8dba4fdd65ca469cc8bef/src/narration/decorators/RegisteredLabels.ts#L73)
+Defined in: [src/narration/decorators/RegisteredLabels.ts:73](https://github.com/DRincs-Productions/pixi-vn/blob/56cfc226916b82e50984a0ed0c9d5b5e058f258d/src/narration/decorators/RegisteredLabels.ts#L73)
 
 Removes all registered labels.
 

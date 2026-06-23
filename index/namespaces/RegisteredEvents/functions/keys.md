@@ -8,7 +8,7 @@
 
 > **keys**(): `string`[]
 
-Defined in: [src/canvas/decorators/event-decorator.ts:93](https://github.com/DRincs-Productions/pixi-vn/blob/7ee33ff7070f223cf2f8dba4fdd65ca469cc8bef/src/canvas/decorators/event-decorator.ts#L93)
+Defined in: [src/canvas/decorators/event-decorator.ts:93](https://github.com/DRincs-Productions/pixi-vn/blob/56cfc226916b82e50984a0ed0c9d5b5e058f258d/src/canvas/decorators/event-decorator.ts#L93)
 
 Get a list of all event ids registered.
 
