@@ -10,7 +10,7 @@
 
 > **init**(`element`, `options`, `devtoolsOptions?`): `Promise`\<`void`\>
 
-Defined in: [src/index.ts:80](https://github.com/DRincs-Productions/pixi-vn/blob/d8a24ec553eba2abc32cf52308460ce94e1485a2/src/index.ts#L80)
+Defined in: [src/index.ts:80](https://github.com/DRincs-Productions/pixi-vn/blob/d0efd7c946674f38c83fedbe455cec6ef8d4fb5a/src/index.ts#L80)
 
 Initialize the Game and PixiJS Application and the interface div.
 This method should be called before any other method.
@@ -64,7 +64,7 @@ await Game.initialize(body, {
 
 > **init**(): `Promise`\<`void`\>
 
-Defined in: [src/index.ts:110](https://github.com/DRincs-Productions/pixi-vn/blob/d8a24ec553eba2abc32cf52308460ce94e1485a2/src/index.ts#L110)
+Defined in: [src/index.ts:110](https://github.com/DRincs-Productions/pixi-vn/blob/d0efd7c946674f38c83fedbe455cec6ef8d4fb5a/src/index.ts#L110)
 
 Initialize only the GameUnifier, and not the PixiJS Application and the interface div.
 This method can be used if you want to use only the GameUnifier features, such as save/load game,

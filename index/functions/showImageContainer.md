@@ -8,7 +8,7 @@
 
 > **showImageContainer**(`alias`, `imageUrls`, `options?`): `Promise`\<[`ImageContainer`](../classes/ImageContainer.md)\>
 
-Defined in: [src/canvas/functions/image-container-utility.ts:44](https://github.com/DRincs-Productions/pixi-vn/blob/d8a24ec553eba2abc32cf52308460ce94e1485a2/src/canvas/functions/image-container-utility.ts#L44)
+Defined in: [src/canvas/functions/image-container-utility.ts:44](https://github.com/DRincs-Productions/pixi-vn/blob/d0efd7c946674f38c83fedbe455cec6ef8d4fb5a/src/canvas/functions/image-container-utility.ts#L44)
 
 Add a list of images in the container, after that, the images are added and shown in the canvas.
 
@@ -18,7 +18,7 @@ Add a list of images in the container, after that, the images are added and show
 
 `string`
 
-The unique alias of the image. You can use this alias to refer to this image
+The unique alias of the container. You can use this alias to refer to this container
 
 ### imageUrls
 
@@ -30,13 +30,13 @@ The url of the image.
 
 [`ImageContainerOptions`](../interfaces/ImageContainerOptions.md)\<[`ImageSprite`](../classes/ImageSprite.md)\<[`ImageSpriteMemory`](../interfaces/ImageSpriteMemory.md)\>\>
 
-The options of the image.
+The options of the container.
 
 ## Returns
 
 `Promise`\<[`ImageContainer`](../classes/ImageContainer.md)\>
 
-A promise that is resolved when the image is loaded.
+This function returns an [ImageContainer](../classes/ImageContainer.md) that you can use to manipulate the component.
 
 ## Example
 

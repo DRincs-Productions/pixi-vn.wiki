@@ -8,11 +8,11 @@
 
 > **addImageCointainer**(`alias`, `imageUrls`, `options?`): [`ImageContainer`](../classes/ImageContainer.md)
 
-Defined in: [src/canvas/functions/image-container-utility.ts:19](https://github.com/DRincs-Productions/pixi-vn/blob/d8a24ec553eba2abc32cf52308460ce94e1485a2/src/canvas/functions/image-container-utility.ts#L19)
+Defined in: [src/canvas/functions/image-container-utility.ts:19](https://github.com/DRincs-Productions/pixi-vn/blob/d0efd7c946674f38c83fedbe455cec6ef8d4fb5a/src/canvas/functions/image-container-utility.ts#L19)
 
 Add a list of images in the container, after that, the images are added to the canvas.
 Is the same that [showImageContainer](showImageContainer.md), but the image is not shown.
-If you want to show the image, then you need to use the function [()](../classes/ImageSprite.md#load).
+If you want to show the container, then you need to use the function [()](../classes/ImageSprite.md#load).
 
 ## Parameters
 
@@ -20,7 +20,7 @@ If you want to show the image, then you need to use the function [()](../classes
 
 `string`
 
-is the unique alias of the image. You can use this alias to refer to this image
+is the unique alias of the container. You can use this alias to refer to this container
 
 ### imageUrls
 
@@ -32,13 +32,13 @@ is the url of the image. If you don't provide the url, then the alias is used as
 
 [`ImageContainerOptions`](../interfaces/ImageContainerOptions.md)\<[`ImageSprite`](../classes/ImageSprite.md)\<[`ImageSpriteMemory`](../interfaces/ImageSpriteMemory.md)\>\>
 
-The options of the image.
+The options of the container.
 
 ## Returns
 
 [`ImageContainer`](../classes/ImageContainer.md)
 
-the container of the image.
+This function returns an [ImageContainer](../classes/ImageContainer.md) that you can use to manipulate the component.
 
 ## Example
 

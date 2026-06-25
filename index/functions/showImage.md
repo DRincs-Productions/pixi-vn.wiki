@@ -8,7 +8,7 @@
 
 > **showImage**(`alias`, `imageUrl?`, `options?`): `Promise`\<[`ImageSprite`](../classes/ImageSprite.md)\<[`ImageSpriteMemory`](../interfaces/ImageSpriteMemory.md)\>\>
 
-Defined in: [src/canvas/functions/image-utility.ts:69](https://github.com/DRincs-Productions/pixi-vn/blob/d8a24ec553eba2abc32cf52308460ce94e1485a2/src/canvas/functions/image-utility.ts#L69)
+Defined in: [src/canvas/functions/image-utility.ts:69](https://github.com/DRincs-Productions/pixi-vn/blob/d0efd7c946674f38c83fedbe455cec6ef8d4fb5a/src/canvas/functions/image-utility.ts#L69)
 
 Add and show a image in the canvas. This function is a combination of [addImage](addImage.md).
 
@@ -24,7 +24,7 @@ The unique alias of the image. You can use this alias to refer to this image
 
 `string`
 
-The url of the image.
+The url of the image. If you have initialized the "asset matrix", you can use the alias of the texture. If you don't provide the URL, then the alias is used as the URL.
 
 ### options?
 
@@ -36,7 +36,7 @@ The options of the image.
 
 `Promise`\<[`ImageSprite`](../classes/ImageSprite.md)\<[`ImageSpriteMemory`](../interfaces/ImageSpriteMemory.md)\>\>
 
-A promise that is resolved when the image is loaded.
+This function returns an [ImageSprite](../classes/ImageSprite.md) that you can use to manipulate the component.
 
 ## Throws
 

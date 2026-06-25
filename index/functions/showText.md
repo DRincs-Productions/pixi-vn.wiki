@@ -8,7 +8,7 @@
 
 > **showText**(`alias`, `text`, `options?`): [`Text`](../classes/Text.md)
 
-Defined in: [src/canvas/functions/text-utility.ts:14](https://github.com/DRincs-Productions/pixi-vn/blob/d8a24ec553eba2abc32cf52308460ce94e1485a2/src/canvas/functions/text-utility.ts#L14)
+Defined in: [src/canvas/functions/text-utility.ts:14](https://github.com/DRincs-Productions/pixi-vn/blob/d0efd7c946674f38c83fedbe455cec6ef8d4fb5a/src/canvas/functions/text-utility.ts#L14)
 
 Add and show a text in the canvas.
 
@@ -34,7 +34,7 @@ The options of the text.
 
 [`Text`](../classes/Text.md)
 
-A promise that is resolved when the text is loaded.
+This function returns an [Text](../classes/Text.md) that you can use to manipulate the component.
 
 ## Example
 

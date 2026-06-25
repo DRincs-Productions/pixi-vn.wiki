@@ -8,7 +8,7 @@
 
 > **addImage**(`alias`, `imageUrl?`, `options?`): [`ImageSprite`](../classes/ImageSprite.md)
 
-Defined in: [src/canvas/functions/image-utility.ts:25](https://github.com/DRincs-Productions/pixi-vn/blob/d8a24ec553eba2abc32cf52308460ce94e1485a2/src/canvas/functions/image-utility.ts#L25)
+Defined in: [src/canvas/functions/image-utility.ts:25](https://github.com/DRincs-Productions/pixi-vn/blob/d0efd7c946674f38c83fedbe455cec6ef8d4fb5a/src/canvas/functions/image-utility.ts#L25)
 
 Add a image in the canvas.
 Is the same that [showImage](showImage.md), but the image is not shown.
@@ -26,7 +26,7 @@ is the unique alias of the image. You can use this alias to refer to this image
 
 `string`
 
-is the url of the image. If you don't provide the url, then the alias is used as the url.
+The url of the image. If you have initialized the "asset matrix", you can use the alias of the texture. If you don't provide the URL, then the alias is used as the URL.
 
 ### options?
 
@@ -38,7 +38,7 @@ The options of the image.
 
 [`ImageSprite`](../classes/ImageSprite.md)
 
-the container of the image.
+This function returns an [ImageSprite](../classes/ImageSprite.md) that you can use to manipulate the component.
 
 ## Throws
 
