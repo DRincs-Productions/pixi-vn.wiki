@@ -8,7 +8,7 @@
 
 > **add**(...`labels`): `void`
 
-Defined in: [src/narration/decorators/RegisteredLabels.ts:36](https://github.com/DRincs-Productions/pixi-vn/blob/56cfc226916b82e50984a0ed0c9d5b5e058f258d/src/narration/decorators/RegisteredLabels.ts#L36)
+Defined in: [src/narration/decorators/RegisteredLabels.ts:36](https://github.com/DRincs-Productions/pixi-vn/blob/d8a24ec553eba2abc32cf52308460ce94e1485a2/src/narration/decorators/RegisteredLabels.ts#L36)
 
 Saves a label in the system
 

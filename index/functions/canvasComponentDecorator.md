@@ -8,7 +8,7 @@
 
 > **canvasComponentDecorator**\<`M`, `T`\>(`options?`): (`target`) => `void`
 
-Defined in: [src/canvas/decorators/canvas-element-decorator.ts:36](https://github.com/DRincs-Productions/pixi-vn/blob/56cfc226916b82e50984a0ed0c9d5b5e058f258d/src/canvas/decorators/canvas-element-decorator.ts#L36)
+Defined in: [src/canvas/decorators/canvas-element-decorator.ts:53](https://github.com/DRincs-Productions/pixi-vn/blob/d8a24ec553eba2abc32cf52308460ce94e1485a2/src/canvas/decorators/canvas-element-decorator.ts#L53)
 
 Is a decorator that register a canvas component in the game.
 
@@ -46,7 +46,7 @@ This function is used into [canvas.restore](../interfaces/CanvasManagerInterface
 
 `string`
 
-Name of the canvas component. If the name is already registered, it will show a warning
+The id used by Pixi’VN to refer to this class (must be unique). If you don't pass the id, the class name will be used as the id.
 
 **Default**
 
@@ -57,3 +57,22 @@ target.name
 ## Returns
 
 (`target`) => `void`
+
+## Example
+
+```ts title="canvas/components/AlienTinting.ts"
+const ALIEN_TINTING_TEST_ID = "AlienTintingTest";
+@canvasComponentDecorator({
+    name: ALIEN_TINTING_TEST_ID,
+})
+class AlienTintingTest extends Sprite<IAlienTintingMemory> {
+    readonly pixivnId: string = CANVAS_SPINE_ID;
+    override get memory() {
+        // ...
+    }
+    override async setMemory(memory: IAlienTintingMemory) {
+        // ...
+    }
+    // ...
+}
+```

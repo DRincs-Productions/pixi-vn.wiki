@@ -8,7 +8,7 @@
 
 > **getInstance**\<`M`, `T`\>(`canvasId`, `memory`): `Promise`\<`T` \| `undefined`\>
 
-Defined in: [src/canvas/decorators/canvas-element-decorator.ts:217](https://github.com/DRincs-Productions/pixi-vn/blob/56cfc226916b82e50984a0ed0c9d5b5e058f258d/src/canvas/decorators/canvas-element-decorator.ts#L217)
+Defined in: [src/canvas/decorators/canvas-element-decorator.ts:234](https://github.com/DRincs-Productions/pixi-vn/blob/d8a24ec553eba2abc32cf52308460ce94e1485a2/src/canvas/decorators/canvas-element-decorator.ts#L234)
 
 ## Type Parameters
 
