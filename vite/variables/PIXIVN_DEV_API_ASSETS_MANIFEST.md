@@ -8,7 +8,7 @@
 
 > `const` **PIXIVN\_DEV\_API\_ASSETS\_MANIFEST**: `"/__pixi-vn/assets/manifest"` = `"/__pixi-vn/assets/manifest"`
 
-Defined in: [src/vite/costants.ts:8](https://github.com/DRincs-Productions/pixi-vn/blob/d0efd7c946674f38c83fedbe455cec6ef8d4fb5a/src/vite/costants.ts#L8)
+Defined in: [src/vite/costants.ts:8](https://github.com/DRincs-Productions/pixi-vn/blob/c708d2205603d38b8ada39cda8d0abac41e9a67f/src/vite/costants.ts#L8)
 
 ## Const
 

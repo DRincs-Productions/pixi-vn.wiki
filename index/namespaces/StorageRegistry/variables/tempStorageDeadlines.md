@@ -8,4 +8,4 @@
 
 > `const` **tempStorageDeadlines**: `Map`\<`string`, `number`\>
 
-Defined in: [src/storage/StorageRegistry.ts:14](https://github.com/DRincs-Productions/pixi-vn/blob/d0efd7c946674f38c83fedbe455cec6ef8d4fb5a/src/storage/StorageRegistry.ts#L14)
+Defined in: [src/storage/StorageRegistry.ts:14](https://github.com/DRincs-Productions/pixi-vn/blob/c708d2205603d38b8ada39cda8d0abac41e9a67f/src/storage/StorageRegistry.ts#L14)

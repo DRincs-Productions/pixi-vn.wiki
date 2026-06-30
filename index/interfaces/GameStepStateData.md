@@ -6,7 +6,7 @@
 
 # Interface: GameStepStateData
 
-Defined in: [src/interfaces/GameStepStateData.ts:9](https://github.com/DRincs-Productions/pixi-vn/blob/d0efd7c946674f38c83fedbe455cec6ef8d4fb5a/src/interfaces/GameStepStateData.ts#L9)
+Defined in: [src/interfaces/GameStepStateData.ts:9](https://github.com/DRincs-Productions/pixi-vn/blob/c708d2205603d38b8ada39cda8d0abac41e9a67f/src/interfaces/GameStepStateData.ts#L9)
 
 It is a interface that contains the information of a step.
 
@@ -16,7 +16,7 @@ It is a interface that contains the information of a step.
 
 > **canvas**: [`CanvasGameState`](CanvasGameState.md)
 
-Defined in: [src/interfaces/GameStepStateData.ts:25](https://github.com/DRincs-Productions/pixi-vn/blob/d0efd7c946674f38c83fedbe455cec6ef8d4fb5a/src/interfaces/GameStepStateData.ts#L25)
+Defined in: [src/interfaces/GameStepStateData.ts:25](https://github.com/DRincs-Productions/pixi-vn/blob/c708d2205603d38b8ada39cda8d0abac41e9a67f/src/interfaces/GameStepStateData.ts#L25)
 
 The canvas that occurred during the progression of the steps.
 
@@ -26,7 +26,7 @@ The canvas that occurred during the progression of the steps.
 
 > **labelIndex**: `number`
 
-Defined in: [src/interfaces/GameStepStateData.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/d0efd7c946674f38c83fedbe455cec6ef8d4fb5a/src/interfaces/GameStepStateData.ts#L21)
+Defined in: [src/interfaces/GameStepStateData.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/c708d2205603d38b8ada39cda8d0abac41e9a67f/src/interfaces/GameStepStateData.ts#L21)
 
 The index of the label that occurred during the progression of the steps.
 
@@ -36,7 +36,7 @@ The index of the label that occurred during the progression of the steps.
 
 > **openedLabels**: [`OpenedLabel`](OpenedLabel.md)[]
 
-Defined in: [src/interfaces/GameStepStateData.ts:29](https://github.com/DRincs-Productions/pixi-vn/blob/d0efd7c946674f38c83fedbe455cec6ef8d4fb5a/src/interfaces/GameStepStateData.ts#L29)
+Defined in: [src/interfaces/GameStepStateData.ts:29](https://github.com/DRincs-Productions/pixi-vn/blob/c708d2205603d38b8ada39cda8d0abac41e9a67f/src/interfaces/GameStepStateData.ts#L29)
 
 The opened labels that occurred during the progression of the steps.
 
@@ -46,7 +46,7 @@ The opened labels that occurred during the progression of the steps.
 
 > **path**: `string`
 
-Defined in: [src/interfaces/GameStepStateData.ts:13](https://github.com/DRincs-Productions/pixi-vn/blob/d0efd7c946674f38c83fedbe455cec6ef8d4fb5a/src/interfaces/GameStepStateData.ts#L13)
+Defined in: [src/interfaces/GameStepStateData.ts:13](https://github.com/DRincs-Productions/pixi-vn/blob/c708d2205603d38b8ada39cda8d0abac41e9a67f/src/interfaces/GameStepStateData.ts#L13)
 
 The browser path that occurred during the progression of the steps.
 
@@ -56,7 +56,7 @@ The browser path that occurred during the progression of the steps.
 
 > **sound**: [`SoundGameState`](SoundGameState.md)
 
-Defined in: [src/interfaces/GameStepStateData.ts:33](https://github.com/DRincs-Productions/pixi-vn/blob/d0efd7c946674f38c83fedbe455cec6ef8d4fb5a/src/interfaces/GameStepStateData.ts#L33)
+Defined in: [src/interfaces/GameStepStateData.ts:33](https://github.com/DRincs-Productions/pixi-vn/blob/c708d2205603d38b8ada39cda8d0abac41e9a67f/src/interfaces/GameStepStateData.ts#L33)
 
 The sound data that occurred during the progression of the steps.
 
@@ -66,6 +66,6 @@ The sound data that occurred during the progression of the steps.
 
 > **storage**: [`StorageGameState`](../type-aliases/StorageGameState.md)
 
-Defined in: [src/interfaces/GameStepStateData.ts:17](https://github.com/DRincs-Productions/pixi-vn/blob/d0efd7c946674f38c83fedbe455cec6ef8d4fb5a/src/interfaces/GameStepStateData.ts#L17)
+Defined in: [src/interfaces/GameStepStateData.ts:17](https://github.com/DRincs-Productions/pixi-vn/blob/c708d2205603d38b8ada39cda8d0abac41e9a67f/src/interfaces/GameStepStateData.ts#L17)
 
 The storage that occurred during the progression of the steps.
