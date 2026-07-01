@@ -8,7 +8,7 @@
 
 > **has**(`id`): `boolean`
 
-Defined in: [src/canvas/decorators/canvas-element-decorator.ts:287](https://github.com/DRincs-Productions/pixi-vn/blob/c708d2205603d38b8ada39cda8d0abac41e9a67f/src/canvas/decorators/canvas-element-decorator.ts#L287)
+Defined in: [src/canvas/decorators/canvas-element-decorator.ts:287](https://github.com/DRincs-Productions/pixi-vn/blob/0aeb0f42a5c292dd6b3eee9074c9f77bb25a5ba0/src/canvas/decorators/canvas-element-decorator.ts#L287)
 
 Check if a canvas component is registered.
 

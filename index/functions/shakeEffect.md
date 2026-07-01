@@ -8,7 +8,7 @@
 
 > **shakeEffect**(`alias`, `options?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
 
-Defined in: [src/canvas/functions/canvas-effect.ts:13](https://github.com/DRincs-Productions/pixi-vn/blob/c708d2205603d38b8ada39cda8d0abac41e9a67f/src/canvas/functions/canvas-effect.ts#L13)
+Defined in: [src/canvas/functions/canvas-effect.ts:13](https://github.com/DRincs-Productions/pixi-vn/blob/0aeb0f42a5c292dd6b3eee9074c9f77bb25a5ba0/src/canvas/functions/canvas-effect.ts#L13)
 
 Shake the canvas element.
 If there is a/more ticker(s) with the same alias, then the ticker(s) is/are paused.
@@ -19,13 +19,19 @@ If there is a/more ticker(s) with the same alias, then the ticker(s) is/are paus
 
 `string`
 
+The alias to identify the component.
+
 ### options?
 
 [`ShakeEffectProps`](../interfaces/ShakeEffectProps.md) = `{}`
 
+Animation options, matching the `options` of animate function.
+
 ### priority?
 
 `UPDATE_PRIORITY`
+
+The priority of the PixiJS ticker. This parameter sets the ticker's priority.
 
 ## Returns
 

@@ -8,7 +8,7 @@
 
 > **add**\<`M`, `T`\>(`target`, `options?`): `void`
 
-Defined in: [src/canvas/decorators/canvas-element-decorator.ts:167](https://github.com/DRincs-Productions/pixi-vn/blob/c708d2205603d38b8ada39cda8d0abac41e9a67f/src/canvas/decorators/canvas-element-decorator.ts#L167)
+Defined in: [src/canvas/decorators/canvas-element-decorator.ts:167](https://github.com/DRincs-Productions/pixi-vn/blob/0aeb0f42a5c292dd6b3eee9074c9f77bb25a5ba0/src/canvas/decorators/canvas-element-decorator.ts#L167)
 
 Register a canvas component in the game.
 

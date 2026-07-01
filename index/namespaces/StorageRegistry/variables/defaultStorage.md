@@ -8,4 +8,4 @@
 
 > `const` **defaultStorage**: [`CachedMap`](../../../classes/CachedMap.md)\<`string`, `any`\>
 
-Defined in: [src/storage/StorageRegistry.ts:13](https://github.com/DRincs-Productions/pixi-vn/blob/c708d2205603d38b8ada39cda8d0abac41e9a67f/src/storage/StorageRegistry.ts#L13)
+Defined in: [src/storage/StorageRegistry.ts:13](https://github.com/DRincs-Productions/pixi-vn/blob/0aeb0f42a5c292dd6b3eee9074c9f77bb25a5ba0/src/storage/StorageRegistry.ts#L13)

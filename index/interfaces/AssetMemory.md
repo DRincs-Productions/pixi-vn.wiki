@@ -6,7 +6,7 @@
 
 # Interface: AssetMemory
 
-Defined in: [src/canvas/interfaces/AssetMemory.ts:4](https://github.com/DRincs-Productions/pixi-vn/blob/c708d2205603d38b8ada39cda8d0abac41e9a67f/src/canvas/interfaces/AssetMemory.ts#L4)
+Defined in: [src/canvas/interfaces/AssetMemory.ts:4](https://github.com/DRincs-Productions/pixi-vn/blob/0aeb0f42a5c292dd6b3eee9074c9f77bb25a5ba0/src/canvas/interfaces/AssetMemory.ts#L4)
 
 Interface for Asset memory
 
@@ -16,7 +16,7 @@ Interface for Asset memory
 
 > `optional` **alias?**: `string`
 
-Defined in: [src/canvas/interfaces/AssetMemory.ts:9](https://github.com/DRincs-Productions/pixi-vn/blob/c708d2205603d38b8ada39cda8d0abac41e9a67f/src/canvas/interfaces/AssetMemory.ts#L9)
+Defined in: [src/canvas/interfaces/AssetMemory.ts:9](https://github.com/DRincs-Productions/pixi-vn/blob/0aeb0f42a5c292dd6b3eee9074c9f77bb25a5ba0/src/canvas/interfaces/AssetMemory.ts#L9)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/canvas/interfaces/AssetMemory.ts:9](https://github.com/DRincs-P
 
 > `optional` **image?**: `string`
 
-Defined in: [src/canvas/interfaces/AssetMemory.ts:8](https://github.com/DRincs-Productions/pixi-vn/blob/c708d2205603d38b8ada39cda8d0abac41e9a67f/src/canvas/interfaces/AssetMemory.ts#L8)
+Defined in: [src/canvas/interfaces/AssetMemory.ts:8](https://github.com/DRincs-Productions/pixi-vn/blob/0aeb0f42a5c292dd6b3eee9074c9f77bb25a5ba0/src/canvas/interfaces/AssetMemory.ts#L8)
 
 #### Deprecated
 
@@ -34,4 +34,4 @@ Defined in: [src/canvas/interfaces/AssetMemory.ts:8](https://github.com/DRincs-P
 
 > **url**: `string`
 
-Defined in: [src/canvas/interfaces/AssetMemory.ts:10](https://github.com/DRincs-Productions/pixi-vn/blob/c708d2205603d38b8ada39cda8d0abac41e9a67f/src/canvas/interfaces/AssetMemory.ts#L10)
+Defined in: [src/canvas/interfaces/AssetMemory.ts:10](https://github.com/DRincs-Productions/pixi-vn/blob/0aeb0f42a5c292dd6b3eee9074c9f77bb25a5ba0/src/canvas/interfaces/AssetMemory.ts#L10)

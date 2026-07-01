@@ -8,7 +8,7 @@
 
 > **keys**(): `string`[]
 
-Defined in: [src/narration/decorators/RegisteredLabels.ts:66](https://github.com/DRincs-Productions/pixi-vn/blob/c708d2205603d38b8ada39cda8d0abac41e9a67f/src/narration/decorators/RegisteredLabels.ts#L66)
+Defined in: [src/narration/decorators/RegisteredLabels.ts:66](https://github.com/DRincs-Productions/pixi-vn/blob/0aeb0f42a5c292dd6b3eee9074c9f77bb25a5ba0/src/narration/decorators/RegisteredLabels.ts#L66)
 
 Get a list of all label ids registered.
 
