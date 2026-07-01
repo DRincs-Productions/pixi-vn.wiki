@@ -8,7 +8,7 @@
 
 > **CharacterIdType** = \[keyof [`PixivnCharacterIds`](../interfaces/PixivnCharacterIds.md)\] *extends* \[`never`\] ? `string` : keyof [`PixivnCharacterIds`](../interfaces/PixivnCharacterIds.md)
 
-Defined in: [src/characters/types/CharacterIdType.ts:38](https://github.com/DRincs-Productions/pixi-vn/blob/0aeb0f42a5c292dd6b3eee9074c9f77bb25a5ba0/src/characters/types/CharacterIdType.ts#L38)
+Defined in: [src/characters/types/CharacterIdType.ts:38](https://github.com/DRincs-Productions/pixi-vn/blob/481a80c33eccbff53ac716546355f82cc4699cec/src/characters/types/CharacterIdType.ts#L38)
 
 The type used wherever a character ID is expected (e.g. `RegisteredCharacters.get`,
 `RegisteredCharacters.has`, character constructors, …).

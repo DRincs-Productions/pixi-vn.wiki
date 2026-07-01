@@ -8,7 +8,7 @@
 
 > **get**\<`T`\>(`canvasId`): `T` \| `undefined`
 
-Defined in: [src/canvas/decorators/canvas-element-decorator.ts:221](https://github.com/DRincs-Productions/pixi-vn/blob/0aeb0f42a5c292dd6b3eee9074c9f77bb25a5ba0/src/canvas/decorators/canvas-element-decorator.ts#L221)
+Defined in: [src/canvas/decorators/canvas-element-decorator.ts:221](https://github.com/DRincs-Productions/pixi-vn/blob/481a80c33eccbff53ac716546355f82cc4699cec/src/canvas/decorators/canvas-element-decorator.ts#L221)
 
 Get a canvas component by the id.
 

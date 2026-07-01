@@ -8,7 +8,7 @@
 
 > **onNavigate**(`value`): `void`
 
-Defined in: [src/index.ts:427](https://github.com/DRincs-Productions/pixi-vn/blob/0aeb0f42a5c292dd6b3eee9074c9f77bb25a5ba0/src/index.ts#L427)
+Defined in: [src/index.ts:427](https://github.com/DRincs-Productions/pixi-vn/blob/481a80c33eccbff53ac716546355f82cc4699cec/src/index.ts#L427)
 
 Function to be executed when navigation is requested.
 
