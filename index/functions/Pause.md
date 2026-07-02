@@ -8,7 +8,7 @@
 
 > **Pause**(`duration`): [`PauseType`](../type-aliases/PauseType.md)
 
-Defined in: [src/constants.ts:14](https://github.com/DRincs-Productions/pixi-vn/blob/2cfd2ea48b006938d45a1c9b1d07d0945444ff0d/src/constants.ts#L14)
+Defined in: [src/constants.ts:14](https://github.com/DRincs-Productions/pixi-vn/blob/a12416379d7410c5c0b8d3192fb8a6bcfd036107/src/constants.ts#L14)
 
 Pause the tickers for a duration.
 

@@ -6,7 +6,7 @@
 
 # Interface: CharacterEmotionId
 
-Defined in: [src/characters/types/CharacterEmotionId.ts:6](https://github.com/DRincs-Productions/pixi-vn/blob/2cfd2ea48b006938d45a1c9b1d07d0945444ff0d/src/characters/types/CharacterEmotionId.ts#L6)
+Defined in: [src/characters/types/CharacterEmotionId.ts:6](https://github.com/DRincs-Productions/pixi-vn/blob/a12416379d7410c5c0b8d3192fb8a6bcfd036107/src/characters/types/CharacterEmotionId.ts#L6)
 
 CharacterEmotionId is used to identify a character together with an emotion.
 
@@ -16,7 +16,7 @@ CharacterEmotionId is used to identify a character together with an emotion.
 
 > **emotion**: `string`
 
-Defined in: [src/characters/types/CharacterEmotionId.ts:8](https://github.com/DRincs-Productions/pixi-vn/blob/2cfd2ea48b006938d45a1c9b1d07d0945444ff0d/src/characters/types/CharacterEmotionId.ts#L8)
+Defined in: [src/characters/types/CharacterEmotionId.ts:8](https://github.com/DRincs-Productions/pixi-vn/blob/a12416379d7410c5c0b8d3192fb8a6bcfd036107/src/characters/types/CharacterEmotionId.ts#L8)
 
 ***
 
@@ -24,4 +24,4 @@ Defined in: [src/characters/types/CharacterEmotionId.ts:8](https://github.com/DR
 
 > **id**: `string`
 
-Defined in: [src/characters/types/CharacterEmotionId.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/2cfd2ea48b006938d45a1c9b1d07d0945444ff0d/src/characters/types/CharacterEmotionId.ts#L7)
+Defined in: [src/characters/types/CharacterEmotionId.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/a12416379d7410c5c0b8d3192fb8a6bcfd036107/src/characters/types/CharacterEmotionId.ts#L7)

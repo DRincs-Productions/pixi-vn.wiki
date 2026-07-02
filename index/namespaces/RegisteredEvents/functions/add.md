@@ -8,7 +8,7 @@
 
 > **add**(`fn`, `name`): `void`
 
-Defined in: [src/canvas/decorators/event-decorator.ts:43](https://github.com/DRincs-Productions/pixi-vn/blob/2cfd2ea48b006938d45a1c9b1d07d0945444ff0d/src/canvas/decorators/event-decorator.ts#L43)
+Defined in: [src/canvas/decorators/event-decorator.ts:43](https://github.com/DRincs-Productions/pixi-vn/blob/a12416379d7410c5c0b8d3192fb8a6bcfd036107/src/canvas/decorators/event-decorator.ts#L43)
 
 Register a event in the game.
 
