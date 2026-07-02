@@ -6,7 +6,7 @@
 
 # Interface: ExportedSoundPlay
 
-Defined in: [src/sound/interfaces/SoundGameState.ts:17](https://github.com/DRincs-Productions/pixi-vn/blob/481a80c33eccbff53ac716546355f82cc4699cec/src/sound/interfaces/SoundGameState.ts#L17)
+Defined in: [src/sound/interfaces/SoundGameState.ts:17](https://github.com/DRincs-Productions/pixi-vn/blob/2cfd2ea48b006938d45a1c9b1d07d0945444ff0d/src/sound/interfaces/SoundGameState.ts#L17)
 
 ## Extends
 
@@ -18,7 +18,7 @@ Defined in: [src/sound/interfaces/SoundGameState.ts:17](https://github.com/DRinc
 
 > `optional` **options?**: `string` \| [`SoundPlayOptions`](SoundPlayOptions.md)
 
-Defined in: [src/sound/interfaces/SoundGameState.ts:14](https://github.com/DRincs-Productions/pixi-vn/blob/481a80c33eccbff53ac716546355f82cc4699cec/src/sound/interfaces/SoundGameState.ts#L14)
+Defined in: [src/sound/interfaces/SoundGameState.ts:14](https://github.com/DRincs-Productions/pixi-vn/blob/2cfd2ea48b006938d45a1c9b1d07d0945444ff0d/src/sound/interfaces/SoundGameState.ts#L14)
 
 #### Inherited from
 
@@ -30,7 +30,7 @@ Defined in: [src/sound/interfaces/SoundGameState.ts:14](https://github.com/DRinc
 
 > **paused**: `boolean`
 
-Defined in: [src/sound/interfaces/SoundGameState.ts:13](https://github.com/DRincs-Productions/pixi-vn/blob/481a80c33eccbff53ac716546355f82cc4699cec/src/sound/interfaces/SoundGameState.ts#L13)
+Defined in: [src/sound/interfaces/SoundGameState.ts:13](https://github.com/DRincs-Productions/pixi-vn/blob/2cfd2ea48b006938d45a1c9b1d07d0945444ff0d/src/sound/interfaces/SoundGameState.ts#L13)
 
 #### Inherited from
 
@@ -42,7 +42,7 @@ Defined in: [src/sound/interfaces/SoundGameState.ts:13](https://github.com/DRinc
 
 > **sound**: [`ExportedSound`](ExportedSound.md)
 
-Defined in: [src/sound/interfaces/SoundGameState.ts:18](https://github.com/DRincs-Productions/pixi-vn/blob/481a80c33eccbff53ac716546355f82cc4699cec/src/sound/interfaces/SoundGameState.ts#L18)
+Defined in: [src/sound/interfaces/SoundGameState.ts:18](https://github.com/DRincs-Productions/pixi-vn/blob/2cfd2ea48b006938d45a1c9b1d07d0945444ff0d/src/sound/interfaces/SoundGameState.ts#L18)
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [src/sound/interfaces/SoundGameState.ts:18](https://github.com/DRinc
 
 > **stepIndex**: `number`
 
-Defined in: [src/sound/interfaces/SoundGameState.ts:12](https://github.com/DRincs-Productions/pixi-vn/blob/481a80c33eccbff53ac716546355f82cc4699cec/src/sound/interfaces/SoundGameState.ts#L12)
+Defined in: [src/sound/interfaces/SoundGameState.ts:12](https://github.com/DRincs-Productions/pixi-vn/blob/2cfd2ea48b006938d45a1c9b1d07d0945444ff0d/src/sound/interfaces/SoundGameState.ts#L12)
 
 #### Inherited from
 

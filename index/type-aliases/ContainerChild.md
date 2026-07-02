@@ -8,4 +8,4 @@
 
 > **ContainerChild** = `PixiContainer` & [`CanvasBaseItem`](../classes/CanvasBaseItem.md)\<`any`\>
 
-Defined in: [src/canvas/types/ContainerChild.ts:4](https://github.com/DRincs-Productions/pixi-vn/blob/481a80c33eccbff53ac716546355f82cc4699cec/src/canvas/types/ContainerChild.ts#L4)
+Defined in: [src/canvas/types/ContainerChild.ts:4](https://github.com/DRincs-Productions/pixi-vn/blob/2cfd2ea48b006938d45a1c9b1d07d0945444ff0d/src/canvas/types/ContainerChild.ts#L4)

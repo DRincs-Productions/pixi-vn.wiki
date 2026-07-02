@@ -8,4 +8,4 @@
 
 > **LabelRunModeType** = `"call"` \| `"jump"`
 
-Defined in: [src/narration/types/LabelRunModeType.ts:1](https://github.com/DRincs-Productions/pixi-vn/blob/481a80c33eccbff53ac716546355f82cc4699cec/src/narration/types/LabelRunModeType.ts#L1)
+Defined in: [src/narration/types/LabelRunModeType.ts:1](https://github.com/DRincs-Productions/pixi-vn/blob/2cfd2ea48b006938d45a1c9b1d07d0945444ff0d/src/narration/types/LabelRunModeType.ts#L1)

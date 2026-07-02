@@ -8,7 +8,7 @@
 
 > `const` **PIXIVN\_DEV\_API\_CANVAS\_OPTIONS**: `"/__pixi-vn/canvas-options"` = `"/__pixi-vn/canvas-options"`
 
-Defined in: [src/vite/costants.ts:11](https://github.com/DRincs-Productions/pixi-vn/blob/481a80c33eccbff53ac716546355f82cc4699cec/src/vite/costants.ts#L11)
+Defined in: [src/vite/costants.ts:11](https://github.com/DRincs-Productions/pixi-vn/blob/2cfd2ea48b006938d45a1c9b1d07d0945444ff0d/src/vite/costants.ts#L11)
 
 ## Const
 

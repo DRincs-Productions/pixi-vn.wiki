@@ -8,7 +8,7 @@
 
 > **vitePluginPixivn**(`options?`): `Plugin`
 
-Defined in: [src/vite/plugins.ts:181](https://github.com/DRincs-Productions/pixi-vn/blob/481a80c33eccbff53ac716546355f82cc4699cec/src/vite/plugins.ts#L181)
+Defined in: [src/vite/plugins.ts:313](https://github.com/DRincs-Productions/pixi-vn/blob/2cfd2ea48b006938d45a1c9b1d07d0945444ff0d/src/vite/plugins.ts#L313)
 
 Creates a Vite plugin for Pixi'VN integration.
 
@@ -38,6 +38,17 @@ TypeScript file that exports runtime `as const` arrays of all currently known ID
 `characterIds` and `labelIds`. These arrays can be used for runtime validation
 (e.g. `z.enum(characterIds)`) and are regenerated on the same triggers as the type file.
 
+**Asset bundles / aliases**
+
+When a PIXI.js `AssetsManifest` is registered — via [VitePluginPixivnOptions.assetsManifest](../interfaces/VitePluginPixivnOptions.md#assetsmanifest)
+or, for manifests produced by an async asset pipeline, `api.setAssetsManifest(manifest)` — the
+same [VitePluginPixivnOptions.typeFilePath](../interfaces/VitePluginPixivnOptions.md#typefilepath) also gets `export const bundleIds` /
+`export const assetAliasIds` (`as const` arrays) plus `declare module` augmentations for
+`PixivnBundleIds` / `PixivnAssetAliasIds` in `@drincs/pixi-vn/canvas` — narrowing that module's
+`BundleIdType` / `AssetAliasIdType` from `string` to unions of known literals, exactly like
+`PixivnCharacterIds` / `PixivnLabelIds` narrow `CharacterIdType` / `LabelIdType` above. The
+manifest also immediately backs the `GET /__pixi-vn/assets/manifest` endpoint below.
+
 **External label providers**
 
 Other Vite plugins can inject label IDs via the plugin API without needing to register
@@ -53,8 +64,11 @@ them through SSR-loaded modules:
 - `POST /__pixi-vn/characters` — *(deprecated)* update from client; use the `characters` option instead
 - `GET  /__pixi-vn/labels` — retrieve narration labels
 - `POST /__pixi-vn/labels` — *(deprecated)* update from client; use the `labels` / `content` option instead
-- `GET  /__pixi-vn/assets/manifest` — retrieve PIXI assets manifest
-- `POST /__pixi-vn/assets/manifest` — update assets manifest from client
+- `GET  /__pixi-vn/assets/manifest` — retrieve PIXI assets manifest (immediately available
+  when the `assetsManifest` option is set or `api.setAssetsManifest` has been called; otherwise
+  404 until a client `POST`)
+- `POST /__pixi-vn/assets/manifest` — *(deprecated)* update from client; use the
+  `assetsManifest` option instead
 - `GET  /__pixi-vn/canvas-options` — retrieve canvas rendering options
 - `POST /__pixi-vn/canvas-options` — update canvas options from client
 
@@ -65,6 +79,9 @@ them through SSR-loaded modules:
 - `api.onReload(cb)` — register a callback that fires after every hot-content-reload.
 - `api.setExternalLabels(providerId, labels)` — add/replace labels from an external provider.
 - `api.clearExternalLabels(providerId)` — remove labels previously set for a provider.
+- `api.setAssetsManifest(manifest)` — register/replace the assets manifest after
+  plugin-creation time (e.g. once an async asset pipeline finishes); see
+  [VitePluginPixivnOptions.assetsManifest](../interfaces/VitePluginPixivnOptions.md#assetsmanifest).
 
 ## Parameters
 

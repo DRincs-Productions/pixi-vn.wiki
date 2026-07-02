@@ -8,4 +8,4 @@
 
 > `const` **channels**: `Map`\<`string`, [`AudioChannelInterface`](../../../interfaces/AudioChannelInterface.md)\>
 
-Defined in: [src/sound/SoundRegistry.ts:12](https://github.com/DRincs-Productions/pixi-vn/blob/481a80c33eccbff53ac716546355f82cc4699cec/src/sound/SoundRegistry.ts#L12)
+Defined in: [src/sound/SoundRegistry.ts:12](https://github.com/DRincs-Productions/pixi-vn/blob/2cfd2ea48b006938d45a1c9b1d07d0945444ff0d/src/sound/SoundRegistry.ts#L12)
