@@ -8,7 +8,7 @@
 
 > **addImage**(`alias`, `imageUrl?`, `options?`): [`ImageSprite`](../classes/ImageSprite.md)
 
-Defined in: [src/canvas/functions/image-utility.ts:25](https://github.com/DRincs-Productions/pixi-vn/blob/a12416379d7410c5c0b8d3192fb8a6bcfd036107/src/canvas/functions/image-utility.ts#L25)
+Defined in: [src/canvas/functions/image-utility.ts:25](https://github.com/DRincs-Productions/pixi-vn/blob/11c55b5d212c6c7eaffb12776b3f83f4d38e1ede/src/canvas/functions/image-utility.ts#L25)
 
 Add a image in the canvas.
 Is the same that [showImage](showImage.md), but the image is not shown.

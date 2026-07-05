@@ -6,7 +6,7 @@
 
 # Interface: CanvasGameState
 
-Defined in: [src/canvas/interfaces/CanvasGameState.ts:6](https://github.com/DRincs-Productions/pixi-vn/blob/a12416379d7410c5c0b8d3192fb8a6bcfd036107/src/canvas/interfaces/CanvasGameState.ts#L6)
+Defined in: [src/canvas/interfaces/CanvasGameState.ts:6](https://github.com/DRincs-Productions/pixi-vn/blob/11c55b5d212c6c7eaffb12776b3f83f4d38e1ede/src/canvas/interfaces/CanvasGameState.ts#L6)
 
 Interface exported canvas
 
@@ -16,7 +16,7 @@ Interface exported canvas
 
 > **elementAliasesOrder**: `string`[]
 
-Defined in: [src/canvas/interfaces/CanvasGameState.ts:14](https://github.com/DRincs-Productions/pixi-vn/blob/a12416379d7410c5c0b8d3192fb8a6bcfd036107/src/canvas/interfaces/CanvasGameState.ts#L14)
+Defined in: [src/canvas/interfaces/CanvasGameState.ts:14](https://github.com/DRincs-Productions/pixi-vn/blob/11c55b5d212c6c7eaffb12776b3f83f4d38e1ede/src/canvas/interfaces/CanvasGameState.ts#L14)
 
 #### Deprecated
 
@@ -26,7 +26,7 @@ Defined in: [src/canvas/interfaces/CanvasGameState.ts:14](https://github.com/DRi
 
 > **elements**: `object`
 
-Defined in: [src/canvas/interfaces/CanvasGameState.ts:9](https://github.com/DRincs-Productions/pixi-vn/blob/a12416379d7410c5c0b8d3192fb8a6bcfd036107/src/canvas/interfaces/CanvasGameState.ts#L9)
+Defined in: [src/canvas/interfaces/CanvasGameState.ts:9](https://github.com/DRincs-Productions/pixi-vn/blob/11c55b5d212c6c7eaffb12776b3f83f4d38e1ede/src/canvas/interfaces/CanvasGameState.ts#L9)
 
 #### Index Signature
 
@@ -38,7 +38,7 @@ Defined in: [src/canvas/interfaces/CanvasGameState.ts:9](https://github.com/DRin
 
 > **stage**: `Partial`\<[`ContainerMemory`](ContainerMemory.md)\>
 
-Defined in: [src/canvas/interfaces/CanvasGameState.ts:10](https://github.com/DRincs-Productions/pixi-vn/blob/a12416379d7410c5c0b8d3192fb8a6bcfd036107/src/canvas/interfaces/CanvasGameState.ts#L10)
+Defined in: [src/canvas/interfaces/CanvasGameState.ts:10](https://github.com/DRincs-Productions/pixi-vn/blob/11c55b5d212c6c7eaffb12776b3f83f4d38e1ede/src/canvas/interfaces/CanvasGameState.ts#L10)
 
 ***
 
@@ -46,7 +46,7 @@ Defined in: [src/canvas/interfaces/CanvasGameState.ts:10](https://github.com/DRi
 
 > **tickers**: `object`
 
-Defined in: [src/canvas/interfaces/CanvasGameState.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/a12416379d7410c5c0b8d3192fb8a6bcfd036107/src/canvas/interfaces/CanvasGameState.ts#L7)
+Defined in: [src/canvas/interfaces/CanvasGameState.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/11c55b5d212c6c7eaffb12776b3f83f4d38e1ede/src/canvas/interfaces/CanvasGameState.ts#L7)
 
 #### Index Signature
 
@@ -58,7 +58,7 @@ Defined in: [src/canvas/interfaces/CanvasGameState.ts:7](https://github.com/DRin
 
 > **tickersSteps**: `object`
 
-Defined in: [src/canvas/interfaces/CanvasGameState.ts:8](https://github.com/DRincs-Productions/pixi-vn/blob/a12416379d7410c5c0b8d3192fb8a6bcfd036107/src/canvas/interfaces/CanvasGameState.ts#L8)
+Defined in: [src/canvas/interfaces/CanvasGameState.ts:8](https://github.com/DRincs-Productions/pixi-vn/blob/11c55b5d212c6c7eaffb12776b3f83f4d38e1ede/src/canvas/interfaces/CanvasGameState.ts#L8)
 
 #### Index Signature
 
@@ -70,7 +70,7 @@ Defined in: [src/canvas/interfaces/CanvasGameState.ts:8](https://github.com/DRin
 
 > **tickersToCompleteOnStepEnd**: `object`
 
-Defined in: [src/canvas/interfaces/CanvasGameState.ts:15](https://github.com/DRincs-Productions/pixi-vn/blob/a12416379d7410c5c0b8d3192fb8a6bcfd036107/src/canvas/interfaces/CanvasGameState.ts#L15)
+Defined in: [src/canvas/interfaces/CanvasGameState.ts:15](https://github.com/DRincs-Productions/pixi-vn/blob/11c55b5d212c6c7eaffb12776b3f83f4d38e1ede/src/canvas/interfaces/CanvasGameState.ts#L15)
 
 #### stepAlias
 
