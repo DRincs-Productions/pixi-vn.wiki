@@ -6,7 +6,7 @@
 
 # Interface: PushInOutProps
 
-Defined in: [src/canvas/interfaces/transition-props.ts:32](https://github.com/DRincs-Productions/pixi-vn/blob/11c55b5d212c6c7eaffb12776b3f83f4d38e1ede/src/canvas/interfaces/transition-props.ts#L32)
+Defined in: [src/canvas/interfaces/transition-props.ts:32](https://github.com/DRincs-Productions/pixi-vn/blob/eb2ac77c9f3c652822d5648dba08b35fc1b78590/src/canvas/interfaces/transition-props.ts#L32)
 
 ## Extends
 
@@ -18,7 +18,7 @@ Defined in: [src/canvas/interfaces/transition-props.ts:32](https://github.com/DR
 
 > `optional` **aliasToRemoveAfter?**: `string` \| `string`[]
 
-Defined in: [src/canvas/tickers/types/CommonTickerProps.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/11c55b5d212c6c7eaffb12776b3f83f4d38e1ede/src/canvas/tickers/types/CommonTickerProps.ts#L7)
+Defined in: [src/canvas/tickers/types/CommonTickerProps.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/eb2ac77c9f3c652822d5648dba08b35fc1b78590/src/canvas/tickers/types/CommonTickerProps.ts#L7)
 
 An array of strings containing the aliases of the canvas components to remove after the animation completes.
 
@@ -102,7 +102,7 @@ default.
 
 > `optional` **completeOnContinue?**: `boolean`
 
-Defined in: [src/canvas/interfaces/transition-props.ts:13](https://github.com/DRincs-Productions/pixi-vn/blob/11c55b5d212c6c7eaffb12776b3f83f4d38e1ede/src/canvas/interfaces/transition-props.ts#L13)
+Defined in: [src/canvas/interfaces/transition-props.ts:13](https://github.com/DRincs-Productions/pixi-vn/blob/eb2ac77c9f3c652822d5648dba08b35fc1b78590/src/canvas/interfaces/transition-props.ts#L13)
 
 If true, the transition will be completed before the next step.
 For example, if the transition is a dissolve transition, the "alpha" of the texture will be 1 before the next step.
@@ -175,7 +175,7 @@ as it allows you to customize the delay per visual state.
 
 > `optional` **direction?**: `"left"` \| `"right"` \| `"up"` \| `"down"`
 
-Defined in: [src/canvas/interfaces/transition-props.ts:37](https://github.com/DRincs-Productions/pixi-vn/blob/11c55b5d212c6c7eaffb12776b3f83f4d38e1ede/src/canvas/interfaces/transition-props.ts#L37)
+Defined in: [src/canvas/interfaces/transition-props.ts:37](https://github.com/DRincs-Productions/pixi-vn/blob/eb2ac77c9f3c652822d5648dba08b35fc1b78590/src/canvas/interfaces/transition-props.ts#L37)
 
 The direction of the push effect.
 
@@ -244,7 +244,7 @@ default.
 
 > `optional` **forceCompleteBeforeNext?**: `boolean`
 
-Defined in: [src/canvas/interfaces/transition-props.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/11c55b5d212c6c7eaffb12776b3f83f4d38e1ede/src/canvas/interfaces/transition-props.ts#L7)
+Defined in: [src/canvas/interfaces/transition-props.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/eb2ac77c9f3c652822d5648dba08b35fc1b78590/src/canvas/interfaces/transition-props.ts#L7)
 
 #### Deprecated
 
@@ -604,7 +604,7 @@ Set to `100` by default.
 
 > `optional` **tickerAliasToResume?**: `string` \| `string`[]
 
-Defined in: [src/canvas/tickers/types/CommonTickerProps.ts:17](https://github.com/DRincs-Productions/pixi-vn/blob/11c55b5d212c6c7eaffb12776b3f83f4d38e1ede/src/canvas/tickers/types/CommonTickerProps.ts#L17)
+Defined in: [src/canvas/tickers/types/CommonTickerProps.ts:17](https://github.com/DRincs-Productions/pixi-vn/blob/eb2ac77c9f3c652822d5648dba08b35fc1b78590/src/canvas/tickers/types/CommonTickerProps.ts#L17)
 
 If you want to resume tickers that were previously paused, provide the aliases of the canvas components whose tickers should be resumed.
 
@@ -624,7 +624,7 @@ If you want to resume tickers that were previously paused, provide the aliases o
 
 > `optional` **tickerIdToResume?**: `string` \| `string`[]
 
-Defined in: [src/canvas/tickers/types/CommonTickerProps.ts:22](https://github.com/DRincs-Productions/pixi-vn/blob/11c55b5d212c6c7eaffb12776b3f83f4d38e1ede/src/canvas/tickers/types/CommonTickerProps.ts#L22)
+Defined in: [src/canvas/tickers/types/CommonTickerProps.ts:22](https://github.com/DRincs-Productions/pixi-vn/blob/eb2ac77c9f3c652822d5648dba08b35fc1b78590/src/canvas/tickers/types/CommonTickerProps.ts#L22)
 
 A string containing the ticker ID to resume after the animation completes.
 

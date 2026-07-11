@@ -6,6 +6,25 @@
 
 # index
 
+## app
+
+- [ApplicationOptions](interfaces/ApplicationOptions.md)
+
+## assets
+
+- [AssetsBundle](interfaces/AssetsBundle.md)
+- [AssetsManifest](interfaces/AssetsManifest.md)
+- [ResolvedAsset](interfaces/ResolvedAsset.md)
+- [ResolvedSrc](interfaces/ResolvedSrc.md)
+- [UnresolvedAsset](interfaces/UnresolvedAsset.md)
+- [AssetSrc](type-aliases/AssetSrc.md)
+- [~~LoadParserName~~](type-aliases/LoadParserName.md)
+
+## events
+
+- [FederatedEvent](interfaces/FederatedEvent.md)
+- [AllFederatedEventMap](type-aliases/AllFederatedEventMap.md)
+
 ## Other
 
 - [CanvasPropertyUtility](namespaces/CanvasPropertyUtility/index.md)
@@ -181,25 +200,6 @@
 - [tickerDecorator](functions/tickerDecorator.md)
 - [zoomIn](functions/zoomIn.md)
 - [zoomOut](functions/zoomOut.md)
-
-## app
-
-- [ApplicationOptions](interfaces/ApplicationOptions.md)
-
-## assets
-
-- [AssetsBundle](interfaces/AssetsBundle.md)
-- [AssetsManifest](interfaces/AssetsManifest.md)
-- [ResolvedAsset](interfaces/ResolvedAsset.md)
-- [ResolvedSrc](interfaces/ResolvedSrc.md)
-- [UnresolvedAsset](interfaces/UnresolvedAsset.md)
-- [AssetSrc](type-aliases/AssetSrc.md)
-- [~~LoadParserName~~](type-aliases/LoadParserName.md)
-
-## events
-
-- [FederatedEvent](interfaces/FederatedEvent.md)
-- [AllFederatedEventMap](type-aliases/AllFederatedEventMap.md)
 
 ## rendering
 
