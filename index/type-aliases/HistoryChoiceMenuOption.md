@@ -8,7 +8,7 @@
 
 > **HistoryChoiceMenuOption** = `object`
 
-Defined in: [src/narration/types/HistoryChoiceMenuOption.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/eb2ac77c9f3c652822d5648dba08b35fc1b78590/src/narration/types/HistoryChoiceMenuOption.ts#L7)
+Defined in: [src/narration/types/HistoryChoiceMenuOption.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/9468d76f92be3d03fef1cc0388dbc41f1483d65b/src/narration/types/HistoryChoiceMenuOption.ts#L7)
 
 HistoryChoiceMenuOption is a type that contains the history information of a choice menu option.
 
@@ -18,7 +18,7 @@ HistoryChoiceMenuOption is a type that contains the history information of a cho
 
 > **hidden**: `boolean`
 
-Defined in: [src/narration/types/HistoryChoiceMenuOption.ts:23](https://github.com/DRincs-Productions/pixi-vn/blob/eb2ac77c9f3c652822d5648dba08b35fc1b78590/src/narration/types/HistoryChoiceMenuOption.ts#L23)
+Defined in: [src/narration/types/HistoryChoiceMenuOption.ts:23](https://github.com/DRincs-Productions/pixi-vn/blob/9468d76f92be3d03fef1cc0388dbc41f1483d65b/src/narration/types/HistoryChoiceMenuOption.ts#L23)
 
 The choice is hidden
 
@@ -28,7 +28,7 @@ The choice is hidden
 
 > **isResponse**: `boolean`
 
-Defined in: [src/narration/types/HistoryChoiceMenuOption.ts:19](https://github.com/DRincs-Productions/pixi-vn/blob/eb2ac77c9f3c652822d5648dba08b35fc1b78590/src/narration/types/HistoryChoiceMenuOption.ts#L19)
+Defined in: [src/narration/types/HistoryChoiceMenuOption.ts:19](https://github.com/DRincs-Productions/pixi-vn/blob/9468d76f92be3d03fef1cc0388dbc41f1483d65b/src/narration/types/HistoryChoiceMenuOption.ts#L19)
 
 This choice is a response
 
@@ -38,7 +38,7 @@ This choice is a response
 
 > **text**: `string` \| `string`[]
 
-Defined in: [src/narration/types/HistoryChoiceMenuOption.ts:11](https://github.com/DRincs-Productions/pixi-vn/blob/eb2ac77c9f3c652822d5648dba08b35fc1b78590/src/narration/types/HistoryChoiceMenuOption.ts#L11)
+Defined in: [src/narration/types/HistoryChoiceMenuOption.ts:11](https://github.com/DRincs-Productions/pixi-vn/blob/9468d76f92be3d03fef1cc0388dbc41f1483d65b/src/narration/types/HistoryChoiceMenuOption.ts#L11)
 
 Text to be displayed in the menu
 
@@ -48,6 +48,6 @@ Text to be displayed in the menu
 
 > **type**: `CloseType` \| [`LabelRunModeType`](LabelRunModeType.md)
 
-Defined in: [src/narration/types/HistoryChoiceMenuOption.ts:15](https://github.com/DRincs-Productions/pixi-vn/blob/eb2ac77c9f3c652822d5648dba08b35fc1b78590/src/narration/types/HistoryChoiceMenuOption.ts#L15)
+Defined in: [src/narration/types/HistoryChoiceMenuOption.ts:15](https://github.com/DRincs-Productions/pixi-vn/blob/9468d76f92be3d03fef1cc0388dbc41f1483d65b/src/narration/types/HistoryChoiceMenuOption.ts#L15)
 
 Method used to open the label, or close the menu.

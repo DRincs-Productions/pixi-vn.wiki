@@ -8,7 +8,7 @@
 
 > **PauseType** = `object`
 
-Defined in: [src/canvas/types/PauseType.ts:1](https://github.com/DRincs-Productions/pixi-vn/blob/eb2ac77c9f3c652822d5648dba08b35fc1b78590/src/canvas/types/PauseType.ts#L1)
+Defined in: [src/canvas/types/PauseType.ts:1](https://github.com/DRincs-Productions/pixi-vn/blob/9468d76f92be3d03fef1cc0388dbc41f1483d65b/src/canvas/types/PauseType.ts#L1)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [src/canvas/types/PauseType.ts:1](https://github.com/DRincs-Producti
 
 > **duration**: `number`
 
-Defined in: [src/canvas/types/PauseType.ts:9](https://github.com/DRincs-Productions/pixi-vn/blob/eb2ac77c9f3c652822d5648dba08b35fc1b78590/src/canvas/types/PauseType.ts#L9)
+Defined in: [src/canvas/types/PauseType.ts:9](https://github.com/DRincs-Productions/pixi-vn/blob/9468d76f92be3d03fef1cc0388dbc41f1483d65b/src/canvas/types/PauseType.ts#L9)
 
 Duration in seconds
 
@@ -26,6 +26,6 @@ Duration in seconds
 
 > **type**: `"pause"`
 
-Defined in: [src/canvas/types/PauseType.ts:5](https://github.com/DRincs-Productions/pixi-vn/blob/eb2ac77c9f3c652822d5648dba08b35fc1b78590/src/canvas/types/PauseType.ts#L5)
+Defined in: [src/canvas/types/PauseType.ts:5](https://github.com/DRincs-Productions/pixi-vn/blob/9468d76f92be3d03fef1cc0388dbc41f1483d65b/src/canvas/types/PauseType.ts#L5)
 
 The type of the value
