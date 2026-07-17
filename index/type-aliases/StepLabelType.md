@@ -8,7 +8,7 @@
 
 > **StepLabelType**\<`T`\> = (`props`, `info`) => [`StepLabelResultType`](StepLabelResultType.md) \| `Promise`\<[`StepLabelResultType`](StepLabelResultType.md)\>
 
-Defined in: [src/narration/types/StepLabelType.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/9468d76f92be3d03fef1cc0388dbc41f1483d65b/src/narration/types/StepLabelType.ts#L21)
+Defined in: [src/narration/types/StepLabelType.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/92a10d7481511296d22e17c43fbc1d4dd976bef8/src/narration/types/StepLabelType.ts#L21)
 
 StepLabel is a function that will be executed as the game continues.
 

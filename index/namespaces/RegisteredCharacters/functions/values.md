@@ -8,7 +8,7 @@
 
 > **values**\<`T`\>(): `T`[]
 
-Defined in: [src/characters/decorators/RegisteredCharacters.ts:74](https://github.com/DRincs-Productions/pixi-vn/blob/9468d76f92be3d03fef1cc0388dbc41f1483d65b/src/characters/decorators/RegisteredCharacters.ts#L74)
+Defined in: [src/characters/decorators/RegisteredCharacters.ts:74](https://github.com/DRincs-Productions/pixi-vn/blob/92a10d7481511296d22e17c43fbc1d4dd976bef8/src/characters/decorators/RegisteredCharacters.ts#L74)
 
 is a function that returns all characters
 

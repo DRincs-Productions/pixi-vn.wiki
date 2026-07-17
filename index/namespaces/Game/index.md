@@ -16,6 +16,7 @@
 - [jsonToGameState](functions/jsonToGameState.md)
 - [onEnd](functions/onEnd.md)
 - [~~onError~~](functions/onError.md)
+- [onLabelStarting](functions/onLabelStarting.md)
 - [onLoadingLabel](functions/onLoadingLabel.md)
 - [onNavigate](functions/onNavigate.md)
 - [onStepEnd](functions/onStepEnd.md)

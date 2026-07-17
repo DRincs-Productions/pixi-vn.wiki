@@ -8,7 +8,7 @@
 
 > **StoredIndexedChoiceInterface** = [`StoredChoiceInterface`](StoredChoiceInterface.md) & `object`
 
-Defined in: [src/narration/interfaces/StoredChoiceInterface.ts:31](https://github.com/DRincs-Productions/pixi-vn/blob/9468d76f92be3d03fef1cc0388dbc41f1483d65b/src/narration/interfaces/StoredChoiceInterface.ts#L31)
+Defined in: [src/narration/interfaces/StoredChoiceInterface.ts:31](https://github.com/DRincs-Productions/pixi-vn/blob/92a10d7481511296d22e17c43fbc1d4dd976bef8/src/narration/interfaces/StoredChoiceInterface.ts#L31)
 
 ## Type Declaration
 

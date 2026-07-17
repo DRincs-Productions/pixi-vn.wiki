@@ -8,7 +8,7 @@
 
 > **onError**(`handler`): () => `void`
 
-Defined in: [src/index.ts:314](https://github.com/DRincs-Productions/pixi-vn/blob/9468d76f92be3d03fef1cc0388dbc41f1483d65b/src/index.ts#L314)
+Defined in: [src/index.ts:314](https://github.com/DRincs-Productions/pixi-vn/blob/92a10d7481511296d22e17c43fbc1d4dd976bef8/src/index.ts#L314)
 
 ## Parameters
 
