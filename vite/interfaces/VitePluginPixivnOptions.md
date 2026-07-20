@@ -6,7 +6,7 @@
 
 # Interface: VitePluginPixivnOptions
 
-Defined in: [src/vite/plugins.ts:94](https://github.com/DRincs-Productions/pixi-vn/blob/92a10d7481511296d22e17c43fbc1d4dd976bef8/src/vite/plugins.ts#L94)
+Defined in: [src/vite/plugins.ts:94](https://github.com/DRincs-Productions/pixi-vn/blob/efc9536feda21bc17c50370f5e35fd8d8d88843a/src/vite/plugins.ts#L94)
 
 Options for [vitePluginPixivn](../functions/vitePluginPixivn.md).
 
@@ -16,7 +16,7 @@ Options for [vitePluginPixivn](../functions/vitePluginPixivn.md).
 
 > `optional` **assetsManifest?**: `AssetsManifestOption`
 
-Defined in: [src/vite/plugins.ts:217](https://github.com/DRincs-Productions/pixi-vn/blob/92a10d7481511296d22e17c43fbc1d4dd976bef8/src/vite/plugins.ts#L217)
+Defined in: [src/vite/plugins.ts:217](https://github.com/DRincs-Productions/pixi-vn/blob/efc9536feda21bc17c50370f5e35fd8d8d88843a/src/vite/plugins.ts#L217)
 
 A PIXI.js [AssetsManifest](../../index/interfaces/AssetsManifest.md) describing all asset bundles and their aliases — or a
 function that resolves one, for manifests that aren't known synchronously at
@@ -86,7 +86,7 @@ vitePluginPixivn({
 
 > `optional` **characters?**: `string` \| `string`[]
 
-Defined in: [src/vite/plugins.ts:120](https://github.com/DRincs-Productions/pixi-vn/blob/92a10d7481511296d22e17c43fbc1d4dd976bef8/src/vite/plugins.ts#L120)
+Defined in: [src/vite/plugins.ts:120](https://github.com/DRincs-Productions/pixi-vn/blob/efc9536feda21bc17c50370f5e35fd8d8d88843a/src/vite/plugins.ts#L120)
 
 Glob / path of module(s) whose side effects register characters via
 `RegisteredCharacters.add(...)`.
@@ -105,7 +105,7 @@ Use when characters are defined separately from other content.
 
 > `optional` **content?**: `string` \| `string`[]
 
-Defined in: [src/vite/plugins.ts:110](https://github.com/DRincs-Productions/pixi-vn/blob/92a10d7481511296d22e17c43fbc1d4dd976bef8/src/vite/plugins.ts#L110)
+Defined in: [src/vite/plugins.ts:110](https://github.com/DRincs-Productions/pixi-vn/blob/efc9536feda21bc17c50370f5e35fd8d8d88843a/src/vite/plugins.ts#L110)
 
 Glob / path of module(s) that set up all game content as side effects:
 characters, labels, hashtag-command handlers, text-replace handlers, etc.
@@ -134,7 +134,7 @@ All patterns are resolved relative to Vite `root`.
 
 > `optional` **labels?**: `string` \| `string`[]
 
-Defined in: [src/vite/plugins.ts:128](https://github.com/DRincs-Productions/pixi-vn/blob/92a10d7481511296d22e17c43fbc1d4dd976bef8/src/vite/plugins.ts#L128)
+Defined in: [src/vite/plugins.ts:128](https://github.com/DRincs-Productions/pixi-vn/blob/efc9536feda21bc17c50370f5e35fd8d8d88843a/src/vite/plugins.ts#L128)
 
 Glob / path of module(s) whose side effects register narration labels via
 `RegisteredLabels.register(...)`.
@@ -151,7 +151,7 @@ Glob / path of module(s) whose side effects register narration labels via
 
 > `optional` **typeFilePath?**: `string`
 
-Defined in: [src/vite/plugins.ts:152](https://github.com/DRincs-Productions/pixi-vn/blob/92a10d7481511296d22e17c43fbc1d4dd976bef8/src/vite/plugins.ts#L152)
+Defined in: [src/vite/plugins.ts:152](https://github.com/DRincs-Productions/pixi-vn/blob/efc9536feda21bc17c50370f5e35fd8d8d88843a/src/vite/plugins.ts#L152)
 
 Path to the auto-generated TypeScript file that combines compile-time type
 augmentations and runtime `as const` arrays for all currently known entity IDs.

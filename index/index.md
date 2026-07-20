@@ -104,6 +104,7 @@
 - [ShowWithDissolveTransitionProps](interfaces/ShowWithDissolveTransitionProps.md)
 - [ShowWithFadeTransitionProps](interfaces/ShowWithFadeTransitionProps.md)
 - [SoundGameState](interfaces/SoundGameState.md)
+- [SoundManagerInterface](interfaces/SoundManagerInterface.md)
 - [SoundOptions](interfaces/SoundOptions.md)
 - [SoundPlay](interfaces/SoundPlay.md)
 - [SoundPlayOptions](interfaces/SoundPlayOptions.md)
