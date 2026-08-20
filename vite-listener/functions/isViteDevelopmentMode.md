@@ -8,7 +8,7 @@
 
 > **isViteDevelopmentMode**(): `boolean`
 
-Defined in: [src/vite-listener/plugins.ts:56](https://github.com/DRincs-Productions/pixi-vn/blob/efc9536feda21bc17c50370f5e35fd8d8d88843a/src/vite-listener/plugins.ts#L56)
+Defined in: [src/vite-listener/plugins.ts:56](https://github.com/DRincs-Productions/pixi-vn/blob/a78981eca078f6e0d4aca1b04858adf515a77821/src/vite-listener/plugins.ts#L56)
 
 Checks if the current runtime is Vite development mode.
 Detects Vite dev client script injected in development.

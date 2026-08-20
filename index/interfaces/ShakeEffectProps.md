@@ -6,7 +6,7 @@
 
 # Interface: ShakeEffectProps
 
-Defined in: [src/canvas/interfaces/effect-props.ts:4](https://github.com/DRincs-Productions/pixi-vn/blob/efc9536feda21bc17c50370f5e35fd8d8d88843a/src/canvas/interfaces/effect-props.ts#L4)
+Defined in: [src/canvas/interfaces/effect-props.ts:4](https://github.com/DRincs-Productions/pixi-vn/blob/a78981eca078f6e0d4aca1b04858adf515a77821/src/canvas/interfaces/effect-props.ts#L4)
 
 ## Extends
 
@@ -18,7 +18,7 @@ Defined in: [src/canvas/interfaces/effect-props.ts:4](https://github.com/DRincs-
 
 > `optional` **aliasToRemoveAfter?**: `string` \| `string`[]
 
-Defined in: [src/canvas/tickers/types/CommonTickerProps.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/efc9536feda21bc17c50370f5e35fd8d8d88843a/src/canvas/tickers/types/CommonTickerProps.ts#L7)
+Defined in: [src/canvas/tickers/types/CommonTickerProps.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/a78981eca078f6e0d4aca1b04858adf515a77821/src/canvas/tickers/types/CommonTickerProps.ts#L7)
 
 An array of strings containing the aliases of the canvas components to remove after the animation completes.
 
@@ -102,7 +102,7 @@ default.
 
 > `optional` **completeOnContinue?**: `boolean`
 
-Defined in: [src/canvas/interfaces/transition-props.ts:13](https://github.com/DRincs-Productions/pixi-vn/blob/efc9536feda21bc17c50370f5e35fd8d8d88843a/src/canvas/interfaces/transition-props.ts#L13)
+Defined in: [src/canvas/interfaces/transition-props.ts:9](https://github.com/DRincs-Productions/pixi-vn/blob/a78981eca078f6e0d4aca1b04858adf515a77821/src/canvas/interfaces/transition-props.ts#L9)
 
 If true, the transition will be completed before the next step.
 For example, if the transition is a dissolve transition, the "alpha" of the texture will be 1 before the next step.
@@ -224,22 +224,6 @@ default.
 
 ***
 
-### ~~forceCompleteBeforeNext?~~
-
-> `optional` **forceCompleteBeforeNext?**: `boolean`
-
-Defined in: [src/canvas/interfaces/transition-props.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/efc9536feda21bc17c50370f5e35fd8d8d88843a/src/canvas/interfaces/transition-props.ts#L7)
-
-#### Deprecated
-
-Use [completeOnContinue](#completeoncontinue) instead.
-
-#### Inherited from
-
-`BaseTransitionProps.forceCompleteBeforeNext`
-
-***
-
 ### from?
 
 > `optional` **from?**: `any`
@@ -320,7 +304,7 @@ Maximum constraint. If set, the value will "bump" against this value (or immedia
 
 > `optional` **maxShockSize?**: `number`
 
-Defined in: [src/canvas/interfaces/effect-props.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/efc9536feda21bc17c50370f5e35fd8d8d88843a/src/canvas/interfaces/effect-props.ts#L21)
+Defined in: [src/canvas/interfaces/effect-props.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/a78981eca078f6e0d4aca1b04858adf515a77821/src/canvas/interfaces/effect-props.ts#L21)
 
 The maximum size of the shock.
 For horizontal type, it is the maximum size of the x axis.
@@ -509,7 +493,7 @@ value and delta is smaller than `restDelta`. Set to `0.01` by default.
 
 > `optional` **shakeType?**: `"horizontal"` \| `"vertical"`
 
-Defined in: [src/canvas/interfaces/effect-props.ts:14](https://github.com/DRincs-Productions/pixi-vn/blob/efc9536feda21bc17c50370f5e35fd8d8d88843a/src/canvas/interfaces/effect-props.ts#L14)
+Defined in: [src/canvas/interfaces/effect-props.ts:14](https://github.com/DRincs-Productions/pixi-vn/blob/a78981eca078f6e0d4aca1b04858adf515a77821/src/canvas/interfaces/effect-props.ts#L14)
 
 The type of the shake effect
 
@@ -525,7 +509,7 @@ The type of the shake effect
 
 > `optional` **shocksNumber?**: `number`
 
-Defined in: [src/canvas/interfaces/effect-props.ts:9](https://github.com/DRincs-Productions/pixi-vn/blob/efc9536feda21bc17c50370f5e35fd8d8d88843a/src/canvas/interfaces/effect-props.ts#L9)
+Defined in: [src/canvas/interfaces/effect-props.ts:9](https://github.com/DRincs-Productions/pixi-vn/blob/a78981eca078f6e0d4aca1b04858adf515a77821/src/canvas/interfaces/effect-props.ts#L9)
 
 The number of shocks. **Must be at least 3**.
 
@@ -638,7 +622,7 @@ Set to `100` by default.
 
 > `optional` **tickerAliasToResume?**: `string` \| `string`[]
 
-Defined in: [src/canvas/tickers/types/CommonTickerProps.ts:17](https://github.com/DRincs-Productions/pixi-vn/blob/efc9536feda21bc17c50370f5e35fd8d8d88843a/src/canvas/tickers/types/CommonTickerProps.ts#L17)
+Defined in: [src/canvas/tickers/types/CommonTickerProps.ts:17](https://github.com/DRincs-Productions/pixi-vn/blob/a78981eca078f6e0d4aca1b04858adf515a77821/src/canvas/tickers/types/CommonTickerProps.ts#L17)
 
 If you want to resume tickers that were previously paused, provide the aliases of the canvas components whose tickers should be resumed.
 
@@ -658,7 +642,7 @@ If you want to resume tickers that were previously paused, provide the aliases o
 
 > `optional` **tickerIdToResume?**: `string` \| `string`[]
 
-Defined in: [src/canvas/tickers/types/CommonTickerProps.ts:22](https://github.com/DRincs-Productions/pixi-vn/blob/efc9536feda21bc17c50370f5e35fd8d8d88843a/src/canvas/tickers/types/CommonTickerProps.ts#L22)
+Defined in: [src/canvas/tickers/types/CommonTickerProps.ts:22](https://github.com/DRincs-Productions/pixi-vn/blob/a78981eca078f6e0d4aca1b04858adf515a77821/src/canvas/tickers/types/CommonTickerProps.ts#L22)
 
 A string containing the ticker ID to resume after the animation completes.
 

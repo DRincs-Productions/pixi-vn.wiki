@@ -8,7 +8,7 @@
 
 > **default**: `object`
 
-Defined in: [src/index.ts:476](https://github.com/DRincs-Productions/pixi-vn/blob/efc9536feda21bc17c50370f5e35fd8d8d88843a/src/index.ts#L476)
+Defined in: [src/index.ts:467](https://github.com/DRincs-Productions/pixi-vn/blob/a78981eca078f6e0d4aca1b04858adf515a77821/src/index.ts#L467)
 
 ## Type Declaration
 
@@ -50,37 +50,9 @@ Is a special alias to indicate the game layer.
 
 > **narrationUtils**: `__module`
 
-### Pause
-
-> **Pause**: (`duration`) => [`PauseType`](../type-aliases/PauseType.md)
-
-Pause the tickers for a duration.
-
-#### Parameters
-
-##### duration
-
-`number`
-
-Duration in seconds
-
-#### Returns
-
-[`PauseType`](../type-aliases/PauseType.md)
-
-The pause object
-
-#### Deprecated
-
 ### PIXIVN\_VERSION
 
 > **PIXIVN\_VERSION**: `string`
-
-### ~~Repeat~~
-
-> **Repeat**: `"repeat"`
-
-#### Deprecated
 
 ### sound
 

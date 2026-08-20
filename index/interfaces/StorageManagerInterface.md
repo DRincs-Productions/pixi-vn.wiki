@@ -6,7 +6,7 @@
 
 # Interface: StorageManagerInterface
 
-Defined in: [src/storage/interfaces/StorageManagerInterface.ts:6](https://github.com/DRincs-Productions/pixi-vn/blob/efc9536feda21bc17c50370f5e35fd8d8d88843a/src/storage/interfaces/StorageManagerInterface.ts#L6)
+Defined in: [src/storage/interfaces/StorageManagerInterface.ts:8](https://github.com/DRincs-Productions/pixi-vn/blob/a78981eca078f6e0d4aca1b04858adf515a77821/src/storage/interfaces/StorageManagerInterface.ts#L8)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/storage/interfaces/StorageManagerInterface.ts:6](https://github
 
 > `readonly` **base**: `Map`\<`string`, [`StorageElementType`](../type-aliases/StorageElementType.md)\>
 
-Defined in: [src/storage/interfaces/StorageManagerInterface.ts:24](https://github.com/DRincs-Productions/pixi-vn/blob/efc9536feda21bc17c50370f5e35fd8d8d88843a/src/storage/interfaces/StorageManagerInterface.ts#L24)
+Defined in: [src/storage/interfaces/StorageManagerInterface.ts:26](https://github.com/DRincs-Productions/pixi-vn/blob/a78981eca078f6e0d4aca1b04858adf515a77821/src/storage/interfaces/StorageManagerInterface.ts#L26)
 
 The internal storage. **Do not modify this directly.**
 
@@ -38,9 +38,29 @@ keyvStorage.get<string>("myValue").then((value) => {
 
 > `readonly` **cache**: `LRUCache`\<`string`, `any`, `unknown`\>
 
-Defined in: [src/storage/interfaces/StorageManagerInterface.ts:28](https://github.com/DRincs-Productions/pixi-vn/blob/efc9536feda21bc17c50370f5e35fd8d8d88843a/src/storage/interfaces/StorageManagerInterface.ts#L28)
+Defined in: [src/storage/interfaces/StorageManagerInterface.ts:30](https://github.com/DRincs-Productions/pixi-vn/blob/a78981eca078f6e0d4aca1b04858adf515a77821/src/storage/interfaces/StorageManagerInterface.ts#L30)
 
 The internal cache. **Do not modify this directly.**
+
+***
+
+### flags
+
+> `readonly` **flags**: [`StorageFlagsInterface`](StorageFlagsInterface.md)
+
+Defined in: [src/storage/interfaces/StorageManagerInterface.ts:93](https://github.com/DRincs-Productions/pixi-vn/blob/a78981eca078f6e0d4aca1b04858adf515a77821/src/storage/interfaces/StorageManagerInterface.ts#L93)
+
+Namespace for operations on flags.
+
+***
+
+### temp
+
+> `readonly` **temp**: [`StorageTempInterface`](StorageTempInterface.md)
+
+Defined in: [src/storage/interfaces/StorageManagerInterface.ts:74](https://github.com/DRincs-Productions/pixi-vn/blob/a78981eca078f6e0d4aca1b04858adf515a77821/src/storage/interfaces/StorageManagerInterface.ts#L74)
+
+Namespace for operations on temporary storage variables, whose lifespan is expressed in number of opened labels.
 
 ## Accessors
 
@@ -50,7 +70,7 @@ The internal cache. **Do not modify this directly.**
 
 > **set** **default**(`value`): `void`
 
-Defined in: [src/storage/interfaces/StorageManagerInterface.ts:34](https://github.com/DRincs-Productions/pixi-vn/blob/efc9536feda21bc17c50370f5e35fd8d8d88843a/src/storage/interfaces/StorageManagerInterface.ts#L34)
+Defined in: [src/storage/interfaces/StorageManagerInterface.ts:36](https://github.com/DRincs-Productions/pixi-vn/blob/a78981eca078f6e0d4aca1b04858adf515a77821/src/storage/interfaces/StorageManagerInterface.ts#L36)
 
 Set the starting storage. The starting storage that will be used when the game starts.
 **If variables are defined inside it, they can be edited during the game, but if you delete them, they will be restored to the starting storage.**
@@ -70,7 +90,7 @@ By default, the starting storage is empty.
 
 > **clear**(): `void`
 
-Defined in: [src/storage/interfaces/StorageManagerInterface.ts:118](https://github.com/DRincs-Productions/pixi-vn/blob/efc9536feda21bc17c50370f5e35fd8d8d88843a/src/storage/interfaces/StorageManagerInterface.ts#L118)
+Defined in: [src/storage/interfaces/StorageManagerInterface.ts:132](https://github.com/DRincs-Productions/pixi-vn/blob/a78981eca078f6e0d4aca1b04858adf515a77821/src/storage/interfaces/StorageManagerInterface.ts#L132)
 
 Clear the storage and the oidsUsed
 
@@ -82,15 +102,15 @@ Clear the storage and the oidsUsed
 
 ### export()
 
-> **export**(): [`StorageGameState`](../type-aliases/StorageGameState.md)
+> **export**(): [`StorageGameState`](StorageGameState.md)
 
-Defined in: [src/storage/interfaces/StorageManagerInterface.ts:123](https://github.com/DRincs-Productions/pixi-vn/blob/efc9536feda21bc17c50370f5e35fd8d8d88843a/src/storage/interfaces/StorageManagerInterface.ts#L123)
+Defined in: [src/storage/interfaces/StorageManagerInterface.ts:137](https://github.com/DRincs-Productions/pixi-vn/blob/a78981eca078f6e0d4aca1b04858adf515a77821/src/storage/interfaces/StorageManagerInterface.ts#L137)
 
 Export the storage to an object
 
 #### Returns
 
-[`StorageGameState`](../type-aliases/StorageGameState.md)
+[`StorageGameState`](StorageGameState.md)
 
 The object
 
@@ -100,7 +120,7 @@ The object
 
 > **get**\<`T`\>(`key`): `T` \| `undefined`
 
-Defined in: [src/storage/interfaces/StorageManagerInterface.ts:47](https://github.com/DRincs-Productions/pixi-vn/blob/efc9536feda21bc17c50370f5e35fd8d8d88843a/src/storage/interfaces/StorageManagerInterface.ts#L47)
+Defined in: [src/storage/interfaces/StorageManagerInterface.ts:49](https://github.com/DRincs-Productions/pixi-vn/blob/a78981eca078f6e0d4aca1b04858adf515a77821/src/storage/interfaces/StorageManagerInterface.ts#L49)
 
 Get a variable from the storage. If the variable is a temporary variable, it will return the temporary variable
 
@@ -126,11 +146,11 @@ The value of the variable. If the variable does not exist, it will return undefi
 
 ***
 
-### getFlag()
+### ~~getFlag()~~
 
 > **getFlag**(`key`): `boolean`
 
-Defined in: [src/storage/interfaces/StorageManagerInterface.ts:79](https://github.com/DRincs-Productions/pixi-vn/blob/efc9536feda21bc17c50370f5e35fd8d8d88843a/src/storage/interfaces/StorageManagerInterface.ts#L79)
+Defined in: [src/storage/interfaces/StorageManagerInterface.ts:89](https://github.com/DRincs-Productions/pixi-vn/blob/a78981eca078f6e0d4aca1b04858adf515a77821/src/storage/interfaces/StorageManagerInterface.ts#L89)
 
 Get the value of a flag
 
@@ -148,13 +168,17 @@ The name of the flag
 
 The value of the flag
 
+#### Deprecated
+
+Use [flags](#flags).get instead.
+
 ***
 
 ### remove()
 
 > **remove**(`key`): `void`
 
-Defined in: [src/storage/interfaces/StorageManagerInterface.ts:53](https://github.com/DRincs-Productions/pixi-vn/blob/efc9536feda21bc17c50370f5e35fd8d8d88843a/src/storage/interfaces/StorageManagerInterface.ts#L53)
+Defined in: [src/storage/interfaces/StorageManagerInterface.ts:55](https://github.com/DRincs-Productions/pixi-vn/blob/a78981eca078f6e0d4aca1b04858adf515a77821/src/storage/interfaces/StorageManagerInterface.ts#L55)
 
 Remove a variable from the storage
 
@@ -172,11 +196,11 @@ The key of the variable
 
 ***
 
-### removeTempVariable()
+### ~~removeTempVariable()~~
 
 > **removeTempVariable**(`key`): `void`
 
-Defined in: [src/storage/interfaces/StorageManagerInterface.ts:66](https://github.com/DRincs-Productions/pixi-vn/blob/efc9536feda21bc17c50370f5e35fd8d8d88843a/src/storage/interfaces/StorageManagerInterface.ts#L66)
+Defined in: [src/storage/interfaces/StorageManagerInterface.ts:70](https://github.com/DRincs-Productions/pixi-vn/blob/a78981eca078f6e0d4aca1b04858adf515a77821/src/storage/interfaces/StorageManagerInterface.ts#L70)
 
 Remove a temporary variable
 
@@ -192,13 +216,17 @@ The key of the temporary variable
 
 `void`
 
+#### Deprecated
+
+Use [temp](#temp).remove instead.
+
 ***
 
 ### restore()
 
 > **restore**(`data`): `void`
 
-Defined in: [src/storage/interfaces/StorageManagerInterface.ts:128](https://github.com/DRincs-Productions/pixi-vn/blob/efc9536feda21bc17c50370f5e35fd8d8d88843a/src/storage/interfaces/StorageManagerInterface.ts#L128)
+Defined in: [src/storage/interfaces/StorageManagerInterface.ts:142](https://github.com/DRincs-Productions/pixi-vn/blob/a78981eca078f6e0d4aca1b04858adf515a77821/src/storage/interfaces/StorageManagerInterface.ts#L142)
 
 Restore the storage from an object
 
@@ -206,7 +234,7 @@ Restore the storage from an object
 
 ##### data
 
-[`StorageGameState`](../type-aliases/StorageGameState.md)
+[`StorageGameState`](StorageGameState.md)
 
 The object
 
@@ -220,7 +248,7 @@ The object
 
 > **set**(`key`, `value`): `void`
 
-Defined in: [src/storage/interfaces/StorageManagerInterface.ts:41](https://github.com/DRincs-Productions/pixi-vn/blob/efc9536feda21bc17c50370f5e35fd8d8d88843a/src/storage/interfaces/StorageManagerInterface.ts#L41)
+Defined in: [src/storage/interfaces/StorageManagerInterface.ts:43](https://github.com/DRincs-Productions/pixi-vn/blob/a78981eca078f6e0d4aca1b04858adf515a77821/src/storage/interfaces/StorageManagerInterface.ts#L43)
 
 Set a variable in the storage
 
@@ -244,11 +272,11 @@ The value of the variable. If undefined, the variable will be removed
 
 ***
 
-### setFlag()
+### ~~setFlag()~~
 
 > **setFlag**(`key`, `value`): `void`
 
-Defined in: [src/storage/interfaces/StorageManagerInterface.ts:73](https://github.com/DRincs-Productions/pixi-vn/blob/efc9536feda21bc17c50370f5e35fd8d8d88843a/src/storage/interfaces/StorageManagerInterface.ts#L73)
+Defined in: [src/storage/interfaces/StorageManagerInterface.ts:82](https://github.com/DRincs-Productions/pixi-vn/blob/a78981eca078f6e0d4aca1b04858adf515a77821/src/storage/interfaces/StorageManagerInterface.ts#L82)
 
 Set a flag to true or false.
 
@@ -270,13 +298,17 @@ The value of the flag.
 
 `void`
 
+#### Deprecated
+
+Use [flags](#flags).set instead.
+
 ***
 
 ### setStorageHandler()
 
 > **setStorageHandler**(`value?`): `void`
 
-Defined in: [src/storage/interfaces/StorageManagerInterface.ts:113](https://github.com/DRincs-Productions/pixi-vn/blob/efc9536feda21bc17c50370f5e35fd8d8d88843a/src/storage/interfaces/StorageManagerInterface.ts#L113)
+Defined in: [src/storage/interfaces/StorageManagerInterface.ts:127](https://github.com/DRincs-Productions/pixi-vn/blob/a78981eca078f6e0d4aca1b04858adf515a77821/src/storage/interfaces/StorageManagerInterface.ts#L127)
 
 Configure the handler used to mirror game storage changes into an external reactive store.
 Call this at any time to start/stop mirroring.
@@ -324,11 +356,11 @@ storage.setStorageHandler({
 
 ***
 
-### setTempVariable()
+### ~~setTempVariable()~~
 
 > **setTempVariable**(`key`, `value`): `void`
 
-Defined in: [src/storage/interfaces/StorageManagerInterface.ts:61](https://github.com/DRincs-Productions/pixi-vn/blob/efc9536feda21bc17c50370f5e35fd8d8d88843a/src/storage/interfaces/StorageManagerInterface.ts#L61)
+Defined in: [src/storage/interfaces/StorageManagerInterface.ts:64](https://github.com/DRincs-Productions/pixi-vn/blob/a78981eca078f6e0d4aca1b04858adf515a77821/src/storage/interfaces/StorageManagerInterface.ts#L64)
 
 Set a variable in the temporary storage. The lifespan of the variable is the number of opened labels.
 To get the temporary variable, use [get](#get)
@@ -350,3 +382,7 @@ The value of the temporary variable. If undefined, the variable will be removed
 #### Returns
 
 `void`
+
+#### Deprecated
+
+Use [temp](#temp).set instead.

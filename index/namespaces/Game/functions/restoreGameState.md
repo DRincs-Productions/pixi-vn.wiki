@@ -6,65 +6,20 @@
 
 # Function: restoreGameState()
 
-Load the save data. If `navigate` is not provided, the function registered with [Game.onNavigate](onNavigate.md)
-(or the one passed to [Game.init](init.md)) will be used.
-
-## Param
-
-**data**
-
-The save data
-
-## Param
-
-**navigate**
-
-Optional navigation function.
-
-## Call Signature
-
 > **restoreGameState**(`data`): `Promise`\<`void`\>
 
-Defined in: [src/index.ts:238](https://github.com/DRincs-Productions/pixi-vn/blob/efc9536feda21bc17c50370f5e35fd8d8d88843a/src/index.ts#L238)
+Defined in: [src/index.ts:239](https://github.com/DRincs-Productions/pixi-vn/blob/a78981eca078f6e0d4aca1b04858adf515a77821/src/index.ts#L239)
 
 Load the save data
 
-### Parameters
+## Parameters
 
-#### data
-
-[`GameState`](../../../interfaces/GameState.md)
-
-The save data
-
-### Returns
-
-`Promise`\<`void`\>
-
-## Call Signature
-
-> **restoreGameState**(`data`, `navigate`): `Promise`\<`void`\>
-
-Defined in: [src/index.ts:244](https://github.com/DRincs-Productions/pixi-vn/blob/efc9536feda21bc17c50370f5e35fd8d8d88843a/src/index.ts#L244)
-
-### Parameters
-
-#### data
+### data
 
 [`GameState`](../../../interfaces/GameState.md)
 
-The save data
+The save data object to restore the game state from.
 
-#### navigate
-
-(`path`) => `void` \| `Promise`\<`void`\>
-
-Navigation function to use for this restore call.
-
-### Returns
+## Returns
 
 `Promise`\<`void`\>
-
-### Deprecated
-
-Use `restoreGameState(data)` (without the `navigate` argument) and configure navigation via `Game.init({ navigate })` or `Game.onNavigate(...)`.
