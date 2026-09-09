@@ -8,7 +8,7 @@
 
 > **setupPixivnViteData**(): `Promise`\<`void`\>
 
-Defined in: [src/vite-listener/plugins.ts:86](https://github.com/DRincs-Productions/pixi-vn/blob/a78981eca078f6e0d4aca1b04858adf515a77821/src/vite-listener/plugins.ts#L86)
+Defined in: [src/vite-listener/plugins.ts:86](https://github.com/DRincs-Productions/pixi-vn/blob/75114a0ff5238663903fe7419b4b6c9f5c3e3e41/src/vite-listener/plugins.ts#L86)
 
 Initializes Pixi VN development tools by syncing game state with the Vite dev server.
 Sends assets manifest and canvas options.

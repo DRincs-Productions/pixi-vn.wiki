@@ -6,7 +6,7 @@
 
 # Interface: StorageTempInterface
 
-Defined in: [src/storage/interfaces/StorageTempInterface.ts:3](https://github.com/DRincs-Productions/pixi-vn/blob/a78981eca078f6e0d4aca1b04858adf515a77821/src/storage/interfaces/StorageTempInterface.ts#L3)
+Defined in: [src/storage/interfaces/StorageTempInterface.ts:3](https://github.com/DRincs-Productions/pixi-vn/blob/75114a0ff5238663903fe7419b4b6c9f5c3e3e41/src/storage/interfaces/StorageTempInterface.ts#L3)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/storage/interfaces/StorageTempInterface.ts:3](https://github.co
 
 > `readonly` **deadlines**: `Map`\<`string`, `number`\>
 
-Defined in: [src/storage/interfaces/StorageTempInterface.ts:20](https://github.com/DRincs-Productions/pixi-vn/blob/a78981eca078f6e0d4aca1b04858adf515a77821/src/storage/interfaces/StorageTempInterface.ts#L20)
+Defined in: [src/storage/interfaces/StorageTempInterface.ts:20](https://github.com/DRincs-Productions/pixi-vn/blob/75114a0ff5238663903fe7419b4b6c9f5c3e3e41/src/storage/interfaces/StorageTempInterface.ts#L20)
 
 The deadlines of the temporary variables, expressed as the number of opened labels after which
 each variable will be removed. **Do not modify this directly.**
@@ -25,7 +25,7 @@ each variable will be removed. **Do not modify this directly.**
 
 > **remove**(`key`): `void`
 
-Defined in: [src/storage/interfaces/StorageTempInterface.ts:15](https://github.com/DRincs-Productions/pixi-vn/blob/a78981eca078f6e0d4aca1b04858adf515a77821/src/storage/interfaces/StorageTempInterface.ts#L15)
+Defined in: [src/storage/interfaces/StorageTempInterface.ts:15](https://github.com/DRincs-Productions/pixi-vn/blob/75114a0ff5238663903fe7419b4b6c9f5c3e3e41/src/storage/interfaces/StorageTempInterface.ts#L15)
 
 Remove a temporary variable
 
@@ -47,7 +47,7 @@ The key of the temporary variable
 
 > **set**(`key`, `value`): `void`
 
-Defined in: [src/storage/interfaces/StorageTempInterface.ts:10](https://github.com/DRincs-Productions/pixi-vn/blob/a78981eca078f6e0d4aca1b04858adf515a77821/src/storage/interfaces/StorageTempInterface.ts#L10)
+Defined in: [src/storage/interfaces/StorageTempInterface.ts:10](https://github.com/DRincs-Productions/pixi-vn/blob/75114a0ff5238663903fe7419b4b6c9f5c3e3e41/src/storage/interfaces/StorageTempInterface.ts#L10)
 
 Set a variable in the temporary storage. The lifespan of the variable is the number of opened labels.
 To get the temporary variable, use [StorageManagerInterface.get](StorageManagerInterface.md#get)

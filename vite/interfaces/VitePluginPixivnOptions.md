@@ -6,7 +6,7 @@
 
 # Interface: VitePluginPixivnOptions
 
-Defined in: [src/vite/plugins.ts:94](https://github.com/DRincs-Productions/pixi-vn/blob/a78981eca078f6e0d4aca1b04858adf515a77821/src/vite/plugins.ts#L94)
+Defined in: [src/vite/plugins.ts:104](https://github.com/DRincs-Productions/pixi-vn/blob/75114a0ff5238663903fe7419b4b6c9f5c3e3e41/src/vite/plugins.ts#L104)
 
 Options for [vitePluginPixivn](../functions/vitePluginPixivn.md).
 
@@ -16,7 +16,7 @@ Options for [vitePluginPixivn](../functions/vitePluginPixivn.md).
 
 > `optional` **assetsManifest?**: `AssetsManifestOption`
 
-Defined in: [src/vite/plugins.ts:217](https://github.com/DRincs-Productions/pixi-vn/blob/a78981eca078f6e0d4aca1b04858adf515a77821/src/vite/plugins.ts#L217)
+Defined in: [src/vite/plugins.ts:227](https://github.com/DRincs-Productions/pixi-vn/blob/75114a0ff5238663903fe7419b4b6c9f5c3e3e41/src/vite/plugins.ts#L227)
 
 A PIXI.js [AssetsManifest](../../index/interfaces/AssetsManifest.md) describing all asset bundles and their aliases — or a
 function that resolves one, for manifests that aren't known synchronously at
@@ -86,7 +86,7 @@ vitePluginPixivn({
 
 > `optional` **characters?**: `string` \| `string`[]
 
-Defined in: [src/vite/plugins.ts:120](https://github.com/DRincs-Productions/pixi-vn/blob/a78981eca078f6e0d4aca1b04858adf515a77821/src/vite/plugins.ts#L120)
+Defined in: [src/vite/plugins.ts:130](https://github.com/DRincs-Productions/pixi-vn/blob/75114a0ff5238663903fe7419b4b6c9f5c3e3e41/src/vite/plugins.ts#L130)
 
 Glob / path of module(s) whose side effects register characters via
 `RegisteredCharacters.add(...)`.
@@ -105,7 +105,7 @@ Use when characters are defined separately from other content.
 
 > `optional` **content?**: `string` \| `string`[]
 
-Defined in: [src/vite/plugins.ts:110](https://github.com/DRincs-Productions/pixi-vn/blob/a78981eca078f6e0d4aca1b04858adf515a77821/src/vite/plugins.ts#L110)
+Defined in: [src/vite/plugins.ts:120](https://github.com/DRincs-Productions/pixi-vn/blob/75114a0ff5238663903fe7419b4b6c9f5c3e3e41/src/vite/plugins.ts#L120)
 
 Glob / path of module(s) that set up all game content as side effects:
 characters, labels, hashtag-command handlers, text-replace handlers, etc.
@@ -134,7 +134,7 @@ All patterns are resolved relative to Vite `root`.
 
 > `optional` **labels?**: `string` \| `string`[]
 
-Defined in: [src/vite/plugins.ts:128](https://github.com/DRincs-Productions/pixi-vn/blob/a78981eca078f6e0d4aca1b04858adf515a77821/src/vite/plugins.ts#L128)
+Defined in: [src/vite/plugins.ts:138](https://github.com/DRincs-Productions/pixi-vn/blob/75114a0ff5238663903fe7419b4b6c9f5c3e3e41/src/vite/plugins.ts#L138)
 
 Glob / path of module(s) whose side effects register narration labels via
 `RegisteredLabels.register(...)`.
@@ -147,11 +147,60 @@ Glob / path of module(s) whose side effects register narration labels via
 
 ***
 
+### testing?
+
+> `optional` **testing?**: `boolean` \| \{ `windowKey?`: `string`; \}
+
+Defined in: [src/vite/plugins.ts:244](https://github.com/DRincs-Productions/pixi-vn/blob/75114a0ff5238663903fe7419b4b6c9f5c3e3e41/src/vite/plugins.ts#L244)
+
+Auto-enables `Game.testing` (see the `pixi-vn-testing` skill) for as long as the dev server
+keeps running, by injecting a small module into `index.html` that calls
+`Game.testing.enable(...)` on page load — no app code required for this part. **Never
+injected during `vite build`**, regardless of this option.
+
+This only turns the `window` bridge on/off. Every action it exposes still needs the app's
+real `StepLabelProps` (`navigate`/`t`/`toast`/etc.) to work — the app must separately call
+`Game.testing.setProps(props)` wherever it already builds those props (e.g. the end of a
+`useGameProps()`-style hook), unconditionally, since `setProps` is cheap and safe to call
+whether or not testing happens to be enabled.
+
+Pass `false` to opt out entirely (e.g. a shared dev server you don't want remote-controllable).
+
+#### Union Members
+
+`boolean`
+
+***
+
+##### Type Literal
+
+\{ `windowKey?`: `string`; \}
+
+##### windowKey?
+
+> `optional` **windowKey?**: `string`
+
+The `window` property the testing API is attached under.
+
+###### Default
+
+```ts
+"pixiVN"
+```
+
+#### Default
+
+```ts
+true
+```
+
+***
+
 ### typeFilePath?
 
 > `optional` **typeFilePath?**: `string`
 
-Defined in: [src/vite/plugins.ts:152](https://github.com/DRincs-Productions/pixi-vn/blob/a78981eca078f6e0d4aca1b04858adf515a77821/src/vite/plugins.ts#L152)
+Defined in: [src/vite/plugins.ts:162](https://github.com/DRincs-Productions/pixi-vn/blob/75114a0ff5238663903fe7419b4b6c9f5c3e3e41/src/vite/plugins.ts#L162)
 
 Path to the auto-generated TypeScript file that combines compile-time type
 augmentations and runtime `as const` arrays for all currently known entity IDs.

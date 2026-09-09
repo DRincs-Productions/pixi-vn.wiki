@@ -6,7 +6,7 @@
 
 # Interface: NarrationChoicesInterface
 
-Defined in: [src/narration/interfaces/NarrationChoicesInterface.ts:5](https://github.com/DRincs-Productions/pixi-vn/blob/a78981eca078f6e0d4aca1b04858adf515a77821/src/narration/interfaces/NarrationChoicesInterface.ts#L5)
+Defined in: [src/narration/interfaces/NarrationChoicesInterface.ts:5](https://github.com/DRincs-Productions/pixi-vn/blob/75114a0ff5238663903fe7419b4b6c9f5c3e3e41/src/narration/interfaces/NarrationChoicesInterface.ts#L5)
 
 ## Accessors
 
@@ -16,7 +16,7 @@ Defined in: [src/narration/interfaces/NarrationChoicesInterface.ts:5](https://gi
 
 > **get** **list**(): [`StoredIndexedChoiceInterface`](../type-aliases/StoredIndexedChoiceInterface.md)[] \| `undefined`
 
-Defined in: [src/narration/interfaces/NarrationChoicesInterface.ts:9](https://github.com/DRincs-Productions/pixi-vn/blob/a78981eca078f6e0d4aca1b04858adf515a77821/src/narration/interfaces/NarrationChoicesInterface.ts#L9)
+Defined in: [src/narration/interfaces/NarrationChoicesInterface.ts:9](https://github.com/DRincs-Productions/pixi-vn/blob/75114a0ff5238663903fe7419b4b6c9f5c3e3e41/src/narration/interfaces/NarrationChoicesInterface.ts#L9)
 
 The choices to be shown in the game.
 
@@ -28,7 +28,7 @@ The choices to be shown in the game.
 
 > **set** **list**(`data`): `void`
 
-Defined in: [src/narration/interfaces/NarrationChoicesInterface.ts:14](https://github.com/DRincs-Productions/pixi-vn/blob/a78981eca078f6e0d4aca1b04858adf515a77821/src/narration/interfaces/NarrationChoicesInterface.ts#L14)
+Defined in: [src/narration/interfaces/NarrationChoicesInterface.ts:14](https://github.com/DRincs-Productions/pixi-vn/blob/75114a0ff5238663903fe7419b4b6c9f5c3e3e41/src/narration/interfaces/NarrationChoicesInterface.ts#L14)
 
 The choices to be shown in the game.
 
@@ -52,7 +52,7 @@ when a choice contains functions or class instances that cannot be serialized to
 
 > **select**\<`T`\>(`item`, `props`): `Promise`\<[`StepLabelResultType`](../type-aliases/StepLabelResultType.md)\>
 
-Defined in: [src/narration/interfaces/NarrationChoicesInterface.ts:36](https://github.com/DRincs-Productions/pixi-vn/blob/a78981eca078f6e0d4aca1b04858adf515a77821/src/narration/interfaces/NarrationChoicesInterface.ts#L36)
+Defined in: [src/narration/interfaces/NarrationChoicesInterface.ts:36](https://github.com/DRincs-Productions/pixi-vn/blob/75114a0ff5238663903fe7419b4b6c9f5c3e3e41/src/narration/interfaces/NarrationChoicesInterface.ts#L36)
 
 Select a choice from the choice menu, and close the choice menu.
 

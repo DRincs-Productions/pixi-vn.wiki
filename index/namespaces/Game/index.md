@@ -6,6 +6,10 @@
 
 # Game
 
+## Namespaces
+
+- [testing](namespaces/testing/index.md)
+
 ## Functions
 
 - [addOnError](functions/addOnError.md)
