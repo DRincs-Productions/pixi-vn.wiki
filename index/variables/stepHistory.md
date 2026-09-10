@@ -8,4 +8,4 @@
 
 > `const` **stepHistory**: [`HistoryManagerInterface`](../interfaces/HistoryManagerInterface.md)
 
-Defined in: [src/history/index.ts:9](https://github.com/DRincs-Productions/pixi-vn/blob/75114a0ff5238663903fe7419b4b6c9f5c3e3e41/src/history/index.ts#L9)
+Defined in: [src/history/index.ts:9](https://github.com/DRincs-Productions/pixi-vn/blob/f88107903d57d28c9a60b44f6c67bf32eac374e0/src/history/index.ts#L9)

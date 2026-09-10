@@ -6,9 +6,9 @@
 
 # Game
 
-## Namespaces
+## Variables
 
-- [testing](namespaces/testing/index.md)
+- [testing](variables/testing.md)
 
 ## Functions
 
