@@ -9,6 +9,7 @@
 ## Variables
 
 - [testing](variables/testing.md)
+- [worker](variables/worker.md)
 
 ## Functions
 

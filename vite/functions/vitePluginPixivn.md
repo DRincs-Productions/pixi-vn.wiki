@@ -8,7 +8,7 @@
 
 > **vitePluginPixivn**(`options?`): `Plugin`
 
-Defined in: [src/vite/plugins.ts:345](https://github.com/DRincs-Productions/pixi-vn/blob/f88107903d57d28c9a60b44f6c67bf32eac374e0/src/vite/plugins.ts#L345)
+Defined in: [src/vite/plugins.ts:420](https://github.com/DRincs-Productions/pixi-vn/blob/42740243bb158d7dd90787eac6f766a8866b6d14/src/vite/plugins.ts#L420)
 
 Creates a Vite plugin for Pixi'VN integration.
 
@@ -30,6 +30,15 @@ giving compile-time safety for character lookups, `narration.call`, `narration.j
 
 The file is regenerated whenever the character or label set changes (content reload or
 external-label updates). It is **excluded from HMR** so regenerating it never triggers a page reload.
+
+**Auto-generated worker file**
+
+When [VitePluginPixivnOptions.workerFilePath](../interfaces/VitePluginPixivnOptions.md#workerfilepath) is provided, the plugin writes a Worker
+entry file wired to `handleGameWorkerMessage` from `@drincs/pixi-vn/worker` - see that option's
+doc comment for what it's for (`Game.worker.register(...)`) and how to import it. Written once
+(its content never changes), not regenerated on the triggers above. Add
+[VitePluginPixivnOptions.autoRegisterWorker](../interfaces/VitePluginPixivnOptions.md#autoregisterworker) to also skip the manual
+`Game.worker.register(...)` call - the plugin creates and registers the worker itself.
 
 **Auto-generated list file**
 

@@ -6,7 +6,7 @@
 
 # Interface: DialogueInterface
 
-Defined in: [src/narration/interfaces/DialogueInterface.ts:3](https://github.com/DRincs-Productions/pixi-vn/blob/f88107903d57d28c9a60b44f6c67bf32eac374e0/src/narration/interfaces/DialogueInterface.ts#L3)
+Defined in: [src/narration/interfaces/DialogueInterface.ts:3](https://github.com/DRincs-Productions/pixi-vn/blob/42740243bb158d7dd90787eac6f766a8866b6d14/src/narration/interfaces/DialogueInterface.ts#L3)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/narration/interfaces/DialogueInterface.ts:3](https://github.com
 
 > `optional` **character?**: `string` \| `CharacterInterface`
 
-Defined in: [src/narration/interfaces/DialogueInterface.ts:11](https://github.com/DRincs-Productions/pixi-vn/blob/f88107903d57d28c9a60b44f6c67bf32eac374e0/src/narration/interfaces/DialogueInterface.ts#L11)
+Defined in: [src/narration/interfaces/DialogueInterface.ts:11](https://github.com/DRincs-Productions/pixi-vn/blob/42740243bb158d7dd90787eac6f766a8866b6d14/src/narration/interfaces/DialogueInterface.ts#L11)
 
 The id of the character that is speaking.
 
@@ -24,6 +24,6 @@ The id of the character that is speaking.
 
 > **text**: `string` \| `string`[]
 
-Defined in: [src/narration/interfaces/DialogueInterface.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/f88107903d57d28c9a60b44f6c67bf32eac374e0/src/narration/interfaces/DialogueInterface.ts#L7)
+Defined in: [src/narration/interfaces/DialogueInterface.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/42740243bb158d7dd90787eac6f766a8866b6d14/src/narration/interfaces/DialogueInterface.ts#L7)
 
 The text of the dialogue.

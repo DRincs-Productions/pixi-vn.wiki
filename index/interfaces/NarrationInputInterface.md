@@ -6,7 +6,7 @@
 
 # Interface: NarrationInputInterface
 
-Defined in: [src/narration/interfaces/NarrationInputInterface.ts:4](https://github.com/DRincs-Productions/pixi-vn/blob/f88107903d57d28c9a60b44f6c67bf32eac374e0/src/narration/interfaces/NarrationInputInterface.ts#L4)
+Defined in: [src/narration/interfaces/NarrationInputInterface.ts:4](https://github.com/DRincs-Productions/pixi-vn/blob/42740243bb158d7dd90787eac6f766a8866b6d14/src/narration/interfaces/NarrationInputInterface.ts#L4)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/narration/interfaces/NarrationInputInterface.ts:4](https://gith
 
 > `readonly` **isRequired**: `boolean`
 
-Defined in: [src/narration/interfaces/NarrationInputInterface.ts:12](https://github.com/DRincs-Productions/pixi-vn/blob/f88107903d57d28c9a60b44f6c67bf32eac374e0/src/narration/interfaces/NarrationInputInterface.ts#L12)
+Defined in: [src/narration/interfaces/NarrationInputInterface.ts:12](https://github.com/DRincs-Productions/pixi-vn/blob/42740243bb158d7dd90787eac6f766a8866b6d14/src/narration/interfaces/NarrationInputInterface.ts#L12)
 
 If true, the player must enter a value.
 
@@ -24,7 +24,7 @@ If true, the player must enter a value.
 
 > `readonly` **type**: `string` \| `undefined`
 
-Defined in: [src/narration/interfaces/NarrationInputInterface.ts:16](https://github.com/DRincs-Productions/pixi-vn/blob/f88107903d57d28c9a60b44f6c67bf32eac374e0/src/narration/interfaces/NarrationInputInterface.ts#L16)
+Defined in: [src/narration/interfaces/NarrationInputInterface.ts:16](https://github.com/DRincs-Productions/pixi-vn/blob/42740243bb158d7dd90787eac6f766a8866b6d14/src/narration/interfaces/NarrationInputInterface.ts#L16)
 
 Returns the type of input prompt requested.
 
@@ -34,7 +34,7 @@ Returns the type of input prompt requested.
 
 > **value**: [`StorageElementType`](../type-aliases/StorageElementType.md)
 
-Defined in: [src/narration/interfaces/NarrationInputInterface.ts:8](https://github.com/DRincs-Productions/pixi-vn/blob/f88107903d57d28c9a60b44f6c67bf32eac374e0/src/narration/interfaces/NarrationInputInterface.ts#L8)
+Defined in: [src/narration/interfaces/NarrationInputInterface.ts:8](https://github.com/DRincs-Productions/pixi-vn/blob/42740243bb158d7dd90787eac6f766a8866b6d14/src/narration/interfaces/NarrationInputInterface.ts#L8)
 
 The input value to be inserted by the player.
 
@@ -44,7 +44,7 @@ The input value to be inserted by the player.
 
 > **removeRequest**(): `void`
 
-Defined in: [src/narration/interfaces/NarrationInputInterface.ts:26](https://github.com/DRincs-Productions/pixi-vn/blob/f88107903d57d28c9a60b44f6c67bf32eac374e0/src/narration/interfaces/NarrationInputInterface.ts#L26)
+Defined in: [src/narration/interfaces/NarrationInputInterface.ts:26](https://github.com/DRincs-Productions/pixi-vn/blob/42740243bb158d7dd90787eac6f766a8866b6d14/src/narration/interfaces/NarrationInputInterface.ts#L26)
 
 Remove the input request.
 
@@ -58,7 +58,7 @@ Remove the input request.
 
 > **request**(`info?`, `defaultValue?`): `void`
 
-Defined in: [src/narration/interfaces/NarrationInputInterface.ts:22](https://github.com/DRincs-Productions/pixi-vn/blob/f88107903d57d28c9a60b44f6c67bf32eac374e0/src/narration/interfaces/NarrationInputInterface.ts#L22)
+Defined in: [src/narration/interfaces/NarrationInputInterface.ts:22](https://github.com/DRincs-Productions/pixi-vn/blob/42740243bb158d7dd90787eac6f766a8866b6d14/src/narration/interfaces/NarrationInputInterface.ts#L22)
 
 Returns `true` if the player must enter a value.
 

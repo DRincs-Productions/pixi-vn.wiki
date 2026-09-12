@@ -6,7 +6,7 @@
 
 # Interface: GameTestingActions\<T\>
 
-Defined in: [src/core/testing.ts:118](https://github.com/DRincs-Productions/pixi-vn/blob/f88107903d57d28c9a60b44f6c67bf32eac374e0/src/core/testing.ts#L118)
+Defined in: [src/core/testing.ts:118](https://github.com/DRincs-Productions/pixi-vn/blob/42740243bb158d7dd90787eac6f766a8866b6d14/src/core/testing.ts#L118)
 
 Per-action overrides an app can register via `setActions` so `Game.testing`'s
 window-exposed actions run the app's own narration functions — with whatever UI-only side
@@ -31,7 +31,7 @@ raw `choiceIndex`, since looking it up is already handled before the override ru
 
 > `optional` **back?**: () => `Promise`\<`void`\>
 
-Defined in: [src/core/testing.ts:120](https://github.com/DRincs-Productions/pixi-vn/blob/f88107903d57d28c9a60b44f6c67bf32eac374e0/src/core/testing.ts#L120)
+Defined in: [src/core/testing.ts:120](https://github.com/DRincs-Productions/pixi-vn/blob/42740243bb158d7dd90787eac6f766a8866b6d14/src/core/testing.ts#L120)
 
 #### Returns
 
@@ -43,7 +43,7 @@ Defined in: [src/core/testing.ts:120](https://github.com/DRincs-Productions/pixi
 
 > `optional` **call?**: (`label`, `props?`) => `Promise`\<[`StepLabelResultType`](../type-aliases/StepLabelResultType.md)\>
 
-Defined in: [src/core/testing.ts:130](https://github.com/DRincs-Productions/pixi-vn/blob/f88107903d57d28c9a60b44f6c67bf32eac374e0/src/core/testing.ts#L130)
+Defined in: [src/core/testing.ts:130](https://github.com/DRincs-Productions/pixi-vn/blob/42740243bb158d7dd90787eac6f766a8866b6d14/src/core/testing.ts#L130)
 
 #### Parameters
 
@@ -65,7 +65,7 @@ Defined in: [src/core/testing.ts:130](https://github.com/DRincs-Productions/pixi
 
 > `optional` **continue?**: () => `Promise`\<`void`\>
 
-Defined in: [src/core/testing.ts:119](https://github.com/DRincs-Productions/pixi-vn/blob/f88107903d57d28c9a60b44f6c67bf32eac374e0/src/core/testing.ts#L119)
+Defined in: [src/core/testing.ts:119](https://github.com/DRincs-Productions/pixi-vn/blob/42740243bb158d7dd90787eac6f766a8866b6d14/src/core/testing.ts#L119)
 
 #### Returns
 
@@ -77,7 +77,7 @@ Defined in: [src/core/testing.ts:119](https://github.com/DRincs-Productions/pixi
 
 > `optional` **jump?**: (`label`, `props?`) => `Promise`\<[`StepLabelResultType`](../type-aliases/StepLabelResultType.md)\>
 
-Defined in: [src/core/testing.ts:126](https://github.com/DRincs-Productions/pixi-vn/blob/f88107903d57d28c9a60b44f6c67bf32eac374e0/src/core/testing.ts#L126)
+Defined in: [src/core/testing.ts:126](https://github.com/DRincs-Productions/pixi-vn/blob/42740243bb158d7dd90787eac6f766a8866b6d14/src/core/testing.ts#L126)
 
 #### Parameters
 
@@ -99,7 +99,7 @@ Defined in: [src/core/testing.ts:126](https://github.com/DRincs-Productions/pixi
 
 > `optional` **selectChoice?**: (`item`) => `Promise`\<`void`\>
 
-Defined in: [src/core/testing.ts:121](https://github.com/DRincs-Productions/pixi-vn/blob/f88107903d57d28c9a60b44f6c67bf32eac374e0/src/core/testing.ts#L121)
+Defined in: [src/core/testing.ts:121](https://github.com/DRincs-Productions/pixi-vn/blob/42740243bb158d7dd90787eac6f766a8866b6d14/src/core/testing.ts#L121)
 
 #### Parameters
 
@@ -117,7 +117,7 @@ Defined in: [src/core/testing.ts:121](https://github.com/DRincs-Productions/pixi
 
 > `optional` **start?**: (`label`, `props?`) => `Promise`\<`void`\>
 
-Defined in: [src/core/testing.ts:122](https://github.com/DRincs-Productions/pixi-vn/blob/f88107903d57d28c9a60b44f6c67bf32eac374e0/src/core/testing.ts#L122)
+Defined in: [src/core/testing.ts:122](https://github.com/DRincs-Productions/pixi-vn/blob/42740243bb158d7dd90787eac6f766a8866b6d14/src/core/testing.ts#L122)
 
 #### Parameters
 

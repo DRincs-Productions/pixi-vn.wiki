@@ -6,7 +6,7 @@
 
 # Interface: TickerInfo\<TArgs\>
 
-Defined in: [src/canvas/tickers/interfaces/TickerInfo.ts:8](https://github.com/DRincs-Productions/pixi-vn/blob/f88107903d57d28c9a60b44f6c67bf32eac374e0/src/canvas/tickers/interfaces/TickerInfo.ts#L8)
+Defined in: [src/canvas/tickers/interfaces/TickerInfo.ts:8](https://github.com/DRincs-Productions/pixi-vn/blob/42740243bb158d7dd90787eac6f766a8866b6d14/src/canvas/tickers/interfaces/TickerInfo.ts#L8)
 
 TickerHistory is a class that contains the name of a class and the arguments that were used to create it.
 
@@ -22,7 +22,7 @@ TickerHistory is a class that contains the name of a class and the arguments tha
 
 > `optional` **createdByTicketSteps?**: `object`
 
-Defined in: [src/canvas/tickers/interfaces/TickerInfo.ts:12](https://github.com/DRincs-Productions/pixi-vn/blob/f88107903d57d28c9a60b44f6c67bf32eac374e0/src/canvas/tickers/interfaces/TickerInfo.ts#L12)
+Defined in: [src/canvas/tickers/interfaces/TickerInfo.ts:12](https://github.com/DRincs-Productions/pixi-vn/blob/42740243bb158d7dd90787eac6f766a8866b6d14/src/canvas/tickers/interfaces/TickerInfo.ts#L12)
 
 If this ticker was created by steps
 
@@ -40,4 +40,4 @@ If this ticker was created by steps
 
 > **ticker**: [`Ticker`](Ticker.md)\<`TArgs`\>
 
-Defined in: [src/canvas/tickers/interfaces/TickerInfo.ts:16](https://github.com/DRincs-Productions/pixi-vn/blob/f88107903d57d28c9a60b44f6c67bf32eac374e0/src/canvas/tickers/interfaces/TickerInfo.ts#L16)
+Defined in: [src/canvas/tickers/interfaces/TickerInfo.ts:16](https://github.com/DRincs-Productions/pixi-vn/blob/42740243bb158d7dd90787eac6f766a8866b6d14/src/canvas/tickers/interfaces/TickerInfo.ts#L16)
