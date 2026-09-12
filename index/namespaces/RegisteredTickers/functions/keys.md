@@ -8,7 +8,7 @@
 
 > **keys**(): `string`[]
 
-Defined in: [src/canvas/tickers/decorators/RegisteredTickers.ts:163](https://github.com/DRincs-Productions/pixi-vn/blob/42740243bb158d7dd90787eac6f766a8866b6d14/src/canvas/tickers/decorators/RegisteredTickers.ts#L163)
+Defined in: [src/canvas/tickers/decorators/RegisteredTickers.ts:163](https://github.com/DRincs-Productions/pixi-vn/blob/4b8909bd13b1cc1fa7efb0238c44a5af3767e61f/src/canvas/tickers/decorators/RegisteredTickers.ts#L163)
 
 Get a list of all ticker ids registered.
 

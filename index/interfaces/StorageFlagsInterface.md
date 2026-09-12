@@ -6,7 +6,7 @@
 
 # Interface: StorageFlagsInterface
 
-Defined in: [src/storage/interfaces/StorageFlagsInterface.ts:1](https://github.com/DRincs-Productions/pixi-vn/blob/42740243bb158d7dd90787eac6f766a8866b6d14/src/storage/interfaces/StorageFlagsInterface.ts#L1)
+Defined in: [src/storage/interfaces/StorageFlagsInterface.ts:1](https://github.com/DRincs-Productions/pixi-vn/blob/4b8909bd13b1cc1fa7efb0238c44a5af3767e61f/src/storage/interfaces/StorageFlagsInterface.ts#L1)
 
 ## Methods
 
@@ -14,7 +14,7 @@ Defined in: [src/storage/interfaces/StorageFlagsInterface.ts:1](https://github.c
 
 > **get**(`key`): `boolean`
 
-Defined in: [src/storage/interfaces/StorageFlagsInterface.ts:13](https://github.com/DRincs-Productions/pixi-vn/blob/42740243bb158d7dd90787eac6f766a8866b6d14/src/storage/interfaces/StorageFlagsInterface.ts#L13)
+Defined in: [src/storage/interfaces/StorageFlagsInterface.ts:13](https://github.com/DRincs-Productions/pixi-vn/blob/4b8909bd13b1cc1fa7efb0238c44a5af3767e61f/src/storage/interfaces/StorageFlagsInterface.ts#L13)
 
 Get the value of a flag
 
@@ -38,7 +38,7 @@ The value of the flag
 
 > **set**(`key`, `value`): `void`
 
-Defined in: [src/storage/interfaces/StorageFlagsInterface.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/42740243bb158d7dd90787eac6f766a8866b6d14/src/storage/interfaces/StorageFlagsInterface.ts#L7)
+Defined in: [src/storage/interfaces/StorageFlagsInterface.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/4b8909bd13b1cc1fa7efb0238c44a5af3767e61f/src/storage/interfaces/StorageFlagsInterface.ts#L7)
 
 Set a flag to true or false.
 

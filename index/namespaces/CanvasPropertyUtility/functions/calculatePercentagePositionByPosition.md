@@ -8,7 +8,7 @@
 
 > **calculatePercentagePositionByPosition**(`type`, `position`): `number`
 
-Defined in: [src/canvas/functions/canvas-property-utility.ts:88](https://github.com/DRincs-Productions/pixi-vn/blob/42740243bb158d7dd90787eac6f766a8866b6d14/src/canvas/functions/canvas-property-utility.ts#L88)
+Defined in: [src/canvas/functions/canvas-property-utility.ts:88](https://github.com/DRincs-Productions/pixi-vn/blob/4b8909bd13b1cc1fa7efb0238c44a5af3767e61f/src/canvas/functions/canvas-property-utility.ts#L88)
 
 ## Parameters
 

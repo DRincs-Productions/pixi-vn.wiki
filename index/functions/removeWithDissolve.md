@@ -8,7 +8,7 @@
 
 > **removeWithDissolve**(`alias`, `props?`, `priority?`): `string`[] \| `undefined`
 
-Defined in: [src/canvas/functions/canvas-transition.ts:197](https://github.com/DRincs-Productions/pixi-vn/blob/42740243bb158d7dd90787eac6f766a8866b6d14/src/canvas/functions/canvas-transition.ts#L197)
+Defined in: [src/canvas/functions/canvas-transition.ts:197](https://github.com/DRincs-Productions/pixi-vn/blob/4b8909bd13b1cc1fa7efb0238c44a5af3767e61f/src/canvas/functions/canvas-transition.ts#L197)
 
 Remove a image from the canvas with a disolve effect.
 Disolve effect is a effect that the image is removed with a fade out.

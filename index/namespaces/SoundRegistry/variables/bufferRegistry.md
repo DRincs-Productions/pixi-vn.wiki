@@ -8,4 +8,4 @@
 
 > `const` **bufferRegistry**: [`CachedMap`](../../../classes/CachedMap.md)\<`string`, `ToneAudioBuffer`\>
 
-Defined in: [src/sound/SoundRegistry.ts:20](https://github.com/DRincs-Productions/pixi-vn/blob/42740243bb158d7dd90787eac6f766a8866b6d14/src/sound/SoundRegistry.ts#L20)
+Defined in: [src/sound/SoundRegistry.ts:20](https://github.com/DRincs-Productions/pixi-vn/blob/4b8909bd13b1cc1fa7efb0238c44a5af3767e61f/src/sound/SoundRegistry.ts#L20)
