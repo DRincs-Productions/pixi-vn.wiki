@@ -6,7 +6,7 @@
 
 # Interface: CanvasBaseInterface\<T2\>
 
-Defined in: [src/canvas/interfaces/CanvasBaseInterface.ts:5](https://github.com/DRincs-Productions/pixi-vn/blob/4b8909bd13b1cc1fa7efb0238c44a5af3767e61f/src/canvas/interfaces/CanvasBaseInterface.ts#L5)
+Defined in: [src/canvas/interfaces/CanvasBaseInterface.ts:5](https://github.com/DRincs-Productions/pixi-vn/blob/5bb5bb1f92e38998ea2f477b600168d8da3ece19/src/canvas/interfaces/CanvasBaseInterface.ts#L5)
 
 This class is used to create a canvas element to add into a Pixi Application.
 You can use [()](CanvasManagerInterface.md#add) to add this element into the application.
@@ -902,7 +902,7 @@ container.filterArea = new Rectangle(
 
 #### See
 
- - [Container#filters](../classes/Container.md#filters) For applying filters
+ - [Container#filters](../classes/VideoSprite.md#filters) For applying filters
  - [Rectangle](../variables/Rectangle.md) For area definition
 
 #### Inherited from
@@ -2738,7 +2738,7 @@ If it belongs to a RenderLayer, it will be rendered from the RenderLayer's posit
 
 > **pixivnId**: `string` = `"canvas_element_id_not_set"`
 
-Defined in: [src/canvas/classes/CanvasBaseItem.ts:56](https://github.com/DRincs-Productions/pixi-vn/blob/4b8909bd13b1cc1fa7efb0238c44a5af3767e61f/src/canvas/classes/CanvasBaseItem.ts#L56)
+Defined in: [src/canvas/classes/CanvasBaseItem.ts:56](https://github.com/DRincs-Productions/pixi-vn/blob/5bb5bb1f92e38998ea2f477b600168d8da3ece19/src/canvas/classes/CanvasBaseItem.ts#L56)
 
 Get the id of the canvas element. This variable is used in the system to get the canvas element by id
 
@@ -3252,7 +3252,7 @@ Filter For filter base class
 
 #### Inherited from
 
-`PixiContainer.filters`
+[`VideoSprite`](../classes/VideoSprite.md).[`filters`](../classes/VideoSprite.md#filters)
 
 ***
 
@@ -3371,7 +3371,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:888
 
 > **get** **memory**(): `T2`
 
-Defined in: [src/canvas/classes/CanvasBaseItem.ts:37](https://github.com/DRincs-Productions/pixi-vn/blob/4b8909bd13b1cc1fa7efb0238c44a5af3767e61f/src/canvas/classes/CanvasBaseItem.ts#L37)
+Defined in: [src/canvas/classes/CanvasBaseItem.ts:37](https://github.com/DRincs-Productions/pixi-vn/blob/5bb5bb1f92e38998ea2f477b600168d8da3ece19/src/canvas/classes/CanvasBaseItem.ts#L37)
 
 This method return the memory of the canvas element.
 
@@ -6154,7 +6154,7 @@ sprite.setMask({ mask: null });
 
 > **setMemory**(`_value`): `void` \| `Promise`\<`void`\>
 
-Defined in: [src/canvas/classes/CanvasBaseItem.ts:47](https://github.com/DRincs-Productions/pixi-vn/blob/4b8909bd13b1cc1fa7efb0238c44a5af3767e61f/src/canvas/classes/CanvasBaseItem.ts#L47)
+Defined in: [src/canvas/classes/CanvasBaseItem.ts:47](https://github.com/DRincs-Productions/pixi-vn/blob/5bb5bb1f92e38998ea2f477b600168d8da3ece19/src/canvas/classes/CanvasBaseItem.ts#L47)
 
 This method set the memory of the canvas element.
 

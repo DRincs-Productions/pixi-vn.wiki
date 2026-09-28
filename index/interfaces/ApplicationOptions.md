@@ -60,7 +60,7 @@ await app.init({
 
 > `optional` **antialias?**: `boolean`
 
-Defined in: node\_modules/pixi.js/lib/rendering/renderers/shared/view/ViewSystem.d.ts:42
+Defined in: node\_modules/pixi.js/lib/rendering/renderers/shared/view/ViewSystem.d.ts:43
 
 Whether to enable anti-aliasing. This may affect performance.
 
@@ -74,7 +74,7 @@ Whether to enable anti-aliasing. This may affect performance.
 
 > `optional` **autoDensity?**: `boolean`
 
-Defined in: node\_modules/pixi.js/lib/rendering/renderers/shared/view/ViewSystem.d.ts:38
+Defined in: node\_modules/pixi.js/lib/rendering/renderers/shared/view/ViewSystem.d.ts:39
 
 Resizes renderer view in CSS pixels to allow for resolutions other than 1.
 
@@ -202,7 +202,7 @@ A value from 0 to 1 that controls the smoothness of bezier curves (the higher th
 
 > `optional` **canvas?**: `ICanvas`
 
-Defined in: node\_modules/pixi.js/lib/rendering/renderers/shared/view/ViewSystem.d.ts:26
+Defined in: node\_modules/pixi.js/lib/rendering/renderers/shared/view/ViewSystem.d.ts:27
 
 The canvas to use as a view, optional.
 
@@ -320,7 +320,7 @@ await app.init({
 
 > `optional` **depth?**: `boolean`
 
-Defined in: node\_modules/pixi.js/lib/rendering/renderers/shared/view/ViewSystem.d.ts:44
+Defined in: node\_modules/pixi.js/lib/rendering/renderers/shared/view/ViewSystem.d.ts:45
 
 Whether to ensure the main view has can make use of the depth buffer. Always true for WebGL renderer.
 
@@ -524,7 +524,7 @@ Using shared device and adaptor from other engine
 
 > `optional` **height?**: `number`
 
-Defined in: node\_modules/pixi.js/lib/rendering/renderers/shared/view/ViewSystem.d.ts:24
+Defined in: node\_modules/pixi.js/lib/rendering/renderers/shared/view/ViewSystem.d.ts:25
 
 The height of the screen.
 
@@ -564,7 +564,7 @@ false
 
 > `optional` **manageImports?**: `boolean`
 
-Defined in: node\_modules/pixi.js/lib/rendering/renderers/shared/system/SharedSystems.d.ts:73
+Defined in: node\_modules/pixi.js/lib/rendering/renderers/shared/system/SharedSystems.d.ts:74
 
 #### Default
 
@@ -808,7 +808,7 @@ null
 
 > `optional` **resolution?**: `number`
 
-Defined in: node\_modules/pixi.js/lib/rendering/renderers/shared/view/ViewSystem.d.ts:40
+Defined in: node\_modules/pixi.js/lib/rendering/renderers/shared/view/ViewSystem.d.ts:41
 
 The resolution / device pixel ratio of the renderer.
 
@@ -876,12 +876,13 @@ false
 
 > `optional` **skipExtensionImports?**: `boolean`
 
-Defined in: node\_modules/pixi.js/lib/rendering/renderers/shared/system/SharedSystems.d.ts:67
+Defined in: node\_modules/pixi.js/lib/rendering/renderers/shared/system/SharedSystems.d.ts:68
 
 Whether to stop PixiJS from dynamically importing default extensions for the renderer.
 It is false by default, and means PixiJS will load all the default extensions, based
 on the environment e.g browser/webworker.
 If you set this to true, then you will need to manually import the systems and extensions you need.
+Renderer loader extensions (`WebGLLoader`, `WebGPULoader`, `CanvasLoader`) are skipped too.
 
 e.g.
 ```js
@@ -1031,7 +1032,7 @@ false
 
 > `optional` **view?**: `ICanvas`
 
-Defined in: node\_modules/pixi.js/lib/rendering/renderers/shared/view/ViewSystem.d.ts:31
+Defined in: node\_modules/pixi.js/lib/rendering/renderers/shared/view/ViewSystem.d.ts:32
 
 Alias for `canvas`.
 
@@ -1077,7 +1078,7 @@ Optional WebGPUOptions to pass only to WebGPU renderer.
 
 > `optional` **width?**: `number`
 
-Defined in: node\_modules/pixi.js/lib/rendering/renderers/shared/view/ViewSystem.d.ts:19
+Defined in: node\_modules/pixi.js/lib/rendering/renderers/shared/view/ViewSystem.d.ts:20
 
 The width of the screen.
 

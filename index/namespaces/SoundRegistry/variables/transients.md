@@ -8,4 +8,4 @@
 
 > `const` **transients**: `Set`\<`Player`\>
 
-Defined in: [src/sound/SoundRegistry.ts:13](https://github.com/DRincs-Productions/pixi-vn/blob/4b8909bd13b1cc1fa7efb0238c44a5af3767e61f/src/sound/SoundRegistry.ts#L13)
+Defined in: [src/sound/SoundRegistry.ts:13](https://github.com/DRincs-Productions/pixi-vn/blob/5bb5bb1f92e38998ea2f477b600168d8da3ece19/src/sound/SoundRegistry.ts#L13)

@@ -6,7 +6,7 @@
 
 # Interface: NarrationHistory
 
-Defined in: [src/narration/interfaces/NarrationHistory.ts:4](https://github.com/DRincs-Productions/pixi-vn/blob/4b8909bd13b1cc1fa7efb0238c44a5af3767e61f/src/narration/interfaces/NarrationHistory.ts#L4)
+Defined in: [src/narration/interfaces/NarrationHistory.ts:4](https://github.com/DRincs-Productions/pixi-vn/blob/5bb5bb1f92e38998ea2f477b600168d8da3ece19/src/narration/interfaces/NarrationHistory.ts#L4)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/narration/interfaces/NarrationHistory.ts:4](https://github.com/
 
 > `optional` **choices?**: [`HistoryChoiceMenuOption`](../type-aliases/HistoryChoiceMenuOption.md)[]
 
-Defined in: [src/narration/interfaces/NarrationHistory.ts:12](https://github.com/DRincs-Productions/pixi-vn/blob/4b8909bd13b1cc1fa7efb0238c44a5af3767e61f/src/narration/interfaces/NarrationHistory.ts#L12)
+Defined in: [src/narration/interfaces/NarrationHistory.ts:12](https://github.com/DRincs-Productions/pixi-vn/blob/5bb5bb1f92e38998ea2f477b600168d8da3ece19/src/narration/interfaces/NarrationHistory.ts#L12)
 
 List of choices asked of the player
 
@@ -24,7 +24,7 @@ List of choices asked of the player
 
 > `optional` **dialogue?**: [`DialogueInterface`](DialogueInterface.md)
 
-Defined in: [src/narration/interfaces/NarrationHistory.ts:8](https://github.com/DRincs-Productions/pixi-vn/blob/4b8909bd13b1cc1fa7efb0238c44a5af3767e61f/src/narration/interfaces/NarrationHistory.ts#L8)
+Defined in: [src/narration/interfaces/NarrationHistory.ts:8](https://github.com/DRincs-Productions/pixi-vn/blob/5bb5bb1f92e38998ea2f477b600168d8da3ece19/src/narration/interfaces/NarrationHistory.ts#L8)
 
 Dialogue to be shown in the game
 
@@ -34,7 +34,7 @@ Dialogue to be shown in the game
 
 > `optional` **inputValue?**: [`StorageElementType`](../type-aliases/StorageElementType.md)
 
-Defined in: [src/narration/interfaces/NarrationHistory.ts:24](https://github.com/DRincs-Productions/pixi-vn/blob/4b8909bd13b1cc1fa7efb0238c44a5af3767e61f/src/narration/interfaces/NarrationHistory.ts#L24)
+Defined in: [src/narration/interfaces/NarrationHistory.ts:24](https://github.com/DRincs-Productions/pixi-vn/blob/5bb5bb1f92e38998ea2f477b600168d8da3ece19/src/narration/interfaces/NarrationHistory.ts#L24)
 
 The input value of the player
 
@@ -44,7 +44,7 @@ The input value of the player
 
 > `optional` **openedLabelsNumber?**: `number`
 
-Defined in: [src/narration/interfaces/NarrationHistory.ts:33](https://github.com/DRincs-Productions/pixi-vn/blob/4b8909bd13b1cc1fa7efb0238c44a5af3767e61f/src/narration/interfaces/NarrationHistory.ts#L33)
+Defined in: [src/narration/interfaces/NarrationHistory.ts:33](https://github.com/DRincs-Productions/pixi-vn/blob/5bb5bb1f92e38998ea2f477b600168d8da3ece19/src/narration/interfaces/NarrationHistory.ts#L33)
 
 The number of labels that were opened (via [NarrationManagerInterface.call](NarrationManagerInterface.md#call) or [NarrationManagerInterface.jump](NarrationManagerInterface.md#jump)) when this step ran.
 
@@ -59,7 +59,7 @@ starting over.
 
 > `optional` **playerMadeChoice?**: `boolean`
 
-Defined in: [src/narration/interfaces/NarrationHistory.ts:16](https://github.com/DRincs-Productions/pixi-vn/blob/4b8909bd13b1cc1fa7efb0238c44a5af3767e61f/src/narration/interfaces/NarrationHistory.ts#L16)
+Defined in: [src/narration/interfaces/NarrationHistory.ts:16](https://github.com/DRincs-Productions/pixi-vn/blob/5bb5bb1f92e38998ea2f477b600168d8da3ece19/src/narration/interfaces/NarrationHistory.ts#L16)
 
 The player made a choice
 
@@ -69,6 +69,6 @@ The player made a choice
 
 > **stepIndex**: `number`
 
-Defined in: [src/narration/interfaces/NarrationHistory.ts:20](https://github.com/DRincs-Productions/pixi-vn/blob/4b8909bd13b1cc1fa7efb0238c44a5af3767e61f/src/narration/interfaces/NarrationHistory.ts#L20)
+Defined in: [src/narration/interfaces/NarrationHistory.ts:20](https://github.com/DRincs-Productions/pixi-vn/blob/5bb5bb1f92e38998ea2f477b600168d8da3ece19/src/narration/interfaces/NarrationHistory.ts#L20)
 
 The index of the step in the history.

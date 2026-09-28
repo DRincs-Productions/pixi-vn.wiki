@@ -4,15 +4,11 @@
 
 [@drincs/pixi-vn](../../modules.md) / [index](../index.md) / showWithDissolve
 
-# Function: showWithDissolve()
+# ~~Function: showWithDissolve()~~
 
 > **showWithDissolve**(`alias`, `component?`, `props?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
 
-Defined in: [src/canvas/functions/canvas-transition.ts:116](https://github.com/DRincs-Productions/pixi-vn/blob/4b8909bd13b1cc1fa7efb0238c44a5af3767e61f/src/canvas/functions/canvas-transition.ts#L116)
-
-Show a image in the canvas with a disolve effect.
-Disolve effect is a effect that the image is shown with a fade in.
-If exist a image with the same alias, then the image is replaced and the first image is removed after the effect is done.
+Defined in: [src/canvas/functions/canvas-transition.ts:85](https://github.com/DRincs-Productions/pixi-vn/blob/5bb5bb1f92e38998ea2f477b600168d8da3ece19/src/canvas/functions/canvas-transition.ts#L85)
 
 ## Parameters
 
@@ -20,30 +16,22 @@ If exist a image with the same alias, then the image is replaced and the first i
 
 `string`
 
-The unique alias of the image. You can use this alias to refer to this image
-
 ### component?
 
 `TComponent`
-
-The imageUrl, array of imageUrl or the canvas component. If imageUrl is a video, then the [VideoSprite](../classes/VideoSprite.md) is added to the canvas.
-If imageUrl is an array, then the [ImageContainer](../classes/ImageContainer.md) is added to the canvas.
-If you don't provide the component, then the alias is used as the url.
 
 ### props?
 
 [`ShowWithDissolveTransitionProps`](../interfaces/ShowWithDissolveTransitionProps.md) = `{}`
 
-The properties of the effect
-
 ### priority?
 
 `UPDATE_PRIORITY`
-
-The priority of the effect
 
 ## Returns
 
 `Promise`\<`string`[] \| `undefined`\>
 
-A promise that contains the ids of the tickers that are used in the effect. The promise is resolved when the image is loaded.
+## Deprecated
+
+Use `transitions.showWithDissolve` instead.
