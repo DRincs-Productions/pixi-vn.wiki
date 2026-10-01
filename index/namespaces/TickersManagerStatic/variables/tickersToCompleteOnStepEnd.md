@@ -8,7 +8,7 @@
 
 > `const` **\_tickersToCompleteOnStepEnd**: `object`
 
-Defined in: [src/tickers/TickersManagerStatic.ts:45](https://github.com/DRincs-Productions/pixi-vn/blob/8bb15995b7982f1cefd8ccc6784671108b512ddf/src/tickers/TickersManagerStatic.ts#L45)
+Defined in: [src/tickers/TickersManagerStatic.ts:45](https://github.com/DRincs-Productions/pixi-vn/blob/01c19cb44b4fa752732f57adb6dcaeb57137ec72/src/tickers/TickersManagerStatic.ts#L45)
 
 ## Type Declaration
 

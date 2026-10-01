@@ -8,7 +8,7 @@
 
 > **irisOut**(`alias`, `props?`, `priority?`): `string`[] \| `undefined`
 
-Defined in: [src/canvas/functions/canvas-transition.ts:1585](https://github.com/DRincs-Productions/pixi-vn/blob/8bb15995b7982f1cefd8ccc6784671108b512ddf/src/canvas/functions/canvas-transition.ts#L1585)
+Defined in: [src/canvas/functions/canvas-transition.ts:1585](https://github.com/DRincs-Productions/pixi-vn/blob/01c19cb44b4fa752732f57adb6dcaeb57137ec72/src/canvas/functions/canvas-transition.ts#L1585)
 
 Remove a image from the canvas with an iris effect: the image is progressively concealed by a
 contracting radial mask. See [irisIn](irisIn.md) and [IrisInOutProps](../../../interfaces/IrisInOutProps.md).

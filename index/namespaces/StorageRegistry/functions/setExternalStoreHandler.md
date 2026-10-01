@@ -8,7 +8,7 @@
 
 > **setExternalStoreHandler**(`handler?`): `void`
 
-Defined in: [src/storage/StorageRegistry.ts:27](https://github.com/DRincs-Productions/pixi-vn/blob/8bb15995b7982f1cefd8ccc6784671108b512ddf/src/storage/StorageRegistry.ts#L27)
+Defined in: [src/storage/StorageRegistry.ts:27](https://github.com/DRincs-Productions/pixi-vn/blob/01c19cb44b4fa752732f57adb6dcaeb57137ec72/src/storage/StorageRegistry.ts#L27)
 
 ## Parameters
 

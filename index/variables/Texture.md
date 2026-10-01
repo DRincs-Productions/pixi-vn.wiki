@@ -8,4 +8,4 @@
 
 > **Texture**: *typeof* `Texture`
 
-Defined in: [src/canvas/index.ts:8](https://github.com/DRincs-Productions/pixi-vn/blob/8bb15995b7982f1cefd8ccc6784671108b512ddf/src/canvas/index.ts#L8)
+Defined in: [src/canvas/index.ts:8](https://github.com/DRincs-Productions/pixi-vn/blob/01c19cb44b4fa752732f57adb6dcaeb57137ec72/src/canvas/index.ts#L8)

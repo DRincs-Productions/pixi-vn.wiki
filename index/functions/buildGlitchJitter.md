@@ -8,7 +8,7 @@
 
 > **buildGlitchJitter**(`peak`, `decay`, `bursts`): `number`[]
 
-Defined in: [src/tickers/utility/filter-effect-utility.ts:12](https://github.com/DRincs-Productions/pixi-vn/blob/8bb15995b7982f1cefd8ccc6784671108b512ddf/src/tickers/utility/filter-effect-utility.ts#L12)
+Defined in: [src/tickers/utility/filter-effect-utility.ts:12](https://github.com/DRincs-Productions/pixi-vn/blob/01c19cb44b4fa752732f57adb6dcaeb57137ec72/src/tickers/utility/filter-effect-utility.ts#L12)
 
 Builds a jittery `[0, a, -0.6a, 0.3a, 0, ...]` glitch envelope: each burst snaps to `a`, kicks back
 the other way, twitches and settles, with `a` shrinking by `decay` per burst. The sign flips reverse

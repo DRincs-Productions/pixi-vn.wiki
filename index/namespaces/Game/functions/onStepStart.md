@@ -8,7 +8,7 @@
 
 > **onStepStart**(`value`): `void`
 
-Defined in: [src/index.ts:385](https://github.com/DRincs-Productions/pixi-vn/blob/8bb15995b7982f1cefd8ccc6784671108b512ddf/src/index.ts#L385)
+Defined in: [src/index.ts:385](https://github.com/DRincs-Productions/pixi-vn/blob/01c19cb44b4fa752732f57adb6dcaeb57137ec72/src/index.ts#L385)
 
 Is a function that will be executed before any step is executed.
 

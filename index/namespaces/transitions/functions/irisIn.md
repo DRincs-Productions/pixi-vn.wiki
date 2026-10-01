@@ -8,7 +8,7 @@
 
 > **irisIn**(`alias`, `component?`, `props?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
 
-Defined in: [src/canvas/functions/canvas-transition.ts:1502](https://github.com/DRincs-Productions/pixi-vn/blob/8bb15995b7982f1cefd8ccc6784671108b512ddf/src/canvas/functions/canvas-transition.ts#L1502)
+Defined in: [src/canvas/functions/canvas-transition.ts:1502](https://github.com/DRincs-Productions/pixi-vn/blob/01c19cb44b4fa752732f57adb6dcaeb57137ec72/src/canvas/functions/canvas-transition.ts#L1502)
 
 Show a image in the canvas with an iris effect: the image is progressively revealed by an
 expanding radial mask. Moving [IrisInOutProps.origin](../../../interfaces/IrisInOutProps.md#origin) off-center makes the same primitive
