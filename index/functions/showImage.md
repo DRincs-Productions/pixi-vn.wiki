@@ -8,7 +8,7 @@
 
 > **showImage**(`alias`, `imageUrl?`, `options?`): `Promise`\<[`ImageSprite`](../classes/ImageSprite.md)\<[`ImageSpriteMemory`](../interfaces/ImageSpriteMemory.md)\>\>
 
-Defined in: [src/canvas/functions/image-utility.ts:69](https://github.com/DRincs-Productions/pixi-vn/blob/5bb5bb1f92e38998ea2f477b600168d8da3ece19/src/canvas/functions/image-utility.ts#L69)
+Defined in: [src/canvas/functions/image-utility.ts:69](https://github.com/DRincs-Productions/pixi-vn/blob/8bb15995b7982f1cefd8ccc6784671108b512ddf/src/canvas/functions/image-utility.ts#L69)
 
 Add and show a image in the canvas. This function is a combination of [addImage](addImage.md).
 

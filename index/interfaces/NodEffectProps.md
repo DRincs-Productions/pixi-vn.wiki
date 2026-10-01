@@ -6,7 +6,7 @@
 
 # Interface: NodEffectProps
 
-Defined in: [src/canvas/interfaces/effect-props.ts:101](https://github.com/DRincs-Productions/pixi-vn/blob/5bb5bb1f92e38998ea2f477b600168d8da3ece19/src/canvas/interfaces/effect-props.ts#L101)
+Defined in: [src/canvas/interfaces/effect-props.ts:101](https://github.com/DRincs-Productions/pixi-vn/blob/8bb15995b7982f1cefd8ccc6784671108b512ddf/src/canvas/interfaces/effect-props.ts#L101)
 
 Shared options for the generic, repeated articulated-animation effects ([BounceEffectProps](BounceEffectProps.md),
 [HopEffectProps](HopEffectProps.md), [WiggleEffectProps](WiggleEffectProps.md), NodEffectProps, [SwayEffectProps](SwayEffectProps.md)):
@@ -22,7 +22,7 @@ a number of cycles, each one shrinking towards rest by [decay](DecayingEffectPro
 
 > `optional` **aliasToRemoveAfter?**: `string` \| `string`[]
 
-Defined in: [src/tickers/types/CommonTickerProps.ts:6](https://github.com/DRincs-Productions/pixi-vn/blob/5bb5bb1f92e38998ea2f477b600168d8da3ece19/src/tickers/types/CommonTickerProps.ts#L6)
+Defined in: [src/tickers/types/CommonTickerProps.ts:6](https://github.com/DRincs-Productions/pixi-vn/blob/8bb15995b7982f1cefd8ccc6784671108b512ddf/src/tickers/types/CommonTickerProps.ts#L6)
 
 An array of strings containing the aliases of the canvas components to remove after the animation completes.
 
@@ -54,7 +54,7 @@ Defined in: node\_modules/motion-dom/dist/index.d.ts:2239
 
 > `optional` **axis?**: `"horizontal"` \| `"vertical"`
 
-Defined in: [src/canvas/interfaces/effect-props.ts:106](https://github.com/DRincs-Productions/pixi-vn/blob/5bb5bb1f92e38998ea2f477b600168d8da3ece19/src/canvas/interfaces/effect-props.ts#L106)
+Defined in: [src/canvas/interfaces/effect-props.ts:106](https://github.com/DRincs-Productions/pixi-vn/blob/8bb15995b7982f1cefd8ccc6784671108b512ddf/src/canvas/interfaces/effect-props.ts#L106)
 
 The axis the component oscillates along.
 
@@ -122,7 +122,7 @@ default.
 
 > `optional` **completeOnContinue?**: `boolean`
 
-Defined in: [src/canvas/interfaces/transition-props.ts:11](https://github.com/DRincs-Productions/pixi-vn/blob/5bb5bb1f92e38998ea2f477b600168d8da3ece19/src/canvas/interfaces/transition-props.ts#L11)
+Defined in: [src/canvas/interfaces/transition-props.ts:11](https://github.com/DRincs-Productions/pixi-vn/blob/8bb15995b7982f1cefd8ccc6784671108b512ddf/src/canvas/interfaces/transition-props.ts#L11)
 
 If true, the transition will be completed before the next step.
 For example, if the transition is a dissolve transition, the "alpha" of the texture will be 1 before the next step.
@@ -166,7 +166,7 @@ indefinitely. Set to `10` by default.
 
 > `optional` **decay?**: `number`
 
-Defined in: [src/canvas/interfaces/effect-props.ts:35](https://github.com/DRincs-Productions/pixi-vn/blob/5bb5bb1f92e38998ea2f477b600168d8da3ece19/src/canvas/interfaces/effect-props.ts#L35)
+Defined in: [src/canvas/interfaces/effect-props.ts:35](https://github.com/DRincs-Productions/pixi-vn/blob/8bb15995b7982f1cefd8ccc6784671108b512ddf/src/canvas/interfaces/effect-props.ts#L35)
 
 How much each successive cycle shrinks relative to the previous one (`1` = no decay/constant
 amplitude, `0` = the second cycle onward has no amplitude at all).
@@ -216,7 +216,7 @@ as it allows you to customize the delay per visual state.
 
 > `optional` **distance?**: `number`
 
-Defined in: [src/canvas/interfaces/effect-props.ts:111](https://github.com/DRincs-Productions/pixi-vn/blob/5bb5bb1f92e38998ea2f477b600168d8da3ece19/src/canvas/interfaces/effect-props.ts#L111)
+Defined in: [src/canvas/interfaces/effect-props.ts:111](https://github.com/DRincs-Productions/pixi-vn/blob/8bb15995b7982f1cefd8ccc6784671108b512ddf/src/canvas/interfaces/effect-props.ts#L111)
 
 The distance (in pixels) of the first, largest oscillation.
 
@@ -501,7 +501,7 @@ How to repeat the animation. This can be either:
 
 > `optional` **repetitions?**: `number`
 
-Defined in: [src/canvas/interfaces/effect-props.ts:116](https://github.com/DRincs-Productions/pixi-vn/blob/5bb5bb1f92e38998ea2f477b600168d8da3ece19/src/canvas/interfaces/effect-props.ts#L116)
+Defined in: [src/canvas/interfaces/effect-props.ts:116](https://github.com/DRincs-Productions/pixi-vn/blob/8bb15995b7982f1cefd8ccc6784671108b512ddf/src/canvas/interfaces/effect-props.ts#L116)
 
 The number of repetitions.
 
@@ -645,7 +645,7 @@ Set to `100` by default.
 
 > `optional` **tickerAliasToResume?**: `string` \| `string`[]
 
-Defined in: [src/tickers/types/CommonTickerProps.ts:16](https://github.com/DRincs-Productions/pixi-vn/blob/5bb5bb1f92e38998ea2f477b600168d8da3ece19/src/tickers/types/CommonTickerProps.ts#L16)
+Defined in: [src/tickers/types/CommonTickerProps.ts:16](https://github.com/DRincs-Productions/pixi-vn/blob/8bb15995b7982f1cefd8ccc6784671108b512ddf/src/tickers/types/CommonTickerProps.ts#L16)
 
 If you want to resume tickers that were previously paused, provide the aliases of the canvas components whose tickers should be resumed.
 
@@ -665,7 +665,7 @@ If you want to resume tickers that were previously paused, provide the aliases o
 
 > `optional` **tickerIdToResume?**: `string` \| `string`[]
 
-Defined in: [src/tickers/types/CommonTickerProps.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/5bb5bb1f92e38998ea2f477b600168d8da3ece19/src/tickers/types/CommonTickerProps.ts#L21)
+Defined in: [src/tickers/types/CommonTickerProps.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/8bb15995b7982f1cefd8ccc6784671108b512ddf/src/tickers/types/CommonTickerProps.ts#L21)
 
 A string containing the ticker ID to resume after the animation completes.
 

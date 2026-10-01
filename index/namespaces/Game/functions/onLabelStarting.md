@@ -8,7 +8,7 @@
 
 > **onLabelStarting**(`value`): `void`
 
-Defined in: [src/index.ts:428](https://github.com/DRincs-Productions/pixi-vn/blob/5bb5bb1f92e38998ea2f477b600168d8da3ece19/src/index.ts#L428)
+Defined in: [src/index.ts:438](https://github.com/DRincs-Productions/pixi-vn/blob/8bb15995b7982f1cefd8ccc6784671108b512ddf/src/index.ts#L438)
 
 Is a function that will be executed every time a label is about to be started, either via
 `narration.call`, `narration.jump`, or a choice of type `"call"` / `"jump"`.

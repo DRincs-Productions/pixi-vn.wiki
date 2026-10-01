@@ -6,11 +6,14 @@
 
 # Interface: MoveInOutProps
 
-Defined in: [src/canvas/interfaces/transition-props.ts:16](https://github.com/DRincs-Productions/pixi-vn/blob/5bb5bb1f92e38998ea2f477b600168d8da3ece19/src/canvas/interfaces/transition-props.ts#L16)
+Defined in: [src/canvas/interfaces/transition-props.ts:30](https://github.com/DRincs-Productions/pixi-vn/blob/8bb15995b7982f1cefd8ccc6784671108b512ddf/src/canvas/interfaces/transition-props.ts#L30)
+
+Shared by every `xIn` transition that can replace an existing component (same alias): whether the
+replaced component leaves with its own out animation, started together with the new component's in.
 
 ## Extends
 
-- `BaseTransitionProps`.`AnimationOptions`
+- `BaseTransitionProps`.[`OldComponentOutProps`](OldComponentOutProps.md).`AnimationOptions`
 
 ## Properties
 
@@ -18,7 +21,7 @@ Defined in: [src/canvas/interfaces/transition-props.ts:16](https://github.com/DR
 
 > `optional` **aliasToRemoveAfter?**: `string` \| `string`[]
 
-Defined in: [src/tickers/types/CommonTickerProps.ts:6](https://github.com/DRincs-Productions/pixi-vn/blob/5bb5bb1f92e38998ea2f477b600168d8da3ece19/src/tickers/types/CommonTickerProps.ts#L6)
+Defined in: [src/tickers/types/CommonTickerProps.ts:6](https://github.com/DRincs-Productions/pixi-vn/blob/8bb15995b7982f1cefd8ccc6784671108b512ddf/src/tickers/types/CommonTickerProps.ts#L6)
 
 An array of strings containing the aliases of the canvas components to remove after the animation completes.
 
@@ -31,6 +34,23 @@ An array of strings containing the aliases of the canvas components to remove af
 #### Inherited from
 
 `AnimationOptions.aliasToRemoveAfter`
+
+***
+
+### animateOldComponentOut?
+
+> `optional` **animateOldComponentOut?**: `boolean`
+
+Defined in: [src/canvas/interfaces/transition-props.ts:25](https://github.com/DRincs-Productions/pixi-vn/blob/8bb15995b7982f1cefd8ccc6784671108b512ddf/src/canvas/interfaces/transition-props.ts#L25)
+
+If true, the component being replaced leaves with the matching out animation (`moveOut`, `wipeOut`,
+...), started at the same time as the in animation. If false, it stays untouched under the new
+component and is removed once the in animation is done.
+The default depends on the transition: `false` for `moveIn`/`zoomIn`, `true` for the others.
+
+#### Inherited from
+
+[`OldComponentOutProps`](OldComponentOutProps.md).[`animateOldComponentOut`](OldComponentOutProps.md#animateoldcomponentout)
 
 ***
 
@@ -102,7 +122,7 @@ default.
 
 > `optional` **completeOnContinue?**: `boolean`
 
-Defined in: [src/canvas/interfaces/transition-props.ts:11](https://github.com/DRincs-Productions/pixi-vn/blob/5bb5bb1f92e38998ea2f477b600168d8da3ece19/src/canvas/interfaces/transition-props.ts#L11)
+Defined in: [src/canvas/interfaces/transition-props.ts:11](https://github.com/DRincs-Productions/pixi-vn/blob/8bb15995b7982f1cefd8ccc6784671108b512ddf/src/canvas/interfaces/transition-props.ts#L11)
 
 If true, the transition will be completed before the next step.
 For example, if the transition is a dissolve transition, the "alpha" of the texture will be 1 before the next step.
@@ -175,7 +195,7 @@ as it allows you to customize the delay per visual state.
 
 > `optional` **direction?**: `"left"` \| `"right"` \| `"up"` \| `"down"`
 
-Defined in: [src/canvas/interfaces/transition-props.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/5bb5bb1f92e38998ea2f477b600168d8da3ece19/src/canvas/interfaces/transition-props.ts#L21)
+Defined in: [src/canvas/interfaces/transition-props.ts:38](https://github.com/DRincs-Productions/pixi-vn/blob/8bb15995b7982f1cefd8ccc6784671108b512ddf/src/canvas/interfaces/transition-props.ts#L38)
 
 The direction of the movement.
 
@@ -358,7 +378,7 @@ A function that receives the automatically-calculated target and returns a new o
 
 > `optional` **motionBlur?**: `number` \| `boolean`
 
-Defined in: [src/canvas/interfaces/transition-props.ts:27](https://github.com/DRincs-Productions/pixi-vn/blob/5bb5bb1f92e38998ea2f477b600168d8da3ece19/src/canvas/interfaces/transition-props.ts#L27)
+Defined in: [src/canvas/interfaces/transition-props.ts:44](https://github.com/DRincs-Productions/pixi-vn/blob/8bb15995b7982f1cefd8ccc6784671108b512ddf/src/canvas/interfaces/transition-props.ts#L44)
 
 Adds a motion-blur trail along the movement, ramping up mid-move and back to sharp at the end.
 `true` uses a 40px trail; a number sets the trail length (pixels).
@@ -605,7 +625,7 @@ Set to `100` by default.
 
 > `optional` **tickerAliasToResume?**: `string` \| `string`[]
 
-Defined in: [src/tickers/types/CommonTickerProps.ts:16](https://github.com/DRincs-Productions/pixi-vn/blob/5bb5bb1f92e38998ea2f477b600168d8da3ece19/src/tickers/types/CommonTickerProps.ts#L16)
+Defined in: [src/tickers/types/CommonTickerProps.ts:16](https://github.com/DRincs-Productions/pixi-vn/blob/8bb15995b7982f1cefd8ccc6784671108b512ddf/src/tickers/types/CommonTickerProps.ts#L16)
 
 If you want to resume tickers that were previously paused, provide the aliases of the canvas components whose tickers should be resumed.
 
@@ -625,7 +645,7 @@ If you want to resume tickers that were previously paused, provide the aliases o
 
 > `optional` **tickerIdToResume?**: `string` \| `string`[]
 
-Defined in: [src/tickers/types/CommonTickerProps.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/5bb5bb1f92e38998ea2f477b600168d8da3ece19/src/tickers/types/CommonTickerProps.ts#L21)
+Defined in: [src/tickers/types/CommonTickerProps.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/8bb15995b7982f1cefd8ccc6784671108b512ddf/src/tickers/types/CommonTickerProps.ts#L21)
 
 A string containing the ticker ID to resume after the animation completes.
 

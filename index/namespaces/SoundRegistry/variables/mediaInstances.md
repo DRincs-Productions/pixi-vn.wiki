@@ -8,4 +8,4 @@
 
 > `const` **mediaInstances**: `Map`\<`string`, `MediaInstance`\>
 
-Defined in: [src/sound/SoundRegistry.ts:11](https://github.com/DRincs-Productions/pixi-vn/blob/5bb5bb1f92e38998ea2f477b600168d8da3ece19/src/sound/SoundRegistry.ts#L11)
+Defined in: [src/sound/SoundRegistry.ts:11](https://github.com/DRincs-Productions/pixi-vn/blob/8bb15995b7982f1cefd8ccc6784671108b512ddf/src/sound/SoundRegistry.ts#L11)

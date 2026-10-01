@@ -8,11 +8,12 @@
 
 > **splitIn**(`alias`, `component?`, `props?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
 
-Defined in: [src/canvas/functions/canvas-transition.ts:1598](https://github.com/DRincs-Productions/pixi-vn/blob/5bb5bb1f92e38998ea2f477b600168d8da3ece19/src/canvas/functions/canvas-transition.ts#L1598)
+Defined in: [src/canvas/functions/canvas-transition.ts:1651](https://github.com/DRincs-Productions/pixi-vn/blob/8bb15995b7982f1cefd8ccc6784671108b512ddf/src/canvas/functions/canvas-transition.ts#L1651)
 
 Show a image in the canvas with a split effect: two mask panels slide together from the edges to
-progressively reveal the image, meeting at the split line once fully shown. A configured
-[SplitInOutProps](../../../interfaces/SplitInOutProps.md) covers "curtain"-like effects without a story-specific API.
+progressively reveal the image, meeting at the split line once fully shown. With
+`direction: "outward"`, the reveal grows from the split line towards the edges instead.
+During replacement, the old component's conceal follows the new component's reveal.
 
 ## Parameters
 

@@ -8,7 +8,7 @@
 
 > **pixelateOut**(`alias`, `props?`, `priority?`): `string`[] \| `undefined`
 
-Defined in: [src/canvas/functions/canvas-transition.ts:1903](https://github.com/DRincs-Productions/pixi-vn/blob/5bb5bb1f92e38998ea2f477b600168d8da3ece19/src/canvas/functions/canvas-transition.ts#L1903)
+Defined in: [src/canvas/functions/canvas-transition.ts:1981](https://github.com/DRincs-Productions/pixi-vn/blob/8bb15995b7982f1cefd8ccc6784671108b512ddf/src/canvas/functions/canvas-transition.ts#L1981)
 
 Remove a image from the canvas with a pixelate effect: the image pixelates before being removed.
 See [pixelateIn](pixelateIn.md) and [PixelateInOutProps](../../../interfaces/PixelateInOutProps.md).

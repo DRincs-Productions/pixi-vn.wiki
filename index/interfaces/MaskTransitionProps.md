@@ -6,14 +6,14 @@
 
 # Interface: MaskTransitionProps
 
-Defined in: [src/canvas/interfaces/transition-props.ts:54](https://github.com/DRincs-Productions/pixi-vn/blob/5bb5bb1f92e38998ea2f477b600168d8da3ece19/src/canvas/interfaces/transition-props.ts#L54)
+Defined in: [src/canvas/interfaces/transition-props.ts:77](https://github.com/DRincs-Productions/pixi-vn/blob/8bb15995b7982f1cefd8ccc6784671108b512ddf/src/canvas/interfaces/transition-props.ts#L77)
 
 Shared options for the mask-based reveal/conceal transitions ([WipeInOutProps](WipeInOutProps.md),
 [IrisInOutProps](IrisInOutProps.md), [SplitInOutProps](SplitInOutProps.md)).
 
 ## Extends
 
-- `BaseTransitionProps`.`AnimationOptions`
+- `BaseTransitionProps`.[`OldComponentOutProps`](OldComponentOutProps.md).`AnimationOptions`
 
 ## Extended by
 
@@ -27,7 +27,7 @@ Shared options for the mask-based reveal/conceal transitions ([WipeInOutProps](W
 
 > `optional` **aliasToRemoveAfter?**: `string` \| `string`[]
 
-Defined in: [src/tickers/types/CommonTickerProps.ts:6](https://github.com/DRincs-Productions/pixi-vn/blob/5bb5bb1f92e38998ea2f477b600168d8da3ece19/src/tickers/types/CommonTickerProps.ts#L6)
+Defined in: [src/tickers/types/CommonTickerProps.ts:6](https://github.com/DRincs-Productions/pixi-vn/blob/8bb15995b7982f1cefd8ccc6784671108b512ddf/src/tickers/types/CommonTickerProps.ts#L6)
 
 An array of strings containing the aliases of the canvas components to remove after the animation completes.
 
@@ -40,6 +40,23 @@ An array of strings containing the aliases of the canvas components to remove af
 #### Inherited from
 
 `AnimationOptions.aliasToRemoveAfter`
+
+***
+
+### animateOldComponentOut?
+
+> `optional` **animateOldComponentOut?**: `boolean`
+
+Defined in: [src/canvas/interfaces/transition-props.ts:25](https://github.com/DRincs-Productions/pixi-vn/blob/8bb15995b7982f1cefd8ccc6784671108b512ddf/src/canvas/interfaces/transition-props.ts#L25)
+
+If true, the component being replaced leaves with the matching out animation (`moveOut`, `wipeOut`,
+...), started at the same time as the in animation. If false, it stays untouched under the new
+component and is removed once the in animation is done.
+The default depends on the transition: `false` for `moveIn`/`zoomIn`, `true` for the others.
+
+#### Inherited from
+
+[`OldComponentOutProps`](OldComponentOutProps.md).[`animateOldComponentOut`](OldComponentOutProps.md#animateoldcomponentout)
 
 ***
 
@@ -111,7 +128,7 @@ default.
 
 > `optional` **completeOnContinue?**: `boolean`
 
-Defined in: [src/canvas/interfaces/transition-props.ts:11](https://github.com/DRincs-Productions/pixi-vn/blob/5bb5bb1f92e38998ea2f477b600168d8da3ece19/src/canvas/interfaces/transition-props.ts#L11)
+Defined in: [src/canvas/interfaces/transition-props.ts:11](https://github.com/DRincs-Productions/pixi-vn/blob/8bb15995b7982f1cefd8ccc6784671108b512ddf/src/canvas/interfaces/transition-props.ts#L11)
 
 If true, the transition will be completed before the next step.
 For example, if the transition is a dissolve transition, the "alpha" of the texture will be 1 before the next step.
@@ -264,7 +281,7 @@ instead of replacing it. Inner keys win.
 
 > `optional` **invert?**: `boolean`
 
-Defined in: [src/canvas/interfaces/transition-props.ts:59](https://github.com/DRincs-Productions/pixi-vn/blob/5bb5bb1f92e38998ea2f477b600168d8da3ece19/src/canvas/interfaces/transition-props.ts#L59)
+Defined in: [src/canvas/interfaces/transition-props.ts:85](https://github.com/DRincs-Productions/pixi-vn/blob/8bb15995b7982f1cefd8ccc6784671108b512ddf/src/canvas/interfaces/transition-props.ts#L85)
 
 If true, the effect is inverted: a "reveal" mask conceals instead, and vice versa.
 
@@ -597,7 +614,7 @@ Set to `100` by default.
 
 > `optional` **tickerAliasToResume?**: `string` \| `string`[]
 
-Defined in: [src/tickers/types/CommonTickerProps.ts:16](https://github.com/DRincs-Productions/pixi-vn/blob/5bb5bb1f92e38998ea2f477b600168d8da3ece19/src/tickers/types/CommonTickerProps.ts#L16)
+Defined in: [src/tickers/types/CommonTickerProps.ts:16](https://github.com/DRincs-Productions/pixi-vn/blob/8bb15995b7982f1cefd8ccc6784671108b512ddf/src/tickers/types/CommonTickerProps.ts#L16)
 
 If you want to resume tickers that were previously paused, provide the aliases of the canvas components whose tickers should be resumed.
 
@@ -617,7 +634,7 @@ If you want to resume tickers that were previously paused, provide the aliases o
 
 > `optional` **tickerIdToResume?**: `string` \| `string`[]
 
-Defined in: [src/tickers/types/CommonTickerProps.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/5bb5bb1f92e38998ea2f477b600168d8da3ece19/src/tickers/types/CommonTickerProps.ts#L21)
+Defined in: [src/tickers/types/CommonTickerProps.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/8bb15995b7982f1cefd8ccc6784671108b512ddf/src/tickers/types/CommonTickerProps.ts#L21)
 
 A string containing the ticker ID to resume after the animation completes.
 

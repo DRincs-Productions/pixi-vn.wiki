@@ -8,7 +8,7 @@
 
 > **radialBlurEffect**(`alias`, `options?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
 
-Defined in: [src/canvas/functions/canvas-effect.ts:620](https://github.com/DRincs-Productions/pixi-vn/blob/5bb5bb1f92e38998ea2f477b600168d8da3ece19/src/canvas/functions/canvas-effect.ts#L620)
+Defined in: [src/canvas/functions/canvas-effect.ts:650](https://github.com/DRincs-Productions/pixi-vn/blob/8bb15995b7982f1cefd8ccc6784671108b512ddf/src/canvas/functions/canvas-effect.ts#L650)
 
 Radially blur the canvas element: a decaying burst of zoom-blur radiating from an origin point,
 settling back to no blur between and after each burst
