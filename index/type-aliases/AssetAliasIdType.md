@@ -8,7 +8,7 @@
 
 > **AssetAliasIdType** = \[keyof [`PixivnAssetAliasIds`](../interfaces/PixivnAssetAliasIds.md)\] *extends* \[`never`\] ? `string` : keyof [`PixivnAssetAliasIds`](../interfaces/PixivnAssetAliasIds.md)
 
-Defined in: [src/canvas/types/AssetAliasIdType.ts:37](https://github.com/DRincs-Productions/pixi-vn/blob/01c19cb44b4fa752732f57adb6dcaeb57137ec72/src/canvas/types/AssetAliasIdType.ts#L37)
+Defined in: [src/canvas/types/AssetAliasIdType.ts:37](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/types/AssetAliasIdType.ts#L37)
 
 The type used wherever an asset alias is expected (e.g. `Assets.load`, `getTexture`).
 

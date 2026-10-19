@@ -8,4 +8,4 @@
 
 > `const` **\_currentTickersSequence**: `Map`\<`string`, `Map`\<`string`, [`TickersSequence`](../../../interfaces/TickersSequence.md)\>\>
 
-Defined in: [src/tickers/TickersManagerStatic.ts:33](https://github.com/DRincs-Productions/pixi-vn/blob/01c19cb44b4fa752732f57adb6dcaeb57137ec72/src/tickers/TickersManagerStatic.ts#L33)
+Defined in: [src/tickers/TickersManagerStatic.ts:33](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/tickers/TickersManagerStatic.ts#L33)

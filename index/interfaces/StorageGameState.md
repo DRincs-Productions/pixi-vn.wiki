@@ -6,7 +6,7 @@
 
 # Interface: StorageGameState
 
-Defined in: [src/storage/interfaces/StorageGameState.ts:11](https://github.com/DRincs-Productions/pixi-vn/blob/01c19cb44b4fa752732f57adb6dcaeb57137ec72/src/storage/interfaces/StorageGameState.ts#L11)
+Defined in: [src/storage/interfaces/StorageGameState.ts:11](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/storage/interfaces/StorageGameState.ts#L11)
 
 Interface exported storage data
 
@@ -16,7 +16,7 @@ Interface exported storage data
 
 > `optional` **base?**: `StorageGameStateItem`\<[`StorageElementType`](../type-aliases/StorageElementType.md)\>[]
 
-Defined in: [src/storage/interfaces/StorageGameState.ts:15](https://github.com/DRincs-Productions/pixi-vn/blob/01c19cb44b4fa752732f57adb6dcaeb57137ec72/src/storage/interfaces/StorageGameState.ts#L15)
+Defined in: [src/storage/interfaces/StorageGameState.ts:15](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/storage/interfaces/StorageGameState.ts#L15)
 
 #### Deprecated
 
@@ -26,7 +26,7 @@ Defined in: [src/storage/interfaces/StorageGameState.ts:15](https://github.com/D
 
 > `optional` **flags?**: `string`[]
 
-Defined in: [src/storage/interfaces/StorageGameState.ts:24](https://github.com/DRincs-Productions/pixi-vn/blob/01c19cb44b4fa752732f57adb6dcaeb57137ec72/src/storage/interfaces/StorageGameState.ts#L24)
+Defined in: [src/storage/interfaces/StorageGameState.ts:24](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/storage/interfaces/StorageGameState.ts#L24)
 
 #### Deprecated
 
@@ -36,7 +36,7 @@ Defined in: [src/storage/interfaces/StorageGameState.ts:24](https://github.com/D
 
 > **main**: `StorageGameStateItem`\<[`StorageElementType`](../type-aliases/StorageElementType.md)\>[]
 
-Defined in: [src/storage/interfaces/StorageGameState.ts:25](https://github.com/DRincs-Productions/pixi-vn/blob/01c19cb44b4fa752732f57adb6dcaeb57137ec72/src/storage/interfaces/StorageGameState.ts#L25)
+Defined in: [src/storage/interfaces/StorageGameState.ts:25](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/storage/interfaces/StorageGameState.ts#L25)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [src/storage/interfaces/StorageGameState.ts:25](https://github.com/D
 
 > `optional` **temp?**: `StorageGameStateItem`\<[`StorageElementType`](../type-aliases/StorageElementType.md)\>[]
 
-Defined in: [src/storage/interfaces/StorageGameState.ts:19](https://github.com/DRincs-Productions/pixi-vn/blob/01c19cb44b4fa752732f57adb6dcaeb57137ec72/src/storage/interfaces/StorageGameState.ts#L19)
+Defined in: [src/storage/interfaces/StorageGameState.ts:19](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/storage/interfaces/StorageGameState.ts#L19)
 
 #### Deprecated
 
@@ -54,4 +54,4 @@ Defined in: [src/storage/interfaces/StorageGameState.ts:19](https://github.com/D
 
 > **tempDeadlines**: `StorageGameStateItem`\<`number`\>[]
 
-Defined in: [src/storage/interfaces/StorageGameState.ts:20](https://github.com/DRincs-Productions/pixi-vn/blob/01c19cb44b4fa752732f57adb6dcaeb57137ec72/src/storage/interfaces/StorageGameState.ts#L20)
+Defined in: [src/storage/interfaces/StorageGameState.ts:20](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/storage/interfaces/StorageGameState.ts#L20)

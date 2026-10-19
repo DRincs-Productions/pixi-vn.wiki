@@ -8,7 +8,7 @@
 
 > **glitchIn**(`alias`, `component?`, `props?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
 
-Defined in: [src/canvas/functions/canvas-transition.ts:2610](https://github.com/DRincs-Productions/pixi-vn/blob/01c19cb44b4fa752732f57adb6dcaeb57137ec72/src/canvas/functions/canvas-transition.ts#L2610)
+Defined in: [src/canvas/functions/canvas-transition.ts:2610](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/functions/canvas-transition.ts#L2610)
 
 Show a image in the canvas with a glitch effect: the image materializes out of jittery bursts of
 digital-corruption slices with red/blue fringing, which settle as it appears. See

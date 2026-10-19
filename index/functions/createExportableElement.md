@@ -8,7 +8,7 @@
 
 > **createExportableElement**\<`T`\>(`element`): `T`
 
-Defined in: [src/utils/export-utility.ts:10](https://github.com/DRincs-Productions/pixi-vn/blob/01c19cb44b4fa752732f57adb6dcaeb57137ec72/src/utils/export-utility.ts#L10)
+Defined in: [src/utils/export-utility.ts:10](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/utils/export-utility.ts#L10)
 
 This function is used to create a deep copy of the element
 

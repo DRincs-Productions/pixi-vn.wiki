@@ -8,7 +8,7 @@
 
 > **moveIn**(`alias`, `component?`, `props?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
 
-Defined in: [src/canvas/functions/canvas-transition.ts:752](https://github.com/DRincs-Productions/pixi-vn/blob/01c19cb44b4fa752732f57adb6dcaeb57137ec72/src/canvas/functions/canvas-transition.ts#L752)
+Defined in: [src/canvas/functions/canvas-transition.ts:752](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/functions/canvas-transition.ts#L752)
 
 Show a image in the canvas with a move effect. The image is moved from outside the canvas to the x and y position of the image.
 If there is a/more ticker(s) with the same alias, then the ticker(s) is/are paused.

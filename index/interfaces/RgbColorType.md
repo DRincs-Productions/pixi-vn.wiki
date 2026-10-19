@@ -6,7 +6,7 @@
 
 # Interface: RgbColorType
 
-Defined in: [src/canvas/types/ColorType.ts:1](https://github.com/DRincs-Productions/pixi-vn/blob/01c19cb44b4fa752732f57adb6dcaeb57137ec72/src/canvas/types/ColorType.ts#L1)
+Defined in: [src/canvas/types/ColorType.ts:1](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/types/ColorType.ts#L1)
 
 ## Extended by
 
@@ -18,7 +18,7 @@ Defined in: [src/canvas/types/ColorType.ts:1](https://github.com/DRincs-Producti
 
 > **b**: `number`
 
-Defined in: [src/canvas/types/ColorType.ts:4](https://github.com/DRincs-Productions/pixi-vn/blob/01c19cb44b4fa752732f57adb6dcaeb57137ec72/src/canvas/types/ColorType.ts#L4)
+Defined in: [src/canvas/types/ColorType.ts:4](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/types/ColorType.ts#L4)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [src/canvas/types/ColorType.ts:4](https://github.com/DRincs-Producti
 
 > **g**: `number`
 
-Defined in: [src/canvas/types/ColorType.ts:3](https://github.com/DRincs-Productions/pixi-vn/blob/01c19cb44b4fa752732f57adb6dcaeb57137ec72/src/canvas/types/ColorType.ts#L3)
+Defined in: [src/canvas/types/ColorType.ts:3](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/types/ColorType.ts#L3)
 
 ***
 
@@ -34,4 +34,4 @@ Defined in: [src/canvas/types/ColorType.ts:3](https://github.com/DRincs-Producti
 
 > **r**: `number`
 
-Defined in: [src/canvas/types/ColorType.ts:2](https://github.com/DRincs-Productions/pixi-vn/blob/01c19cb44b4fa752732f57adb6dcaeb57137ec72/src/canvas/types/ColorType.ts#L2)
+Defined in: [src/canvas/types/ColorType.ts:2](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/types/ColorType.ts#L2)

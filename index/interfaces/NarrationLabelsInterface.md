@@ -6,7 +6,7 @@
 
 # Interface: NarrationLabelsInterface
 
-Defined in: [src/narration/interfaces/NarrationLabelsInterface.ts:3](https://github.com/DRincs-Productions/pixi-vn/blob/01c19cb44b4fa752732f57adb6dcaeb57137ec72/src/narration/interfaces/NarrationLabelsInterface.ts#L3)
+Defined in: [src/narration/interfaces/NarrationLabelsInterface.ts:3](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/narration/interfaces/NarrationLabelsInterface.ts#L3)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/narration/interfaces/NarrationLabelsInterface.ts:3](https://git
 
 > `readonly` **current**: [`LabelAbstract`](../classes/LabelAbstract.md)\<`any`, \{ \}, `number`\> \| `undefined`
 
-Defined in: [src/narration/interfaces/NarrationLabelsInterface.ts:11](https://github.com/DRincs-Productions/pixi-vn/blob/01c19cb44b4fa752732f57adb6dcaeb57137ec72/src/narration/interfaces/NarrationLabelsInterface.ts#L11)
+Defined in: [src/narration/interfaces/NarrationLabelsInterface.ts:11](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/narration/interfaces/NarrationLabelsInterface.ts#L11)
 
 currentLabel is the current label that occurred during the progression of the steps.
 
@@ -24,7 +24,7 @@ currentLabel is the current label that occurred during the progression of the st
 
 > `readonly` **opened**: [`OpenedLabel`](OpenedLabel.md)[]
 
-Defined in: [src/narration/interfaces/NarrationLabelsInterface.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/01c19cb44b4fa752732f57adb6dcaeb57137ec72/src/narration/interfaces/NarrationLabelsInterface.ts#L7)
+Defined in: [src/narration/interfaces/NarrationLabelsInterface.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/narration/interfaces/NarrationLabelsInterface.ts#L7)
 
 The stack of the opened labels.
 
@@ -34,7 +34,7 @@ The stack of the opened labels.
 
 > **closeAll**(): `void`
 
-Defined in: [src/narration/interfaces/NarrationLabelsInterface.ts:19](https://github.com/DRincs-Productions/pixi-vn/blob/01c19cb44b4fa752732f57adb6dcaeb57137ec72/src/narration/interfaces/NarrationLabelsInterface.ts#L19)
+Defined in: [src/narration/interfaces/NarrationLabelsInterface.ts:19](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/narration/interfaces/NarrationLabelsInterface.ts#L19)
 
 Close all labels and add them to the history. **Attention: This method can cause an unhandled game ending.**
 
@@ -48,7 +48,7 @@ Close all labels and add them to the history. **Attention: This method can cause
 
 > **closeCurrent**(): `void`
 
-Defined in: [src/narration/interfaces/NarrationLabelsInterface.ts:15](https://github.com/DRincs-Productions/pixi-vn/blob/01c19cb44b4fa752732f57adb6dcaeb57137ec72/src/narration/interfaces/NarrationLabelsInterface.ts#L15)
+Defined in: [src/narration/interfaces/NarrationLabelsInterface.ts:15](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/narration/interfaces/NarrationLabelsInterface.ts#L15)
 
 Close the current label and add it to the history.
 

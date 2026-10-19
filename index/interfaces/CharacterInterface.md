@@ -6,7 +6,7 @@
 
 # Interface: CharacterInterface
 
-Defined in: [src/characters/interfaces/CharacterInterface.ts:56](https://github.com/DRincs-Productions/pixi-vn/blob/01c19cb44b4fa752732f57adb6dcaeb57137ec72/src/characters/interfaces/CharacterInterface.ts#L56)
+Defined in: [src/characters/interfaces/CharacterInterface.ts:56](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/characters/interfaces/CharacterInterface.ts#L56)
 
 CharacterInterface is the interface that character must implement or extend.
 So if you want to create your own Character, you must override this interface, implement or extend it and extend the [CharacterStoredClass](../classes/CharacterStoredClass.md) class.
@@ -70,6 +70,6 @@ export class Character extends CharacterStoredClass implements CharacterInterfac
 
 > **id**: `string`
 
-Defined in: [src/characters/interfaces/CharacterInterface.ts:60](https://github.com/DRincs-Productions/pixi-vn/blob/01c19cb44b4fa752732f57adb6dcaeb57137ec72/src/characters/interfaces/CharacterInterface.ts#L60)
+Defined in: [src/characters/interfaces/CharacterInterface.ts:60](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/characters/interfaces/CharacterInterface.ts#L60)
 
 The id of the character. It must be unique.

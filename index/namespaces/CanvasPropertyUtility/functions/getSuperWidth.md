@@ -8,7 +8,7 @@
 
 > **getSuperWidth**(`canvasElement`): `number`
 
-Defined in: [src/canvas/functions/canvas-property-utility.ts:227](https://github.com/DRincs-Productions/pixi-vn/blob/01c19cb44b4fa752732f57adb6dcaeb57137ec72/src/canvas/functions/canvas-property-utility.ts#L227)
+Defined in: [src/canvas/functions/canvas-property-utility.ts:227](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/functions/canvas-property-utility.ts#L227)
 
 ## Parameters
 

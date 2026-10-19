@@ -8,4 +8,4 @@
 
 > **MotionAnimationOptions** = `ValueAnimationWithDynamicDelay` & `ReduceMotionOption` \| `ValueAnimationWithDynamicDelay` & `ReduceMotionOption` & `StyleTransitions` & `SVGPathTransitions` & `SVGForcedAttrTransitions` & `SVGTransitions` & `VariableTransitions` & `object`
 
-Defined in: node\_modules/motion-dom/dist/index.d.ts:2382
+Defined in: node\_modules/motion-dom/dist/index.d.ts:2355

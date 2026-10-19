@@ -8,7 +8,7 @@
 
 > **tvOut**(`alias`, `props?`, `priority?`): `string`[] \| `undefined`
 
-Defined in: [src/canvas/functions/canvas-transition.ts:3116](https://github.com/DRincs-Productions/pixi-vn/blob/01c19cb44b4fa752732f57adb6dcaeb57137ec72/src/canvas/functions/canvas-transition.ts#L3116)
+Defined in: [src/canvas/functions/canvas-transition.ts:3116](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/functions/canvas-transition.ts#L3116)
 
 Remove a image from the canvas like an old TV turning off: the image collapses into a glowing
 horizontal line, then into a dot, and is removed. The scale animates around the component's own

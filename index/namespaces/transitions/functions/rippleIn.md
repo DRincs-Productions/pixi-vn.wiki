@@ -8,7 +8,7 @@
 
 > **rippleIn**(`alias`, `component?`, `props?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
 
-Defined in: [src/canvas/functions/canvas-transition.ts:2884](https://github.com/DRincs-Productions/pixi-vn/blob/01c19cb44b4fa752732f57adb6dcaeb57137ec72/src/canvas/functions/canvas-transition.ts#L2884)
+Defined in: [src/canvas/functions/canvas-transition.ts:2884](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/functions/canvas-transition.ts#L2884)
 
 Show a image in the canvas with a ripple effect: the image fades in through a ring of water-like
 distortion spreading outward from an origin point - for dreams, magic or memories. See

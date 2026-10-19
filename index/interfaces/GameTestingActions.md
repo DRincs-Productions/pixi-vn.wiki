@@ -6,7 +6,7 @@
 
 # Interface: GameTestingActions\<T\>
 
-Defined in: [src/core/testing.ts:118](https://github.com/DRincs-Productions/pixi-vn/blob/01c19cb44b4fa752732f57adb6dcaeb57137ec72/src/core/testing.ts#L118)
+Defined in: [src/core/testing.ts:125](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/core/testing.ts#L125)
 
 Per-action overrides an app can register via `setActions` so `Game.testing`'s
 window-exposed actions run the app's own narration functions — with whatever UI-only side
@@ -31,7 +31,7 @@ raw `choiceIndex`, since looking it up is already handled before the override ru
 
 > `optional` **back?**: () => `Promise`\<`void`\>
 
-Defined in: [src/core/testing.ts:120](https://github.com/DRincs-Productions/pixi-vn/blob/01c19cb44b4fa752732f57adb6dcaeb57137ec72/src/core/testing.ts#L120)
+Defined in: [src/core/testing.ts:129](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/core/testing.ts#L129)
 
 #### Returns
 
@@ -43,7 +43,7 @@ Defined in: [src/core/testing.ts:120](https://github.com/DRincs-Productions/pixi
 
 > `optional` **call?**: (`label`, `props?`) => `Promise`\<[`StepLabelResultType`](../type-aliases/StepLabelResultType.md)\>
 
-Defined in: [src/core/testing.ts:130](https://github.com/DRincs-Productions/pixi-vn/blob/01c19cb44b4fa752732f57adb6dcaeb57137ec72/src/core/testing.ts#L130)
+Defined in: [src/core/testing.ts:139](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/core/testing.ts#L139)
 
 #### Parameters
 
@@ -65,7 +65,7 @@ Defined in: [src/core/testing.ts:130](https://github.com/DRincs-Productions/pixi
 
 > `optional` **continue?**: () => `Promise`\<`void`\>
 
-Defined in: [src/core/testing.ts:119](https://github.com/DRincs-Productions/pixi-vn/blob/01c19cb44b4fa752732f57adb6dcaeb57137ec72/src/core/testing.ts#L119)
+Defined in: [src/core/testing.ts:128](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/core/testing.ts#L128)
 
 #### Returns
 
@@ -77,7 +77,7 @@ Defined in: [src/core/testing.ts:119](https://github.com/DRincs-Productions/pixi
 
 > `optional` **jump?**: (`label`, `props?`) => `Promise`\<[`StepLabelResultType`](../type-aliases/StepLabelResultType.md)\>
 
-Defined in: [src/core/testing.ts:126](https://github.com/DRincs-Productions/pixi-vn/blob/01c19cb44b4fa752732f57adb6dcaeb57137ec72/src/core/testing.ts#L126)
+Defined in: [src/core/testing.ts:135](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/core/testing.ts#L135)
 
 #### Parameters
 
@@ -95,11 +95,31 @@ Defined in: [src/core/testing.ts:126](https://github.com/DRincs-Productions/pixi
 
 ***
 
+### navigate?
+
+> `optional` **navigate?**: (`screen`) => `Promise`\<`void`\>
+
+Defined in: [src/core/testing.ts:127](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/core/testing.ts#L127)
+
+Optional router-independent screen navigation supplied by the application.
+
+#### Parameters
+
+##### screen
+
+`string`
+
+#### Returns
+
+`Promise`\<`void`\>
+
+***
+
 ### selectChoice?
 
 > `optional` **selectChoice?**: (`item`) => `Promise`\<`void`\>
 
-Defined in: [src/core/testing.ts:121](https://github.com/DRincs-Productions/pixi-vn/blob/01c19cb44b4fa752732f57adb6dcaeb57137ec72/src/core/testing.ts#L121)
+Defined in: [src/core/testing.ts:130](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/core/testing.ts#L130)
 
 #### Parameters
 
@@ -117,7 +137,7 @@ Defined in: [src/core/testing.ts:121](https://github.com/DRincs-Productions/pixi
 
 > `optional` **start?**: (`label`, `props?`) => `Promise`\<`void`\>
 
-Defined in: [src/core/testing.ts:122](https://github.com/DRincs-Productions/pixi-vn/blob/01c19cb44b4fa752732f57adb6dcaeb57137ec72/src/core/testing.ts#L122)
+Defined in: [src/core/testing.ts:131](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/core/testing.ts#L131)
 
 #### Parameters
 
