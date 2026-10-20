@@ -8,7 +8,7 @@
 
 > **InputInfo** = `object`
 
-Defined in: [src/narration/types/InputInfo.ts:1](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/narration/types/InputInfo.ts#L1)
+Defined in: [src/narration/types/InputInfo.ts:1](https://github.com/DRincs-Productions/pixi-vn/blob/5fbc7900f9e0a0c0af061a2b8122cc78ed3425f1/src/narration/types/InputInfo.ts#L1)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [src/narration/types/InputInfo.ts:1](https://github.com/DRincs-Produ
 
 > `optional` **isRequired?**: `boolean`
 
-Defined in: [src/narration/types/InputInfo.ts:2](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/narration/types/InputInfo.ts#L2)
+Defined in: [src/narration/types/InputInfo.ts:2](https://github.com/DRincs-Productions/pixi-vn/blob/5fbc7900f9e0a0c0af061a2b8122cc78ed3425f1/src/narration/types/InputInfo.ts#L2)
 
 ***
 
@@ -24,4 +24,4 @@ Defined in: [src/narration/types/InputInfo.ts:2](https://github.com/DRincs-Produ
 
 > `optional` **type?**: `string`
 
-Defined in: [src/narration/types/InputInfo.ts:3](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/narration/types/InputInfo.ts#L3)
+Defined in: [src/narration/types/InputInfo.ts:3](https://github.com/DRincs-Productions/pixi-vn/blob/5fbc7900f9e0a0c0af061a2b8122cc78ed3425f1/src/narration/types/InputInfo.ts#L3)

@@ -6,7 +6,7 @@
 
 # Interface: SoundPlay
 
-Defined in: [src/sound/interfaces/SoundGameState.ts:11](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/sound/interfaces/SoundGameState.ts#L11)
+Defined in: [src/sound/interfaces/SoundGameState.ts:11](https://github.com/DRincs-Productions/pixi-vn/blob/5fbc7900f9e0a0c0af061a2b8122cc78ed3425f1/src/sound/interfaces/SoundGameState.ts#L11)
 
 ## Extended by
 
@@ -18,7 +18,7 @@ Defined in: [src/sound/interfaces/SoundGameState.ts:11](https://github.com/DRinc
 
 > `optional` **options?**: `string` \| [`SoundPlayOptions`](SoundPlayOptions.md)
 
-Defined in: [src/sound/interfaces/SoundGameState.ts:14](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/sound/interfaces/SoundGameState.ts#L14)
+Defined in: [src/sound/interfaces/SoundGameState.ts:14](https://github.com/DRincs-Productions/pixi-vn/blob/5fbc7900f9e0a0c0af061a2b8122cc78ed3425f1/src/sound/interfaces/SoundGameState.ts#L14)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [src/sound/interfaces/SoundGameState.ts:14](https://github.com/DRinc
 
 > **paused**: `boolean`
 
-Defined in: [src/sound/interfaces/SoundGameState.ts:13](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/sound/interfaces/SoundGameState.ts#L13)
+Defined in: [src/sound/interfaces/SoundGameState.ts:13](https://github.com/DRincs-Productions/pixi-vn/blob/5fbc7900f9e0a0c0af061a2b8122cc78ed3425f1/src/sound/interfaces/SoundGameState.ts#L13)
 
 ***
 
@@ -34,4 +34,4 @@ Defined in: [src/sound/interfaces/SoundGameState.ts:13](https://github.com/DRinc
 
 > **stepIndex**: `number`
 
-Defined in: [src/sound/interfaces/SoundGameState.ts:12](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/sound/interfaces/SoundGameState.ts#L12)
+Defined in: [src/sound/interfaces/SoundGameState.ts:12](https://github.com/DRincs-Productions/pixi-vn/blob/5fbc7900f9e0a0c0af061a2b8122cc78ed3425f1/src/sound/interfaces/SoundGameState.ts#L12)

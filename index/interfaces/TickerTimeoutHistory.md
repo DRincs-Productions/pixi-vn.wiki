@@ -6,7 +6,7 @@
 
 # Interface: TickerTimeoutHistory
 
-Defined in: [src/tickers/interfaces/TickerTimeoutHistory.ts:1](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/tickers/interfaces/TickerTimeoutHistory.ts#L1)
+Defined in: [src/tickers/interfaces/TickerTimeoutHistory.ts:1](https://github.com/DRincs-Productions/pixi-vn/blob/5fbc7900f9e0a0c0af061a2b8122cc78ed3425f1/src/tickers/interfaces/TickerTimeoutHistory.ts#L1)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/tickers/interfaces/TickerTimeoutHistory.ts:1](https://github.co
 
 > **aliases**: `string`[]
 
-Defined in: [src/tickers/interfaces/TickerTimeoutHistory.ts:2](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/tickers/interfaces/TickerTimeoutHistory.ts#L2)
+Defined in: [src/tickers/interfaces/TickerTimeoutHistory.ts:2](https://github.com/DRincs-Productions/pixi-vn/blob/5fbc7900f9e0a0c0af061a2b8122cc78ed3425f1/src/tickers/interfaces/TickerTimeoutHistory.ts#L2)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [src/tickers/interfaces/TickerTimeoutHistory.ts:2](https://github.co
 
 > **canBeDeletedBeforeEnd**: `boolean`
 
-Defined in: [src/tickers/interfaces/TickerTimeoutHistory.ts:4](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/tickers/interfaces/TickerTimeoutHistory.ts#L4)
+Defined in: [src/tickers/interfaces/TickerTimeoutHistory.ts:4](https://github.com/DRincs-Productions/pixi-vn/blob/5fbc7900f9e0a0c0af061a2b8122cc78ed3425f1/src/tickers/interfaces/TickerTimeoutHistory.ts#L4)
 
 ***
 
@@ -30,4 +30,4 @@ Defined in: [src/tickers/interfaces/TickerTimeoutHistory.ts:4](https://github.co
 
 > **ticker**: `string`
 
-Defined in: [src/tickers/interfaces/TickerTimeoutHistory.ts:3](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/tickers/interfaces/TickerTimeoutHistory.ts#L3)
+Defined in: [src/tickers/interfaces/TickerTimeoutHistory.ts:3](https://github.com/DRincs-Productions/pixi-vn/blob/5fbc7900f9e0a0c0af061a2b8122cc78ed3425f1/src/tickers/interfaces/TickerTimeoutHistory.ts#L3)

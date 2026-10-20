@@ -8,7 +8,7 @@
 
 > **start**\<`T`\>(`label`, `props`): `Promise`\<[`StepLabelResultType`](../../../type-aliases/StepLabelResultType.md)\>
 
-Defined in: [src/index.ts:304](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/index.ts#L304)
+Defined in: [src/index.ts:304](https://github.com/DRincs-Productions/pixi-vn/blob/5fbc7900f9e0a0c0af061a2b8122cc78ed3425f1/src/index.ts#L304)
 
 Start the game with a label. This function will clear all the game data and start the narration from the specified label.
 

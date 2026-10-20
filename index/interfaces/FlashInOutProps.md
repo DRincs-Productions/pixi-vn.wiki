@@ -6,7 +6,7 @@
 
 # Interface: FlashInOutProps
 
-Defined in: [src/canvas/interfaces/transition-props.ts:141](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/canvas/interfaces/transition-props.ts#L141)
+Defined in: [src/canvas/interfaces/transition-props.ts:141](https://github.com/DRincs-Productions/pixi-vn/blob/5fbc7900f9e0a0c0af061a2b8122cc78ed3425f1/src/canvas/interfaces/transition-props.ts#L141)
 
 ## Extends
 
@@ -19,7 +19,7 @@ Defined in: [src/canvas/interfaces/transition-props.ts:141](https://github.com/D
 
 > `optional` **aliasToRemoveAfter?**: `string` \| `string`[]
 
-Defined in: [src/tickers/types/CommonTickerProps.ts:6](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/tickers/types/CommonTickerProps.ts#L6)
+Defined in: [src/tickers/types/CommonTickerProps.ts:6](https://github.com/DRincs-Productions/pixi-vn/blob/5fbc7900f9e0a0c0af061a2b8122cc78ed3425f1/src/tickers/types/CommonTickerProps.ts#L6)
 
 An array of strings containing the aliases of the canvas components to remove after the animation completes.
 
@@ -103,7 +103,7 @@ default.
 
 > `optional` **color?**: [`ColorType`](../type-aliases/ColorType.md)
 
-Defined in: [src/canvas/interfaces/transition-props.ts:146](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/canvas/interfaces/transition-props.ts#L146)
+Defined in: [src/canvas/interfaces/transition-props.ts:146](https://github.com/DRincs-Productions/pixi-vn/blob/5fbc7900f9e0a0c0af061a2b8122cc78ed3425f1/src/canvas/interfaces/transition-props.ts#L146)
 
 The overlay color. See [ColorType](../type-aliases/ColorType.md).
 
@@ -119,7 +119,7 @@ The overlay color. See [ColorType](../type-aliases/ColorType.md).
 
 > `optional` **completeOnContinue?**: `boolean`
 
-Defined in: [src/canvas/interfaces/transition-props.ts:11](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/canvas/interfaces/transition-props.ts#L11)
+Defined in: [src/canvas/interfaces/transition-props.ts:11](https://github.com/DRincs-Productions/pixi-vn/blob/5fbc7900f9e0a0c0af061a2b8122cc78ed3425f1/src/canvas/interfaces/transition-props.ts#L11)
 
 If true, the transition will be completed before the next step.
 For example, if the transition is a dissolve transition, the "alpha" of the texture will be 1 before the next step.
@@ -245,7 +245,7 @@ default.
 
 > `optional` **fadeComponent?**: `boolean`
 
-Defined in: [src/canvas/interfaces/transition-props.ts:170](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/canvas/interfaces/transition-props.ts#L170)
+Defined in: [src/canvas/interfaces/transition-props.ts:170](https://github.com/DRincs-Productions/pixi-vn/blob/5fbc7900f9e0a0c0af061a2b8122cc78ed3425f1/src/canvas/interfaces/transition-props.ts#L170)
 
 Whether the component itself also briefly fades in (`flashIn`) or out (`flashOut`) alongside the
 color flash, softening what would otherwise be an instant pop-in/pop-out - the fade runs at a
@@ -277,7 +277,7 @@ Defined in: node\_modules/motion-dom/dist/index.d.ts:2214
 
 > `optional` **holdDuration?**: `number`
 
-Defined in: [src/canvas/interfaces/transition-props.ts:156](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/canvas/interfaces/transition-props.ts#L156)
+Defined in: [src/canvas/interfaces/transition-props.ts:156](https://github.com/DRincs-Productions/pixi-vn/blob/5fbc7900f9e0a0c0af061a2b8122cc78ed3425f1/src/canvas/interfaces/transition-props.ts#L156)
 
 How long (in seconds) the overlay stays at [maxAlpha](#maxalpha) before fading again.
 
@@ -357,7 +357,7 @@ Maximum constraint. If set, the value will "bump" against this value (or immedia
 
 > `optional` **maxAlpha?**: `number`
 
-Defined in: [src/canvas/interfaces/transition-props.ts:151](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/canvas/interfaces/transition-props.ts#L151)
+Defined in: [src/canvas/interfaces/transition-props.ts:151](https://github.com/DRincs-Productions/pixi-vn/blob/5fbc7900f9e0a0c0af061a2b8122cc78ed3425f1/src/canvas/interfaces/transition-props.ts#L151)
 
 The peak alpha the overlay reaches.
 
@@ -444,7 +444,7 @@ A higher power value equals a further target. Set to `0.8` by default.
 
 > `optional` **pulses?**: `number`
 
-Defined in: [src/canvas/interfaces/transition-props.ts:161](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/canvas/interfaces/transition-props.ts#L161)
+Defined in: [src/canvas/interfaces/transition-props.ts:161](https://github.com/DRincs-Productions/pixi-vn/blob/5fbc7900f9e0a0c0af061a2b8122cc78ed3425f1/src/canvas/interfaces/transition-props.ts#L161)
 
 The number of times the overlay fades in and out.
 
@@ -657,7 +657,7 @@ Set to `100` by default.
 
 > `optional` **tickerAliasToResume?**: `string` \| `string`[]
 
-Defined in: [src/tickers/types/CommonTickerProps.ts:16](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/tickers/types/CommonTickerProps.ts#L16)
+Defined in: [src/tickers/types/CommonTickerProps.ts:16](https://github.com/DRincs-Productions/pixi-vn/blob/5fbc7900f9e0a0c0af061a2b8122cc78ed3425f1/src/tickers/types/CommonTickerProps.ts#L16)
 
 If you want to resume tickers that were previously paused, provide the aliases of the canvas components whose tickers should be resumed.
 
@@ -677,7 +677,7 @@ If you want to resume tickers that were previously paused, provide the aliases o
 
 > `optional` **tickerIdToResume?**: `string` \| `string`[]
 
-Defined in: [src/tickers/types/CommonTickerProps.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/tickers/types/CommonTickerProps.ts#L21)
+Defined in: [src/tickers/types/CommonTickerProps.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/5fbc7900f9e0a0c0af061a2b8122cc78ed3425f1/src/tickers/types/CommonTickerProps.ts#L21)
 
 A string containing the ticker ID to resume after the animation completes.
 

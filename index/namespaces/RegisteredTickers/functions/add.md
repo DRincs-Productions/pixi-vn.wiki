@@ -8,7 +8,7 @@
 
 > **add**(`target`, `name?`): `void`
 
-Defined in: [src/tickers/decorators/RegisteredTickers.ts:54](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/tickers/decorators/RegisteredTickers.ts#L54)
+Defined in: [src/tickers/decorators/RegisteredTickers.ts:54](https://github.com/DRincs-Productions/pixi-vn/blob/5fbc7900f9e0a0c0af061a2b8122cc78ed3425f1/src/tickers/decorators/RegisteredTickers.ts#L54)
 
 Register a ticker in the game.
 

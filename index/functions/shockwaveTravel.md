@@ -8,7 +8,7 @@
 
 > **shockwaveTravel**(`center`, `bounds`, `wavelength`, `radius`): `number`
 
-Defined in: [src/tickers/utility/filter-effect-utility.ts:108](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/tickers/utility/filter-effect-utility.ts#L108)
+Defined in: [src/tickers/utility/filter-effect-utility.ts:108](https://github.com/DRincs-Productions/pixi-vn/blob/5fbc7900f9e0a0c0af061a2b8122cc78ed3425f1/src/tickers/utility/filter-effect-utility.ts#L108)
 
 How far (pixels) a `ShockwaveFilter` ring has to travel to fully leave the component: from `center`
 to the farthest corner of `bounds`, plus half a `wavelength` - or just `radius` when the ring is

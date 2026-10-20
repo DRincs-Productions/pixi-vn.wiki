@@ -6,7 +6,7 @@
 
 # Interface: GameState
 
-Defined in: [src/interfaces/GameState.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/interfaces/GameState.ts#L7)
+Defined in: [src/interfaces/GameState.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/5fbc7900f9e0a0c0af061a2b8122cc78ed3425f1/src/interfaces/GameState.ts#L7)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/interfaces/GameState.ts:7](https://github.com/DRincs-Production
 
 > **canvasData**: [`CanvasGameState`](CanvasGameState.md)
 
-Defined in: [src/interfaces/GameState.ts:11](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/interfaces/GameState.ts#L11)
+Defined in: [src/interfaces/GameState.ts:11](https://github.com/DRincs-Productions/pixi-vn/blob/5fbc7900f9e0a0c0af061a2b8122cc78ed3425f1/src/interfaces/GameState.ts#L11)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [src/interfaces/GameState.ts:11](https://github.com/DRincs-Productio
 
 > **historyData**: [`HistoryGameState`](HistoryGameState.md)
 
-Defined in: [src/interfaces/GameState.ts:13](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/interfaces/GameState.ts#L13)
+Defined in: [src/interfaces/GameState.ts:13](https://github.com/DRincs-Productions/pixi-vn/blob/5fbc7900f9e0a0c0af061a2b8122cc78ed3425f1/src/interfaces/GameState.ts#L13)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [src/interfaces/GameState.ts:13](https://github.com/DRincs-Productio
 
 > **path**: `string`
 
-Defined in: [src/interfaces/GameState.ts:14](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/interfaces/GameState.ts#L14)
+Defined in: [src/interfaces/GameState.ts:14](https://github.com/DRincs-Productions/pixi-vn/blob/5fbc7900f9e0a0c0af061a2b8122cc78ed3425f1/src/interfaces/GameState.ts#L14)
 
 ***
 
@@ -38,7 +38,7 @@ Defined in: [src/interfaces/GameState.ts:14](https://github.com/DRincs-Productio
 
 > **pixivn\_version**: `string`
 
-Defined in: [src/interfaces/GameState.ts:8](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/interfaces/GameState.ts#L8)
+Defined in: [src/interfaces/GameState.ts:8](https://github.com/DRincs-Productions/pixi-vn/blob/5fbc7900f9e0a0c0af061a2b8122cc78ed3425f1/src/interfaces/GameState.ts#L8)
 
 ***
 
@@ -46,7 +46,7 @@ Defined in: [src/interfaces/GameState.ts:8](https://github.com/DRincs-Production
 
 > **soundData**: [`SoundGameState`](SoundGameState.md)
 
-Defined in: [src/interfaces/GameState.ts:12](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/interfaces/GameState.ts#L12)
+Defined in: [src/interfaces/GameState.ts:12](https://github.com/DRincs-Productions/pixi-vn/blob/5fbc7900f9e0a0c0af061a2b8122cc78ed3425f1/src/interfaces/GameState.ts#L12)
 
 ***
 
@@ -54,7 +54,7 @@ Defined in: [src/interfaces/GameState.ts:12](https://github.com/DRincs-Productio
 
 > **stepData**: [`NarrationGameState`](NarrationGameState.md)
 
-Defined in: [src/interfaces/GameState.ts:9](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/interfaces/GameState.ts#L9)
+Defined in: [src/interfaces/GameState.ts:9](https://github.com/DRincs-Productions/pixi-vn/blob/5fbc7900f9e0a0c0af061a2b8122cc78ed3425f1/src/interfaces/GameState.ts#L9)
 
 ***
 
@@ -62,4 +62,4 @@ Defined in: [src/interfaces/GameState.ts:9](https://github.com/DRincs-Production
 
 > **storageData**: [`StorageGameState`](StorageGameState.md)
 
-Defined in: [src/interfaces/GameState.ts:10](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/interfaces/GameState.ts#L10)
+Defined in: [src/interfaces/GameState.ts:10](https://github.com/DRincs-Productions/pixi-vn/blob/5fbc7900f9e0a0c0af061a2b8122cc78ed3425f1/src/interfaces/GameState.ts#L10)

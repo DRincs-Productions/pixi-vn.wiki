@@ -6,7 +6,7 @@
 
 # Interface: SoundUnsavedInterface
 
-Defined in: [src/sound/interfaces/SoundUnsavedInterface.ts:3](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/sound/interfaces/SoundUnsavedInterface.ts#L3)
+Defined in: [src/sound/interfaces/SoundUnsavedInterface.ts:3](https://github.com/DRincs-Productions/pixi-vn/blob/5fbc7900f9e0a0c0af061a2b8122cc78ed3425f1/src/sound/interfaces/SoundUnsavedInterface.ts#L3)
 
 ## Methods
 
@@ -14,7 +14,7 @@ Defined in: [src/sound/interfaces/SoundUnsavedInterface.ts:3](https://github.com
 
 > **pauseAll**(`channel?`): `this`
 
-Defined in: [src/sound/interfaces/SoundUnsavedInterface.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/sound/interfaces/SoundUnsavedInterface.ts#L21)
+Defined in: [src/sound/interfaces/SoundUnsavedInterface.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/5fbc7900f9e0a0c0af061a2b8122cc78ed3425f1/src/sound/interfaces/SoundUnsavedInterface.ts#L21)
 
 Temporarily pause all currently-playing sounds (or just those in the given
 channel) without persisting the paused state. Useful for overlays / pause
@@ -43,7 +43,7 @@ When called without a channel argument all transient players started with
 
 > **playTransient**(`alias`, `options?`): `Promise`\<`Player`\>
 
-Defined in: [src/sound/interfaces/SoundUnsavedInterface.ts:8](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/sound/interfaces/SoundUnsavedInterface.ts#L8)
+Defined in: [src/sound/interfaces/SoundUnsavedInterface.ts:8](https://github.com/DRincs-Productions/pixi-vn/blob/5fbc7900f9e0a0c0af061a2b8122cc78ed3425f1/src/sound/interfaces/SoundUnsavedInterface.ts#L8)
 
 Plays a non-persistent ("transient") sound (e.g. UI / menu sounds).
 Transient playback is not tracked in save/export state.
@@ -68,7 +68,7 @@ Transient playback is not tracked in save/export state.
 
 > **resumeAll**(`channel?`): `this`
 
-Defined in: [src/sound/interfaces/SoundUnsavedInterface.ts:27](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/sound/interfaces/SoundUnsavedInterface.ts#L27)
+Defined in: [src/sound/interfaces/SoundUnsavedInterface.ts:27](https://github.com/DRincs-Productions/pixi-vn/blob/5fbc7900f9e0a0c0af061a2b8122cc78ed3425f1/src/sound/interfaces/SoundUnsavedInterface.ts#L27)
 
 Resume all sounds (or just those in the given channel) that were paused by
 the most recent call to [pauseAll](#pauseall). Sounds that were already
@@ -90,7 +90,7 @@ paused before `pauseAll` was called are **not** resumed.
 
 > **stopTransientAll**(): `this`
 
-Defined in: [src/sound/interfaces/SoundUnsavedInterface.ts:31](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/sound/interfaces/SoundUnsavedInterface.ts#L31)
+Defined in: [src/sound/interfaces/SoundUnsavedInterface.ts:31](https://github.com/DRincs-Productions/pixi-vn/blob/5fbc7900f9e0a0c0af061a2b8122cc78ed3425f1/src/sound/interfaces/SoundUnsavedInterface.ts#L31)
 
 Stop all transient media instances started with [playTransient](#playtransient).
 
