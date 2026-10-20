@@ -8,7 +8,7 @@
 
 > **removeVariable**(`prefix`, `key`): `void`
 
-Defined in: [src/storage/StorageRegistry.ts:48](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/storage/StorageRegistry.ts#L48)
+Defined in: [src/storage/StorageRegistry.ts:48](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/storage/StorageRegistry.ts#L48)
 
 ## Parameters
 

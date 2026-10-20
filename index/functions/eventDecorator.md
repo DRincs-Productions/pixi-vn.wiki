@@ -8,7 +8,7 @@
 
 > **eventDecorator**(`name?`): (`_target`, `propertyKey`, `descriptor`) => `void`
 
-Defined in: [src/canvas/decorators/event-decorator.ts:29](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/decorators/event-decorator.ts#L29)
+Defined in: [src/canvas/decorators/event-decorator.ts:29](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/decorators/event-decorator.ts#L29)
 
 Is a decorator that register a event in the game.
 Is a required decorator for use the event in the game.

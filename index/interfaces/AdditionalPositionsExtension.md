@@ -6,7 +6,7 @@
 
 # Interface: AdditionalPositionsExtension
 
-Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:66](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/components/AdditionalPositionsExtension.ts#L66)
+Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:66](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/components/AdditionalPositionsExtension.ts#L66)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:66](https://g
 
 > **align**: `number` \| `Partial`\<`PointData`\>
 
-Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:76](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/components/AdditionalPositionsExtension.ts#L76)
+Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:76](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/components/AdditionalPositionsExtension.ts#L76)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -22,7 +22,7 @@ For example:
 - if you set align to 0, the left end and a top end of the element will be in the left end and top end of the canvas.
 - if you set align to 1, the right end and a bottom end of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The PixiContainer.pivot field does not affect the alignment.
+**Important:** The [PixiContainer.pivot](../classes/VideoSprite.md#pivot) field does not affect the alignment.
 
 ***
 
@@ -30,15 +30,15 @@ For example:
 
 > **percentagePosition**: `number` \| `Partial`\<`PointData`\>
 
-Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:106](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/components/AdditionalPositionsExtension.ts#L106)
+Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:106](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/components/AdditionalPositionsExtension.ts#L106)
 
 is a way to set the position of the element in the canvas calculated in percentage.
-For example, if you set the PixiContainer.pivot to 0.5, and:
+For example, if you set the [PixiContainer.pivot](../classes/VideoSprite.md#pivot) to 0.5, and:
 - if you set percentagePosition to 0.5, the element will be in the center of the canvas.
 - If you set percentagePosition to 0, the center of the element will be in the left end and top end of the canvas.
 - If you set percentagePosition to 1, the center of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The PixiContainer.pivot field does affect the percentagePosition.
+**Important:** The [PixiContainer.pivot](../classes/VideoSprite.md#pivot) field does affect the percentagePosition.
 
 ***
 
@@ -46,15 +46,15 @@ For example, if you set the PixiContainer.pivot to 0.5, and:
 
 > **percentageX**: `number`
 
-Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:116](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/components/AdditionalPositionsExtension.ts#L116)
+Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:116](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/components/AdditionalPositionsExtension.ts#L116)
 
 is a way to set the position of the element in the canvas calculated in percentage.
-For example, if you set the PixiContainer.pivot to 0.5, and:
+For example, if you set the [PixiContainer.pivot](../classes/VideoSprite.md#pivot) to 0.5, and:
 - if you set percentagePosition to 0.5, the element will be in the center of the canvas.
 - If you set percentagePosition to 0, the center of the element will be in the left end and top end of the canvas.
 - If you set percentagePosition to 1, the center of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The PixiContainer.pivot field does affect the percentagePosition.
+**Important:** The [PixiContainer.pivot](../classes/VideoSprite.md#pivot) field does affect the percentagePosition.
 
 ***
 
@@ -62,15 +62,15 @@ For example, if you set the PixiContainer.pivot to 0.5, and:
 
 > **percentageY**: `number`
 
-Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:126](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/components/AdditionalPositionsExtension.ts#L126)
+Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:126](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/components/AdditionalPositionsExtension.ts#L126)
 
 is a way to set the position of the element in the canvas calculated in percentage.
-For example, if you set the PixiContainer.pivot to 0.5, and:
+For example, if you set the [PixiContainer.pivot](../classes/VideoSprite.md#pivot) to 0.5, and:
 - if you set percentagePosition to 0.5, the element will be in the center of the canvas.
 - If you set percentagePosition to 0, the center of the element will be in the left end and top end of the canvas.
 - If you set percentagePosition to 1, the center of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The PixiContainer.pivot field does affect the percentagePosition.
+**Important:** The [PixiContainer.pivot](../classes/VideoSprite.md#pivot) field does affect the percentagePosition.
 
 ***
 
@@ -78,7 +78,7 @@ For example, if you set the PixiContainer.pivot to 0.5, and:
 
 > `readonly` **positionInfo**: `object`
 
-Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:128](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/components/AdditionalPositionsExtension.ts#L128)
+Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:128](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/components/AdditionalPositionsExtension.ts#L128)
 
 #### type
 
@@ -98,7 +98,7 @@ Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:128](https://
 
 > `readonly` **positionType**: `"pixel"` \| `"percentage"` \| `"align"`
 
-Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:127](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/components/AdditionalPositionsExtension.ts#L127)
+Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:127](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/components/AdditionalPositionsExtension.ts#L127)
 
 ***
 
@@ -106,7 +106,7 @@ Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:127](https://
 
 > **xAlign**: `number`
 
-Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:86](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/components/AdditionalPositionsExtension.ts#L86)
+Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:86](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/components/AdditionalPositionsExtension.ts#L86)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -114,7 +114,7 @@ For example:
 - if you set align to 0, the left end and a top end of the element will be in the left end and top end of the canvas.
 - if you set align to 1, the right end and a bottom end of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The PixiContainer.pivot field does not affect the alignment.
+**Important:** The [PixiContainer.pivot](../classes/VideoSprite.md#pivot) field does not affect the alignment.
 
 ***
 
@@ -122,7 +122,7 @@ For example:
 
 > **yAlign**: `number`
 
-Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:96](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/components/AdditionalPositionsExtension.ts#L96)
+Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:96](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/components/AdditionalPositionsExtension.ts#L96)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -130,4 +130,4 @@ For example:
 - if you set align to 0, the left end and a top end of the element will be in the left end and top end of the canvas.
 - if you set align to 1, the right end and a bottom end of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The PixiContainer.pivot field does not affect the alignment.
+**Important:** The [PixiContainer.pivot](../classes/VideoSprite.md#pivot) field does not affect the alignment.

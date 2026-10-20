@@ -6,7 +6,7 @@
 
 # Interface: StepLabelProps
 
-Defined in: [src/narration/interfaces/StepLabelProps.ts:17](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/narration/interfaces/StepLabelProps.ts#L17)
+Defined in: [src/narration/interfaces/StepLabelProps.ts:17](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/narration/interfaces/StepLabelProps.ts#L17)
 
 StepLabelPropsType is the type of the props that will be passed to the StepLabel.
 You can override this interface to add your own props.

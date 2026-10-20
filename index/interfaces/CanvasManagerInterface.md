@@ -6,7 +6,7 @@
 
 # Interface: CanvasManagerInterface
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:31](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/interfaces/CanvasManagerInterface.ts#L31)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:26](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasManagerInterface.ts#L26)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:31](https://github.
 
 > `readonly` **app**: `Application`
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:36](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/interfaces/CanvasManagerInterface.ts#L36)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:31](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasManagerInterface.ts#L31)
 
 The PIXI Application instance.
 It not recommended to use this property directly.
@@ -25,7 +25,7 @@ It not recommended to use this property directly.
 
 > `readonly` **children**: `ContainerChild`[]
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:99](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/interfaces/CanvasManagerInterface.ts#L99)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:94](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasManagerInterface.ts#L94)
 
 The children of the canvas.
 
@@ -35,13 +35,13 @@ The children of the canvas.
 
 > `readonly` **currentTickers**: `Map`\<`string`, [`TickerInfo`](TickerInfo.md)\<`any`\>\>
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:223](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/interfaces/CanvasManagerInterface.ts#L223)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:218](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasManagerInterface.ts#L218)
 
 Currently tickers that are running.
 
 #### Deprecated
 
-Use `tickers.currentTickers` from `@drincs/pixi-vn` instead.
+Use [tickers](#tickers).currentTickers instead.
 
 ***
 
@@ -49,13 +49,13 @@ Use `tickers.currentTickers` from `@drincs/pixi-vn` instead.
 
 > `readonly` **currentTickersSteps**: `Map`\<`string`, `Map`\<`string`, [`TickersSequence`](TickersSequence.md)\>\>
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:228](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/interfaces/CanvasManagerInterface.ts#L228)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:223](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasManagerInterface.ts#L223)
 
 The steps of the tickers
 
 #### Deprecated
 
-Use `tickers.currentTickersSteps` from `@drincs/pixi-vn` instead.
+Use [tickers](#tickers).currentTickersSteps instead.
 
 ***
 
@@ -63,7 +63,7 @@ Use `tickers.currentTickersSteps` from `@drincs/pixi-vn` instead.
 
 > `readonly` **gameLayer**: `Container`
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:41](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/interfaces/CanvasManagerInterface.ts#L41)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:36](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasManagerInterface.ts#L36)
 
 The PIXI Container that contains all the canvas elements.
 
@@ -77,7 +77,7 @@ Use [layers](#layers).gameLayer instead.
 
 > `readonly` **height**: `number`
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:54](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/interfaces/CanvasManagerInterface.ts#L54)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:49](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasManagerInterface.ts#L49)
 
 The height of the canvas.
 
@@ -87,7 +87,7 @@ The height of the canvas.
 
 > `readonly` **htmlLayers**: [`CanvasHtmlLayersInterface`](CanvasHtmlLayersInterface.md)
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:515](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/interfaces/CanvasManagerInterface.ts#L515)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:510](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasManagerInterface.ts#L510)
 
 Namespace for operations on canvas HTML layers.
 
@@ -97,7 +97,7 @@ Namespace for operations on canvas HTML layers.
 
 > `readonly` **isInitialized**: `boolean`
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:45](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/interfaces/CanvasManagerInterface.ts#L45)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:40](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasManagerInterface.ts#L40)
 
 If the manager is initialized.
 
@@ -107,7 +107,7 @@ If the manager is initialized.
 
 > `readonly` **layers**: [`CanvasLayersInterface`](CanvasLayersInterface.md)
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:511](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/interfaces/CanvasManagerInterface.ts#L511)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:506](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasManagerInterface.ts#L506)
 
 Namespace for operations on canvas layers.
 
@@ -117,23 +117,19 @@ Namespace for operations on canvas layers.
 
 > `readonly` **screen**: `Rectangle`
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:58](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/interfaces/CanvasManagerInterface.ts#L58)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:53](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasManagerInterface.ts#L53)
 
 The screen of the canvas (Application.screen).
 
 ***
 
-### ~~tickers~~
+### tickers
 
 > `readonly` **tickers**: [`CanvasTickersInterface`](CanvasTickersInterface.md)
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:359](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/interfaces/CanvasManagerInterface.ts#L359)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:353](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasManagerInterface.ts#L353)
 
 Namespace for operations on canvas tickers.
-
-#### Deprecated
-
-Use the top-level `tickers` module (`@drincs/pixi-vn`) instead.
 
 ***
 
@@ -141,7 +137,7 @@ Use the top-level `tickers` module (`@drincs/pixi-vn`) instead.
 
 > `readonly` **width**: `number`
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:50](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/interfaces/CanvasManagerInterface.ts#L50)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:45](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasManagerInterface.ts#L45)
 
 The width of the canvas.
 
@@ -151,7 +147,7 @@ The width of the canvas.
 
 > **add**(`alias`, `canvasComponent`, `options?`): `void`
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:142](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/interfaces/CanvasManagerInterface.ts#L142)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:137](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasManagerInterface.ts#L137)
 
 Add a canvas element to the canvas.
 If there is a canvas element with the same alias, all "style", zIndex, and [TickerBase](../classes/TickerBase.md) will be transferred to the new canvas element,
@@ -217,7 +213,7 @@ canvas.add("bunny", sprite);
 
 > **addHtmlLayer**(`id`, `element`, `style?`): `HTMLDivElement`
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:491](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/interfaces/CanvasManagerInterface.ts#L491)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:486](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasManagerInterface.ts#L486)
 
 Add a HTML layer to the canvas.
 
@@ -278,7 +274,7 @@ Use [htmlLayers](#htmllayers).add instead.
 
 > **addLayer**(`label`, `layer`): [`Layer`](../type-aliases/Layer.md) \| `undefined`
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:447](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/interfaces/CanvasManagerInterface.ts#L447)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:442](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasManagerInterface.ts#L442)
 
 Add a layer to the canvas.
 
@@ -319,7 +315,7 @@ Use [layers](#layers).add instead.
 
 > **addTicker**\<`TArgs`\>(`canvasElementAlias`, `ticker`): `string` \| `undefined`
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:250](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/interfaces/CanvasManagerInterface.ts#L250)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:245](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasManagerInterface.ts#L245)
 
 Run a ticker. You can run multiple addTicker with the same alias and different tickerClasses.
 If you run a ticker with the same alias and tickerClass, the old ticker will be removed.
@@ -359,7 +355,7 @@ canvas.addTicker("alien", new RotateTicker({ speed: 0.2 }))
 
 #### Deprecated
 
-Use `tickers.add` from `@drincs/pixi-vn` instead.
+Use [tickers](#tickers).add instead.
 
 ***
 
@@ -367,7 +363,7 @@ Use `tickers.add` from `@drincs/pixi-vn` instead.
 
 > **addTickersSequence**(`alias`, `steps`, `currentStepNumber?`): `string` \| `undefined`
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:269](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/interfaces/CanvasManagerInterface.ts#L269)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:264](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasManagerInterface.ts#L264)
 
 Run a sequence of tickers.
 
@@ -408,7 +404,7 @@ canvas.addTickersSequence("alien", [
 
 #### Deprecated
 
-Use `tickers.addSequence` from `@drincs/pixi-vn` instead.
+Use [tickers](#tickers).addSequence instead.
 
 ***
 
@@ -418,7 +414,7 @@ Use `tickers.addSequence` from `@drincs/pixi-vn` instead.
 
 > **animate**\<`T`\>(`components`, `keyframes`, `options?`, `priority?`): `string` \| `undefined`
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:408](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/interfaces/CanvasManagerInterface.ts#L408)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:402](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasManagerInterface.ts#L402)
 
 Animate a Pixi’VN component or components using [motion's animate](https://motion.dev/docs/animate) function.
 This function integrates with the PixiJS ticker to ensure smooth animations.
@@ -476,7 +472,7 @@ UPDATE_PRIORITY.NORMAL
 
 > **animate**\<`T`\>(`components`, `sequence`, `options?`, `priority?`): `string` \| `undefined`
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:427](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/interfaces/CanvasManagerInterface.ts#L427)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:421](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasManagerInterface.ts#L421)
 
 Animate a Pixi’VN component or components using [motion's animate](https://motion.dev/docs/animate) function.
 This function integrates with the PixiJS ticker to ensure smooth animations.
@@ -536,7 +532,7 @@ UPDATE_PRIORITY.NORMAL
 
 > **canvasElementIsOnCanvas**\<`T`\>(`pixiElement`): `boolean`
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:194](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/interfaces/CanvasManagerInterface.ts#L194)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:189](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasManagerInterface.ts#L189)
 
 Check if a DisplayObject is on the canvas.
 
@@ -566,7 +562,7 @@ If the DisplayObject is on the canvas.
 
 > **clear**(): `void`
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:528](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/interfaces/CanvasManagerInterface.ts#L528)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:523](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasManagerInterface.ts#L523)
 
 Clear the canvas and the tickers.
 
@@ -580,7 +576,7 @@ Clear the canvas and the tickers.
 
 > **completeTickerOnStepEnd**(`step`): `void`
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:377](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/interfaces/CanvasManagerInterface.ts#L377)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:371](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasManagerInterface.ts#L371)
 
 Add a ticker that must be completed before the next step.
 This method is used for example into a transition between scenes.
@@ -609,7 +605,7 @@ The id of the step.
 
 #### Deprecated
 
-Use `tickers.completeOnStepEnd` from `@drincs/pixi-vn` instead.
+Use [tickers](#tickers).completeOnStepEnd instead.
 
 ***
 
@@ -617,7 +613,7 @@ Use `tickers.completeOnStepEnd` from `@drincs/pixi-vn` instead.
 
 > **copyCanvasElementProperty**\<`T`\>(`oldAlias`, `newAlias`, `options?`): `Promise`\<`void`\>
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:107](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/interfaces/CanvasManagerInterface.ts#L107)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:102](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasManagerInterface.ts#L102)
 
 Copy the properties of an old canvas element to a new canvas element.
 
@@ -661,7 +657,7 @@ If provided, the properties returned by this function will not be copied from th
 
 > **editAlias**(`oldAlias`, `newAlias`, `options?`): `void`
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:205](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/interfaces/CanvasManagerInterface.ts#L205)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:200](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasManagerInterface.ts#L200)
 
 Edit the alias of a canvas element. The tickers that are connected to the canvas element will be transferred.
 
@@ -705,7 +701,7 @@ false
 
 > **export**(): [`CanvasGameState`](CanvasGameState.md)
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:536](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/interfaces/CanvasManagerInterface.ts#L536)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:531](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasManagerInterface.ts#L531)
 
 Export the canvas and the tickers to an object.
 
@@ -721,7 +717,7 @@ The object.
 
 > **extractImage**(): `Promise`\<`string`\>
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:523](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/interfaces/CanvasManagerInterface.ts#L523)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:518](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasManagerInterface.ts#L518)
 
 Extract the canvas as an image.
 
@@ -737,7 +733,7 @@ The image as a base64 string.
 
 > **find**\<`T`\>(`alias`): `T` \| `undefined`
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:188](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/interfaces/CanvasManagerInterface.ts#L188)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:183](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasManagerInterface.ts#L183)
 
 Get a canvas element by the alias.
 
@@ -773,7 +769,7 @@ const sprite = canvas.find<Sprite>("bunny");
 
 > **findTicker**\<`TArgs`\>(`tickerId`, `args?`): [`Ticker`](Ticker.md)\<`TArgs`\> \| `undefined`
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:236](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/interfaces/CanvasManagerInterface.ts#L236)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:231](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasManagerInterface.ts#L231)
 
 Find a ticker by its id.
 
@@ -805,7 +801,7 @@ The ticker if found, undefined otherwise.
 
 #### Deprecated
 
-Use `tickers.find` from `@drincs/pixi-vn` instead.
+Use [tickers](#tickers).find instead.
 
 ***
 
@@ -813,7 +809,7 @@ Use `tickers.find` from `@drincs/pixi-vn` instead.
 
 > **forceCompletionOfTicker**(`id`, `alias?`): `Promise`\<`void`\>
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:394](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/interfaces/CanvasManagerInterface.ts#L394)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:388](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasManagerInterface.ts#L388)
 
 This method force the completion of the tickers that are running.
 This funcions is called in the next step.
@@ -838,7 +834,7 @@ The alias of the sequence of tickers.
 
 #### Deprecated
 
-Use `tickers.forceCompletion` from `@drincs/pixi-vn` instead.
+Use [tickers](#tickers).forceCompletion instead.
 
 ***
 
@@ -846,7 +842,7 @@ Use `tickers.forceCompletion` from `@drincs/pixi-vn` instead.
 
 > **getHtmlLayer**(`id`): `HTMLElement` \| `undefined`
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:507](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/interfaces/CanvasManagerInterface.ts#L507)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:502](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasManagerInterface.ts#L502)
 
 Get a HTML layer from the canvas.
 
@@ -872,7 +868,7 @@ Use [htmlLayers](#htmllayers).get instead.
 
 > **getLayer**(`label`): [`Layer`](../type-aliases/Layer.md) \| `null`
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:458](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/interfaces/CanvasManagerInterface.ts#L458)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:453](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasManagerInterface.ts#L453)
 
 Get a layer from the canvas.
 
@@ -906,7 +902,7 @@ Use [layers](#layers).get instead.
 
 > **init**(`element`, `options`, `devtoolsOptions?`): `Promise`\<`void`\>
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:80](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/interfaces/CanvasManagerInterface.ts#L80)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:75](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasManagerInterface.ts#L75)
 
 Initialize the PixiJS Application and the interface div.
 This method should be called before any other method.
@@ -955,7 +951,7 @@ await canvas.init(body, {
 
 > **isTickerPaused**(`alias`, `tickerId?`): `boolean`
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:354](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/interfaces/CanvasManagerInterface.ts#L354)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:349](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasManagerInterface.ts#L349)
 
 #### Parameters
 
@@ -979,7 +975,7 @@ If the ticker is paused.
 
 #### Deprecated
 
-Use `tickers.isPaused` from `@drincs/pixi-vn` instead.
+Use [tickers](#tickers).isPaused instead.
 Check if a ticker is paused.
 
 ***
@@ -988,7 +984,7 @@ Check if a ticker is paused.
 
 > **onTickerComplete**(`tickerId`, `options`): `void`
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:545](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/interfaces/CanvasManagerInterface.ts#L545)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:540](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasManagerInterface.ts#L540)
 
 #### Parameters
 
@@ -1024,7 +1020,7 @@ Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:545](https://github
 
 #### Deprecated
 
-Use `tickers.onComplete` from `@drincs/pixi-vn` instead.
+Use [tickers](#tickers).onComplete instead.
 
 ***
 
@@ -1032,7 +1028,7 @@ Use `tickers.onComplete` from `@drincs/pixi-vn` instead.
 
 > **pause**(): `void`
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:365](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/interfaces/CanvasManagerInterface.ts#L365)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:359](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasManagerInterface.ts#L359)
 
 Pause the rendering of gameLayer and pause currently running tickers.
 Use [resume](#resume) to restore rendering and resume only
@@ -1048,7 +1044,7 @@ the tickers paused by this method.
 
 > **pauseTicker**(`filters`): `string`[]
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:306](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/interfaces/CanvasManagerInterface.ts#L306)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:301](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasManagerInterface.ts#L301)
 
 Pause a ticker. If a paused ticker have a time to be removed, it will be removed after the time.
 
@@ -1101,7 +1097,7 @@ The ids of the paused tickers.
 
 #### Deprecated
 
-Use `tickers.pause` from `@drincs/pixi-vn` instead.
+Use [tickers](#tickers).pause instead.
 
 ***
 
@@ -1109,7 +1105,7 @@ Use `tickers.pause` from `@drincs/pixi-vn` instead.
 
 > **remove**(`alias`, `options?`): `void`
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:169](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/interfaces/CanvasManagerInterface.ts#L169)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:164](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasManagerInterface.ts#L164)
 
 Remove a canvas element from the canvas.
 And remove all tickers that are not connected to any canvas element.
@@ -1154,7 +1150,7 @@ canvas.remove("bunny");
 
 > **removeAll**(): `void`
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:198](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/interfaces/CanvasManagerInterface.ts#L198)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:193](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasManagerInterface.ts#L193)
 
 Remove all canvas elements from the canvas.
 
@@ -1168,7 +1164,7 @@ Remove all canvas elements from the canvas.
 
 > **removeAllTickers**(): `void`
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:293](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/interfaces/CanvasManagerInterface.ts#L293)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:288](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasManagerInterface.ts#L288)
 
 Remove all tickers from the canvas.
 
@@ -1178,7 +1174,7 @@ Remove all tickers from the canvas.
 
 #### Deprecated
 
-Use `tickers.removeAll` from `@drincs/pixi-vn` instead.
+Use [tickers](#tickers).removeAll instead.
 
 ***
 
@@ -1186,7 +1182,7 @@ Use `tickers.removeAll` from `@drincs/pixi-vn` instead.
 
 > **removeHtmlLayer**(`id`): `void`
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:501](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/interfaces/CanvasManagerInterface.ts#L501)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:496](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasManagerInterface.ts#L496)
 
 Get a HTML layer from the canvas.
 
@@ -1212,7 +1208,7 @@ Use [htmlLayers](#htmllayers).remove instead.
 
 > **removeLayer**(`label`): `void`
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:468](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/interfaces/CanvasManagerInterface.ts#L468)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:463](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasManagerInterface.ts#L463)
 
 Remove a layer from the canvas.
 
@@ -1244,7 +1240,7 @@ Use [layers](#layers).remove instead.
 
 > **removeTicker**(`tickerId`): `void`
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:299](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/interfaces/CanvasManagerInterface.ts#L299)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:294](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasManagerInterface.ts#L294)
 
 Remove a ticker by the id.
 
@@ -1262,7 +1258,7 @@ The id or an array of ids of the ticker to be removed.
 
 #### Deprecated
 
-Use `tickers.remove` from `@drincs/pixi-vn` instead.
+Use [tickers](#tickers).remove instead.
 
 ***
 
@@ -1270,7 +1266,7 @@ Use `tickers.remove` from `@drincs/pixi-vn` instead.
 
 > **restore**(`data`): `Promise`\<`void`\>
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:541](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/interfaces/CanvasManagerInterface.ts#L541)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:536](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasManagerInterface.ts#L536)
 
 Restore the canvas and the tickers from an object.
 
@@ -1292,7 +1288,7 @@ The object.
 
 > **resume**(): `void`
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:370](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/interfaces/CanvasManagerInterface.ts#L370)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:364](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasManagerInterface.ts#L364)
 
 Resume the rendering of gameLayer and resume tickers that were paused by
 [pause](#pause).
@@ -1307,7 +1303,7 @@ Resume the rendering of gameLayer and resume tickers that were paused by
 
 > **resumeTicker**(`filters`): `void`
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:331](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/interfaces/CanvasManagerInterface.ts#L331)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:326](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasManagerInterface.ts#L326)
 
 Resume a ticker.
 
@@ -1352,7 +1348,7 @@ The id of the ticker to be resumed. If provided, only this ticker will be resume
 
 #### Deprecated
 
-Use `tickers.resume` from `@drincs/pixi-vn` instead.
+Use [tickers](#tickers).resume instead.
 
 ***
 
@@ -1360,7 +1356,7 @@ Use `tickers.resume` from `@drincs/pixi-vn` instead.
 
 > **transferTickers**(`oldAlias`, `newAlias`, `mode?`): `void`
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:127](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/interfaces/CanvasManagerInterface.ts#L127)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:122](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasManagerInterface.ts#L122)
 
 Transfer the tickers from an old alias to a new alias.
 
@@ -1390,7 +1386,7 @@ If "move", the old alias will be removed from the ticker. If "duplicate", the ol
 
 #### Deprecated
 
-Use `tickers.transfer` from `@drincs/pixi-vn` instead.
+Use [tickers](#tickers).transfer instead.
 
 ***
 
@@ -1398,7 +1394,7 @@ Use `tickers.transfer` from `@drincs/pixi-vn` instead.
 
 > **unlinkComponentFromTicker**(`alias`, `ticker?`): `void`
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:285](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/interfaces/CanvasManagerInterface.ts#L285)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:280](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasManagerInterface.ts#L280)
 
 Remove a connection between a canvas element and a ticker.
 And remove the ticker if there is no canvas element connected to it.
@@ -1429,4 +1425,4 @@ canvas.unlinkComponentFromTicker("alien", RotateTicker)
 
 #### Deprecated
 
-Use `tickers.unlinkComponent` from `@drincs/pixi-vn` instead.
+Use [tickers](#tickers).unlinkComponent instead.

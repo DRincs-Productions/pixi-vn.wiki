@@ -8,7 +8,7 @@
 
 > **onEnd**(`value`): `void`
 
-Defined in: [src/index.ts:330](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/index.ts#L330)
+Defined in: [src/index.ts:297](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/index.ts#L297)
 
 Function to be executed at the end of the game. It should be set in the game initialization.
 

@@ -6,7 +6,7 @@
 
 # Class: CanvasBaseItem\<T2\>
 
-Defined in: [src/canvas/classes/CanvasBaseItem.ts:31](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/classes/CanvasBaseItem.ts#L31)
+Defined in: [src/canvas/classes/CanvasBaseItem.ts:31](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/classes/CanvasBaseItem.ts#L31)
 
 This class is used to create a canvas element to add into a Pixi Application.
 You can use [()](../interfaces/CanvasManagerInterface.md#add) to add this element into the application.
@@ -51,7 +51,7 @@ export class CanvasExample extends Container implements CanvasBaseItem<Memory> {
 
 > **new CanvasBaseItem**\<`T2`\>(...`_options`): `CanvasBaseItem`\<`T2`\>
 
-Defined in: [src/canvas/classes/CanvasBaseItem.ts:32](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/classes/CanvasBaseItem.ts#L32)
+Defined in: [src/canvas/classes/CanvasBaseItem.ts:32](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/classes/CanvasBaseItem.ts#L32)
 
 #### Parameters
 
@@ -69,7 +69,7 @@ Defined in: [src/canvas/classes/CanvasBaseItem.ts:32](https://github.com/DRincs-
 
 > **pixivnId**: `string` = `"canvas_element_id_not_set"`
 
-Defined in: [src/canvas/classes/CanvasBaseItem.ts:56](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/classes/CanvasBaseItem.ts#L56)
+Defined in: [src/canvas/classes/CanvasBaseItem.ts:56](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/classes/CanvasBaseItem.ts#L56)
 
 Get the id of the canvas element. This variable is used in the system to get the canvas element by id
 
@@ -81,7 +81,7 @@ Get the id of the canvas element. This variable is used in the system to get the
 
 > **get** **memory**(): `T2`
 
-Defined in: [src/canvas/classes/CanvasBaseItem.ts:37](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/classes/CanvasBaseItem.ts#L37)
+Defined in: [src/canvas/classes/CanvasBaseItem.ts:37](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/classes/CanvasBaseItem.ts#L37)
 
 This method return the memory of the canvas element.
 
@@ -99,7 +99,7 @@ when the method is not overridden in the subclass.
 
 > **setMemory**(`_value`): `void` \| `Promise`\<`void`\>
 
-Defined in: [src/canvas/classes/CanvasBaseItem.ts:47](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/classes/CanvasBaseItem.ts#L47)
+Defined in: [src/canvas/classes/CanvasBaseItem.ts:47](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/classes/CanvasBaseItem.ts#L47)
 
 This method set the memory of the canvas element.
 

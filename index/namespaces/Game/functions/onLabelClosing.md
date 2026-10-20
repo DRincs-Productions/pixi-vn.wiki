@@ -8,7 +8,7 @@
 
 > **onLabelClosing**(`value`): `void`
 
-Defined in: [src/index.ts:472](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/index.ts#L472)
+Defined in: [src/index.ts:439](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/index.ts#L439)
 
 Is a function that will be executed every time the current label is about to close because it
 naturally ran out of steps and control is returning to the label that called it.

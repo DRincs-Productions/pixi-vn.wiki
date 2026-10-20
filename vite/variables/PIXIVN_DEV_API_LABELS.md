@@ -8,7 +8,7 @@
 
 > `const` **PIXIVN\_DEV\_API\_LABELS**: `"/__pixi-vn/labels"` = `"/__pixi-vn/labels"`
 
-Defined in: [src/vite/costants.ts:5](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/vite/costants.ts#L5)
+Defined in: [src/vite/costants.ts:5](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/vite/costants.ts#L5)
 
 ## Const
 

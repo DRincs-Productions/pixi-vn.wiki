@@ -8,7 +8,7 @@
 
 > **diffMaybeOffloaded**(`before`, `after`): `Promise`\<`Difference`[]\>
 
-Defined in: [src/worker/offload.ts:32](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/worker/offload.ts#L32)
+Defined in: [src/worker/offload.ts:32](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/worker/offload.ts#L32)
 
 Computes the difference between `before` and `after`, via the registered game worker if
 available, falling back to the main thread otherwise. Mirrors

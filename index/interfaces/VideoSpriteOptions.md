@@ -6,7 +6,7 @@
 
 # Interface: VideoSpriteOptions
 
-Defined in: [src/canvas/interfaces/canvas-options.ts:23](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/interfaces/canvas-options.ts#L23)
+Defined in: [src/canvas/interfaces/canvas-options.ts:23](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/canvas-options.ts#L23)
 
 ## Extends
 
@@ -227,7 +227,7 @@ container.accessibleType = 'button'; // or 'link', 'checkbox', etc.
 
 > `optional` **align?**: `number` \| `Partial`\<`PointData`\>
 
-Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:13](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/components/AdditionalPositionsExtension.ts#L13)
+Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:13](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/components/AdditionalPositionsExtension.ts#L13)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -235,7 +235,7 @@ For example:
 - if you set align to 0, the left end and a top end of the element will be in the left end and top end of the canvas.
 - if you set align to 1, the right end and a bottom end of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The PixiContainer.pivot field does not affect the alignment.
+**Important:** The [PixiContainer.pivot](../classes/VideoSprite.md#pivot) field does not affect the alignment.
 
 #### Inherited from
 
@@ -272,7 +272,7 @@ new Container({ alpha: 1 }); // Fully opaque
 
 #### Inherited from
 
-[`ImageContainerMemory`](ImageContainerMemory.md).[`alpha`](ImageContainerMemory.md#alpha)
+[`ContainerMemory`](ContainerMemory.md).[`alpha`](ContainerMemory.md#alpha)
 
 ***
 
@@ -329,7 +329,7 @@ new Container({ angle: 90 }); // Rotate 90 degrees
 
 #### Inherited from
 
-[`ImageContainerMemory`](ImageContainerMemory.md).[`angle`](ImageContainerMemory.md#angle)
+[`ContainerMemory`](ContainerMemory.md).[`angle`](ContainerMemory.md#angle)
 
 ***
 
@@ -381,7 +381,7 @@ new Container({ blendMode: 'screen' }); // Screen blend
 
 #### Inherited from
 
-[`ImageContainerMemory`](ImageContainerMemory.md).[`blendMode`](ImageContainerMemory.md#blendmode)
+[`ContainerMemory`](ContainerMemory.md).[`blendMode`](ContainerMemory.md#blendmode)
 
 ***
 
@@ -409,7 +409,7 @@ const container = new Container({
 
 #### Inherited from
 
-[`ImageContainerMemory`](ImageContainerMemory.md).[`boundsArea`](ImageContainerMemory.md#boundsarea)
+[`ContainerMemory`](ContainerMemory.md).[`boundsArea`](ContainerMemory.md#boundsarea)
 
 ***
 
@@ -594,7 +594,7 @@ null
 
 > `optional` **currentTime?**: `number`
 
-Defined in: [src/canvas/interfaces/canvas-options.ts:26](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/interfaces/canvas-options.ts#L26)
+Defined in: [src/canvas/interfaces/canvas-options.ts:26](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/canvas-options.ts#L26)
 
 ***
 
@@ -881,7 +881,7 @@ Container#isRenderGroup
 
 #### Inherited from
 
-[`ImageContainerMemory`](ImageContainerMemory.md).[`isRenderGroup`](ImageContainerMemory.md#isrendergroup)
+[`ContainerMemory`](ContainerMemory.md).[`isRenderGroup`](ContainerMemory.md#isrendergroup)
 
 ***
 
@@ -909,7 +909,7 @@ null
 
 > `optional` **loop?**: `boolean`
 
-Defined in: [src/canvas/interfaces/canvas-options.ts:24](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/interfaces/canvas-options.ts#L24)
+Defined in: [src/canvas/interfaces/canvas-options.ts:24](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/canvas-options.ts#L24)
 
 ***
 
@@ -2324,7 +2324,7 @@ This represents the parent-child relationship in the display tree.
 
 > `optional` **paused?**: `boolean`
 
-Defined in: [src/canvas/interfaces/canvas-options.ts:25](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/interfaces/canvas-options.ts#L25)
+Defined in: [src/canvas/interfaces/canvas-options.ts:25](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/canvas-options.ts#L25)
 
 ***
 
@@ -2332,15 +2332,15 @@ Defined in: [src/canvas/interfaces/canvas-options.ts:25](https://github.com/DRin
 
 > `optional` **percentagePosition?**: `number` \| `Partial`\<`PointData`\>
 
-Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:43](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/components/AdditionalPositionsExtension.ts#L43)
+Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:43](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/components/AdditionalPositionsExtension.ts#L43)
 
 is a way to set the position of the element in the canvas calculated in percentage.
-For example, if you set the PixiContainer.pivot to 0.5, and:
+For example, if you set the [PixiContainer.pivot](../classes/VideoSprite.md#pivot) to 0.5, and:
 - if you set percentagePosition to 0.5, the element will be in the center of the canvas.
 - If you set percentagePosition to 0, the center of the element will be in the left end and top end of the canvas.
 - If you set percentagePosition to 1, the center of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The PixiContainer.pivot field does affect the percentagePosition.
+**Important:** The [PixiContainer.pivot](../classes/VideoSprite.md#pivot) field does affect the percentagePosition.
 
 #### Inherited from
 
@@ -2352,15 +2352,15 @@ For example, if you set the PixiContainer.pivot to 0.5, and:
 
 > `optional` **percentageX?**: `number`
 
-Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:53](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/components/AdditionalPositionsExtension.ts#L53)
+Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:53](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/components/AdditionalPositionsExtension.ts#L53)
 
 is a way to set the position of the element in the canvas calculated in percentage.
-For example, if you set the PixiContainer.pivot to 0.5, and:
+For example, if you set the [PixiContainer.pivot](../classes/VideoSprite.md#pivot) to 0.5, and:
 - if you set percentagePosition to 0.5, the element will be in the center of the canvas.
 - If you set percentagePosition to 0, the center of the element will be in the left end and top end of the canvas.
 - If you set percentagePosition to 1, the center of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The PixiContainer.pivot field does affect the percentagePosition.
+**Important:** The [PixiContainer.pivot](../classes/VideoSprite.md#pivot) field does affect the percentagePosition.
 
 #### Inherited from
 
@@ -2372,15 +2372,15 @@ For example, if you set the PixiContainer.pivot to 0.5, and:
 
 > `optional` **percentageY?**: `number`
 
-Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:63](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/components/AdditionalPositionsExtension.ts#L63)
+Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:63](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/components/AdditionalPositionsExtension.ts#L63)
 
 is a way to set the position of the element in the canvas calculated in percentage.
-For example, if you set the PixiContainer.pivot to 0.5, and:
+For example, if you set the [PixiContainer.pivot](../classes/VideoSprite.md#pivot) to 0.5, and:
 - if you set percentagePosition to 0.5, the element will be in the center of the canvas.
 - If you set percentagePosition to 0, the center of the element will be in the left end and top end of the canvas.
 - If you set percentagePosition to 1, the center of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The PixiContainer.pivot field does affect the percentagePosition.
+**Important:** The [PixiContainer.pivot](../classes/VideoSprite.md#pivot) field does affect the percentagePosition.
 
 #### Inherited from
 
@@ -2409,7 +2409,7 @@ new Container({ pivot: { x: 150, y: 150 } }); // Set pivot to (150, 150)
 
 #### Inherited from
 
-[`ImageContainerMemory`](ImageContainerMemory.md).[`pivot`](ImageContainerMemory.md#pivot)
+[`ContainerMemory`](ContainerMemory.md).[`pivot`](ContainerMemory.md#pivot)
 
 ***
 
@@ -2430,7 +2430,7 @@ new Container({ position: { x: 150, y: 150 } }); // Set position to (150, 150)
 
 #### Inherited from
 
-[`ImageContainerMemory`](ImageContainerMemory.md).[`position`](ImageContainerMemory.md#position)
+[`ContainerMemory`](ContainerMemory.md).[`position`](ContainerMemory.md#position)
 
 ***
 
@@ -2463,7 +2463,7 @@ true
 
 #### Inherited from
 
-[`ImageContainerMemory`](ImageContainerMemory.md).[`renderable`](ImageContainerMemory.md#renderable)
+[`ContainerMemory`](ContainerMemory.md).[`renderable`](ContainerMemory.md#renderable)
 
 ***
 
@@ -2487,7 +2487,7 @@ new Container({ rotation: Math.PI / 2 }); // Rotate 90 degrees
 
 #### Inherited from
 
-[`ImageContainerMemory`](ImageContainerMemory.md).[`rotation`](ImageContainerMemory.md#rotation)
+[`ContainerMemory`](ContainerMemory.md).[`rotation`](ContainerMemory.md#rotation)
 
 ***
 
@@ -2541,7 +2541,7 @@ new Container({ scale: { x: 1.5, y: 1.5 } }); // Scale by 1.5x
 
 #### Inherited from
 
-[`ImageContainerMemory`](ImageContainerMemory.md).[`scale`](ImageContainerMemory.md#scale)
+[`ContainerMemory`](ContainerMemory.md).[`scale`](ContainerMemory.md#scale)
 
 ***
 
@@ -2591,7 +2591,7 @@ new Container({ skew: { x: 0.1, y: 0.2 } }); // Skew by 0.1 radians on x and 0.2
 
 #### Inherited from
 
-[`ImageContainerMemory`](ImageContainerMemory.md).[`skew`](ImageContainerMemory.md#skew)
+[`ContainerMemory`](ContainerMemory.md).[`skew`](ContainerMemory.md#skew)
 
 ***
 
@@ -2782,7 +2782,7 @@ true
 
 #### Inherited from
 
-[`ImageContainerMemory`](ImageContainerMemory.md).[`visible`](ImageContainerMemory.md#visible)
+[`ContainerMemory`](ContainerMemory.md).[`visible`](ContainerMemory.md#visible)
 
 ***
 
@@ -2830,7 +2830,7 @@ new Container({ x: 100 }); // Set x position to 100
 
 #### Inherited from
 
-[`ImageContainerMemory`](ImageContainerMemory.md).[`x`](ImageContainerMemory.md#x)
+[`ContainerMemory`](ContainerMemory.md).[`x`](ContainerMemory.md#x)
 
 ***
 
@@ -2838,7 +2838,7 @@ new Container({ x: 100 }); // Set x position to 100
 
 > `optional` **xAlign?**: `number`
 
-Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:23](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/components/AdditionalPositionsExtension.ts#L23)
+Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:23](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/components/AdditionalPositionsExtension.ts#L23)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -2846,7 +2846,7 @@ For example:
 - if you set align to 0, the left end and a top end of the element will be in the left end and top end of the canvas.
 - if you set align to 1, the right end and a bottom end of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The PixiContainer.pivot field does not affect the alignment.
+**Important:** The [PixiContainer.pivot](../classes/VideoSprite.md#pivot) field does not affect the alignment.
 
 #### Inherited from
 
@@ -2872,7 +2872,7 @@ new Container({ y: 200 }); // Set y position to 200
 
 #### Inherited from
 
-[`ImageContainerMemory`](ImageContainerMemory.md).[`y`](ImageContainerMemory.md#y)
+[`ContainerMemory`](ContainerMemory.md).[`y`](ContainerMemory.md#y)
 
 ***
 
@@ -2880,7 +2880,7 @@ new Container({ y: 200 }); // Set y position to 200
 
 > `optional` **yAlign?**: `number`
 
-Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:33](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/components/AdditionalPositionsExtension.ts#L33)
+Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:33](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/components/AdditionalPositionsExtension.ts#L33)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -2888,7 +2888,7 @@ For example:
 - if you set align to 0, the left end and a top end of the element will be in the left end and top end of the canvas.
 - if you set align to 1, the right end and a bottom end of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The PixiContainer.pivot field does not affect the alignment.
+**Important:** The [PixiContainer.pivot](../classes/VideoSprite.md#pivot) field does not affect the alignment.
 
 #### Inherited from
 

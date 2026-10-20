@@ -4,41 +4,37 @@
 
 [@drincs/pixi-vn](../../modules.md) / [index](../index.md) / CanvasTickersInterface
 
-# ~~Interface: CanvasTickersInterface~~
+# Interface: CanvasTickersInterface
 
-Defined in: [src/tickers/interfaces/TickersInterface.ts:6](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/tickers/interfaces/TickersInterface.ts#L6)
-
-## Deprecated
-
-Use `TickersInterface` from `@drincs/pixi-vn` instead.
+Defined in: [src/canvas/interfaces/CanvasTickersInterface.ts:3](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasTickersInterface.ts#L3)
 
 ## Properties
 
-### ~~currentTickers~~
+### currentTickers
 
 > `readonly` **currentTickers**: `Map`\<`string`, [`TickerInfo`](TickerInfo.md)\<`any`\>\>
 
-Defined in: [src/tickers/interfaces/TickersInterface.ts:17](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/tickers/interfaces/TickersInterface.ts#L17)
+Defined in: [src/canvas/interfaces/CanvasTickersInterface.ts:14](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasTickersInterface.ts#L14)
 
 Currently tickers that are running.
 
 ***
 
-### ~~currentTickersSteps~~
+### currentTickersSteps
 
 > `readonly` **currentTickersSteps**: `Map`\<`string`, `Map`\<`string`, [`TickersSequence`](TickersSequence.md)\>\>
 
-Defined in: [src/tickers/interfaces/TickersInterface.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/tickers/interfaces/TickersInterface.ts#L21)
+Defined in: [src/canvas/interfaces/CanvasTickersInterface.ts:18](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasTickersInterface.ts#L18)
 
 The steps of the tickers
 
 ## Methods
 
-### ~~add()~~
+### add()
 
 > **add**\<`TArgs`\>(`canvasElementAlias`, `ticker`): `string` \| `undefined`
 
-Defined in: [src/tickers/interfaces/TickersInterface.ts:41](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/tickers/interfaces/TickersInterface.ts#L41)
+Defined in: [src/canvas/interfaces/CanvasTickersInterface.ts:38](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasTickersInterface.ts#L38)
 
 Run a ticker. You can run multiple add with the same alias and different tickerClasses.
 If you run a ticker with the same alias and tickerClass, the old ticker will be removed.
@@ -73,7 +69,7 @@ The id of the ticker that was added.
 #### Example
 
 ```ts
-tickers.add("alien", new RotateTicker({ speed: 0.2 }))
+canvas.tickers.add("alien", new RotateTicker({ speed: 0.2 }))
 ```
 
 ***
@@ -82,7 +78,7 @@ tickers.add("alien", new RotateTicker({ speed: 0.2 }))
 
 > **addSequence**(`alias`, `steps`, `currentStepNumber?`): `string` \| `undefined`
 
-Defined in: [src/tickers/interfaces/TickersInterface.ts:60](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/tickers/interfaces/TickersInterface.ts#L60)
+Defined in: [src/canvas/interfaces/CanvasTickersInterface.ts:57](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasTickersInterface.ts#L57)
 
 Run a sequence of tickers.
 
@@ -115,7 +111,7 @@ The id of tickers.
 #### Example
 
 ```ts
-tickers.addSequence("alien", [
+canvas.tickers.addSequence("alien", [
     new RotateTicker({ speed: 0.1, clockwise: true }, 2), // runs for 2 seconds
     new RotateTicker({ speed: 0.2, clockwise: false }, 2),
 ])
@@ -125,11 +121,11 @@ tickers.addSequence("alien", [
 
 ***
 
-### ~~completeOnStepEnd()~~
+### completeOnStepEnd()
 
 > **completeOnStepEnd**(`step`): `void`
 
-Defined in: [src/tickers/interfaces/TickersInterface.ts:142](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/tickers/interfaces/TickersInterface.ts#L142)
+Defined in: [src/canvas/interfaces/CanvasTickersInterface.ts:139](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasTickersInterface.ts#L139)
 
 Add a ticker that must be completed before the next step.
 This method is used for example into a transition between scenes.
@@ -158,11 +154,11 @@ The id of the step.
 
 ***
 
-### ~~find()~~
+### find()
 
 > **find**\<`TArgs`\>(`tickerId`, `args?`): [`Ticker`](Ticker.md)\<`TArgs`\> \| `undefined`
 
-Defined in: [src/tickers/interfaces/TickersInterface.ts:28](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/tickers/interfaces/TickersInterface.ts#L28)
+Defined in: [src/canvas/interfaces/CanvasTickersInterface.ts:25](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasTickersInterface.ts#L25)
 
 Find a ticker by its id.
 
@@ -194,11 +190,11 @@ The ticker if found, undefined otherwise.
 
 ***
 
-### ~~forceCompletion()~~
+### forceCompletion()
 
 > **forceCompletion**(`id`, `alias?`): `Promise`\<`void`\>
 
-Defined in: [src/tickers/interfaces/TickersInterface.ts:158](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/tickers/interfaces/TickersInterface.ts#L158)
+Defined in: [src/canvas/interfaces/CanvasTickersInterface.ts:155](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasTickersInterface.ts#L155)
 
 This method force the completion of the tickers that are running.
 This funcions is called in the next step.
@@ -223,11 +219,11 @@ The alias of the sequence of tickers.
 
 ***
 
-### ~~isPaused()~~
+### isPaused()
 
 > **isPaused**(`alias`, `tickerId?`): `boolean`
 
-Defined in: [src/tickers/interfaces/TickersInterface.ts:136](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/tickers/interfaces/TickersInterface.ts#L136)
+Defined in: [src/canvas/interfaces/CanvasTickersInterface.ts:133](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasTickersInterface.ts#L133)
 
 Check if a ticker is paused.
 
@@ -253,11 +249,11 @@ If the ticker is paused.
 
 ***
 
-### ~~onComplete()~~
+### onComplete()
 
 > **onComplete**(`tickerId`, `options`): `void`
 
-Defined in: [src/tickers/interfaces/TickersInterface.ts:159](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/tickers/interfaces/TickersInterface.ts#L159)
+Defined in: [src/canvas/interfaces/CanvasTickersInterface.ts:156](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasTickersInterface.ts#L156)
 
 #### Parameters
 
@@ -293,11 +289,11 @@ Defined in: [src/tickers/interfaces/TickersInterface.ts:159](https://github.com/
 
 ***
 
-### ~~pause()~~
+### pause()
 
 > **pause**(`filters`): `string`[]
 
-Defined in: [src/tickers/interfaces/TickersInterface.ts:90](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/tickers/interfaces/TickersInterface.ts#L90)
+Defined in: [src/canvas/interfaces/CanvasTickersInterface.ts:87](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasTickersInterface.ts#L87)
 
 Pause a ticker. If a paused ticker have a time to be removed, it will be removed after the time.
 
@@ -350,11 +346,11 @@ The ids of the paused tickers.
 
 ***
 
-### ~~remove()~~
+### remove()
 
 > **remove**(`tickerId`): `void`
 
-Defined in: [src/tickers/interfaces/TickersInterface.ts:84](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/tickers/interfaces/TickersInterface.ts#L84)
+Defined in: [src/canvas/interfaces/CanvasTickersInterface.ts:81](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasTickersInterface.ts#L81)
 
 Remove a ticker by the id.
 
@@ -372,11 +368,11 @@ The id or an array of ids of the ticker to be removed.
 
 ***
 
-### ~~removeAll()~~
+### removeAll()
 
 > **removeAll**(): `void`
 
-Defined in: [src/tickers/interfaces/TickersInterface.ts:79](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/tickers/interfaces/TickersInterface.ts#L79)
+Defined in: [src/canvas/interfaces/CanvasTickersInterface.ts:76](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasTickersInterface.ts#L76)
 
 Remove all tickers from the canvas.
 
@@ -386,11 +382,11 @@ Remove all tickers from the canvas.
 
 ***
 
-### ~~resume()~~
+### resume()
 
 > **resume**(`filters`): `void`
 
-Defined in: [src/tickers/interfaces/TickersInterface.ts:114](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/tickers/interfaces/TickersInterface.ts#L114)
+Defined in: [src/canvas/interfaces/CanvasTickersInterface.ts:111](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasTickersInterface.ts#L111)
 
 Resume a ticker.
 
@@ -435,11 +431,11 @@ The id of the ticker to be resumed. If provided, only this ticker will be resume
 
 ***
 
-### ~~transfer()~~
+### transfer()
 
 > **transfer**(`oldAlias`, `newAlias`, `mode?`): `void`
 
-Defined in: [src/tickers/interfaces/TickersInterface.ts:13](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/tickers/interfaces/TickersInterface.ts#L13)
+Defined in: [src/canvas/interfaces/CanvasTickersInterface.ts:10](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasTickersInterface.ts#L10)
 
 Transfer the tickers from an old alias to a new alias.
 
@@ -469,11 +465,11 @@ If "move", the old alias will be removed from the ticker. If "duplicate", the ol
 
 ***
 
-### ~~unlinkComponent()~~
+### unlinkComponent()
 
 > **unlinkComponent**(`alias`, `ticker?`): `void`
 
-Defined in: [src/tickers/interfaces/TickersInterface.ts:75](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/tickers/interfaces/TickersInterface.ts#L75)
+Defined in: [src/canvas/interfaces/CanvasTickersInterface.ts:72](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/interfaces/CanvasTickersInterface.ts#L72)
 
 Remove a connection between a canvas element and a ticker.
 And remove the ticker if there is no canvas element connected to it.
@@ -499,5 +495,5 @@ The ticker class to be removed.
 #### Example
 
 ```ts
-tickers.unlinkComponent("alien", RotateTicker)
+canvas.tickers.unlinkComponent("alien", RotateTicker)
 ```

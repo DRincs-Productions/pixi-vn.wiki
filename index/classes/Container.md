@@ -6,7 +6,7 @@
 
 # Class: Container\<C, Memory\>
 
-Defined in: [src/canvas/components/Container.ts:42](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/components/Container.ts#L42)
+Defined in: [src/canvas/components/Container.ts:42](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/components/Container.ts#L42)
 
 This class is a extension of the [PIXI.Container class](https://pixijs.com/8.x/examples/basic/container), it has the same properties and methods,
 but it has the ability to be saved and loaded by the Pixi’VN library.
@@ -57,7 +57,7 @@ but it has the ability to be saved and loaded by the Pixi’VN library.
 
 > **new Container**\<`C`, `Memory`\>(`options?`): `Container`\<`C`, `Memory`\>
 
-Defined in: [src/canvas/components/Container.ts:53](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/components/Container.ts#L53)
+Defined in: [src/canvas/components/Container.ts:53](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/components/Container.ts#L53)
 
 #### Parameters
 
@@ -930,7 +930,7 @@ container.filterArea = new Rectangle(
 
 #### See
 
- - [Container#filters](VideoSprite.md#filters) For applying filters
+ - [Container#filters](#filters) For applying filters
  - [Rectangle](../variables/Rectangle.md) For area definition
 
 #### Inherited from
@@ -1490,7 +1490,7 @@ null
 
 > `readonly` **onEventsHandlers**: [`OnEventsHandlers`](../interfaces/OnEventsHandlers.md) = `{}`
 
-Defined in: [src/canvas/components/Container.ts:93](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/components/Container.ts#L93)
+Defined in: [src/canvas/components/Container.ts:93](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/components/Container.ts#L93)
 
 ListenerExtension
 
@@ -2819,7 +2819,7 @@ If it belongs to a RenderLayer, it will be rendered from the RenderLayer's posit
 
 > `readonly` **pixivnId**: `string` = `CANVAS_CONTAINER_ID`
 
-Defined in: [src/canvas/components/Container.ts:68](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/components/Container.ts#L68)
+Defined in: [src/canvas/components/Container.ts:68](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/components/Container.ts#L68)
 
 Get the id of the canvas element. This variable is used in the system to get the canvas element by id
 
@@ -3098,7 +3098,7 @@ Defined in: node\_modules/eventemitter3/index.d.ts:9
 
 > **get** **align**(): `number` \| `Partial`\<`PointData`\>
 
-Defined in: [src/canvas/components/Container.ts:160](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/components/Container.ts#L160)
+Defined in: [src/canvas/components/Container.ts:160](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/components/Container.ts#L160)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -3106,7 +3106,7 @@ For example:
 - if you set align to 0, the left end and a top end of the element will be in the left end and top end of the canvas.
 - if you set align to 1, the right end and a bottom end of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The PixiContainer.pivot field does not affect the alignment.
+**Important:** The [PixiContainer.pivot](VideoSprite.md#pivot) field does not affect the alignment.
 
 ##### Returns
 
@@ -3116,7 +3116,7 @@ For example:
 
 > **set** **align**(`value`): `void`
 
-Defined in: [src/canvas/components/Container.ts:148](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/components/Container.ts#L148)
+Defined in: [src/canvas/components/Container.ts:148](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/components/Container.ts#L148)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -3124,7 +3124,7 @@ For example:
 - if you set align to 0, the left end and a top end of the element will be in the left end and top end of the canvas.
 - if you set align to 1, the right end and a bottom end of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The PixiContainer.pivot field does not affect the alignment.
+**Important:** The [PixiContainer.pivot](VideoSprite.md#pivot) field does not affect the alignment.
 
 ##### Parameters
 
@@ -3142,7 +3142,7 @@ For example:
 - if you set align to 0, the left end and a top end of the element will be in the left end and top end of the canvas.
 - if you set align to 1, the right end and a bottom end of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The PixiContainer.pivot field does not affect the alignment.
+**Important:** The [PixiContainer.pivot](VideoSprite.md#pivot) field does not affect the alignment.
 
 #### Implementation of
 
@@ -3218,7 +3218,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1226
 
 > **get** **anchor**(): `PointData`
 
-Defined in: [src/canvas/components/Container.ts:119](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/components/Container.ts#L119)
+Defined in: [src/canvas/components/Container.ts:119](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/components/Container.ts#L119)
 
 The anchor sets the origin point of the imageContainer. The default value is taken from the [Texture](../variables/Texture.md)
 and passed to the constructor.
@@ -3248,7 +3248,7 @@ imageContainer.anchor = 0.5;
 
 > **set** **anchor**(`value`): `void`
 
-Defined in: [src/canvas/components/Container.ts:124](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/components/Container.ts#L124)
+Defined in: [src/canvas/components/Container.ts:124](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/components/Container.ts#L124)
 
 The anchor sets the origin point of the imageContainer. The default value is taken from the [Texture](../variables/Texture.md)
 and passed to the constructor.
@@ -3616,7 +3616,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:888
 
 > **get** **memory**(): `Memory`
 
-Defined in: [src/canvas/components/Container.ts:69](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/components/Container.ts#L69)
+Defined in: [src/canvas/components/Container.ts:69](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/components/Container.ts#L69)
 
 This method return the memory of the canvas element.
 
@@ -3690,15 +3690,15 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1088
 
 > **get** **percentagePosition**(): `number` \| `Partial`\<`PointData`\>
 
-Defined in: [src/canvas/components/Container.ts:231](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/components/Container.ts#L231)
+Defined in: [src/canvas/components/Container.ts:231](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/components/Container.ts#L231)
 
 is a way to set the position of the element in the canvas calculated in percentage.
-For example, if you set the PixiContainer.pivot to 0.5, and:
+For example, if you set the [PixiContainer.pivot](VideoSprite.md#pivot) to 0.5, and:
 - if you set percentagePosition to 0.5, the element will be in the center of the canvas.
 - If you set percentagePosition to 0, the center of the element will be in the left end and top end of the canvas.
 - If you set percentagePosition to 1, the center of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The PixiContainer.pivot field does affect the percentagePosition.
+**Important:** The [PixiContainer.pivot](VideoSprite.md#pivot) field does affect the percentagePosition.
 
 ##### Returns
 
@@ -3708,15 +3708,15 @@ For example, if you set the PixiContainer.pivot to 0.5, and:
 
 > **set** **percentagePosition**(`value`): `void`
 
-Defined in: [src/canvas/components/Container.ts:219](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/components/Container.ts#L219)
+Defined in: [src/canvas/components/Container.ts:219](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/components/Container.ts#L219)
 
 is a way to set the position of the element in the canvas calculated in percentage.
-For example, if you set the PixiContainer.pivot to 0.5, and:
+For example, if you set the [PixiContainer.pivot](VideoSprite.md#pivot) to 0.5, and:
 - if you set percentagePosition to 0.5, the element will be in the center of the canvas.
 - If you set percentagePosition to 0, the center of the element will be in the left end and top end of the canvas.
 - If you set percentagePosition to 1, the center of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The PixiContainer.pivot field does affect the percentagePosition.
+**Important:** The [PixiContainer.pivot](VideoSprite.md#pivot) field does affect the percentagePosition.
 
 ##### Parameters
 
@@ -3729,12 +3729,12 @@ For example, if you set the PixiContainer.pivot to 0.5, and:
 `void`
 
 is a way to set the position of the element in the canvas calculated in percentage.
-For example, if you set the PixiContainer.pivot to 0.5, and:
+For example, if you set the [PixiContainer.pivot](VideoSprite.md#pivot) to 0.5, and:
 - if you set percentagePosition to 0.5, the element will be in the center of the canvas.
 - If you set percentagePosition to 0, the center of the element will be in the left end and top end of the canvas.
 - If you set percentagePosition to 1, the center of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The PixiContainer.pivot field does affect the percentagePosition.
+**Important:** The [PixiContainer.pivot](VideoSprite.md#pivot) field does affect the percentagePosition.
 
 #### Implementation of
 
@@ -3748,15 +3748,15 @@ For example, if you set the PixiContainer.pivot to 0.5, and:
 
 > **get** **percentageX**(): `number`
 
-Defined in: [src/canvas/components/Container.ts:245](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/components/Container.ts#L245)
+Defined in: [src/canvas/components/Container.ts:245](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/components/Container.ts#L245)
 
 is a way to set the position of the element in the canvas calculated in percentage.
-For example, if you set the PixiContainer.pivot to 0.5, and:
+For example, if you set the [PixiContainer.pivot](VideoSprite.md#pivot) to 0.5, and:
 - if you set percentagePosition to 0.5, the element will be in the center of the canvas.
 - If you set percentagePosition to 0, the center of the element will be in the left end and top end of the canvas.
 - If you set percentagePosition to 1, the center of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The PixiContainer.pivot field does affect the percentagePosition.
+**Important:** The [PixiContainer.pivot](VideoSprite.md#pivot) field does affect the percentagePosition.
 
 ##### Returns
 
@@ -3766,15 +3766,15 @@ For example, if you set the PixiContainer.pivot to 0.5, and:
 
 > **set** **percentageX**(`_value`): `void`
 
-Defined in: [src/canvas/components/Container.ts:237](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/components/Container.ts#L237)
+Defined in: [src/canvas/components/Container.ts:237](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/components/Container.ts#L237)
 
 is a way to set the position of the element in the canvas calculated in percentage.
-For example, if you set the PixiContainer.pivot to 0.5, and:
+For example, if you set the [PixiContainer.pivot](VideoSprite.md#pivot) to 0.5, and:
 - if you set percentagePosition to 0.5, the element will be in the center of the canvas.
 - If you set percentagePosition to 0, the center of the element will be in the left end and top end of the canvas.
 - If you set percentagePosition to 1, the center of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The PixiContainer.pivot field does affect the percentagePosition.
+**Important:** The [PixiContainer.pivot](VideoSprite.md#pivot) field does affect the percentagePosition.
 
 ##### Parameters
 
@@ -3787,12 +3787,12 @@ For example, if you set the PixiContainer.pivot to 0.5, and:
 `void`
 
 is a way to set the position of the element in the canvas calculated in percentage.
-For example, if you set the PixiContainer.pivot to 0.5, and:
+For example, if you set the [PixiContainer.pivot](VideoSprite.md#pivot) to 0.5, and:
 - if you set percentagePosition to 0.5, the element will be in the center of the canvas.
 - If you set percentagePosition to 0, the center of the element will be in the left end and top end of the canvas.
 - If you set percentagePosition to 1, the center of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The PixiContainer.pivot field does affect the percentagePosition.
+**Important:** The [PixiContainer.pivot](VideoSprite.md#pivot) field does affect the percentagePosition.
 
 #### Implementation of
 
@@ -3806,15 +3806,15 @@ For example, if you set the PixiContainer.pivot to 0.5, and:
 
 > **get** **percentageY**(): `number`
 
-Defined in: [src/canvas/components/Container.ts:256](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/components/Container.ts#L256)
+Defined in: [src/canvas/components/Container.ts:256](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/components/Container.ts#L256)
 
 is a way to set the position of the element in the canvas calculated in percentage.
-For example, if you set the PixiContainer.pivot to 0.5, and:
+For example, if you set the [PixiContainer.pivot](VideoSprite.md#pivot) to 0.5, and:
 - if you set percentagePosition to 0.5, the element will be in the center of the canvas.
 - If you set percentagePosition to 0, the center of the element will be in the left end and top end of the canvas.
 - If you set percentagePosition to 1, the center of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The PixiContainer.pivot field does affect the percentagePosition.
+**Important:** The [PixiContainer.pivot](VideoSprite.md#pivot) field does affect the percentagePosition.
 
 ##### Returns
 
@@ -3824,15 +3824,15 @@ For example, if you set the PixiContainer.pivot to 0.5, and:
 
 > **set** **percentageY**(`_value`): `void`
 
-Defined in: [src/canvas/components/Container.ts:248](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/components/Container.ts#L248)
+Defined in: [src/canvas/components/Container.ts:248](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/components/Container.ts#L248)
 
 is a way to set the position of the element in the canvas calculated in percentage.
-For example, if you set the PixiContainer.pivot to 0.5, and:
+For example, if you set the [PixiContainer.pivot](VideoSprite.md#pivot) to 0.5, and:
 - if you set percentagePosition to 0.5, the element will be in the center of the canvas.
 - If you set percentagePosition to 0, the center of the element will be in the left end and top end of the canvas.
 - If you set percentagePosition to 1, the center of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The PixiContainer.pivot field does affect the percentagePosition.
+**Important:** The [PixiContainer.pivot](VideoSprite.md#pivot) field does affect the percentagePosition.
 
 ##### Parameters
 
@@ -3845,12 +3845,12 @@ For example, if you set the PixiContainer.pivot to 0.5, and:
 `void`
 
 is a way to set the position of the element in the canvas calculated in percentage.
-For example, if you set the PixiContainer.pivot to 0.5, and:
+For example, if you set the [PixiContainer.pivot](VideoSprite.md#pivot) to 0.5, and:
 - if you set percentagePosition to 0.5, the element will be in the center of the canvas.
 - If you set percentagePosition to 0, the center of the element will be in the left end and top end of the canvas.
 - If you set percentagePosition to 1, the center of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The PixiContainer.pivot field does affect the percentagePosition.
+**Important:** The [PixiContainer.pivot](VideoSprite.md#pivot) field does affect the percentagePosition.
 
 #### Implementation of
 
@@ -3864,7 +3864,7 @@ For example, if you set the PixiContainer.pivot to 0.5, and:
 
 > **get** **pivot**(): `ObservablePoint`
 
-Defined in: [src/canvas/components/Container.ts:137](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/components/Container.ts#L137)
+Defined in: [src/canvas/components/Container.ts:137](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/components/Container.ts#L137)
 
 The center of rotation, scaling, and skewing for this display object in its local space.
 The `position` is the projection of `pivot` in the parent's local space.
@@ -3891,7 +3891,7 @@ container.rotation = Math.PI; // Rotates around center
 
 > **set** **pivot**(`value`): `void`
 
-Defined in: [src/canvas/components/Container.ts:140](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/components/Container.ts#L140)
+Defined in: [src/canvas/components/Container.ts:140](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/components/Container.ts#L140)
 
 The center of rotation, scaling, and skewing for this display object in its local space.
 The `position` is the projection of `pivot` in the parent's local space.
@@ -3932,7 +3932,7 @@ container.rotation = Math.PI; // Rotates around center
 
 > **get** **position**(): `ObservablePoint`
 
-Defined in: [src/canvas/components/Container.ts:323](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/components/Container.ts#L323)
+Defined in: [src/canvas/components/Container.ts:323](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/components/Container.ts#L323)
 
 The coordinate of the object relative to the local coordinates of the parent.
 
@@ -3958,7 +3958,7 @@ container.position = { x: 50, y: 75 };
 
 > **set** **position**(`value`): `void`
 
-Defined in: [src/canvas/components/Container.ts:326](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/components/Container.ts#L326)
+Defined in: [src/canvas/components/Container.ts:326](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/components/Container.ts#L326)
 
 The coordinate of the object relative to the local coordinates of the parent.
 
@@ -3998,7 +3998,7 @@ container.position = { x: 50, y: 75 };
 
 > **get** **positionInfo**(): `object`
 
-Defined in: [src/canvas/components/Container.ts:267](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/components/Container.ts#L267)
+Defined in: [src/canvas/components/Container.ts:267](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/components/Container.ts#L267)
 
 ##### Returns
 
@@ -4020,7 +4020,7 @@ Defined in: [src/canvas/components/Container.ts:267](https://github.com/DRincs-P
 
 > **set** **positionInfo**(`value`): `void`
 
-Defined in: [src/canvas/components/Container.ts:277](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/components/Container.ts#L277)
+Defined in: [src/canvas/components/Container.ts:277](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/components/Container.ts#L277)
 
 ##### Parameters
 
@@ -4054,7 +4054,7 @@ Defined in: [src/canvas/components/Container.ts:277](https://github.com/DRincs-P
 
 > **get** **positionType**(): `"pixel"` \| `"percentage"` \| `"align"`
 
-Defined in: [src/canvas/components/Container.ts:259](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/components/Container.ts#L259)
+Defined in: [src/canvas/components/Container.ts:259](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/components/Container.ts#L259)
 
 ##### Returns
 
@@ -4512,7 +4512,7 @@ console.log(`World position: (${worldPos.tx}, ${worldPos.ty})`);
 
 > **get** **x**(): `number`
 
-Defined in: [src/canvas/components/Container.ts:331](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/components/Container.ts#L331)
+Defined in: [src/canvas/components/Container.ts:331](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/components/Container.ts#L331)
 
 The position of the container on the x axis relative to the local coordinates of the parent.
 
@@ -4533,7 +4533,7 @@ container.x = 100;
 
 > **set** **x**(`value`): `void`
 
-Defined in: [src/canvas/components/Container.ts:334](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/components/Container.ts#L334)
+Defined in: [src/canvas/components/Container.ts:334](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/components/Container.ts#L334)
 
 The position of the container on the x axis relative to the local coordinates of the parent.
 
@@ -4568,7 +4568,7 @@ container.x = 100;
 
 > **get** **xAlign**(): `number`
 
-Defined in: [src/canvas/components/Container.ts:188](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/components/Container.ts#L188)
+Defined in: [src/canvas/components/Container.ts:188](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/components/Container.ts#L188)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -4576,7 +4576,7 @@ For example:
 - if you set align to 0, the left end and a top end of the element will be in the left end and top end of the canvas.
 - if you set align to 1, the right end and a bottom end of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The PixiContainer.pivot field does not affect the alignment.
+**Important:** The [PixiContainer.pivot](VideoSprite.md#pivot) field does not affect the alignment.
 
 ##### Returns
 
@@ -4586,7 +4586,7 @@ For example:
 
 > **set** **xAlign**(`value`): `void`
 
-Defined in: [src/canvas/components/Container.ts:180](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/components/Container.ts#L180)
+Defined in: [src/canvas/components/Container.ts:180](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/components/Container.ts#L180)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -4594,7 +4594,7 @@ For example:
 - if you set align to 0, the left end and a top end of the element will be in the left end and top end of the canvas.
 - if you set align to 1, the right end and a bottom end of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The PixiContainer.pivot field does not affect the alignment.
+**Important:** The [PixiContainer.pivot](VideoSprite.md#pivot) field does not affect the alignment.
 
 ##### Parameters
 
@@ -4612,7 +4612,7 @@ For example:
 - if you set align to 0, the left end and a top end of the element will be in the left end and top end of the canvas.
 - if you set align to 1, the right end and a bottom end of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The PixiContainer.pivot field does not affect the alignment.
+**Important:** The [PixiContainer.pivot](VideoSprite.md#pivot) field does not affect the alignment.
 
 #### Implementation of
 
@@ -4626,7 +4626,7 @@ For example:
 
 > **get** **y**(): `number`
 
-Defined in: [src/canvas/components/Container.ts:339](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/components/Container.ts#L339)
+Defined in: [src/canvas/components/Container.ts:339](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/components/Container.ts#L339)
 
 The position of the container on the y axis relative to the local coordinates of the parent.
 
@@ -4647,7 +4647,7 @@ container.y = 200;
 
 > **set** **y**(`value`): `void`
 
-Defined in: [src/canvas/components/Container.ts:342](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/components/Container.ts#L342)
+Defined in: [src/canvas/components/Container.ts:342](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/components/Container.ts#L342)
 
 The position of the container on the y axis relative to the local coordinates of the parent.
 
@@ -4682,7 +4682,7 @@ container.y = 200;
 
 > **get** **yAlign**(): `number`
 
-Defined in: [src/canvas/components/Container.ts:207](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/components/Container.ts#L207)
+Defined in: [src/canvas/components/Container.ts:207](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/components/Container.ts#L207)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -4690,7 +4690,7 @@ For example:
 - if you set align to 0, the left end and a top end of the element will be in the left end and top end of the canvas.
 - if you set align to 1, the right end and a bottom end of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The PixiContainer.pivot field does not affect the alignment.
+**Important:** The [PixiContainer.pivot](VideoSprite.md#pivot) field does not affect the alignment.
 
 ##### Returns
 
@@ -4700,7 +4700,7 @@ For example:
 
 > **set** **yAlign**(`value`): `void`
 
-Defined in: [src/canvas/components/Container.ts:199](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/components/Container.ts#L199)
+Defined in: [src/canvas/components/Container.ts:199](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/components/Container.ts#L199)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -4708,7 +4708,7 @@ For example:
 - if you set align to 0, the left end and a top end of the element will be in the left end and top end of the canvas.
 - if you set align to 1, the right end and a bottom end of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The PixiContainer.pivot field does not affect the alignment.
+**Important:** The [PixiContainer.pivot](VideoSprite.md#pivot) field does not affect the alignment.
 
 ##### Parameters
 
@@ -4726,7 +4726,7 @@ For example:
 - if you set align to 0, the left end and a top end of the element will be in the left end and top end of the canvas.
 - if you set align to 1, the right end and a bottom end of the element will be in the right end and bottom end of the canvas.
 
-**Important:** The PixiContainer.pivot field does not affect the alignment.
+**Important:** The [PixiContainer.pivot](VideoSprite.md#pivot) field does not affect the alignment.
 
 #### Implementation of
 
@@ -5967,7 +5967,7 @@ container.getSize(reuseSize);
 
 > `protected` **importChildren**(`value`): `Promise`\<`void`\>
 
-Defined in: [src/canvas/components/Container.ts:83](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/components/Container.ts#L83)
+Defined in: [src/canvas/components/Container.ts:83](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/components/Container.ts#L83)
 
 #### Parameters
 
@@ -6079,7 +6079,7 @@ Defined in: node\_modules/eventemitter3/index.d.ts:69
 
 > **on**\<`T`\>(`event`, `fn`, `context?`): `this`
 
-Defined in: [src/canvas/components/Container.ts:94](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/components/Container.ts#L94)
+Defined in: [src/canvas/components/Container.ts:94](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/components/Container.ts#L94)
 
 Add a listener for a given event.
 
@@ -6159,7 +6159,7 @@ Add a one-time listener for a given event.
 
 > `protected` **reloadAnchor**(): `void`
 
-Defined in: [src/canvas/components/Container.ts:132](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/components/Container.ts#L132)
+Defined in: [src/canvas/components/Container.ts:132](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/components/Container.ts#L132)
 
 #### Returns
 
@@ -6171,7 +6171,7 @@ Defined in: [src/canvas/components/Container.ts:132](https://github.com/DRincs-P
 
 > `protected` **reloadPosition**(): `void`
 
-Defined in: [src/canvas/components/Container.ts:286](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/components/Container.ts#L286)
+Defined in: [src/canvas/components/Container.ts:286](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/components/Container.ts#L286)
 
 #### Returns
 
@@ -6864,7 +6864,7 @@ sprite.setMask({ mask: null });
 
 > **setMemory**(`value`): `Promise`\<`void`\>
 
-Defined in: [src/canvas/components/Container.ts:77](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/components/Container.ts#L77)
+Defined in: [src/canvas/components/Container.ts:77](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/components/Container.ts#L77)
 
 This method set the memory of the canvas element.
 

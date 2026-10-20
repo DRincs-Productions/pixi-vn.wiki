@@ -4,11 +4,14 @@
 
 [@drincs/pixi-vn](../../modules.md) / [index](../index.md) / moveIn
 
-# ~~Function: moveIn()~~
+# Function: moveIn()
 
 > **moveIn**(`alias`, `component?`, `props?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
 
-Defined in: [src/canvas/functions/canvas-transition.ts:120](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/functions/canvas-transition.ts#L120)
+Defined in: [src/canvas/functions/canvas-transition.ts:344](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/functions/canvas-transition.ts#L344)
+
+Show a image in the canvas with a move effect. The image is moved from outside the canvas to the x and y position of the image.
+If there is a/more ticker(s) with the same alias, then the ticker(s) is/are paused.
 
 ## Parameters
 
@@ -16,22 +19,30 @@ Defined in: [src/canvas/functions/canvas-transition.ts:120](https://github.com/D
 
 `string`
 
+The unique alias of the image. You can use this alias to refer to this image
+
 ### component?
 
 `TComponent`
+
+The imageUrl, array of imageUrl or the canvas component. If imageUrl is a video, then the [VideoSprite](../classes/VideoSprite.md) is added to the canvas.
+If imageUrl is an array, then the [ImageContainer](../classes/ImageContainer.md) is added to the canvas.
+If you don't provide the component, then the alias is used as the url.
 
 ### props?
 
 [`MoveInOutProps`](../interfaces/MoveInOutProps.md) & `object` = `{}`
 
+The properties of the effect
+
 ### priority?
 
 `UPDATE_PRIORITY`
+
+The priority of the effect
 
 ## Returns
 
 `Promise`\<`string`[] \| `undefined`\>
 
-## Deprecated
-
-Use `transitions.moveIn` instead.
+A promise that contains the ids of the tickers that are used in the effect. The promise is resolved when the image is loaded.

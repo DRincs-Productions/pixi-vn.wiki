@@ -8,7 +8,7 @@
 
 > **GameWorkerHandler** = (`payload`) => `unknown` \| `Promise`\<`unknown`\>
 
-Defined in: [src/worker/GameWorkerHandlerRegistry.ts:1](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/worker/GameWorkerHandlerRegistry.ts#L1)
+Defined in: [src/worker/GameWorkerHandlerRegistry.ts:1](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/worker/GameWorkerHandlerRegistry.ts#L1)
 
 ## Parameters
 
