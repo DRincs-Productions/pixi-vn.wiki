@@ -8,7 +8,7 @@
 
 > `const` **canvas**: [`CanvasManagerInterface`](../interfaces/CanvasManagerInterface.md)
 
-Defined in: [src/canvas/index.ts:150](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/index.ts#L150)
+Defined in: [src/canvas/index.ts:150](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/index.ts#L150)
 
 The global canvas manager instance. It handles the PixiJS application, the canvas elements
 (images, videos, text, containers), tickers, transitions, and the canvas state used for save/restore.

@@ -6,7 +6,7 @@
 
 # Interface: AudioChannelInterface
 
-Defined in: [src/sound/interfaces/AudioChannelInterface.ts:5](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/sound/interfaces/AudioChannelInterface.ts#L5)
+Defined in: [src/sound/interfaces/AudioChannelInterface.ts:5](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/sound/interfaces/AudioChannelInterface.ts#L5)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/sound/interfaces/AudioChannelInterface.ts:5](https://github.com
 
 > `readonly` **alias**: `string`
 
-Defined in: [src/sound/interfaces/AudioChannelInterface.ts:9](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/sound/interfaces/AudioChannelInterface.ts#L9)
+Defined in: [src/sound/interfaces/AudioChannelInterface.ts:9](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/sound/interfaces/AudioChannelInterface.ts#L9)
 
 The alias of the audio channel. This is used to reference the channel when playing sounds. The alias must be unique among all channels.
 
@@ -24,7 +24,7 @@ The alias of the audio channel. This is used to reference the channel when playi
 
 > `readonly` **background**: `boolean`
 
-Defined in: [src/sound/interfaces/AudioChannelInterface.ts:54](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/sound/interfaces/AudioChannelInterface.ts#L54)
+Defined in: [src/sound/interfaces/AudioChannelInterface.ts:54](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/sound/interfaces/AudioChannelInterface.ts#L54)
 
 Whether this channel is a background channel.
 Background channels are special channels. Unlike normal channels, media connected to a background channel does not stop when a scene changes, but continues to play in the background.
@@ -35,7 +35,7 @@ Background channels are special channels. Unlike normal channels, media connecte
 
 > `readonly` **mediaInstances**: [`MediaInterface`](MediaInterface.md)[]
 
-Defined in: [src/sound/interfaces/AudioChannelInterface.ts:49](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/sound/interfaces/AudioChannelInterface.ts#L49)
+Defined in: [src/sound/interfaces/AudioChannelInterface.ts:49](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/sound/interfaces/AudioChannelInterface.ts#L49)
 
 The MediaInstances currently playing through this channel. This is read-only and cannot be modified directly. Use the play method to add new MediaInstances to this channel.
 
@@ -45,7 +45,7 @@ The MediaInstances currently playing through this channel. This is read-only and
 
 > **muted**: `boolean`
 
-Defined in: [src/sound/interfaces/AudioChannelInterface.ts:45](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/sound/interfaces/AudioChannelInterface.ts#L45)
+Defined in: [src/sound/interfaces/AudioChannelInterface.ts:45](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/sound/interfaces/AudioChannelInterface.ts#L45)
 
 Whether the audio channel is muted. This is combined with the muted state of each sound played through this channel.
 
@@ -55,7 +55,7 @@ Whether the audio channel is muted. This is combined with the muted state of eac
 
 > **pan**: `number`
 
-Defined in: [src/sound/interfaces/AudioChannelInterface.ts:37](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/sound/interfaces/AudioChannelInterface.ts#L37)
+Defined in: [src/sound/interfaces/AudioChannelInterface.ts:37](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/sound/interfaces/AudioChannelInterface.ts#L37)
 
 The stereo pan position for this channel in the range [-1, 1].
 -1 is full left, 0 is centre, 1 is full right.
@@ -66,7 +66,7 @@ The stereo pan position for this channel in the range [-1, 1].
 
 > `readonly` **panParam**: `Param`\<`"audioRange"`\>
 
-Defined in: [src/sound/interfaces/AudioChannelInterface.ts:141](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/sound/interfaces/AudioChannelInterface.ts#L141)
+Defined in: [src/sound/interfaces/AudioChannelInterface.ts:141](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/sound/interfaces/AudioChannelInterface.ts#L141)
 
 **Advanced** — the raw `Tone.Param<"audioRange">` for this channel's
 stereo pan position.
@@ -96,7 +96,7 @@ channel.panParam.rampTo(0, 2);
 
 > **volume**: `number`
 
-Defined in: [src/sound/interfaces/AudioChannelInterface.ts:41](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/sound/interfaces/AudioChannelInterface.ts#L41)
+Defined in: [src/sound/interfaces/AudioChannelInterface.ts:41](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/sound/interfaces/AudioChannelInterface.ts#L41)
 
 The volume of the audio channel, between 0 and 1. This is multiplied with the volume of each sound played through this channel.
 
@@ -106,7 +106,7 @@ The volume of the audio channel, between 0 and 1. This is multiplied with the vo
 
 > `readonly` **volumeParam**: `Param`\<`"decibels"`\>
 
-Defined in: [src/sound/interfaces/AudioChannelInterface.ts:118](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/sound/interfaces/AudioChannelInterface.ts#L118)
+Defined in: [src/sound/interfaces/AudioChannelInterface.ts:118](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/sound/interfaces/AudioChannelInterface.ts#L118)
 
 **Advanced** — the raw `Tone.Param<"decibels">` for this channel's volume.
 
@@ -135,7 +135,7 @@ channel.volumeParam.rampTo(-Infinity, 2);
 
 > **chain**(...`nodes`): `this`
 
-Defined in: [src/sound/interfaces/AudioChannelInterface.ts:96](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/sound/interfaces/AudioChannelInterface.ts#L96)
+Defined in: [src/sound/interfaces/AudioChannelInterface.ts:96](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/sound/interfaces/AudioChannelInterface.ts#L96)
 
 Useful for inserting channel-wide audio effects such as reverb, delay or EQ.
 
@@ -175,7 +175,7 @@ channel.chain(reverb);
 
 > **pauseAll**(): `this`
 
-Defined in: [src/sound/interfaces/AudioChannelInterface.ts:64](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/sound/interfaces/AudioChannelInterface.ts#L64)
+Defined in: [src/sound/interfaces/AudioChannelInterface.ts:64](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/sound/interfaces/AudioChannelInterface.ts#L64)
 
 Pauses any playing sounds.
 
@@ -193,7 +193,7 @@ Instance for chaining.
 
 > **play**(`alias`, `options?`): `Promise`\<[`MediaInterface`](MediaInterface.md)\>
 
-Defined in: [src/sound/interfaces/AudioChannelInterface.ts:18](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/sound/interfaces/AudioChannelInterface.ts#L18)
+Defined in: [src/sound/interfaces/AudioChannelInterface.ts:18](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/sound/interfaces/AudioChannelInterface.ts#L18)
 
 Plays a sound.
 
@@ -223,7 +223,7 @@ The sound instance,
 
 > **play**(`mediaAlias`, `soundAlias`, `options?`): `Promise`\<[`MediaInterface`](MediaInterface.md)\>
 
-Defined in: [src/sound/interfaces/AudioChannelInterface.ts:28](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/sound/interfaces/AudioChannelInterface.ts#L28)
+Defined in: [src/sound/interfaces/AudioChannelInterface.ts:28](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/sound/interfaces/AudioChannelInterface.ts#L28)
 
 Plays a sound.
 
@@ -261,7 +261,7 @@ The sound instance,
 
 > **resumeAll**(): `this`
 
-Defined in: [src/sound/interfaces/AudioChannelInterface.ts:69](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/sound/interfaces/AudioChannelInterface.ts#L69)
+Defined in: [src/sound/interfaces/AudioChannelInterface.ts:69](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/sound/interfaces/AudioChannelInterface.ts#L69)
 
 Resumes any sounds.
 
@@ -277,7 +277,7 @@ Instance for chaining.
 
 > **stopAll**(): `this`
 
-Defined in: [src/sound/interfaces/AudioChannelInterface.ts:59](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/sound/interfaces/AudioChannelInterface.ts#L59)
+Defined in: [src/sound/interfaces/AudioChannelInterface.ts:59](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/sound/interfaces/AudioChannelInterface.ts#L59)
 
 Stops all media currently playing through this channel.
 
@@ -293,7 +293,7 @@ Instance for chaining.
 
 > **toggleMuteAll**(): `boolean`
 
-Defined in: [src/sound/interfaces/AudioChannelInterface.ts:74](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/sound/interfaces/AudioChannelInterface.ts#L74)
+Defined in: [src/sound/interfaces/AudioChannelInterface.ts:74](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/sound/interfaces/AudioChannelInterface.ts#L74)
 
 Toggle muted property for all sounds.
 

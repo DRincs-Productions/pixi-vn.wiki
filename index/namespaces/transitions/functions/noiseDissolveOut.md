@@ -8,7 +8,7 @@
 
 > **noiseDissolveOut**(`alias`, `props?`, `priority?`): `string`[] \| `undefined`
 
-Defined in: [src/canvas/functions/canvas-transition.ts:3000](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/functions/canvas-transition.ts#L3000)
+Defined in: [src/canvas/functions/canvas-transition.ts:3000](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/functions/canvas-transition.ts#L3000)
 
 Remove a image from the canvas with a noise dissolve: the image disappears in noise-shaped
 blotches and is then removed. See [noiseDissolveIn](noiseDissolveIn.md) and [NoiseDissolveInOutProps](../../../interfaces/NoiseDissolveInOutProps.md).

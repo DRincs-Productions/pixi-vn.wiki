@@ -8,7 +8,7 @@
 
 > **glitchEffect**(`alias`, `options?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
 
-Defined in: [src/canvas/functions/canvas-effect.ts:476](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/functions/canvas-effect.ts#L476)
+Defined in: [src/canvas/functions/canvas-effect.ts:476](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/functions/canvas-effect.ts#L476)
 
 Glitch the canvas element: decaying, jittery bursts of digital-corruption slice displacement
 ([GlitchFilter](https://pixijs.io/filters/docs/GlitchFilter.html)) - each burst snaps,

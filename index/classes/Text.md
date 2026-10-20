@@ -6,7 +6,7 @@
 
 # Class: Text
 
-Defined in: [src/canvas/components/Text.ts:34](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/components/Text.ts#L34)
+Defined in: [src/canvas/components/Text.ts:34](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/components/Text.ts#L34)
 
 This class is a extension of the [PIXI.Text class](https://pixijs.com/8.x/examples/text/pixi-text), it has the same properties and methods,
 but it has the ability to be saved and loaded by the Pixi’VN library.
@@ -35,7 +35,7 @@ canvas.add("text", text);
 
 > **new Text**(`options?`): `Text`
 
-Defined in: [src/canvas/components/Text.ts:38](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/components/Text.ts#L38)
+Defined in: [src/canvas/components/Text.ts:38](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/components/Text.ts#L38)
 
 #### Parameters
 
@@ -538,7 +538,7 @@ container.accessiblePointerEvents = 'none'; // or 'auto', 'visiblePainted', etc.
 
 Defined in: node\_modules/pixi.js/lib/accessibility/accessibilityTarget.d.ts:111
 
-Sets the text content of the shadow
+Sets the text content of the shadow div
 
 #### Default
 
@@ -652,7 +652,7 @@ If set to true, the resource will be garbage collected automatically when it is 
 
 > `optional` **autoGenerateMipmaps?**: `boolean`
 
-Defined in: node\_modules/pixi.js/lib/scene/text/Text.d.ts:166
+Defined in: node\_modules/pixi.js/lib/scene/text/Text.d.ts:159
 
 Whether to generate mipmaps for the text texture.
 Improves rendering quality when the text is scaled down.
@@ -1397,7 +1397,7 @@ if (container.isCachedAsTexture) {
 
 > **isInteractive**: () => `boolean`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:1040
+Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:1062
 
 Determines if the container is interactive or not
 
@@ -1667,11 +1667,49 @@ null
 
 ***
 
+### oncontextmenu?
+
+> `optional` **oncontextmenu?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
+
+Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:338
+
+Property-based event handler for the `contextmenu` event.
+Fired when the browser is about to open its context menu over the object, such as on a right click.
+Call `event.preventDefault()` to keep the browser menu closed.
+
+#### Example
+
+```ts
+const sprite = new Sprite(texture);
+sprite.eventMode = 'static';
+
+// Using emitter handler
+sprite.on('contextmenu', (event) => {
+    event.preventDefault();
+});
+// Using property-based handler
+sprite.oncontextmenu = (event) => {
+    event.preventDefault();
+};
+```
+
+#### Default
+
+```ts
+null
+```
+
+#### Inherited from
+
+`PIXI.Text.oncontextmenu`
+
+***
+
 ### onEventsHandlers
 
 > `readonly` **onEventsHandlers**: [`OnEventsHandlers`](../interfaces/OnEventsHandlers.md) = `{}`
 
-Defined in: [src/canvas/components/Text.ts:63](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/components/Text.ts#L63)
+Defined in: [src/canvas/components/Text.ts:63](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/components/Text.ts#L63)
 
 #### Implementation of
 
@@ -1683,7 +1721,7 @@ Defined in: [src/canvas/components/Text.ts:63](https://github.com/DRincs-Product
 
 > `optional` **onglobalmousemove?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:430
+Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:451
 
 Property-based event handler for the `globalmousemove` event.
 
@@ -1731,7 +1769,7 @@ null
 
 > `optional` **onglobalpointermove?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:637
+Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:658
 
 Property-based event handler for the `globalpointermove` event.
 
@@ -1777,7 +1815,7 @@ null
 
 > `optional` **onglobaltouchmove?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:947
+Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:969
 
 Property-based event handler for the `globaltouchmove` event.
 
@@ -1823,7 +1861,7 @@ null
 
 > `optional` **onmousedown?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:339
+Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:360
 
 Property-based event handler for the `mousedown` event.
 Fired when a mouse button is pressed while the pointer is over the object.
@@ -1862,7 +1900,7 @@ null
 
 > `optional` **onmouseenter?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:359
+Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:380
 
 Property-based event handler for the `mouseenter` event.
 Fired when the mouse pointer enters the bounds of the object. Does not bubble.
@@ -1899,7 +1937,7 @@ null
 
 > `optional` **onmouseleave?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:379
+Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:400
 
 Property-based event handler for the `mouseleave` event.
 Fired when the pointer leaves the bounds of the display object. Does not bubble.
@@ -1936,7 +1974,7 @@ null
 
 > `optional` **onmousemove?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:401
+Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:422
 
 Property-based event handler for the `mousemove` event.
 Fired when the pointer moves while over the display object.
@@ -1975,7 +2013,7 @@ null
 
 > `optional` **onmouseout?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:450
+Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:471
 
 Property-based event handler for the `mouseout` event.
 Fired when the pointer moves out of the bounds of the display object.
@@ -2012,7 +2050,7 @@ null
 
 > `optional` **onmouseover?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:470
+Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:491
 
 Property-based event handler for the `mouseover` event.
 Fired when the pointer moves onto the bounds of the display object.
@@ -2049,7 +2087,7 @@ null
 
 > `optional` **onmouseup?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:490
+Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:511
 
 Property-based event handler for the `mouseup` event.
 Fired when a mouse button is released over the display object.
@@ -2086,7 +2124,7 @@ null
 
 > `optional` **onmouseupoutside?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:511
+Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:532
 
 Property-based event handler for the `mouseupoutside` event.
 Fired when a mouse button is released outside the display object that initially
@@ -2124,7 +2162,7 @@ null
 
 > `optional` **onpointercancel?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:531
+Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:552
 
 Property-based event handler for the `pointercancel` event.
 Fired when a pointer device interaction is canceled or lost.
@@ -2161,7 +2199,7 @@ null
 
 > `optional` **onpointerdown?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:551
+Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:572
 
 Property-based event handler for the `pointerdown` event.
 Fired when a pointer device button (mouse, touch, pen, etc.) is pressed.
@@ -2198,7 +2236,7 @@ null
 
 > `optional` **onpointerenter?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:571
+Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:592
 
 Property-based event handler for the `pointerenter` event.
 Fired when a pointer device enters the bounds of the display object. Does not bubble.
@@ -2235,7 +2273,7 @@ null
 
 > `optional` **onpointerleave?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:590
+Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:611
 
 Property-based event handler for the `pointerleave` event.
 Fired when a pointer device leaves the bounds of the display object. Does not bubble.
@@ -2271,7 +2309,7 @@ null
 
 > `optional` **onpointermove?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:610
+Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:631
 
 Property-based event handler for the `pointermove` event.
 Fired when a pointer device moves while over the display object.
@@ -2308,7 +2346,7 @@ null
 
 > `optional` **onpointerout?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:657
+Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:678
 
 Property-based event handler for the `pointerout` event.
 Fired when the pointer moves out of the bounds of the display object.
@@ -2345,7 +2383,7 @@ null
 
 > `optional` **onpointerover?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:677
+Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:698
 
 Property-based event handler for the `pointerover` event.
 Fired when the pointer moves over the bounds of the display object.
@@ -2382,7 +2420,7 @@ null
 
 > `optional` **onpointertap?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:697
+Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:718
 
 Property-based event handler for the `pointertap` event.
 Fired when a pointer device completes a tap action (e.g., touch or mouse click).
@@ -2419,7 +2457,7 @@ null
 
 > `optional` **onpointerup?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:717
+Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:738
 
 Property-based event handler for the `pointerup` event.
 Fired when a pointer device button (mouse, touch, pen, etc.) is released.
@@ -2456,7 +2494,7 @@ null
 
 > `optional` **onpointerupoutside?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:738
+Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:759
 
 Property-based event handler for the `pointerupoutside` event.
 Fired when a pointer device button is released outside the bounds of the display object
@@ -2535,10 +2573,11 @@ Renderer For renderer capabilities
 
 > `optional` **onrightclick?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:758
+Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:780
 
 Property-based event handler for the `rightclick` event.
-Fired when a right-click (context menu) action is performed on the object.
+Fired when the right mouse button is pressed and released on the object.
+To keep the browser's context menu closed, listen for `contextmenu` instead.
 
 #### Example
 
@@ -2572,7 +2611,7 @@ null
 
 > `optional` **onrightdown?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:778
+Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:800
 
 Property-based event handler for the `rightdown` event.
 Fired when a right mouse button is pressed down over the display object.
@@ -2609,7 +2648,7 @@ null
 
 > `optional` **onrightup?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:798
+Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:820
 
 Property-based event handler for the `rightup` event.
 Fired when a right mouse button is released over the display object.
@@ -2646,7 +2685,7 @@ null
 
 > `optional` **onrightupoutside?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:819
+Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:841
 
 Property-based event handler for the `rightupoutside` event.
 Fired when a right mouse button is released outside the bounds of the display object
@@ -2684,7 +2723,7 @@ null
 
 > `optional` **ontap?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:839
+Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:861
 
 Property-based event handler for the `tap` event.
 Fired when a tap action (touch) is completed on the object.
@@ -2721,7 +2760,7 @@ null
 
 > `optional` **ontouchcancel?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:859
+Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:881
 
 Property-based event handler for the `touchcancel` event.
 Fired when a touch interaction is canceled, such as when the touch is interrupted.
@@ -2758,7 +2797,7 @@ null
 
 > `optional` **ontouchend?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:879
+Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:901
 
 Property-based event handler for the `touchend` event.
 Fired when a touch interaction ends, such as when the finger is lifted from the screen.
@@ -2795,7 +2834,7 @@ null
 
 > `optional` **ontouchendoutside?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:900
+Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:922
 
 Property-based event handler for the `touchendoutside` event.
 Fired when a touch interaction ends outside the bounds of the display object
@@ -2833,7 +2872,7 @@ null
 
 > `optional` **ontouchmove?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:920
+Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:942
 
 Property-based event handler for the `touchmove` event.
 Fired when a touch interaction moves while over the display object.
@@ -2870,7 +2909,7 @@ null
 
 > `optional` **ontouchstart?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:967
+Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:989
 
 Property-based event handler for the `touchstart` event.
 Fired when a touch interaction starts, such as when a finger touches the screen.
@@ -2907,7 +2946,7 @@ null
 
 > `optional` **onwheel?**: `FederatedEventHandler`\<`FederatedWheelEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:989
+Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:1011
 
 Property-based event handler for the `wheel` event.
 Fired when the mouse wheel is scrolled while over the display object.
@@ -2997,7 +3036,7 @@ If it belongs to a RenderLayer, it will be rendered from the RenderLayer's posit
 
 > `readonly` **pixivnId**: `string` = `CANVAS_TEXT_ID`
 
-Defined in: [src/canvas/components/Text.ts:50](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/components/Text.ts#L50)
+Defined in: [src/canvas/components/Text.ts:50](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/components/Text.ts#L50)
 
 Get the id of the canvas element. This variable is used in the system to get the canvas element by id
 
@@ -3029,7 +3068,7 @@ If this container is is self a render group matrix will be relative to its paren
 
 > `readonly` **renderPipeId**: `string`
 
-Defined in: node\_modules/pixi.js/lib/scene/text/Text.d.ts:151
+Defined in: node\_modules/pixi.js/lib/scene/text/Text.d.ts:145
 
 **`Internal`**
 
@@ -3165,11 +3204,10 @@ sprite.tabIndex = 1;
 
 > `optional` **textureStyle?**: `TextureStyle`
 
-Defined in: node\_modules/pixi.js/lib/scene/text/Text.d.ts:158
+Defined in: node\_modules/pixi.js/lib/scene/text/Text.d.ts:151
 
-Optional texture style to use for the text.
-> [!NOTE] Text is not updated when this property is updated,
-> you must update the text manually by calling `text.onViewUpdate()`
+Optional texture style to use for the text. Only `scaleMode` is read, when a new texture is
+generated for the text (a text, style or resolution change).
 
 #### Advanced
 
@@ -3294,7 +3332,7 @@ Defined in: node\_modules/eventemitter3/index.d.ts:9
 
 > **get** **align**(): `number` \| `Partial`\<`PointData`\>
 
-Defined in: [src/canvas/components/Text.ts:103](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/components/Text.ts#L103)
+Defined in: [src/canvas/components/Text.ts:103](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/components/Text.ts#L103)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -3312,7 +3350,7 @@ For example:
 
 > **set** **align**(`value`): `void`
 
-Defined in: [src/canvas/components/Text.ts:91](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/components/Text.ts#L91)
+Defined in: [src/canvas/components/Text.ts:91](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/components/Text.ts#L91)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -3830,7 +3868,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:888
 
 > **get** **memory**(): [`TextMemory`](../interfaces/TextMemory.md)
 
-Defined in: [src/canvas/components/Text.ts:51](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/components/Text.ts#L51)
+Defined in: [src/canvas/components/Text.ts:51](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/components/Text.ts#L51)
 
 This method return the memory of the canvas element.
 
@@ -3904,7 +3942,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1088
 
 > **get** **percentagePosition**(): `number` \| `Partial`\<`PointData`\>
 
-Defined in: [src/canvas/components/Text.ts:174](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/components/Text.ts#L174)
+Defined in: [src/canvas/components/Text.ts:174](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/components/Text.ts#L174)
 
 is a way to set the position of the element in the canvas calculated in percentage.
 For example, if you set the PixiContainer.pivot to 0.5, and:
@@ -3922,7 +3960,7 @@ For example, if you set the PixiContainer.pivot to 0.5, and:
 
 > **set** **percentagePosition**(`value`): `void`
 
-Defined in: [src/canvas/components/Text.ts:162](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/components/Text.ts#L162)
+Defined in: [src/canvas/components/Text.ts:162](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/components/Text.ts#L162)
 
 is a way to set the position of the element in the canvas calculated in percentage.
 For example, if you set the PixiContainer.pivot to 0.5, and:
@@ -3962,7 +4000,7 @@ For example, if you set the PixiContainer.pivot to 0.5, and:
 
 > **get** **percentageX**(): `number`
 
-Defined in: [src/canvas/components/Text.ts:180](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/components/Text.ts#L180)
+Defined in: [src/canvas/components/Text.ts:180](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/components/Text.ts#L180)
 
 is a way to set the position of the element in the canvas calculated in percentage.
 For example, if you set the PixiContainer.pivot to 0.5, and:
@@ -3980,7 +4018,7 @@ For example, if you set the PixiContainer.pivot to 0.5, and:
 
 > **set** **percentageX**(`_value`): `void`
 
-Defined in: [src/canvas/components/Text.ts:183](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/components/Text.ts#L183)
+Defined in: [src/canvas/components/Text.ts:183](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/components/Text.ts#L183)
 
 is a way to set the position of the element in the canvas calculated in percentage.
 For example, if you set the PixiContainer.pivot to 0.5, and:
@@ -4020,7 +4058,7 @@ For example, if you set the PixiContainer.pivot to 0.5, and:
 
 > **get** **percentageY**(): `number`
 
-Defined in: [src/canvas/components/Text.ts:189](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/components/Text.ts#L189)
+Defined in: [src/canvas/components/Text.ts:189](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/components/Text.ts#L189)
 
 is a way to set the position of the element in the canvas calculated in percentage.
 For example, if you set the PixiContainer.pivot to 0.5, and:
@@ -4038,7 +4076,7 @@ For example, if you set the PixiContainer.pivot to 0.5, and:
 
 > **set** **percentageY**(`_value`): `void`
 
-Defined in: [src/canvas/components/Text.ts:192](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/components/Text.ts#L192)
+Defined in: [src/canvas/components/Text.ts:192](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/components/Text.ts#L192)
 
 is a way to set the position of the element in the canvas calculated in percentage.
 For example, if you set the PixiContainer.pivot to 0.5, and:
@@ -4129,7 +4167,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1024
 
 > **get** **position**(): `ObservablePoint`
 
-Defined in: [src/canvas/components/Text.ts:264](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/components/Text.ts#L264)
+Defined in: [src/canvas/components/Text.ts:264](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/components/Text.ts#L264)
 
 The coordinate of the object relative to the local coordinates of the parent.
 
@@ -4155,7 +4193,7 @@ container.position = { x: 50, y: 75 };
 
 > **set** **position**(`value`): `void`
 
-Defined in: [src/canvas/components/Text.ts:267](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/components/Text.ts#L267)
+Defined in: [src/canvas/components/Text.ts:267](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/components/Text.ts#L267)
 
 The coordinate of the object relative to the local coordinates of the parent.
 
@@ -4195,7 +4233,7 @@ container.position = { x: 50, y: 75 };
 
 > **get** **positionInfo**(): `object`
 
-Defined in: [src/canvas/components/Text.ts:206](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/components/Text.ts#L206)
+Defined in: [src/canvas/components/Text.ts:206](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/components/Text.ts#L206)
 
 ##### Returns
 
@@ -4217,7 +4255,7 @@ Defined in: [src/canvas/components/Text.ts:206](https://github.com/DRincs-Produc
 
 > **set** **positionInfo**(`value`): `void`
 
-Defined in: [src/canvas/components/Text.ts:216](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/components/Text.ts#L216)
+Defined in: [src/canvas/components/Text.ts:216](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/components/Text.ts#L216)
 
 ##### Parameters
 
@@ -4251,7 +4289,7 @@ Defined in: [src/canvas/components/Text.ts:216](https://github.com/DRincs-Produc
 
 > **get** **positionType**(): `"pixel"` \| `"percentage"` \| `"align"`
 
-Defined in: [src/canvas/components/Text.ts:198](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/components/Text.ts#L198)
+Defined in: [src/canvas/components/Text.ts:198](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/components/Text.ts#L198)
 
 ##### Returns
 
@@ -5000,7 +5038,7 @@ console.log(`World position: (${worldPos.tx}, ${worldPos.ty})`);
 
 > **get** **x**(): `number`
 
-Defined in: [src/canvas/components/Text.ts:272](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/components/Text.ts#L272)
+Defined in: [src/canvas/components/Text.ts:272](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/components/Text.ts#L272)
 
 The position of the container on the x axis relative to the local coordinates of the parent.
 
@@ -5021,7 +5059,7 @@ container.x = 100;
 
 > **set** **x**(`value`): `void`
 
-Defined in: [src/canvas/components/Text.ts:275](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/components/Text.ts#L275)
+Defined in: [src/canvas/components/Text.ts:275](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/components/Text.ts#L275)
 
 The position of the container on the x axis relative to the local coordinates of the parent.
 
@@ -5056,7 +5094,7 @@ container.x = 100;
 
 > **get** **xAlign**(): `number`
 
-Defined in: [src/canvas/components/Text.ts:131](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/components/Text.ts#L131)
+Defined in: [src/canvas/components/Text.ts:131](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/components/Text.ts#L131)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -5074,7 +5112,7 @@ For example:
 
 > **set** **xAlign**(`value`): `void`
 
-Defined in: [src/canvas/components/Text.ts:125](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/components/Text.ts#L125)
+Defined in: [src/canvas/components/Text.ts:125](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/components/Text.ts#L125)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -5114,7 +5152,7 @@ For example:
 
 > **get** **y**(): `number`
 
-Defined in: [src/canvas/components/Text.ts:280](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/components/Text.ts#L280)
+Defined in: [src/canvas/components/Text.ts:280](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/components/Text.ts#L280)
 
 The position of the container on the y axis relative to the local coordinates of the parent.
 
@@ -5135,7 +5173,7 @@ container.y = 200;
 
 > **set** **y**(`value`): `void`
 
-Defined in: [src/canvas/components/Text.ts:283](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/components/Text.ts#L283)
+Defined in: [src/canvas/components/Text.ts:283](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/components/Text.ts#L283)
 
 The position of the container on the y axis relative to the local coordinates of the parent.
 
@@ -5170,7 +5208,7 @@ container.y = 200;
 
 > **get** **yAlign**(): `number`
 
-Defined in: [src/canvas/components/Text.ts:149](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/components/Text.ts#L149)
+Defined in: [src/canvas/components/Text.ts:149](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/components/Text.ts#L149)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -5188,7 +5226,7 @@ For example:
 
 > **set** **yAlign**(`value`): `void`
 
-Defined in: [src/canvas/components/Text.ts:143](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/components/Text.ts#L143)
+Defined in: [src/canvas/components/Text.ts:143](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/components/Text.ts#L143)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -5419,7 +5457,7 @@ If index is out of bounds
 
 > **addEventListener**\<`K`\>(`type`, `listener`, `options?`): `void`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:1072
+Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:1094
 
 Unlike `on` or `addListener` which are methods from EventEmitter, `addEventListener`
 seeks to be compatible with the DOM's `addEventListener` with support for options.
@@ -5490,7 +5528,7 @@ button.parent.addEventListener('click', function blockClickOnce(e) {
 
 > **addEventListener**(`type`, `listener`, `options?`): `void`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:1073
+Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:1095
 
 ##### Parameters
 
@@ -5776,7 +5814,7 @@ This will disable the render group for this container.
 
 > **dispatchEvent**(`e`): `boolean`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:1094
+Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:1116
 
 Dispatch the event on this [Container](Container.md) using the event's EventBoundary.
 
@@ -6550,7 +6588,7 @@ keyof ContainerEvents\<ContainerChild\> \| keyof AnyEvent
 
 ### listeners()
 
-> **listeners**\<`T`\>(`event`): (...`args`) => `void`[]
+> **listeners**\<`T`\>(`event`): ((...`args`) => `void`)[]
 
 Defined in: node\_modules/eventemitter3/index.d.ts:20
 
@@ -6570,7 +6608,7 @@ Return the listeners registered for a given event.
 
 #### Returns
 
-(...`args`) => `void`[]
+((...`args`) => `void`)[]
 
 #### Inherited from
 
@@ -6622,7 +6660,7 @@ Defined in: node\_modules/eventemitter3/index.d.ts:69
 
 > **on**\<`T`\>(`event`, `fn`, `context?`): `this`
 
-Defined in: [src/canvas/components/Text.ts:64](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/components/Text.ts#L64)
+Defined in: [src/canvas/components/Text.ts:64](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/components/Text.ts#L64)
 
 Add a listener for a given event.
 
@@ -6720,7 +6758,7 @@ Defined in: node\_modules/pixi.js/lib/scene/text/AbstractText.d.ts:470
 
 > `protected` **reloadPosition**(): `void`
 
-Defined in: [src/canvas/components/Text.ts:225](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/components/Text.ts#L225)
+Defined in: [src/canvas/components/Text.ts:225](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/components/Text.ts#L225)
 
 #### Returns
 
@@ -6932,7 +6970,7 @@ If begin/end indexes are invalid
 
 > **removeEventListener**\<`K`\>(`type`, `listener`, `options?`): `void`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:1082
+Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:1104
 
 Unlike `off` or `removeListener` which are methods from EventEmitter, `removeEventListener`
 seeks to be compatible with the DOM's `removeEventListener` with support for options.
@@ -6976,7 +7014,7 @@ This is required to deregister a capture phase listener.
 
 > **removeEventListener**(`type`, `listener`, `options?`): `void`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:1083
+Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:1105
 
 ##### Parameters
 
@@ -7413,7 +7451,7 @@ sprite.setMask({ mask: null });
 
 > **setMemory**(`value`): `Promise`\<`void`\>
 
-Defined in: [src/canvas/components/Text.ts:59](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/components/Text.ts#L59)
+Defined in: [src/canvas/components/Text.ts:59](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/components/Text.ts#L59)
 
 This method set the memory of the canvas element.
 

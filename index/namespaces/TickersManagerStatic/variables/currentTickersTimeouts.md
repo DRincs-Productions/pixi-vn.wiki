@@ -8,4 +8,4 @@
 
 > `const` **\_currentTickersTimeouts**: `Map`\<`string`, [`TickerTimeoutHistory`](../../../interfaces/TickerTimeoutHistory.md)\>
 
-Defined in: [src/tickers/TickersManagerStatic.ts:44](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/tickers/TickersManagerStatic.ts#L44)
+Defined in: [src/tickers/TickersManagerStatic.ts:44](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/tickers/TickersManagerStatic.ts#L44)

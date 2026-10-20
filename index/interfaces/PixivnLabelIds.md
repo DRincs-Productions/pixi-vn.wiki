@@ -6,7 +6,7 @@
 
 # Interface: PixivnLabelIds
 
-Defined in: [src/narration/types/LabelIdType.ts:26](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/narration/types/LabelIdType.ts#L26)
+Defined in: [src/narration/types/LabelIdType.ts:26](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/narration/types/LabelIdType.ts#L26)
 
 An empty interface that can be augmented via `declare module '@drincs/pixi-vn/narration'`
 to constrain the set of valid label IDs to a known union of string literals.

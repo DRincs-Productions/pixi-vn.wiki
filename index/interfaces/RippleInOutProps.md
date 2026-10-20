@@ -6,7 +6,7 @@
 
 # Interface: RippleInOutProps
 
-Defined in: [src/canvas/interfaces/transition-props.ts:291](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/interfaces/transition-props.ts#L291)
+Defined in: [src/canvas/interfaces/transition-props.ts:291](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/interfaces/transition-props.ts#L291)
 
 Shared options for the filter-based reveal/conceal transitions ([GlitchInOutProps](GlitchInOutProps.md),
 [TwistInOutProps](TwistInOutProps.md), [WarpInOutProps](WarpInOutProps.md), RippleInOutProps,
@@ -22,7 +22,7 @@ Shared options for the filter-based reveal/conceal transitions ([GlitchInOutProp
 
 > `optional` **aliasToRemoveAfter?**: `string` \| `string`[]
 
-Defined in: [src/tickers/types/CommonTickerProps.ts:6](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/tickers/types/CommonTickerProps.ts#L6)
+Defined in: [src/tickers/types/CommonTickerProps.ts:6](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/tickers/types/CommonTickerProps.ts#L6)
 
 An array of strings containing the aliases of the canvas components to remove after the animation completes.
 
@@ -42,7 +42,7 @@ An array of strings containing the aliases of the canvas components to remove af
 
 > `optional` **amplitude?**: `number`
 
-Defined in: [src/canvas/interfaces/transition-props.ts:301](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/interfaces/transition-props.ts#L301)
+Defined in: [src/canvas/interfaces/transition-props.ts:301](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/interfaces/transition-props.ts#L301)
 
 The amplitude of the ripple.
 
@@ -58,7 +58,7 @@ The amplitude of the ripple.
 
 > `optional` **animateOldComponentOut?**: `boolean`
 
-Defined in: [src/canvas/interfaces/transition-props.ts:25](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/interfaces/transition-props.ts#L25)
+Defined in: [src/canvas/interfaces/transition-props.ts:25](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/interfaces/transition-props.ts#L25)
 
 If true, the component being replaced leaves with the matching out animation (`moveOut`, `wipeOut`,
 ...), started at the same time as the in animation. If false, it stays untouched under the new
@@ -139,7 +139,7 @@ default.
 
 > `optional` **completeOnContinue?**: `boolean`
 
-Defined in: [src/canvas/interfaces/transition-props.ts:11](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/interfaces/transition-props.ts#L11)
+Defined in: [src/canvas/interfaces/transition-props.ts:11](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/interfaces/transition-props.ts#L11)
 
 If true, the transition will be completed before the next step.
 For example, if the transition is a dissolve transition, the "alpha" of the texture will be 1 before the next step.
@@ -265,7 +265,7 @@ default.
 
 > `optional` **fadeComponent?**: `boolean`
 
-Defined in: [src/canvas/interfaces/transition-props.ts:235](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/interfaces/transition-props.ts#L235)
+Defined in: [src/canvas/interfaces/transition-props.ts:235](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/interfaces/transition-props.ts#L235)
 
 Whether the component itself also fades in (`xIn`) or out (`xOut`) alongside the filter effect,
 at a quarter of the effect's own duration, mirrored to the start of `xIn` or the end of `xOut`
@@ -395,7 +395,7 @@ A function that receives the automatically-calculated target and returns a new o
 
 > `optional` **origin?**: `Partial`\<`PointData`\>
 
-Defined in: [src/canvas/interfaces/transition-props.ts:296](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/interfaces/transition-props.ts#L296)
+Defined in: [src/canvas/interfaces/transition-props.ts:296](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/interfaces/transition-props.ts#L296)
 
 The point the ripple starts from, normalized to the component's own bounds.
 
@@ -560,7 +560,7 @@ subtrees out of animation (e.g. for E2E screenshot stability).
 
 > `optional` **speed?**: `number`
 
-Defined in: [src/canvas/interfaces/transition-props.ts:312](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/interfaces/transition-props.ts#L312)
+Defined in: [src/canvas/interfaces/transition-props.ts:312](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/interfaces/transition-props.ts#L312)
 
 The speed (pixels-per-second, in the ripple's own time) the ring travels outward. The ring always
 travels until it has left the component; `speed` only shapes the ring.
@@ -658,7 +658,7 @@ Set to `100` by default.
 
 > `optional` **tickerAliasToResume?**: `string` \| `string`[]
 
-Defined in: [src/tickers/types/CommonTickerProps.ts:16](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/tickers/types/CommonTickerProps.ts#L16)
+Defined in: [src/tickers/types/CommonTickerProps.ts:16](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/tickers/types/CommonTickerProps.ts#L16)
 
 If you want to resume tickers that were previously paused, provide the aliases of the canvas components whose tickers should be resumed.
 
@@ -678,7 +678,7 @@ If you want to resume tickers that were previously paused, provide the aliases o
 
 > `optional` **tickerIdToResume?**: `string` \| `string`[]
 
-Defined in: [src/tickers/types/CommonTickerProps.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/tickers/types/CommonTickerProps.ts#L21)
+Defined in: [src/tickers/types/CommonTickerProps.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/tickers/types/CommonTickerProps.ts#L21)
 
 A string containing the ticker ID to resume after the animation completes.
 
@@ -775,7 +775,7 @@ This makes it easier to edit a spring, as well as visually coordinate it with ot
 
 > `optional` **wavelength?**: `number`
 
-Defined in: [src/canvas/interfaces/transition-props.ts:306](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/interfaces/transition-props.ts#L306)
+Defined in: [src/canvas/interfaces/transition-props.ts:306](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/interfaces/transition-props.ts#L306)
 
 The wavelength of the ripple.
 

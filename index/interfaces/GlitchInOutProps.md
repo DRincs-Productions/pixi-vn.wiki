@@ -6,7 +6,7 @@
 
 # Interface: GlitchInOutProps
 
-Defined in: [src/canvas/interfaces/transition-props.ts:237](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/interfaces/transition-props.ts#L237)
+Defined in: [src/canvas/interfaces/transition-props.ts:237](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/interfaces/transition-props.ts#L237)
 
 Shared options for the filter-based reveal/conceal transitions (GlitchInOutProps,
 [TwistInOutProps](TwistInOutProps.md), [WarpInOutProps](WarpInOutProps.md), [RippleInOutProps](RippleInOutProps.md),
@@ -22,7 +22,7 @@ Shared options for the filter-based reveal/conceal transitions (GlitchInOutProps
 
 > `optional` **aliasToRemoveAfter?**: `string` \| `string`[]
 
-Defined in: [src/tickers/types/CommonTickerProps.ts:6](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/tickers/types/CommonTickerProps.ts#L6)
+Defined in: [src/tickers/types/CommonTickerProps.ts:6](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/tickers/types/CommonTickerProps.ts#L6)
 
 An array of strings containing the aliases of the canvas components to remove after the animation completes.
 
@@ -42,7 +42,7 @@ An array of strings containing the aliases of the canvas components to remove af
 
 > `optional` **animateOldComponentOut?**: `boolean`
 
-Defined in: [src/canvas/interfaces/transition-props.ts:25](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/interfaces/transition-props.ts#L25)
+Defined in: [src/canvas/interfaces/transition-props.ts:25](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/interfaces/transition-props.ts#L25)
 
 If true, the component being replaced leaves with the matching out animation (`moveOut`, `wipeOut`,
 ...), started at the same time as the in animation. If false, it stays untouched under the new
@@ -123,7 +123,7 @@ default.
 
 > `optional` **bursts?**: `number`
 
-Defined in: [src/canvas/interfaces/transition-props.ts:247](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/interfaces/transition-props.ts#L247)
+Defined in: [src/canvas/interfaces/transition-props.ts:247](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/interfaces/transition-props.ts#L247)
 
 The number of glitch bursts.
 
@@ -139,7 +139,7 @@ The number of glitch bursts.
 
 > `optional` **completeOnContinue?**: `boolean`
 
-Defined in: [src/canvas/interfaces/transition-props.ts:11](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/interfaces/transition-props.ts#L11)
+Defined in: [src/canvas/interfaces/transition-props.ts:11](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/interfaces/transition-props.ts#L11)
 
 If true, the transition will be completed before the next step.
 For example, if the transition is a dissolve transition, the "alpha" of the texture will be 1 before the next step.
@@ -265,7 +265,7 @@ default.
 
 > `optional` **fadeComponent?**: `boolean`
 
-Defined in: [src/canvas/interfaces/transition-props.ts:235](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/interfaces/transition-props.ts#L235)
+Defined in: [src/canvas/interfaces/transition-props.ts:235](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/interfaces/transition-props.ts#L235)
 
 Whether the component itself also fades in (`xIn`) or out (`xOut`) alongside the filter effect,
 at a quarter of the effect's own duration, mirrored to the start of `xIn` or the end of `xOut`
@@ -528,7 +528,7 @@ value and delta is smaller than `restDelta`. Set to `0.01` by default.
 
 > `optional` **rgbSplit?**: `number`
 
-Defined in: [src/canvas/interfaces/transition-props.ts:258](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/interfaces/transition-props.ts#L258)
+Defined in: [src/canvas/interfaces/transition-props.ts:258](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/interfaces/transition-props.ts#L258)
 
 The peak red/blue channel separation (pixels) layered on top of the slices, following the same
 envelope. `0` disables it.
@@ -561,7 +561,7 @@ subtrees out of animation (e.g. for E2E screenshot stability).
 
 > `optional` **slices?**: `number`
 
-Defined in: [src/canvas/interfaces/transition-props.ts:252](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/interfaces/transition-props.ts#L252)
+Defined in: [src/canvas/interfaces/transition-props.ts:252](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/interfaces/transition-props.ts#L252)
 
 The number of glitch slices.
 
@@ -658,7 +658,7 @@ Set to `100` by default.
 
 > `optional` **strength?**: `number`
 
-Defined in: [src/canvas/interfaces/transition-props.ts:242](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/interfaces/transition-props.ts#L242)
+Defined in: [src/canvas/interfaces/transition-props.ts:242](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/interfaces/transition-props.ts#L242)
 
 The peak slice-displacement (pixels) - the first burst of `glitchIn`, the last of `glitchOut`.
 
@@ -674,7 +674,7 @@ The peak slice-displacement (pixels) - the first burst of `glitchIn`, the last o
 
 > `optional` **tickerAliasToResume?**: `string` \| `string`[]
 
-Defined in: [src/tickers/types/CommonTickerProps.ts:16](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/tickers/types/CommonTickerProps.ts#L16)
+Defined in: [src/tickers/types/CommonTickerProps.ts:16](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/tickers/types/CommonTickerProps.ts#L16)
 
 If you want to resume tickers that were previously paused, provide the aliases of the canvas components whose tickers should be resumed.
 
@@ -694,7 +694,7 @@ If you want to resume tickers that were previously paused, provide the aliases o
 
 > `optional` **tickerIdToResume?**: `string` \| `string`[]
 
-Defined in: [src/tickers/types/CommonTickerProps.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/tickers/types/CommonTickerProps.ts#L21)
+Defined in: [src/tickers/types/CommonTickerProps.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/tickers/types/CommonTickerProps.ts#L21)
 
 A string containing the ticker ID to resume after the animation completes.
 

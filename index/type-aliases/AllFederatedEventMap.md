@@ -8,7 +8,7 @@
 
 > **AllFederatedEventMap** = `FederatedEventMap` & `GlobalFederatedEventMap`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventMap.d.ts:55
+Defined in: node\_modules/pixi.js/lib/events/FederatedEventMap.d.ts:56
 
 The types for the events that can be emitted by a Container
 

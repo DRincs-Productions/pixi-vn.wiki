@@ -6,7 +6,7 @@
 
 # Interface: IrisInOutProps
 
-Defined in: [src/canvas/interfaces/transition-props.ts:102](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/interfaces/transition-props.ts#L102)
+Defined in: [src/canvas/interfaces/transition-props.ts:102](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/interfaces/transition-props.ts#L102)
 
 Shared options for the mask-based reveal/conceal transitions ([WipeInOutProps](WipeInOutProps.md),
 IrisInOutProps, [SplitInOutProps](SplitInOutProps.md)).
@@ -21,7 +21,7 @@ IrisInOutProps, [SplitInOutProps](SplitInOutProps.md)).
 
 > `optional` **aliasToRemoveAfter?**: `string` \| `string`[]
 
-Defined in: [src/tickers/types/CommonTickerProps.ts:6](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/tickers/types/CommonTickerProps.ts#L6)
+Defined in: [src/tickers/types/CommonTickerProps.ts:6](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/tickers/types/CommonTickerProps.ts#L6)
 
 An array of strings containing the aliases of the canvas components to remove after the animation completes.
 
@@ -41,7 +41,7 @@ An array of strings containing the aliases of the canvas components to remove af
 
 > `optional` **animateOldComponentOut?**: `boolean`
 
-Defined in: [src/canvas/interfaces/transition-props.ts:25](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/interfaces/transition-props.ts#L25)
+Defined in: [src/canvas/interfaces/transition-props.ts:25](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/interfaces/transition-props.ts#L25)
 
 If true, the component being replaced leaves with the matching out animation (`moveOut`, `wipeOut`,
 ...), started at the same time as the in animation. If false, it stays untouched under the new
@@ -58,7 +58,7 @@ The default depends on the transition: `false` for `moveIn`/`zoomIn`, `true` for
 
 > `optional` **aspect?**: `number`
 
-Defined in: [src/canvas/interfaces/transition-props.ts:112](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/interfaces/transition-props.ts#L112)
+Defined in: [src/canvas/interfaces/transition-props.ts:112](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/interfaces/transition-props.ts#L112)
 
 The aspect ratio (width / height) of the iris shape. `1` (the default) is a circle.
 
@@ -138,7 +138,7 @@ default.
 
 > `optional` **completeOnContinue?**: `boolean`
 
-Defined in: [src/canvas/interfaces/transition-props.ts:11](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/interfaces/transition-props.ts#L11)
+Defined in: [src/canvas/interfaces/transition-props.ts:11](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/interfaces/transition-props.ts#L11)
 
 If true, the transition will be completed before the next step.
 For example, if the transition is a dissolve transition, the "alpha" of the texture will be 1 before the next step.
@@ -211,7 +211,7 @@ as it allows you to customize the delay per visual state.
 
 > `optional` **direction?**: `"expand"` \| `"contract"`
 
-Defined in: [src/canvas/interfaces/transition-props.ts:119](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/interfaces/transition-props.ts#L119)
+Defined in: [src/canvas/interfaces/transition-props.ts:119](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/interfaces/transition-props.ts#L119)
 
 `"expand"`: the image is seen *through* the circle (`irisIn` grows it, `irisOut` shrinks it).
 `"contract"`: the image is seen *around* the circle, which is a hole (`irisIn` shrinks it until the
@@ -309,7 +309,7 @@ instead of replacing it. Inner keys win.
 
 > `optional` **invert?**: `boolean`
 
-Defined in: [src/canvas/interfaces/transition-props.ts:85](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/interfaces/transition-props.ts#L85)
+Defined in: [src/canvas/interfaces/transition-props.ts:85](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/interfaces/transition-props.ts#L85)
 
 If true, the effect is inverted: a "reveal" mask conceals instead, and vice versa.
 
@@ -416,7 +416,7 @@ A function that receives the automatically-calculated target and returns a new o
 
 > `optional` **origin?**: `Partial`\<`PointData`\>
 
-Defined in: [src/canvas/interfaces/transition-props.ts:107](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/canvas/interfaces/transition-props.ts#L107)
+Defined in: [src/canvas/interfaces/transition-props.ts:107](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/interfaces/transition-props.ts#L107)
 
 The origin of the iris, normalized to the component's own bounds (`0` to `1` on each axis).
 
@@ -662,7 +662,7 @@ Set to `100` by default.
 
 > `optional` **tickerAliasToResume?**: `string` \| `string`[]
 
-Defined in: [src/tickers/types/CommonTickerProps.ts:16](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/tickers/types/CommonTickerProps.ts#L16)
+Defined in: [src/tickers/types/CommonTickerProps.ts:16](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/tickers/types/CommonTickerProps.ts#L16)
 
 If you want to resume tickers that were previously paused, provide the aliases of the canvas components whose tickers should be resumed.
 
@@ -682,7 +682,7 @@ If you want to resume tickers that were previously paused, provide the aliases o
 
 > `optional` **tickerIdToResume?**: `string` \| `string`[]
 
-Defined in: [src/tickers/types/CommonTickerProps.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/662a18eda36f740f0bb32fbcb4d8555e5b32342b/src/tickers/types/CommonTickerProps.ts#L21)
+Defined in: [src/tickers/types/CommonTickerProps.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/tickers/types/CommonTickerProps.ts#L21)
 
 A string containing the ticker ID to resume after the animation completes.
 
