@@ -6,7 +6,7 @@
 
 # Interface: HistoryGameState
 
-Defined in: [src/history/interfaces/HistoryGameState.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/a3053a596d52534859cb1021678da3281872a079/src/history/interfaces/HistoryGameState.ts#L7)
+Defined in: [src/history/interfaces/HistoryGameState.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/history/interfaces/HistoryGameState.ts#L7)
 
 Interface exported step data
 
@@ -16,7 +16,7 @@ Interface exported step data
 
 > **originalStepData**: `GameStepState` \| `undefined`
 
-Defined in: [src/history/interfaces/HistoryGameState.ts:9](https://github.com/DRincs-Productions/pixi-vn/blob/a3053a596d52534859cb1021678da3281872a079/src/history/interfaces/HistoryGameState.ts#L9)
+Defined in: [src/history/interfaces/HistoryGameState.ts:9](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/history/interfaces/HistoryGameState.ts#L9)
 
 ***
 
@@ -24,4 +24,4 @@ Defined in: [src/history/interfaces/HistoryGameState.ts:9](https://github.com/DR
 
 > **stepsHistory**: [`HistoryStep`](HistoryStep.md)[]
 
-Defined in: [src/history/interfaces/HistoryGameState.ts:8](https://github.com/DRincs-Productions/pixi-vn/blob/a3053a596d52534859cb1021678da3281872a079/src/history/interfaces/HistoryGameState.ts#L8)
+Defined in: [src/history/interfaces/HistoryGameState.ts:8](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/history/interfaces/HistoryGameState.ts#L8)

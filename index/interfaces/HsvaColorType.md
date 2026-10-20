@@ -6,7 +6,7 @@
 
 # Interface: HsvaColorType
 
-Defined in: [src/canvas/types/ColorType.ts:22](https://github.com/DRincs-Productions/pixi-vn/blob/a3053a596d52534859cb1021678da3281872a079/src/canvas/types/ColorType.ts#L22)
+Defined in: [src/canvas/types/ColorType.ts:22](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/types/ColorType.ts#L22)
 
 ## Extends
 
@@ -18,7 +18,7 @@ Defined in: [src/canvas/types/ColorType.ts:22](https://github.com/DRincs-Product
 
 > **a**: `number`
 
-Defined in: [src/canvas/types/ColorType.ts:23](https://github.com/DRincs-Productions/pixi-vn/blob/a3053a596d52534859cb1021678da3281872a079/src/canvas/types/ColorType.ts#L23)
+Defined in: [src/canvas/types/ColorType.ts:23](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/types/ColorType.ts#L23)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [src/canvas/types/ColorType.ts:23](https://github.com/DRincs-Product
 
 > **h**: `number`
 
-Defined in: [src/canvas/types/ColorType.ts:18](https://github.com/DRincs-Productions/pixi-vn/blob/a3053a596d52534859cb1021678da3281872a079/src/canvas/types/ColorType.ts#L18)
+Defined in: [src/canvas/types/ColorType.ts:18](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/types/ColorType.ts#L18)
 
 #### Inherited from
 
@@ -38,7 +38,7 @@ Defined in: [src/canvas/types/ColorType.ts:18](https://github.com/DRincs-Product
 
 > **s**: `number`
 
-Defined in: [src/canvas/types/ColorType.ts:19](https://github.com/DRincs-Productions/pixi-vn/blob/a3053a596d52534859cb1021678da3281872a079/src/canvas/types/ColorType.ts#L19)
+Defined in: [src/canvas/types/ColorType.ts:19](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/types/ColorType.ts#L19)
 
 #### Inherited from
 
@@ -50,7 +50,7 @@ Defined in: [src/canvas/types/ColorType.ts:19](https://github.com/DRincs-Product
 
 > **v**: `number`
 
-Defined in: [src/canvas/types/ColorType.ts:20](https://github.com/DRincs-Productions/pixi-vn/blob/a3053a596d52534859cb1021678da3281872a079/src/canvas/types/ColorType.ts#L20)
+Defined in: [src/canvas/types/ColorType.ts:20](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/types/ColorType.ts#L20)
 
 #### Inherited from
 

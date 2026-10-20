@@ -8,7 +8,7 @@
 
 > **drawCanvasErrorHandler**(): [`OnErrorHandler`](../type-aliases/OnErrorHandler.md)
 
-Defined in: [src/canvas/functions/error-handler.ts:12](https://github.com/DRincs-Productions/pixi-vn/blob/a3053a596d52534859cb1021678da3281872a079/src/canvas/functions/error-handler.ts#L12)
+Defined in: [src/canvas/functions/error-handler.ts:12](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/functions/error-handler.ts#L12)
 
 Canvas error handler: when a `PixiError` contains `canvasElementInfo`,
 draw a simple `ErrorGraphics` placeholder on the canvas so the scene

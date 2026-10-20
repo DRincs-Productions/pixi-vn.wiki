@@ -6,7 +6,7 @@
 
 # Interface: NarrationQueriesInterface
 
-Defined in: [src/narration/interfaces/NarrationQueriesInterface.ts:4](https://github.com/DRincs-Productions/pixi-vn/blob/a3053a596d52534859cb1021678da3281872a079/src/narration/interfaces/NarrationQueriesInterface.ts#L4)
+Defined in: [src/narration/interfaces/NarrationQueriesInterface.ts:4](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/narration/interfaces/NarrationQueriesInterface.ts#L4)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/narration/interfaces/NarrationQueriesInterface.ts:4](https://gi
 
 > `readonly` **alreadyCurrentStepMadeChoices**: `number`[] \| `undefined`
 
-Defined in: [src/narration/interfaces/NarrationQueriesInterface.ts:15](https://github.com/DRincs-Productions/pixi-vn/blob/a3053a596d52534859cb1021678da3281872a079/src/narration/interfaces/NarrationQueriesInterface.ts#L15)
+Defined in: [src/narration/interfaces/NarrationQueriesInterface.ts:15](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/narration/interfaces/NarrationQueriesInterface.ts#L15)
 
 Get the choices already made in the current step. **Attention**: if the choice step index is edited or the code of choice step is edited, the result will be wrong.
 
@@ -28,7 +28,7 @@ The choices already made in the current step. If there are no choices, it will r
 
 > `readonly` **isCurrentStepAlreadyOpened**: `boolean`
 
-Defined in: [src/narration/interfaces/NarrationQueriesInterface.ts:20](https://github.com/DRincs-Productions/pixi-vn/blob/a3053a596d52534859cb1021678da3281872a079/src/narration/interfaces/NarrationQueriesInterface.ts#L20)
+Defined in: [src/narration/interfaces/NarrationQueriesInterface.ts:20](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/narration/interfaces/NarrationQueriesInterface.ts#L20)
 
 Check if the current step is already completed.
 
@@ -42,7 +42,7 @@ True if the current step is already completed.
 
 > **isLabelAlreadyCompleted**(`label`): `boolean`
 
-Defined in: [src/narration/interfaces/NarrationQueriesInterface.ts:10](https://github.com/DRincs-Productions/pixi-vn/blob/a3053a596d52534859cb1021678da3281872a079/src/narration/interfaces/NarrationQueriesInterface.ts#L10)
+Defined in: [src/narration/interfaces/NarrationQueriesInterface.ts:10](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/narration/interfaces/NarrationQueriesInterface.ts#L10)
 
 Check if the label is already completed.
 
@@ -66,7 +66,7 @@ True if the label is already completed.
 
 > **timesChoiceMade**(`index`): `number`
 
-Defined in: [src/narration/interfaces/NarrationQueriesInterface.ts:32](https://github.com/DRincs-Productions/pixi-vn/blob/a3053a596d52534859cb1021678da3281872a079/src/narration/interfaces/NarrationQueriesInterface.ts#L32)
+Defined in: [src/narration/interfaces/NarrationQueriesInterface.ts:32](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/narration/interfaces/NarrationQueriesInterface.ts#L32)
 
 Get times a choice has been made in the current step.
 
@@ -90,7 +90,7 @@ The number of times the choice has been made.
 
 > **timesLabelOpened**(`label`): `number`
 
-Defined in: [src/narration/interfaces/NarrationQueriesInterface.ts:26](https://github.com/DRincs-Productions/pixi-vn/blob/a3053a596d52534859cb1021678da3281872a079/src/narration/interfaces/NarrationQueriesInterface.ts#L26)
+Defined in: [src/narration/interfaces/NarrationQueriesInterface.ts:26](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/narration/interfaces/NarrationQueriesInterface.ts#L26)
 
 Get times a label has been opened.
 

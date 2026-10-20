@@ -8,7 +8,7 @@
 
 > **values**(): `SerializableEventHandler`[]
 
-Defined in: [src/canvas/decorators/event-decorator.ts:76](https://github.com/DRincs-Productions/pixi-vn/blob/a3053a596d52534859cb1021678da3281872a079/src/canvas/decorators/event-decorator.ts#L76)
+Defined in: [src/canvas/decorators/event-decorator.ts:76](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/decorators/event-decorator.ts#L76)
 
 Get a list of all events registered.
 

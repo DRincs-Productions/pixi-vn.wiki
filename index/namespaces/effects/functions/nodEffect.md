@@ -8,7 +8,7 @@
 
 > **nodEffect**(`alias`, `options?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
 
-Defined in: [src/canvas/functions/canvas-effect.ts:327](https://github.com/DRincs-Productions/pixi-vn/blob/a3053a596d52534859cb1021678da3281872a079/src/canvas/functions/canvas-effect.ts#L327)
+Defined in: [src/canvas/functions/canvas-effect.ts:327](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/functions/canvas-effect.ts#L327)
 
 Nod the canvas element: a decaying positional oscillation along one axis.
 

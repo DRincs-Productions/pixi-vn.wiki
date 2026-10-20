@@ -8,7 +8,7 @@
 
 > **getVariable**\<`T`\>(`prefix`, `key`): `T` \| `undefined`
 
-Defined in: [src/storage/StorageRegistry.ts:40](https://github.com/DRincs-Productions/pixi-vn/blob/a3053a596d52534859cb1021678da3281872a079/src/storage/StorageRegistry.ts#L40)
+Defined in: [src/storage/StorageRegistry.ts:40](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/storage/StorageRegistry.ts#L40)
 
 ## Type Parameters
 

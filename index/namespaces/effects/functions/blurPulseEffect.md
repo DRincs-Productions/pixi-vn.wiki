@@ -8,7 +8,7 @@
 
 > **blurPulseEffect**(`alias`, `options?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
 
-Defined in: [src/canvas/functions/canvas-effect.ts:709](https://github.com/DRincs-Productions/pixi-vn/blob/a3053a596d52534859cb1021678da3281872a079/src/canvas/functions/canvas-effect.ts#L709)
+Defined in: [src/canvas/functions/canvas-effect.ts:709](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/canvas/functions/canvas-effect.ts#L709)
 
 Pulse a blur on the canvas element: a repeated, decaying blur bump that settles back to no blur
 between and after each pulse ([BlurFilter](https://pixijs.io/filters/docs/BlurFilter.html)).

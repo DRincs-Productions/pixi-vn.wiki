@@ -6,7 +6,7 @@
 
 # Interface: CloseChoiceOptionInterface
 
-Defined in: [src/narration/interfaces/StoredChoiceInterface.ts:18](https://github.com/DRincs-Productions/pixi-vn/blob/a3053a596d52534859cb1021678da3281872a079/src/narration/interfaces/StoredChoiceInterface.ts#L18)
+Defined in: [src/narration/interfaces/StoredChoiceInterface.ts:18](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/narration/interfaces/StoredChoiceInterface.ts#L18)
 
 ## Extends
 
@@ -18,7 +18,7 @@ Defined in: [src/narration/interfaces/StoredChoiceInterface.ts:18](https://githu
 
 > `optional` **autoSelect?**: `boolean`
 
-Defined in: [src/pixi-vn.d.ts:66](https://github.com/DRincs-Productions/pixi-vn/blob/a3053a596d52534859cb1021678da3281872a079/src/pixi-vn.d.ts#L66)
+Defined in: [src/pixi-vn.d.ts:66](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/pixi-vn.d.ts#L66)
 
 If `true` and it is the only choice, it will be selected automatically.
 
@@ -32,7 +32,7 @@ If `true` and it is the only choice, it will be selected automatically.
 
 > `optional` **closeCurrentLabel?**: `boolean`
 
-Defined in: [src/narration/interfaces/StoredChoiceInterface.ts:27](https://github.com/DRincs-Productions/pixi-vn/blob/a3053a596d52534859cb1021678da3281872a079/src/narration/interfaces/StoredChoiceInterface.ts#L27)
+Defined in: [src/narration/interfaces/StoredChoiceInterface.ts:27](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/narration/interfaces/StoredChoiceInterface.ts#L27)
 
 If true, the current label will be closed
 
@@ -42,7 +42,7 @@ If true, the current label will be closed
 
 > `optional` **oneTime?**: `boolean`
 
-Defined in: [src/pixi-vn.d.ts:57](https://github.com/DRincs-Productions/pixi-vn/blob/a3053a596d52534859cb1021678da3281872a079/src/pixi-vn.d.ts#L57)
+Defined in: [src/pixi-vn.d.ts:57](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/pixi-vn.d.ts#L57)
 
 If `true`, the choice can only be made once.
 
@@ -56,7 +56,7 @@ If `true`, the choice can only be made once.
 
 > `optional` **onlyHaveNoChoice?**: `boolean`
 
-Defined in: [src/pixi-vn.d.ts:62](https://github.com/DRincs-Productions/pixi-vn/blob/a3053a596d52534859cb1021678da3281872a079/src/pixi-vn.d.ts#L62)
+Defined in: [src/pixi-vn.d.ts:62](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/pixi-vn.d.ts#L62)
 
 If `true`, the choice is shown only if there are no other choices.
 For example, all choices are one-time choices and they are already selected.
@@ -71,7 +71,7 @@ For example, all choices are one-time choices and they are already selected.
 
 > `optional` **props?**: `any`
 
-Defined in: [src/pixi-vn.d.ts:74](https://github.com/DRincs-Productions/pixi-vn/blob/a3053a596d52534859cb1021678da3281872a079/src/pixi-vn.d.ts#L74)
+Defined in: [src/pixi-vn.d.ts:74](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/pixi-vn.d.ts#L74)
 
 Properties to be passed to the label and olther parameters that you can use when get all the choice menu options.
 
@@ -85,7 +85,7 @@ Properties to be passed to the label and olther parameters that you can use when
 
 > **text**: `string` \| `string`[]
 
-Defined in: [src/pixi-vn.d.ts:45](https://github.com/DRincs-Productions/pixi-vn/blob/a3053a596d52534859cb1021678da3281872a079/src/pixi-vn.d.ts#L45)
+Defined in: [src/pixi-vn.d.ts:45](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/pixi-vn.d.ts#L45)
 
 Text to be displayed in the menu
 
@@ -99,6 +99,6 @@ Text to be displayed in the menu
 
 > **type**: `"close"`
 
-Defined in: [src/narration/interfaces/StoredChoiceInterface.ts:23](https://github.com/DRincs-Productions/pixi-vn/blob/a3053a596d52534859cb1021678da3281872a079/src/narration/interfaces/StoredChoiceInterface.ts#L23)
+Defined in: [src/narration/interfaces/StoredChoiceInterface.ts:23](https://github.com/DRincs-Productions/pixi-vn/blob/d620d84cd60e7ffe899984e785f8a9c744f6f7be/src/narration/interfaces/StoredChoiceInterface.ts#L23)
 
 Type of the label to be opened
