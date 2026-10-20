@@ -8,7 +8,7 @@
 
 > **tickerDecorator**(`name?`): (`target`) => `void`
 
-Defined in: [src/tickers/decorators/RegisteredTickers.ts:32](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/tickers/decorators/RegisteredTickers.ts#L32)
+Defined in: [src/tickers/decorators/RegisteredTickers.ts:32](https://github.com/DRincs-Productions/pixi-vn/blob/a3053a596d52534859cb1021678da3281872a079/src/tickers/decorators/RegisteredTickers.ts#L32)
 
 Is a decorator that register a ticker in the game.
 Is a required decorator for use the ticker in the game.

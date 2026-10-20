@@ -8,7 +8,7 @@
 
 > **splitIn**(`alias`, `component?`, `props?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
 
-Defined in: [src/canvas/functions/canvas-transition.ts:1651](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/canvas/functions/canvas-transition.ts#L1651)
+Defined in: [src/canvas/functions/canvas-transition.ts:1651](https://github.com/DRincs-Productions/pixi-vn/blob/a3053a596d52534859cb1021678da3281872a079/src/canvas/functions/canvas-transition.ts#L1651)
 
 Show a image in the canvas with a split effect: two mask panels slide together from the edges to
 progressively reveal the image, meeting at the split line once fully shown. With

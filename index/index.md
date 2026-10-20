@@ -6,12 +6,6 @@
 
 # index
 
-## Other
-
-### TickersInterface
-
-Renames and re-exports [CanvasTickersInterface](interfaces/CanvasTickersInterface.md)
-
 ## app
 
 - [ApplicationOptions](interfaces/ApplicationOptions.md)
@@ -30,6 +24,12 @@ Renames and re-exports [CanvasTickersInterface](interfaces/CanvasTickersInterfac
 
 - [FederatedEvent](interfaces/FederatedEvent.md)
 - [AllFederatedEventMap](type-aliases/AllFederatedEventMap.md)
+
+## Other
+
+### TickersInterface
+
+Renames and re-exports [CanvasTickersInterface](interfaces/CanvasTickersInterface.md)
 
 ## rendering
 

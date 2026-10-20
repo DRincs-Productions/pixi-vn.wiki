@@ -6,7 +6,7 @@
 
 # Interface: HistoryStep
 
-Defined in: [src/narration/interfaces/HistoryStep.ts:20](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/narration/interfaces/HistoryStep.ts#L20)
+Defined in: [src/narration/interfaces/HistoryStep.ts:20](https://github.com/DRincs-Productions/pixi-vn/blob/a3053a596d52534859cb1021678da3281872a079/src/narration/interfaces/HistoryStep.ts#L20)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/narration/interfaces/HistoryStep.ts:20](https://github.com/DRin
 
 > `optional` **alreadyMadeChoices?**: `number`[]
 
-Defined in: [src/narration/interfaces/HistoryStep.ts:52](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/narration/interfaces/HistoryStep.ts#L52)
+Defined in: [src/narration/interfaces/HistoryStep.ts:52](https://github.com/DRincs-Productions/pixi-vn/blob/a3053a596d52534859cb1021678da3281872a079/src/narration/interfaces/HistoryStep.ts#L52)
 
 List of choices already made by the player
 
@@ -24,7 +24,7 @@ List of choices already made by the player
 
 > `optional` **choiceIndexMade?**: `number`
 
-Defined in: [src/narration/interfaces/HistoryStep.ts:65](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/narration/interfaces/HistoryStep.ts#L65)
+Defined in: [src/narration/interfaces/HistoryStep.ts:65](https://github.com/DRincs-Productions/pixi-vn/blob/a3053a596d52534859cb1021678da3281872a079/src/narration/interfaces/HistoryStep.ts#L65)
 
 The choice made by the player
 
@@ -34,7 +34,7 @@ The choice made by the player
 
 > `optional` **choices?**: [`StoredChoiceInterface`](../type-aliases/StoredChoiceInterface.md)[]
 
-Defined in: [src/narration/interfaces/HistoryStep.ts:48](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/narration/interfaces/HistoryStep.ts#L48)
+Defined in: [src/narration/interfaces/HistoryStep.ts:48](https://github.com/DRincs-Productions/pixi-vn/blob/a3053a596d52534859cb1021678da3281872a079/src/narration/interfaces/HistoryStep.ts#L48)
 
 List of choices asked of the player
 
@@ -44,7 +44,7 @@ List of choices asked of the player
 
 > `optional` **currentLabel?**: `string`
 
-Defined in: [src/narration/interfaces/HistoryStep.ts:28](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/narration/interfaces/HistoryStep.ts#L28)
+Defined in: [src/narration/interfaces/HistoryStep.ts:28](https://github.com/DRincs-Productions/pixi-vn/blob/a3053a596d52534859cb1021678da3281872a079/src/narration/interfaces/HistoryStep.ts#L28)
 
 The label id of the current step.
 
@@ -54,7 +54,7 @@ The label id of the current step.
 
 > `optional` **dialogue?**: `StoredDialogue`
 
-Defined in: [src/narration/interfaces/HistoryStep.ts:44](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/narration/interfaces/HistoryStep.ts#L44)
+Defined in: [src/narration/interfaces/HistoryStep.ts:44](https://github.com/DRincs-Productions/pixi-vn/blob/a3053a596d52534859cb1021678da3281872a079/src/narration/interfaces/HistoryStep.ts#L44)
 
 Dialogue to be shown in the game
 
@@ -64,7 +64,7 @@ Dialogue to be shown in the game
 
 > `optional` **diff?**: `Difference`[]
 
-Defined in: [src/narration/interfaces/HistoryStep.ts:24](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/narration/interfaces/HistoryStep.ts#L24)
+Defined in: [src/narration/interfaces/HistoryStep.ts:24](https://github.com/DRincs-Productions/pixi-vn/blob/a3053a596d52534859cb1021678da3281872a079/src/narration/interfaces/HistoryStep.ts#L24)
 
 The difference between the previous step and the current step.
 
@@ -74,7 +74,7 @@ The difference between the previous step and the current step.
 
 > **index**: `number`
 
-Defined in: [src/narration/interfaces/HistoryStep.ts:36](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/narration/interfaces/HistoryStep.ts#L36)
+Defined in: [src/narration/interfaces/HistoryStep.ts:36](https://github.com/DRincs-Productions/pixi-vn/blob/a3053a596d52534859cb1021678da3281872a079/src/narration/interfaces/HistoryStep.ts#L36)
 
 Equivalent to the narration.stepCounter
 
@@ -84,7 +84,7 @@ Equivalent to the narration.stepCounter
 
 > `optional` **inputValue?**: [`StorageElementType`](../type-aliases/StorageElementType.md)
 
-Defined in: [src/narration/interfaces/HistoryStep.ts:56](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/narration/interfaces/HistoryStep.ts#L56)
+Defined in: [src/narration/interfaces/HistoryStep.ts:56](https://github.com/DRincs-Productions/pixi-vn/blob/a3053a596d52534859cb1021678da3281872a079/src/narration/interfaces/HistoryStep.ts#L56)
 
 The input value of the player
 
@@ -94,7 +94,7 @@ The input value of the player
 
 > `optional` **isGlued?**: `boolean`
 
-Defined in: [src/narration/interfaces/HistoryStep.ts:69](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/narration/interfaces/HistoryStep.ts#L69)
+Defined in: [src/narration/interfaces/HistoryStep.ts:69](https://github.com/DRincs-Productions/pixi-vn/blob/a3053a596d52534859cb1021678da3281872a079/src/narration/interfaces/HistoryStep.ts#L69)
 
 If true, the current dialogue will be glued to the previous one.
 
@@ -104,7 +104,7 @@ If true, the current dialogue will be glued to the previous one.
 
 > `optional` **isRequiredInput?**: `boolean`
 
-Defined in: [src/narration/interfaces/HistoryStep.ts:61](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/narration/interfaces/HistoryStep.ts#L61)
+Defined in: [src/narration/interfaces/HistoryStep.ts:61](https://github.com/DRincs-Productions/pixi-vn/blob/a3053a596d52534859cb1021678da3281872a079/src/narration/interfaces/HistoryStep.ts#L61)
 
 Whether this step requested an input from the player (regardless of whether a
 default value was provided, unlike [inputValue](#inputvalue) which is only set when one is).
@@ -115,7 +115,7 @@ default value was provided, unlike [inputValue](#inputvalue) which is only set w
 
 > **labelStepIndex**: `number` \| `null`
 
-Defined in: [src/narration/interfaces/HistoryStep.ts:40](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/narration/interfaces/HistoryStep.ts#L40)
+Defined in: [src/narration/interfaces/HistoryStep.ts:40](https://github.com/DRincs-Productions/pixi-vn/blob/a3053a596d52534859cb1021678da3281872a079/src/narration/interfaces/HistoryStep.ts#L40)
 
 The data of the step of the label.
 
@@ -125,7 +125,7 @@ The data of the step of the label.
 
 > `optional` **openedLabels?**: [`OpenedLabel`](OpenedLabel.md)[]
 
-Defined in: [src/narration/interfaces/HistoryStep.ts:73](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/narration/interfaces/HistoryStep.ts#L73)
+Defined in: [src/narration/interfaces/HistoryStep.ts:73](https://github.com/DRincs-Productions/pixi-vn/blob/a3053a596d52534859cb1021678da3281872a079/src/narration/interfaces/HistoryStep.ts#L73)
 
 Opened Labels in the current step.
 
@@ -135,6 +135,6 @@ Opened Labels in the current step.
 
 > **stepSha1**: `string`
 
-Defined in: [src/narration/interfaces/HistoryStep.ts:32](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/narration/interfaces/HistoryStep.ts#L32)
+Defined in: [src/narration/interfaces/HistoryStep.ts:32](https://github.com/DRincs-Productions/pixi-vn/blob/a3053a596d52534859cb1021678da3281872a079/src/narration/interfaces/HistoryStep.ts#L32)
 
 The sha1 of the step function.

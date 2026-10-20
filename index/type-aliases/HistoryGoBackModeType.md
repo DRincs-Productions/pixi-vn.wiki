@@ -8,7 +8,7 @@
 
 > **HistoryGoBackModeType** = `"step"` \| `"paragraph"`
 
-Defined in: [src/history/HistoryManagerStatic.ts:14](https://github.com/DRincs-Productions/pixi-vn/blob/0d309c5a4266b06dae75ef8614ecefb32041c5d4/src/history/HistoryManagerStatic.ts#L14)
+Defined in: [src/history/HistoryManagerStatic.ts:14](https://github.com/DRincs-Productions/pixi-vn/blob/a3053a596d52534859cb1021678da3281872a079/src/history/HistoryManagerStatic.ts#L14)
 
 How often a go-back-able checkpoint is recorded:
 - `"step"` (default): every single narration step, matching visual-novel-style games
