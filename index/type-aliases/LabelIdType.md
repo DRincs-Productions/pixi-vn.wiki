@@ -8,7 +8,7 @@
 
 > **LabelIdType** = \[keyof [`PixivnLabelIds`](../interfaces/PixivnLabelIds.md)\] *extends* \[`never`\] ? `string` : keyof [`PixivnLabelIds`](../interfaces/PixivnLabelIds.md)
 
-Defined in: [src/narration/types/LabelIdType.ts:38](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/narration/types/LabelIdType.ts#L38)
+Defined in: [src/narration/types/LabelIdType.ts:38](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/narration/types/LabelIdType.ts#L38)
 
 The type used wherever a label ID is expected (e.g. `narration.call`, `narration.jump`,
 `newLabel`, choice options, …).

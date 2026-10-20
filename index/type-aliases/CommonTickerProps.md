@@ -8,7 +8,7 @@
 
 > **CommonTickerProps** = `object`
 
-Defined in: [src/canvas/tickers/types/CommonTickerProps.ts:2](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/tickers/types/CommonTickerProps.ts#L2)
+Defined in: [src/tickers/types/CommonTickerProps.ts:1](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/tickers/types/CommonTickerProps.ts#L1)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [src/canvas/tickers/types/CommonTickerProps.ts:2](https://github.com
 
 > `optional` **aliasToRemoveAfter?**: `string`[] \| `string`
 
-Defined in: [src/canvas/tickers/types/CommonTickerProps.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/tickers/types/CommonTickerProps.ts#L7)
+Defined in: [src/tickers/types/CommonTickerProps.ts:6](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/tickers/types/CommonTickerProps.ts#L6)
 
 An array of strings containing the aliases of the canvas components to remove after the animation completes.
 
@@ -32,10 +32,10 @@ An array of strings containing the aliases of the canvas components to remove af
 
 > `optional` **completeOnContinue?**: `boolean`
 
-Defined in: [src/canvas/tickers/types/CommonTickerProps.ts:28](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/tickers/types/CommonTickerProps.ts#L28)
+Defined in: [src/tickers/types/CommonTickerProps.ts:27](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/tickers/types/CommonTickerProps.ts#L27)
 
 A boolean indicating whether the animation must complete before the next `step` of the game. If `true`, the game will force the animation to finish before proceeding.
-When true, calling [()](../interfaces/NarrationManagerInterface.md#continue) forces the current content to complete before advancing to the next narrative step.
+When true, calling `narration.continue()` forces the current content to complete before advancing to the next narrative step.
 
 #### Default
 
@@ -49,7 +49,7 @@ false
 
 > `optional` **startOnlyIfHaveTexture?**: `boolean`
 
-Defined in: [src/canvas/tickers/types/CommonTickerProps.ts:12](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/tickers/types/CommonTickerProps.ts#L12)
+Defined in: [src/tickers/types/CommonTickerProps.ts:11](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/tickers/types/CommonTickerProps.ts#L11)
 
 If true, the effect only starts if the canvas element have a texture
 
@@ -65,7 +65,7 @@ false
 
 > `optional` **tickerAliasToResume?**: `string`[] \| `string`
 
-Defined in: [src/canvas/tickers/types/CommonTickerProps.ts:17](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/tickers/types/CommonTickerProps.ts#L17)
+Defined in: [src/tickers/types/CommonTickerProps.ts:16](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/tickers/types/CommonTickerProps.ts#L16)
 
 If you want to resume tickers that were previously paused, provide the aliases of the canvas components whose tickers should be resumed.
 
@@ -81,7 +81,7 @@ If you want to resume tickers that were previously paused, provide the aliases o
 
 > `optional` **tickerIdToResume?**: `string`[] \| `string`
 
-Defined in: [src/canvas/tickers/types/CommonTickerProps.ts:22](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/tickers/types/CommonTickerProps.ts#L22)
+Defined in: [src/tickers/types/CommonTickerProps.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/tickers/types/CommonTickerProps.ts#L21)
 
 A string containing the ticker ID to resume after the animation completes.
 

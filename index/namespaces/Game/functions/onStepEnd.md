@@ -8,7 +8,7 @@
 
 > **onStepEnd**(`value`): `void`
 
-Defined in: [src/index.ts:384](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/index.ts#L384)
+Defined in: [src/index.ts:417](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/index.ts#L417)
 
 Is a function that will be executed when the step ends.
 

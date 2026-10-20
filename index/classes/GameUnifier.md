@@ -6,7 +6,7 @@
 
 # Class: GameUnifier
 
-Defined in: [src/core/GameUnifier.ts:14](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/core/GameUnifier.ts#L14)
+Defined in: [src/core/GameUnifier.ts:14](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/core/GameUnifier.ts#L14)
 
 ## Constructors
 
@@ -24,7 +24,7 @@ Defined in: [src/core/GameUnifier.ts:14](https://github.com/DRincs-Productions/p
 
 > `static` `optional` **onEnd?**: [`StepLabelType`](../type-aliases/StepLabelType.md)
 
-Defined in: [src/core/GameUnifier.ts:485](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/core/GameUnifier.ts#L485)
+Defined in: [src/core/GameUnifier.ts:533](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/core/GameUnifier.ts#L533)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/core/GameUnifier.ts:485](https://github.com/DRincs-Productions/
 
 > `static` **runningStepsCount**: `number` = `0`
 
-Defined in: [src/core/GameUnifier.ts:471](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/core/GameUnifier.ts#L471)
+Defined in: [src/core/GameUnifier.ts:519](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/core/GameUnifier.ts#L519)
 
 Count of currently executing steps.
 If a step triggers a narration.continue(), this number is greater than 1.
@@ -45,7 +45,7 @@ If a step triggers a narration.continue(), this number is greater than 1.
 
 > **get** `static` **addHistoryItem**(): (`historyInfo?`, `opstions?`) => `void` \| `Promise`\<`void`\>
 
-Defined in: [src/core/GameUnifier.ts:464](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/core/GameUnifier.ts#L464)
+Defined in: [src/core/GameUnifier.ts:512](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/core/GameUnifier.ts#L512)
 
 Add a history step to the history.
 
@@ -61,7 +61,7 @@ Add a history step to the history.
 
 > **get** `static` **animate**(): \<`T`\>(`components`, `keyframes`, `options?`, `priority?`) => `string` \| `undefined`
 
-Defined in: [src/core/GameUnifier.ts:534](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/core/GameUnifier.ts#L534)
+Defined in: [src/core/GameUnifier.ts:582](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/core/GameUnifier.ts#L582)
 
 This function is called to animate a component.
 
@@ -79,13 +79,33 @@ The id of tickers.
 
 ***
 
+### animateFilter
+
+#### Get Signature
+
+> **get** `static` **animateFilter**(): (`components`, `filter`, `keyframes`, `options?`, `priority?`, `apply?`, `cleanup?`, `valueRef?`) => `string` \| `undefined`
+
+Defined in: [src/core/GameUnifier.ts:607](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/core/GameUnifier.ts#L607)
+
+This function is called to animate a `Filter`'s own properties, or a plain numeric "progress"
+value when no `filter` is given. See [animate](#animate) for animating a canvas element's properties
+instead.
+
+##### Returns
+
+The id of the ticker.
+
+(`components`, `filter`, `keyframes`, `options?`, `priority?`, `apply?`, `cleanup?`, `valueRef?`) => `string` \| `undefined`
+
+***
+
 ### backRequestsCount
 
 #### Get Signature
 
 > **get** `static` **backRequestsCount**(): `number`
 
-Defined in: [src/core/GameUnifier.ts:317](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/core/GameUnifier.ts#L317)
+Defined in: [src/core/GameUnifier.ts:365](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/core/GameUnifier.ts#L365)
 
 This function is called to get the number of pending back requests.
 Returns the negation of navigationRequestsCount:
@@ -100,13 +120,30 @@ If it is > 0, after the stepsRunning is 0, the previous step will be executed.
 
 ***
 
+### canvasComponentExists
+
+#### Get Signature
+
+> **get** `static` **canvasComponentExists**(): (`alias`) => `boolean`
+
+Defined in: [src/core/GameUnifier.ts:635](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/core/GameUnifier.ts#L635)
+
+Checks whether a canvas component with the given alias currently exists. See the
+`canvasComponentExists` option of [init](#init) for why this exists.
+
+##### Returns
+
+(`alias`) => `boolean`
+
+***
+
 ### continueRequestsCount
 
 #### Get Signature
 
 > **get** `static` **continueRequestsCount**(): `number`
 
-Defined in: [src/core/GameUnifier.ts:296](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/core/GameUnifier.ts#L296)
+Defined in: [src/core/GameUnifier.ts:344](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/core/GameUnifier.ts#L344)
 
 This function is called to get the number of pending continue requests.
 Returns a positive count of pending continue requests when navigationRequestsCount is positive.
@@ -124,7 +161,7 @@ If it is > 0, after the stepsRunning is 0, the next step will be executed.
 
 > **get** `static` **currentGameStepState**(): `GameStepState` \| `Promise`\<`GameStepState`\>
 
-Defined in: [src/core/GameUnifier.ts:215](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/core/GameUnifier.ts#L215)
+Defined in: [src/core/GameUnifier.ts:263](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/core/GameUnifier.ts#L263)
 
 Returns the current state of the game step.
 
@@ -144,7 +181,7 @@ when `Game.init()` has not been called yet.
 
 > **get** `static` **getCharacter**(): (`id`) => `CharacterInterface` \| `undefined`
 
-Defined in: [src/core/GameUnifier.ts:481](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/core/GameUnifier.ts#L481)
+Defined in: [src/core/GameUnifier.ts:529](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/core/GameUnifier.ts#L529)
 
 This function returns the character by its id.
 
@@ -162,7 +199,7 @@ The character or undefined if it does not exist.
 
 > **get** `static` **getFlag**(): (`name`) => `boolean`
 
-Defined in: [src/core/GameUnifier.ts:417](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/core/GameUnifier.ts#L417)
+Defined in: [src/core/GameUnifier.ts:465](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/core/GameUnifier.ts#L465)
 
 This function returns the value of a flag.
 
@@ -178,7 +215,7 @@ This function returns the value of a flag.
 
 > **get** `static` **getVariable**(): \<`T`\>(`prefix`, `key`) => `T` \| `undefined`
 
-Defined in: [src/core/GameUnifier.ts:373](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/core/GameUnifier.ts#L373)
+Defined in: [src/core/GameUnifier.ts:421](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/core/GameUnifier.ts#L421)
 
 This function returns the value of a variable.
 
@@ -196,7 +233,7 @@ The value of the variable.
 
 > **get** `static` **navigate**(): (`path`) => `void` \| `Promise`\<`void`\>
 
-Defined in: [src/core/GameUnifier.ts:170](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/core/GameUnifier.ts#L170)
+Defined in: [src/core/GameUnifier.ts:218](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/core/GameUnifier.ts#L218)
 
 The navigate function.
 
@@ -208,7 +245,7 @@ The navigate function.
 
 > **set** `static` **navigate**(`value`): `void`
 
-Defined in: [src/core/GameUnifier.ts:173](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/core/GameUnifier.ts#L173)
+Defined in: [src/core/GameUnifier.ts:221](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/core/GameUnifier.ts#L221)
 
 ##### Parameters
 
@@ -228,7 +265,7 @@ Defined in: [src/core/GameUnifier.ts:173](https://github.com/DRincs-Productions/
 
 > **get** `static` **onLabelClosing**(): (`openedLabelsNumber`) => `void`
 
-Defined in: [src/core/GameUnifier.ts:441](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/core/GameUnifier.ts#L441)
+Defined in: [src/core/GameUnifier.ts:489](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/core/GameUnifier.ts#L489)
 
 This function is called after the narration.continue() method is executed
 It can be used to clear old temporary variables.
@@ -245,7 +282,7 @@ It can be used to clear old temporary variables.
 
 > **get** `static` **onPreContinue**(): () => `Promise`\<`void`\>
 
-Defined in: [src/core/GameUnifier.ts:277](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/core/GameUnifier.ts#L277)
+Defined in: [src/core/GameUnifier.ts:325](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/core/GameUnifier.ts#L325)
 
 This function is called immediately before a narration "continue" operation.
 
@@ -261,7 +298,7 @@ This function is called immediately before a narration "continue" operation.
 
 > **get** `static` **openedLabels**(): `number`
 
-Defined in: [src/core/GameUnifier.ts:247](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/core/GameUnifier.ts#L247)
+Defined in: [src/core/GameUnifier.ts:295](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/core/GameUnifier.ts#L295)
 
 Returns the number of opened labels.
 
@@ -275,13 +312,30 @@ when `Game.init()` has not been called yet.
 
 ***
 
+### removeCanvasComponent
+
+#### Get Signature
+
+> **get** `static` **removeCanvasComponent**(): (`alias`) => `void`
+
+Defined in: [src/core/GameUnifier.ts:621](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/core/GameUnifier.ts#L621)
+
+Removes one or more canvas components by alias. See the `removeCanvasComponent` option of
+[init](#init) for why this exists.
+
+##### Returns
+
+(`alias`) => `void`
+
+***
+
 ### removeVariable
 
 #### Get Signature
 
 > **get** `static` **removeVariable**(): (`prefix`, `key`) => `void`
 
-Defined in: [src/core/GameUnifier.ts:403](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/core/GameUnifier.ts#L403)
+Defined in: [src/core/GameUnifier.ts:451](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/core/GameUnifier.ts#L451)
 
 This function removes a variable.
 
@@ -297,7 +351,7 @@ This function removes a variable.
 
 > **get** `static` **restoreGameStepState**(): (`state`, `navigate`) => `Promise`\<`void`\>
 
-Defined in: [src/core/GameUnifier.ts:233](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/core/GameUnifier.ts#L233)
+Defined in: [src/core/GameUnifier.ts:281](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/core/GameUnifier.ts#L281)
 
 Restores the game step state.
 
@@ -313,7 +367,7 @@ Restores the game step state.
 
 > **get** `static` **setFlag**(): (`name`, `value`) => `void`
 
-Defined in: [src/core/GameUnifier.ts:432](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/core/GameUnifier.ts#L432)
+Defined in: [src/core/GameUnifier.ts:480](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/core/GameUnifier.ts#L480)
 
 This function sets the value of a flag.
 
@@ -329,7 +383,7 @@ This function sets the value of a flag.
 
 > **get** `static` **setVariable**(): (`prefix`, `key`, `value`) => `void`
 
-Defined in: [src/core/GameUnifier.ts:389](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/core/GameUnifier.ts#L389)
+Defined in: [src/core/GameUnifier.ts:437](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/core/GameUnifier.ts#L437)
 
 This function sets the value of a variable.
 
@@ -345,7 +399,7 @@ This function sets the value of a variable.
 
 > **get** `static` **stepCounter**(): `number`
 
-Defined in: [src/core/GameUnifier.ts:194](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/core/GameUnifier.ts#L194)
+Defined in: [src/core/GameUnifier.ts:242](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/core/GameUnifier.ts#L242)
 
 Returns the current step counter. This counter corresponds to the total number of steps that have been executed so far.
 
@@ -361,7 +415,7 @@ when `Game.init()` has not been called yet.
 
 > **set** `static` **stepCounter**(`value`): `void`
 
-Defined in: [src/core/GameUnifier.ts:201](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/core/GameUnifier.ts#L201)
+Defined in: [src/core/GameUnifier.ts:249](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/core/GameUnifier.ts#L249)
 
 Returns the current state of the game step.
 
@@ -385,7 +439,7 @@ when `Game.init()` has not been called yet.
 
 > `static` **addOnError**(`handler`): () => `void`
 
-Defined in: [src/core/GameUnifier.ts:491](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/core/GameUnifier.ts#L491)
+Defined in: [src/core/GameUnifier.ts:539](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/core/GameUnifier.ts#L539)
 
 #### Parameters
 
@@ -403,7 +457,7 @@ Defined in: [src/core/GameUnifier.ts:491](https://github.com/DRincs-Productions/
 
 > `static` **addOnPreContinue**(`handler`): `void`
 
-Defined in: [src/core/GameUnifier.ts:256](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/core/GameUnifier.ts#L256)
+Defined in: [src/core/GameUnifier.ts:304](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/core/GameUnifier.ts#L304)
 
 Register a handler to run immediately before a narration "continue" operation.
 Handlers are executed in registration order and may be async. Use
@@ -425,7 +479,7 @@ Handlers are executed in registration order and may be async. Use
 
 > `static` **clearOnErrorHandlers**(): `void`
 
-Defined in: [src/core/GameUnifier.ts:500](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/core/GameUnifier.ts#L500)
+Defined in: [src/core/GameUnifier.ts:548](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/core/GameUnifier.ts#L548)
 
 #### Returns
 
@@ -437,7 +491,7 @@ Defined in: [src/core/GameUnifier.ts:500](https://github.com/DRincs-Productions/
 
 > `static` **clearOnPreContinueHandlers**(): `void`
 
-Defined in: [src/core/GameUnifier.ts:264](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/core/GameUnifier.ts#L264)
+Defined in: [src/core/GameUnifier.ts:312](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/core/GameUnifier.ts#L312)
 
 #### Returns
 
@@ -449,7 +503,7 @@ Defined in: [src/core/GameUnifier.ts:264](https://github.com/DRincs-Productions/
 
 > `static` **increaseBackRequest**(`amount?`): `void`
 
-Defined in: [src/core/GameUnifier.ts:327](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/core/GameUnifier.ts#L327)
+Defined in: [src/core/GameUnifier.ts:375](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/core/GameUnifier.ts#L375)
 
 This function is called to increase the number of pending back requests.
 Note: While the decrement operation itself is atomic, the overall navigation
@@ -474,7 +528,7 @@ The number of steps to increase. Default is 1.
 
 > `static` **increaseContinueRequest**(`amount?`): `void`
 
-Defined in: [src/core/GameUnifier.ts:306](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/core/GameUnifier.ts#L306)
+Defined in: [src/core/GameUnifier.ts:354](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/core/GameUnifier.ts#L354)
 
 This function is called to increase the number of pending continue requests.
 Note: While the increment operation itself is atomic, the overall navigation
@@ -499,7 +553,7 @@ The number of steps to increase. Default is 1.
 
 > `static` **init**(`options`): `void`
 
-Defined in: [src/core/GameUnifier.ts:15](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/core/GameUnifier.ts#L15)
+Defined in: [src/core/GameUnifier.ts:15](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/core/GameUnifier.ts#L15)
 
 #### Parameters
 
@@ -516,6 +570,30 @@ This function is called to animate a component.
 ```ts
 UPDATE_PRIORITY.NORMAL
 ```
+
+###### animateFilter
+
+(`components`, `filter`, `keyframes`, `options?`, `priority?`, `apply?`, `cleanup?`, `valueRef?`) => `string` \| `undefined`
+
+This function is called to animate either a `Filter`'s own properties, or a plain numeric
+"progress" value with no live target (as opposed to [animate](#animate), which animates a canvas
+element's properties). The latter is the generic mechanism behind the mask-based transitions
+(wipe/iris/split): they have no canvas element or Filter property to write directly, just a
+number and a side effect.
+
+**Default**
+
+```ts
+UPDATE_PRIORITY.NORMAL
+```
+
+###### canvasComponentExists
+
+(`alias`) => `boolean`
+
+This function checks whether a canvas component with the given alias currently exists. Used by
+the `tickers` module to prune ticker/alias associations for components no longer on the canvas,
+without importing `@drincs/pixi-vn/canvas` directly (see [removeCanvasComponent](#removecanvascomponent)).
 
 ###### getCharacter
 
@@ -579,6 +657,14 @@ It can be used to clear old temporary variables.
 
 This function is called to process the pending navigation requests (continue/back).
 
+###### removeCanvasComponent
+
+(`alias`) => `void`
+
+This function removes one or more canvas components by alias. Used by the `tickers` module's
+`onComplete` to honor `aliasToRemoveAfter` without importing `@drincs/pixi-vn/canvas` directly
+(which would close an import cycle, since `canvas` depends on `tickers`).
+
 ###### removeVariable
 
 (`prefix`, `key`) => `void`
@@ -631,7 +717,7 @@ If your game engine does not have a history of steps, you can return a resolved 
 
 > `static` **processNavigationRequests**(`props`): `Promise`\<[`StepLabelResultType`](../type-aliases/StepLabelResultType.md)\>
 
-Defined in: [src/core/GameUnifier.ts:347](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/core/GameUnifier.ts#L347)
+Defined in: [src/core/GameUnifier.ts:395](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/core/GameUnifier.ts#L395)
 
 This function processes the pending navigation requests (continue/back).
 
@@ -655,7 +741,7 @@ when `Game.init()` has not been called yet.
 
 > `static` **removeOnError**(`handler`): `void`
 
-Defined in: [src/core/GameUnifier.ts:496](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/core/GameUnifier.ts#L496)
+Defined in: [src/core/GameUnifier.ts:544](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/core/GameUnifier.ts#L544)
 
 #### Parameters
 
@@ -673,7 +759,7 @@ Defined in: [src/core/GameUnifier.ts:496](https://github.com/DRincs-Productions/
 
 > `static` **removeOnPreContinue**(`handler`): `void`
 
-Defined in: [src/core/GameUnifier.ts:259](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/core/GameUnifier.ts#L259)
+Defined in: [src/core/GameUnifier.ts:307](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/core/GameUnifier.ts#L307)
 
 #### Parameters
 
@@ -691,7 +777,7 @@ Defined in: [src/core/GameUnifier.ts:259](https://github.com/DRincs-Productions/
 
 > `static` **runOnError**(`error`, `props`): `Promise`\<`void`\>
 
-Defined in: [src/core/GameUnifier.ts:504](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/core/GameUnifier.ts#L504)
+Defined in: [src/core/GameUnifier.ts:552](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/core/GameUnifier.ts#L552)
 
 #### Parameters
 

@@ -14,7 +14,7 @@
   <a target="_blank" href="https://discord.gg/E95FZWakzp" rel="noopener noreferrer nofollow"><img alt="Discord" src="https://img.shields.io/discord/1263071210011496501?color=7289da&label=discord"></a>
 </p>
 
-Pixi’VN is a very versatile and powerful story-driven engine. It is based on JavaScript/TypeScript and [PixiJS](https://pixijs.com/), and supports animated characters through [Spine 2D](https://esotericsoftware.com/) and [Live2D](https://www.live2d.com/).
+Pixi’VN is a very versatile and powerful story-driven engine. It is based on JavaScript/TypeScript and [PixiJS](https://pixijs.com/), and supports animated characters through [Spine 2D](https://esotericsoftware.com) and [Live2D](https://www.live2d.com/).
 
 Pixi’VN aims to be an innovative and fast engine, and puts a strong emphasis on AI-assisted development: an AI agent can start your game, gain all the knowledge it needs about your project through [Agent Skills](#agent-skills), and test the game by launching it in a browser — with the ability to keep driving it from the outside while it plays.
 
@@ -72,7 +72,7 @@ Pixi’VN is independent of any distribution technology, but strong emphasis is 
 
 Before starting, you must have the following tools installed:
 
-- [Node.js](https://nodejs.org/) version 18 or higher.
+- [Node.js](https://nodejs.org/) version 20.19.0 or higher.
 - Text editor with TypeScript support, such as:
   - [Visual Studio Code](https://code.visualstudio.com/)
   - [Cursor](https://www.cursor.com/)
@@ -152,23 +152,39 @@ body {
 
 ## Agent Skills
 
-Pixi'VN ships a set of [Agent Skills](https://www.skills.sh/) that teach AI coding assistants (like Claude Code) how to correctly use each part of the engine. If you use Claude Code, you can install all of them into your project with:
+Pixi'VN ships a set of [Agent Skills](https://www.skills.sh/) that teach AI coding assistants how to correctly use each part of the engine.
+
+> In LM Studio Bionic, ask the agent to install skills from `https://github.com/DRincs-Productions/pixi-vn`, or add the skill files in **Settings → Skills**. To reuse skills installed for Codex or Claude Code, enable **Settings → Skills → Use skills found in other apps**.
+
+**Codex**:
 
 ```npm
-npx skills add DRincs-Productions/pixi-vn --all
+npx skills@latest add DRincs-Productions/pixi-vn@latest --skill '*' --agent codex -g -y
 ```
 
-This installs every skill below and prompts you to pick which ones to keep. To install only specific ones, add `--skill <name>` (repeat the flag to install several, e.g. `--skill canvas --skill sound`). Use `--list` instead of installing to just see what's available. Available skills:
+**Claude Code**:
 
-- `getting-started` — installing the package and initializing the `Game`
-- `assets` — local vs. online assets, the manifest/bundle/alias system, and loading strategy
-- `canvas` — images, sprites, text, video, transitions and effects
-- `characters` — defining and registering characters
-- `history` — going back/rewinding and reading the narration backlog
-- `narration` — labels, dialogue and choices
-- `saves` — exporting/restoring game state and persisting save files
-- `sound` — music, sound effects and audio channels
-- `storage` — game variables, flags and stored classes
-- `testing` — driving/inspecting a running game from an AI agent or script via `Game.testing`, for automated play-testing
-- `ui` — mounting HTML/PixiJS UI layers over the canvas, screen navigation, theming, and connecting UI to storage
-- `migration` — upgrading an existing project to the current version
+```npm
+npx skills@latest add DRincs-Productions/pixi-vn@latest --skill '*' --agent claude-code -g -y
+```
+
+**Other agents**:
+
+```npm
+npx skills@latest add DRincs-Productions/pixi-vn@latest --all -y
+```
+
+Available skills:
+
+- `pixi-vn` — the index/entry point of the skill set: skill map, installing the package and initializing the `Game`
+- `pixi-vn-assets` — local vs. online assets, the manifest/bundle/alias system, and loading strategy
+- `pixi-vn-canvas` — images, sprites, text, video, transitions and effects
+- `pixi-vn-characters` — defining and registering characters
+- `pixi-vn-history` — going back/rewinding and reading the narration backlog
+- `pixi-vn-narration` — labels, dialogue and choices
+- `pixi-vn-saves` — exporting/restoring game state and persisting save files
+- `pixi-vn-sound` — music, sound effects and audio channels
+- `pixi-vn-storage` — game variables, flags and stored classes
+- `pixi-vn-testing` — driving/inspecting a running game from an AI agent or script via `Game.testing`, for automated play-testing
+- `pixi-vn-ui` — mounting HTML/PixiJS UI layers over the canvas, screen navigation, theming, and connecting UI to storage
+- `pixi-vn-migration` — upgrading an existing project to the current version

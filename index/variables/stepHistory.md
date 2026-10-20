@@ -8,4 +8,7 @@
 
 > `const` **stepHistory**: [`HistoryManagerInterface`](../interfaces/HistoryManagerInterface.md)
 
-Defined in: [src/history/index.ts:12](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/history/index.ts#L12)
+Defined in: [src/history/index.ts:16](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/history/index.ts#L16)
+
+The global history manager instance. It records the narration steps (dialogues, choices, labels)
+so the player can go back to previous steps and review what happened.

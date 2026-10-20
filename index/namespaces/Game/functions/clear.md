@@ -8,7 +8,7 @@
 
 > **clear**(): `void`
 
-Defined in: [src/index.ts:215](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/index.ts#L215)
+Defined in: [src/index.ts:248](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/index.ts#L248)
 
 Clear all game data. This function is used to reset the game.
 

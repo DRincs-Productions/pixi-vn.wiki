@@ -8,7 +8,7 @@
 
 > **keys**(): `string`[]
 
-Defined in: [src/canvas/decorators/canvas-element-decorator.ts:295](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/decorators/canvas-element-decorator.ts#L295)
+Defined in: [src/canvas/decorators/canvas-element-decorator.ts:299](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/canvas/decorators/canvas-element-decorator.ts#L299)
 
 Get a list of all canvas component ids registered.
 

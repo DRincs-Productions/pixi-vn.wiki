@@ -8,7 +8,7 @@
 
 > **default**: `object`
 
-Defined in: [src/index.ts:535](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/index.ts#L535)
+Defined in: [src/index.ts:568](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/index.ts#L568)
 
 ## Type Declaration
 
@@ -65,6 +65,13 @@ Is a special alias to indicate the game layer.
 ### storage
 
 > **storage**: [`StorageManagerInterface`](../interfaces/StorageManagerInterface.md) = `storageUtils.storage`
+
+### tickers
+
+> **tickers**: [`CanvasTickersInterface`](../interfaces/CanvasTickersInterface.md)
+
+Namespace for operations on tickers - the frame-by-frame animation primitive every Pixi'VN
+animation (`canvas.animate`, transitions, custom `TickerBase` subclasses) is built on.
 
 ### createExportableElement()
 

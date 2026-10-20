@@ -6,7 +6,7 @@
 
 # Class: CharacterBaseModel
 
-Defined in: [src/characters/classes/CharacterBaseModel.ts:33](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/characters/classes/CharacterBaseModel.ts#L33)
+Defined in: [src/characters/classes/CharacterBaseModel.ts:33](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/characters/classes/CharacterBaseModel.ts#L33)
 
 CharacterBaseModel is a class that is used to create a character model.
 You must use the [RegisteredCharacters.add](../namespaces/RegisteredCharacters/functions/add.md) function to save the character in the game.
@@ -46,7 +46,7 @@ RegisteredCharacters.add([liam, emma]);
 
 > **new CharacterBaseModel**(`id`, `props`): `CharacterBaseModel`
 
-Defined in: [src/characters/classes/CharacterBaseModel.ts:38](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/characters/classes/CharacterBaseModel.ts#L38)
+Defined in: [src/characters/classes/CharacterBaseModel.ts:38](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/characters/classes/CharacterBaseModel.ts#L38)
 
 #### Parameters
 
@@ -76,7 +76,7 @@ The properties of the character.
 
 > `readonly` `optional` **color?**: `string`
 
-Defined in: [src/characters/classes/CharacterBaseModel.ts:86](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/characters/classes/CharacterBaseModel.ts#L86)
+Defined in: [src/characters/classes/CharacterBaseModel.ts:86](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/characters/classes/CharacterBaseModel.ts#L86)
 
 The color of the character.
 
@@ -86,7 +86,7 @@ The color of the character.
 
 > `readonly` `optional` **defaultAge?**: `number`
 
-Defined in: [src/characters/classes/CharacterBaseModel.ts:68](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/characters/classes/CharacterBaseModel.ts#L68)
+Defined in: [src/characters/classes/CharacterBaseModel.ts:68](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/characters/classes/CharacterBaseModel.ts#L68)
 
 ***
 
@@ -94,7 +94,7 @@ Defined in: [src/characters/classes/CharacterBaseModel.ts:68](https://github.com
 
 > `readonly` `optional` **defaultName?**: `string`
 
-Defined in: [src/characters/classes/CharacterBaseModel.ts:46](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/characters/classes/CharacterBaseModel.ts#L46)
+Defined in: [src/characters/classes/CharacterBaseModel.ts:46](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/characters/classes/CharacterBaseModel.ts#L46)
 
 ***
 
@@ -102,7 +102,7 @@ Defined in: [src/characters/classes/CharacterBaseModel.ts:46](https://github.com
 
 > `readonly` `optional` **defaultSurname?**: `string`
 
-Defined in: [src/characters/classes/CharacterBaseModel.ts:57](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/characters/classes/CharacterBaseModel.ts#L57)
+Defined in: [src/characters/classes/CharacterBaseModel.ts:57](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/characters/classes/CharacterBaseModel.ts#L57)
 
 ***
 
@@ -110,7 +110,7 @@ Defined in: [src/characters/classes/CharacterBaseModel.ts:57](https://github.com
 
 > `readonly` `optional` **icon?**: `string`
 
-Defined in: [src/characters/classes/CharacterBaseModel.ts:82](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/characters/classes/CharacterBaseModel.ts#L82)
+Defined in: [src/characters/classes/CharacterBaseModel.ts:82](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/characters/classes/CharacterBaseModel.ts#L82)
 
 The icon of the character.
 
@@ -120,7 +120,7 @@ The icon of the character.
 
 > `readonly` **id**: `string`
 
-Defined in: [src/storage/classes/StoredClassModel.ts:63](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/storage/classes/StoredClassModel.ts#L63)
+Defined in: [src/storage/classes/StoredClassModel.ts:63](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/storage/classes/StoredClassModel.ts#L63)
 
 Is id of the stored class. is unique for this class.
 
@@ -136,7 +136,7 @@ Is id of the stored class. is unique for this class.
 
 > **get** **age**(): `number` \| `undefined`
 
-Defined in: [src/characters/classes/CharacterBaseModel.ts:73](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/characters/classes/CharacterBaseModel.ts#L73)
+Defined in: [src/characters/classes/CharacterBaseModel.ts:73](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/characters/classes/CharacterBaseModel.ts#L73)
 
 The age of the character.
 If you set undefined, it will return the default age.
@@ -149,7 +149,7 @@ If you set undefined, it will return the default age.
 
 > **set** **age**(`value`): `void`
 
-Defined in: [src/characters/classes/CharacterBaseModel.ts:76](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/characters/classes/CharacterBaseModel.ts#L76)
+Defined in: [src/characters/classes/CharacterBaseModel.ts:76](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/characters/classes/CharacterBaseModel.ts#L76)
 
 ##### Parameters
 
@@ -169,7 +169,7 @@ Defined in: [src/characters/classes/CharacterBaseModel.ts:76](https://github.com
 
 > **get** **name**(): `string`
 
-Defined in: [src/characters/classes/CharacterBaseModel.ts:51](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/characters/classes/CharacterBaseModel.ts#L51)
+Defined in: [src/characters/classes/CharacterBaseModel.ts:51](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/characters/classes/CharacterBaseModel.ts#L51)
 
 The name of the character.
 If you set undefined, it will return the default name.
@@ -182,7 +182,7 @@ If you set undefined, it will return the default name.
 
 > **set** **name**(`value`): `void`
 
-Defined in: [src/characters/classes/CharacterBaseModel.ts:54](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/characters/classes/CharacterBaseModel.ts#L54)
+Defined in: [src/characters/classes/CharacterBaseModel.ts:54](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/characters/classes/CharacterBaseModel.ts#L54)
 
 ##### Parameters
 
@@ -202,7 +202,7 @@ Defined in: [src/characters/classes/CharacterBaseModel.ts:54](https://github.com
 
 > **get** **surname**(): `string` \| `undefined`
 
-Defined in: [src/characters/classes/CharacterBaseModel.ts:62](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/characters/classes/CharacterBaseModel.ts#L62)
+Defined in: [src/characters/classes/CharacterBaseModel.ts:62](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/characters/classes/CharacterBaseModel.ts#L62)
 
 The surname of the character.
 If you set undefined, it will return the default surname.
@@ -215,7 +215,7 @@ If you set undefined, it will return the default surname.
 
 > **set** **surname**(`value`): `void`
 
-Defined in: [src/characters/classes/CharacterBaseModel.ts:65](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/characters/classes/CharacterBaseModel.ts#L65)
+Defined in: [src/characters/classes/CharacterBaseModel.ts:65](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/characters/classes/CharacterBaseModel.ts#L65)
 
 ##### Parameters
 
@@ -233,7 +233,7 @@ Defined in: [src/characters/classes/CharacterBaseModel.ts:65](https://github.com
 
 > **getStorageProperty**\<`T`\>(`propertyName`): `T` \| `undefined`
 
-Defined in: [src/characters/classes/CharacterStoredClass.ts:16](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/characters/classes/CharacterStoredClass.ts#L16)
+Defined in: [src/characters/classes/CharacterStoredClass.ts:16](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/characters/classes/CharacterStoredClass.ts#L16)
 
 Get a property from the storage.
 
@@ -273,7 +273,7 @@ this.id
 
 > `protected` **migrateOldStorage**(`oldCategoryId?`): `void`
 
-Defined in: [src/storage/classes/StoredClassModel.ts:43](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/storage/classes/StoredClassModel.ts#L43)
+Defined in: [src/storage/classes/StoredClassModel.ts:43](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/storage/classes/StoredClassModel.ts#L43)
 
 #### Parameters
 
@@ -295,7 +295,7 @@ Defined in: [src/storage/classes/StoredClassModel.ts:43](https://github.com/DRin
 
 > `protected` **setStorageProperty**\<`T`\>(`propertyName`, `value`): `void`
 
-Defined in: [src/storage/classes/StoredClassModel.ts:71](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/storage/classes/StoredClassModel.ts#L71)
+Defined in: [src/storage/classes/StoredClassModel.ts:71](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/storage/classes/StoredClassModel.ts#L71)
 
 Update a property in the storage.
 

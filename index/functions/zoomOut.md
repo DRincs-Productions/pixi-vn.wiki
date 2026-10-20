@@ -4,14 +4,11 @@
 
 [@drincs/pixi-vn](../../modules.md) / [index](../index.md) / zoomOut
 
-# Function: zoomOut()
+# ~~Function: zoomOut()~~
 
 > **zoomOut**(`alias`, `props?`, `priority?`): `string`[] \| `undefined`
 
-Defined in: [src/canvas/functions/canvas-transition.ts:687](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/functions/canvas-transition.ts#L687)
-
-Remove a image from the canvas with a zoom effect. The image is zoomed out to the center of the canvas.
-If there is a/more ticker(s) with the same alias, then the ticker(s) is/are paused.
+Defined in: [src/canvas/functions/canvas-transition.ts:165](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/canvas/functions/canvas-transition.ts#L165)
 
 ## Parameters
 
@@ -19,22 +16,18 @@ If there is a/more ticker(s) with the same alias, then the ticker(s) is/are paus
 
 `string`
 
-The unique alias of the image. You can use this alias to refer to this image
-
 ### props?
 
 [`ZoomInOutProps`](../interfaces/ZoomInOutProps.md) = `{}`
-
-The properties of the effect
 
 ### priority?
 
 `UPDATE_PRIORITY`
 
-The priority of the effect
-
 ## Returns
 
 `string`[] \| `undefined`
 
-The ids of the tickers that are used in the effect.
+## Deprecated
+
+Use `transitions.zoomOut` instead.

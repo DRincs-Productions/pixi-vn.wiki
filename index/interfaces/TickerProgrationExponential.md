@@ -6,7 +6,7 @@
 
 # Interface: TickerProgrationExponential
 
-Defined in: [src/canvas/tickers/interfaces/TickerProgrationType.ts:14](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/tickers/interfaces/TickerProgrationType.ts#L14)
+Defined in: [src/tickers/interfaces/TickerProgrationType.ts:14](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/tickers/interfaces/TickerProgrationType.ts#L14)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/canvas/tickers/interfaces/TickerProgrationType.ts:14](https://g
 
 > `optional` **limit?**: `number`
 
-Defined in: [src/canvas/tickers/interfaces/TickerProgrationType.ts:22](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/tickers/interfaces/TickerProgrationType.ts#L22)
+Defined in: [src/tickers/interfaces/TickerProgrationType.ts:22](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/tickers/interfaces/TickerProgrationType.ts#L22)
 
 The limit of the effect
 
@@ -24,7 +24,7 @@ The limit of the effect
 
 > **percentage**: `number`
 
-Defined in: [src/canvas/tickers/interfaces/TickerProgrationType.ts:18](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/tickers/interfaces/TickerProgrationType.ts#L18)
+Defined in: [src/tickers/interfaces/TickerProgrationType.ts:18](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/tickers/interfaces/TickerProgrationType.ts#L18)
 
 The percentage of the speed to increase every frame. if the percentage is 0.1, the speed will increase by 10% every frame.
 
@@ -34,4 +34,4 @@ The percentage of the speed to increase every frame. if the percentage is 0.1, t
 
 > **type**: `"exponential"`
 
-Defined in: [src/canvas/tickers/interfaces/TickerProgrationType.ts:23](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/canvas/tickers/interfaces/TickerProgrationType.ts#L23)
+Defined in: [src/tickers/interfaces/TickerProgrationType.ts:23](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/tickers/interfaces/TickerProgrationType.ts#L23)

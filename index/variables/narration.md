@@ -8,4 +8,7 @@
 
 > `const` **narration**: [`NarrationManagerInterface`](../interfaces/NarrationManagerInterface.md)
 
-Defined in: [src/narration/index.ts:42](https://github.com/DRincs-Productions/pixi-vn/blob/9b7bc9891b24747f473d7531e803a2f85e947822/src/narration/index.ts#L42)
+Defined in: [src/narration/index.ts:46](https://github.com/DRincs-Productions/pixi-vn/blob/febe30b69b05960b9b53c55c6afceea002ea5c27/src/narration/index.ts#L46)
+
+The global narration manager instance. It runs the story flow: labels, steps, dialogues,
+choices, and the current narration state used for save/restore.
