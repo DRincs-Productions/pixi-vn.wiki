@@ -8,7 +8,7 @@
 
 > **desaturateEffect**(`alias`, `options?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
 
-Defined in: [src/canvas/functions/canvas-effect.ts:800](https://github.com/DRincs-Productions/pixi-vn/blob/5fbc7900f9e0a0c0af061a2b8122cc78ed3425f1/src/canvas/functions/canvas-effect.ts#L800)
+Defined in: [src/canvas/functions/canvas-effect.ts:800](https://github.com/DRincs-Productions/pixi-vn/blob/43f6f577a2dc95416c95d399f3371b5dbd45ca70/src/canvas/functions/canvas-effect.ts#L800)
 
 Desaturate the canvas element: color drains out to [DesaturateEffectProps.amount](../../../interfaces/DesaturateEffectProps.md#amount) and
 recovers back to normal - a single dip, not a repeated oscillation

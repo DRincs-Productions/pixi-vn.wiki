@@ -8,7 +8,7 @@
 
 > **BundleIdType** = \[keyof [`PixivnBundleIds`](../interfaces/PixivnBundleIds.md)\] *extends* \[`never`\] ? `string` : keyof [`PixivnBundleIds`](../interfaces/PixivnBundleIds.md)
 
-Defined in: [src/canvas/types/BundleIdType.ts:37](https://github.com/DRincs-Productions/pixi-vn/blob/5fbc7900f9e0a0c0af061a2b8122cc78ed3425f1/src/canvas/types/BundleIdType.ts#L37)
+Defined in: [src/canvas/types/BundleIdType.ts:37](https://github.com/DRincs-Productions/pixi-vn/blob/43f6f577a2dc95416c95d399f3371b5dbd45ca70/src/canvas/types/BundleIdType.ts#L37)
 
 The type used wherever an asset bundle name is expected (e.g. `Assets.loadBundle`).
 

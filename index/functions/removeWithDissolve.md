@@ -8,7 +8,7 @@
 
 > **removeWithDissolve**(`alias`, `props?`, `priority?`): `string`[] \| `undefined`
 
-Defined in: [src/canvas/functions/canvas-transition.ts:86](https://github.com/DRincs-Productions/pixi-vn/blob/5fbc7900f9e0a0c0af061a2b8122cc78ed3425f1/src/canvas/functions/canvas-transition.ts#L86)
+Defined in: [src/canvas/functions/canvas-transition.ts:86](https://github.com/DRincs-Productions/pixi-vn/blob/43f6f577a2dc95416c95d399f3371b5dbd45ca70/src/canvas/functions/canvas-transition.ts#L86)
 
 ## Parameters
 

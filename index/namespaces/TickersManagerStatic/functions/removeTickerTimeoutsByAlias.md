@@ -8,7 +8,7 @@
 
 > **removeTickerTimeoutsByAlias**(`alias`, `checkCanBeDeletedBeforeEnd`): `void`
 
-Defined in: [src/tickers/TickersManagerStatic.ts:84](https://github.com/DRincs-Productions/pixi-vn/blob/5fbc7900f9e0a0c0af061a2b8122cc78ed3425f1/src/tickers/TickersManagerStatic.ts#L84)
+Defined in: [src/tickers/TickersManagerStatic.ts:84](https://github.com/DRincs-Productions/pixi-vn/blob/43f6f577a2dc95416c95d399f3371b5dbd45ca70/src/tickers/TickersManagerStatic.ts#L84)
 
 ## Parameters
 

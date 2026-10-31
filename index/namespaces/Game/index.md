@@ -14,7 +14,9 @@
 ## Functions
 
 - [addOnError](functions/addOnError.md)
+- [addOnExportGameState](functions/addOnExportGameState.md)
 - [addOnPreContinue](functions/addOnPreContinue.md)
+- [addOnRestoreGameState](functions/addOnRestoreGameState.md)
 - [clear](functions/clear.md)
 - [exportGameState](functions/exportGameState.md)
 - [init](functions/init.md)
@@ -27,6 +29,8 @@
 - [onStepEnd](functions/onStepEnd.md)
 - [onStepStart](functions/onStepStart.md)
 - [removeOnError](functions/removeOnError.md)
+- [removeOnExportGameState](functions/removeOnExportGameState.md)
 - [removeOnPreContinue](functions/removeOnPreContinue.md)
+- [removeOnRestoreGameState](functions/removeOnRestoreGameState.md)
 - [restoreGameState](functions/restoreGameState.md)
 - [start](functions/start.md)
