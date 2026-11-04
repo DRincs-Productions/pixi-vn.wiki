@@ -8,7 +8,7 @@
 
 > **showVideo**(`alias`, `videoUrl?`, `options?`): `Promise`\<[`VideoSprite`](../classes/VideoSprite.md)\>
 
-Defined in: [src/canvas/functions/video-utility.ts:69](https://github.com/DRincs-Productions/pixi-vn/blob/43f6f577a2dc95416c95d399f3371b5dbd45ca70/src/canvas/functions/video-utility.ts#L69)
+Defined in: [src/canvas/functions/video-utility.ts:69](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/functions/video-utility.ts#L69)
 
 Add and show a video in the canvas. This function is a combination of [addVideo](addVideo.md).
 

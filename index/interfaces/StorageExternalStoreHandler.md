@@ -6,7 +6,7 @@
 
 # Interface: StorageExternalStoreHandler
 
-Defined in: [src/storage/interfaces/StorageExternalStoreHandler.ts:3](https://github.com/DRincs-Productions/pixi-vn/blob/43f6f577a2dc95416c95d399f3371b5dbd45ca70/src/storage/interfaces/StorageExternalStoreHandler.ts#L3)
+Defined in: [src/storage/interfaces/StorageExternalStoreHandler.ts:3](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/storage/interfaces/StorageExternalStoreHandler.ts#L3)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/storage/interfaces/StorageExternalStoreHandler.ts:3](https://gi
 
 > `optional` **onClearOldTempVariable?**: (`key`) => `void`
 
-Defined in: [src/storage/interfaces/StorageExternalStoreHandler.ts:13](https://github.com/DRincs-Productions/pixi-vn/blob/43f6f577a2dc95416c95d399f3371b5dbd45ca70/src/storage/interfaces/StorageExternalStoreHandler.ts#L13)
+Defined in: [src/storage/interfaces/StorageExternalStoreHandler.ts:13](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/storage/interfaces/StorageExternalStoreHandler.ts#L13)
 
 Triggered when a temp variable is removed by [StorageRegistry.clearOldTempVariables](../namespaces/StorageRegistry/functions/clearOldTempVariables.md).
 The key is provided without any storage prefix.
@@ -35,7 +35,7 @@ The key is provided without any storage prefix.
 
 > `optional` **onRemoveVariable?**: (`key`) => `void`
 
-Defined in: [src/storage/interfaces/StorageExternalStoreHandler.ts:18](https://github.com/DRincs-Productions/pixi-vn/blob/43f6f577a2dc95416c95d399f3371b5dbd45ca70/src/storage/interfaces/StorageExternalStoreHandler.ts#L18)
+Defined in: [src/storage/interfaces/StorageExternalStoreHandler.ts:18](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/storage/interfaces/StorageExternalStoreHandler.ts#L18)
 
 Triggered when [StorageRegistry.removeVariable](../namespaces/StorageRegistry/functions/removeVariable.md) is called.
 The key is provided without any storage prefix.
@@ -56,7 +56,7 @@ The key is provided without any storage prefix.
 
 > `optional` **onSetVariable?**: (`key`, `value`) => `void`
 
-Defined in: [src/storage/interfaces/StorageExternalStoreHandler.ts:8](https://github.com/DRincs-Productions/pixi-vn/blob/43f6f577a2dc95416c95d399f3371b5dbd45ca70/src/storage/interfaces/StorageExternalStoreHandler.ts#L8)
+Defined in: [src/storage/interfaces/StorageExternalStoreHandler.ts:8](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/storage/interfaces/StorageExternalStoreHandler.ts#L8)
 
 Triggered when [StorageRegistry.setVariable](../namespaces/StorageRegistry/functions/setVariable.md) is called.
 The key is provided without any storage prefix.

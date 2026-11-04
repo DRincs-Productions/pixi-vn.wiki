@@ -6,7 +6,7 @@
 
 # Interface: MediaInterface
 
-Defined in: [src/sound/interfaces/MediaInterface.ts:3](https://github.com/DRincs-Productions/pixi-vn/blob/43f6f577a2dc95416c95d399f3371b5dbd45ca70/src/sound/interfaces/MediaInterface.ts#L3)
+Defined in: [src/sound/interfaces/MediaInterface.ts:3](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/sound/interfaces/MediaInterface.ts#L3)
 
 ## Extends
 
@@ -102,7 +102,7 @@ Defined in: node\_modules/tone/build/esm/source/Source.d.ts:97
 
 > **muted**: `boolean`
 
-Defined in: [src/sound/interfaces/MediaInterface.ts:31](https://github.com/DRincs-Productions/pixi-vn/blob/43f6f577a2dc95416c95d399f3371b5dbd45ca70/src/sound/interfaces/MediaInterface.ts#L31)
+Defined in: [src/sound/interfaces/MediaInterface.ts:31](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/sound/interfaces/MediaInterface.ts#L31)
 
 #### Deprecated
 
@@ -114,7 +114,7 @@ Use [mute](#mute) instead.
 
 > **paused**: `boolean`
 
-Defined in: [src/sound/interfaces/MediaInterface.ts:27](https://github.com/DRincs-Productions/pixi-vn/blob/43f6f577a2dc95416c95d399f3371b5dbd45ca70/src/sound/interfaces/MediaInterface.ts#L27)
+Defined in: [src/sound/interfaces/MediaInterface.ts:27](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/sound/interfaces/MediaInterface.ts#L27)
 
 Whether the sound is currently paused.
 
@@ -148,7 +148,7 @@ Defined in: node\_modules/tone/build/esm/source/buffer/Player.d.ts:184
 
 > **speed**: `number`
 
-Defined in: [src/sound/interfaces/MediaInterface.ts:35](https://github.com/DRincs-Productions/pixi-vn/blob/43f6f577a2dc95416c95d399f3371b5dbd45ca70/src/sound/interfaces/MediaInterface.ts#L35)
+Defined in: [src/sound/interfaces/MediaInterface.ts:35](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/sound/interfaces/MediaInterface.ts#L35)
 
 #### Deprecated
 

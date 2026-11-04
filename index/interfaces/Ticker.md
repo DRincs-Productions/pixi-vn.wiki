@@ -6,7 +6,7 @@
 
 # Interface: Ticker\<TArgs\>
 
-Defined in: [src/tickers/interfaces/Ticker.ts:5](https://github.com/DRincs-Productions/pixi-vn/blob/43f6f577a2dc95416c95d399f3371b5dbd45ca70/src/tickers/interfaces/Ticker.ts#L5)
+Defined in: [src/tickers/interfaces/Ticker.ts:5](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/tickers/interfaces/Ticker.ts#L5)
 
 ## Type Parameters
 
@@ -20,7 +20,7 @@ Defined in: [src/tickers/interfaces/Ticker.ts:5](https://github.com/DRincs-Produ
 
 > `readonly` **alias**: `string`
 
-Defined in: [src/tickers/interfaces/Ticker.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/43f6f577a2dc95416c95d399f3371b5dbd45ca70/src/tickers/interfaces/Ticker.ts#L21)
+Defined in: [src/tickers/interfaces/Ticker.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/tickers/interfaces/Ticker.ts#L21)
 
 Get the alias of the ticker class. This variable is used in the system to get the ticker class by id, [RegisteredTickers.getInstance](../namespaces/RegisteredTickers/functions/getInstance.md)
 
@@ -30,7 +30,7 @@ Get the alias of the ticker class. This variable is used in the system to get th
 
 > **args**: `TArgs`
 
-Defined in: [src/tickers/interfaces/Ticker.ts:9](https://github.com/DRincs-Productions/pixi-vn/blob/43f6f577a2dc95416c95d399f3371b5dbd45ca70/src/tickers/interfaces/Ticker.ts#L9)
+Defined in: [src/tickers/interfaces/Ticker.ts:9](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/tickers/interfaces/Ticker.ts#L9)
 
 Arguments to pass to the ticker
 
@@ -40,7 +40,7 @@ Arguments to pass to the ticker
 
 > **canvasElementAliases**: `string`[]
 
-Defined in: [src/tickers/interfaces/Ticker.ts:29](https://github.com/DRincs-Productions/pixi-vn/blob/43f6f577a2dc95416c95d399f3371b5dbd45ca70/src/tickers/interfaces/Ticker.ts#L29)
+Defined in: [src/tickers/interfaces/Ticker.ts:29](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/tickers/interfaces/Ticker.ts#L29)
 
 The aliases of the canvas elements that are connected to this ticker
 
@@ -50,7 +50,7 @@ The aliases of the canvas elements that are connected to this ticker
 
 > **complete**: (`options?`) => `void` \| `Promise`\<`void`\>
 
-Defined in: [src/tickers/interfaces/Ticker.ts:33](https://github.com/DRincs-Productions/pixi-vn/blob/43f6f577a2dc95416c95d399f3371b5dbd45ca70/src/tickers/interfaces/Ticker.ts#L33)
+Defined in: [src/tickers/interfaces/Ticker.ts:33](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/tickers/interfaces/Ticker.ts#L33)
 
 Completes the animation and applies the final state.
 
@@ -72,7 +72,7 @@ Completes the animation and applies the final state.
 
 > `optional` **duration?**: `number`
 
-Defined in: [src/tickers/interfaces/Ticker.ts:13](https://github.com/DRincs-Productions/pixi-vn/blob/43f6f577a2dc95416c95d399f3371b5dbd45ca70/src/tickers/interfaces/Ticker.ts#L13)
+Defined in: [src/tickers/interfaces/Ticker.ts:13](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/tickers/interfaces/Ticker.ts#L13)
 
 Duration in seconds to run the ticker
 
@@ -82,7 +82,7 @@ Duration in seconds to run the ticker
 
 > `readonly` **id**: `string`
 
-Defined in: [src/tickers/interfaces/Ticker.ts:25](https://github.com/DRincs-Productions/pixi-vn/blob/43f6f577a2dc95416c95d399f3371b5dbd45ca70/src/tickers/interfaces/Ticker.ts#L25)
+Defined in: [src/tickers/interfaces/Ticker.ts:25](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/tickers/interfaces/Ticker.ts#L25)
 
 The id of the ticker. Must be unique for each ticker instance.
 
@@ -92,7 +92,7 @@ The id of the ticker. Must be unique for each ticker instance.
 
 > **pause**: () => `void`
 
-Defined in: [src/tickers/interfaces/Ticker.ts:45](https://github.com/DRincs-Productions/pixi-vn/blob/43f6f577a2dc95416c95d399f3371b5dbd45ca70/src/tickers/interfaces/Ticker.ts#L45)
+Defined in: [src/tickers/interfaces/Ticker.ts:45](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/tickers/interfaces/Ticker.ts#L45)
 
 Pauses the animation.
 
@@ -106,7 +106,7 @@ Pauses the animation.
 
 > `readonly` **paused**: `boolean`
 
-Defined in: [src/tickers/interfaces/Ticker.ts:54](https://github.com/DRincs-Productions/pixi-vn/blob/43f6f577a2dc95416c95d399f3371b5dbd45ca70/src/tickers/interfaces/Ticker.ts#L54)
+Defined in: [src/tickers/interfaces/Ticker.ts:54](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/tickers/interfaces/Ticker.ts#L54)
 
 Checks if the ticker is paused.
 
@@ -120,7 +120,7 @@ true if the ticker is paused, false otherwise.
 
 > **play**: () => `void`
 
-Defined in: [src/tickers/interfaces/Ticker.ts:49](https://github.com/DRincs-Productions/pixi-vn/blob/43f6f577a2dc95416c95d399f3371b5dbd45ca70/src/tickers/interfaces/Ticker.ts#L49)
+Defined in: [src/tickers/interfaces/Ticker.ts:49](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/tickers/interfaces/Ticker.ts#L49)
 
 Plays the animation.
 
@@ -134,7 +134,7 @@ Plays the animation.
 
 > `optional` **priority?**: `UPDATE_PRIORITY`
 
-Defined in: [src/tickers/interfaces/Ticker.ts:17](https://github.com/DRincs-Productions/pixi-vn/blob/43f6f577a2dc95416c95d399f3371b5dbd45ca70/src/tickers/interfaces/Ticker.ts#L17)
+Defined in: [src/tickers/interfaces/Ticker.ts:17](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/tickers/interfaces/Ticker.ts#L17)
 
 Priority of the ticker
 
@@ -144,7 +144,7 @@ Priority of the ticker
 
 > **start**: () => `void`
 
-Defined in: [src/tickers/interfaces/Ticker.ts:41](https://github.com/DRincs-Productions/pixi-vn/blob/43f6f577a2dc95416c95d399f3371b5dbd45ca70/src/tickers/interfaces/Ticker.ts#L41)
+Defined in: [src/tickers/interfaces/Ticker.ts:41](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/tickers/interfaces/Ticker.ts#L41)
 
 Starts the ticker. This will start the ticker and begin the animation.
 
@@ -158,7 +158,7 @@ Starts the ticker. This will start the ticker and begin the animation.
 
 > **stop**: () => `void`
 
-Defined in: [src/tickers/interfaces/Ticker.ts:37](https://github.com/DRincs-Productions/pixi-vn/blob/43f6f577a2dc95416c95d399f3371b5dbd45ca70/src/tickers/interfaces/Ticker.ts#L37)
+Defined in: [src/tickers/interfaces/Ticker.ts:37](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/tickers/interfaces/Ticker.ts#L37)
 
 Stops the animation at its current state, and prevents it from resuming when the animation is played again.
 

@@ -6,7 +6,7 @@
 
 # Interface: ListenerExtension
 
-Defined in: [src/canvas/components/ListenerExtension.ts:13](https://github.com/DRincs-Productions/pixi-vn/blob/43f6f577a2dc95416c95d399f3371b5dbd45ca70/src/canvas/components/ListenerExtension.ts#L13)
+Defined in: [src/canvas/components/ListenerExtension.ts:13](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/ListenerExtension.ts#L13)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/canvas/components/ListenerExtension.ts:13](https://github.com/D
 
 > **on**: \<`T`\>(`event`, `fn`, `context?`) => `this`
 
-Defined in: [src/canvas/components/ListenerExtension.ts:28](https://github.com/DRincs-Productions/pixi-vn/blob/43f6f577a2dc95416c95d399f3371b5dbd45ca70/src/canvas/components/ListenerExtension.ts#L28)
+Defined in: [src/canvas/components/ListenerExtension.ts:28](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/ListenerExtension.ts#L28)
 
 Add a listener for a given event.
 
@@ -63,4 +63,4 @@ sprite.on("pointerdown", Events.eventExample);
 
 > `readonly` **onEventsHandlers**: [`OnEventsHandlers`](OnEventsHandlers.md)
 
-Defined in: [src/canvas/components/ListenerExtension.ts:29](https://github.com/DRincs-Productions/pixi-vn/blob/43f6f577a2dc95416c95d399f3371b5dbd45ca70/src/canvas/components/ListenerExtension.ts#L29)
+Defined in: [src/canvas/components/ListenerExtension.ts:29](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/ListenerExtension.ts#L29)

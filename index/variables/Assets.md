@@ -8,4 +8,4 @@
 
 > **Assets**: `AssetsClass`
 
-Defined in: [src/canvas/index.ts:8](https://github.com/DRincs-Productions/pixi-vn/blob/43f6f577a2dc95416c95d399f3371b5dbd45ca70/src/canvas/index.ts#L8)
+Defined in: [src/canvas/index.ts:8](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/index.ts#L8)

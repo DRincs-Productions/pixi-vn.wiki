@@ -8,7 +8,7 @@
 
 > **warpIn**(`alias`, `component?`, `props?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
 
-Defined in: [src/canvas/functions/canvas-transition.ts:2794](https://github.com/DRincs-Productions/pixi-vn/blob/43f6f577a2dc95416c95d399f3371b5dbd45ca70/src/canvas/functions/canvas-transition.ts#L2794)
+Defined in: [src/canvas/functions/canvas-transition.ts:2794](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/functions/canvas-transition.ts#L2794)
 
 Show a image in the canvas with a warp effect: the image arrives out of radial zoom-blur streaks,
 like dropping out of hyperspace. See [WarpInOutProps](../../../interfaces/WarpInOutProps.md).
