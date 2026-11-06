@@ -6,7 +6,7 @@
 
 # Interface: CanvasLayersInterface
 
-Defined in: [src/canvas/interfaces/CanvasLayersInterface.ts:4](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/interfaces/CanvasLayersInterface.ts#L4)
+Defined in: [src/canvas/interfaces/CanvasLayersInterface.ts:4](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/interfaces/CanvasLayersInterface.ts#L4)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/canvas/interfaces/CanvasLayersInterface.ts:4](https://github.co
 
 > `readonly` **gameLayer**: `Container`
 
-Defined in: [src/canvas/interfaces/CanvasLayersInterface.ts:8](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/interfaces/CanvasLayersInterface.ts#L8)
+Defined in: [src/canvas/interfaces/CanvasLayersInterface.ts:8](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/interfaces/CanvasLayersInterface.ts#L8)
 
 The PIXI Container that contains all the canvas elements.
 
@@ -24,7 +24,7 @@ The PIXI Container that contains all the canvas elements.
 
 > **add**(`label`, `layer`): [`Layer`](../type-aliases/Layer.md) \| `undefined`
 
-Defined in: [src/canvas/interfaces/CanvasLayersInterface.ts:20](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/interfaces/CanvasLayersInterface.ts#L20)
+Defined in: [src/canvas/interfaces/CanvasLayersInterface.ts:20](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/interfaces/CanvasLayersInterface.ts#L20)
 
 Add a layer to the canvas.
 
@@ -61,7 +61,7 @@ canvas.layers.add("ui", uiLayer);
 
 > **get**(`label`): [`Layer`](../type-aliases/Layer.md) \| `null`
 
-Defined in: [src/canvas/interfaces/CanvasLayersInterface.ts:30](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/interfaces/CanvasLayersInterface.ts#L30)
+Defined in: [src/canvas/interfaces/CanvasLayersInterface.ts:30](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/interfaces/CanvasLayersInterface.ts#L30)
 
 Get a layer from the canvas.
 
@@ -91,7 +91,7 @@ const uiLayer = canvas.layers.get("ui");
 
 > **remove**(`label`): `void`
 
-Defined in: [src/canvas/interfaces/CanvasLayersInterface.ts:39](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/interfaces/CanvasLayersInterface.ts#L39)
+Defined in: [src/canvas/interfaces/CanvasLayersInterface.ts:39](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/interfaces/CanvasLayersInterface.ts#L39)
 
 Remove a layer from the canvas.
 

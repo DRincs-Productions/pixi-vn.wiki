@@ -6,7 +6,7 @@
 
 # Interface: ChromaticAberrationEffectProps
 
-Defined in: [src/canvas/interfaces/effect-props.ts:192](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/interfaces/effect-props.ts#L192)
+Defined in: [src/canvas/interfaces/effect-props.ts:192](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/interfaces/effect-props.ts#L192)
 
 Shared options for the generic, repeated articulated-animation effects ([BounceEffectProps](BounceEffectProps.md),
 [HopEffectProps](HopEffectProps.md), [WiggleEffectProps](WiggleEffectProps.md), [NodEffectProps](NodEffectProps.md), [SwayEffectProps](SwayEffectProps.md)):
@@ -22,7 +22,7 @@ a number of cycles, each one shrinking towards rest by [decay](DecayingEffectPro
 
 > `optional` **aliasToRemoveAfter?**: `string` \| `string`[]
 
-Defined in: [src/tickers/types/CommonTickerProps.ts:6](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/tickers/types/CommonTickerProps.ts#L6)
+Defined in: [src/tickers/types/CommonTickerProps.ts:6](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/tickers/types/CommonTickerProps.ts#L6)
 
 An array of strings containing the aliases of the canvas components to remove after the animation completes.
 
@@ -54,7 +54,7 @@ Defined in: node\_modules/motion-dom/dist/index.d.ts:2212
 
 > `optional` **axis?**: `"horizontal"` \| `"vertical"`
 
-Defined in: [src/canvas/interfaces/effect-props.ts:203](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/interfaces/effect-props.ts#L203)
+Defined in: [src/canvas/interfaces/effect-props.ts:203](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/interfaces/effect-props.ts#L203)
 
 The axis the channels split along.
 
@@ -122,7 +122,7 @@ default.
 
 > `optional` **bursts?**: `number`
 
-Defined in: [src/canvas/interfaces/effect-props.ts:208](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/interfaces/effect-props.ts#L208)
+Defined in: [src/canvas/interfaces/effect-props.ts:208](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/interfaces/effect-props.ts#L208)
 
 The number of bursts.
 
@@ -138,7 +138,7 @@ The number of bursts.
 
 > `optional` **completeOnContinue?**: `boolean`
 
-Defined in: [src/canvas/interfaces/transition-props.ts:11](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/interfaces/transition-props.ts#L11)
+Defined in: [src/canvas/interfaces/transition-props.ts:11](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/interfaces/transition-props.ts#L11)
 
 If true, the transition will be completed before the next step.
 For example, if the transition is a dissolve transition, the "alpha" of the texture will be 1 before the next step.
@@ -182,7 +182,7 @@ indefinitely. Set to `10` by default.
 
 > `optional` **decay?**: `number`
 
-Defined in: [src/canvas/interfaces/effect-props.ts:35](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/interfaces/effect-props.ts#L35)
+Defined in: [src/canvas/interfaces/effect-props.ts:35](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/interfaces/effect-props.ts#L35)
 
 How much each successive cycle shrinks relative to the previous one (`1` = no decay/constant
 amplitude, `0` = the second cycle onward has no amplitude at all).
@@ -629,7 +629,7 @@ Set to `100` by default.
 
 > `optional` **strength?**: `number`
 
-Defined in: [src/canvas/interfaces/effect-props.ts:198](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/interfaces/effect-props.ts#L198)
+Defined in: [src/canvas/interfaces/effect-props.ts:198](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/interfaces/effect-props.ts#L198)
 
 The peak red/blue channel pixel offset of the first, largest burst (channels split in opposite
 directions, green stays centered).
@@ -646,7 +646,7 @@ directions, green stays centered).
 
 > `optional` **tickerAliasToResume?**: `string` \| `string`[]
 
-Defined in: [src/tickers/types/CommonTickerProps.ts:16](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/tickers/types/CommonTickerProps.ts#L16)
+Defined in: [src/tickers/types/CommonTickerProps.ts:16](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/tickers/types/CommonTickerProps.ts#L16)
 
 If you want to resume tickers that were previously paused, provide the aliases of the canvas components whose tickers should be resumed.
 
@@ -666,7 +666,7 @@ If you want to resume tickers that were previously paused, provide the aliases o
 
 > `optional` **tickerIdToResume?**: `string` \| `string`[]
 
-Defined in: [src/tickers/types/CommonTickerProps.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/tickers/types/CommonTickerProps.ts#L21)
+Defined in: [src/tickers/types/CommonTickerProps.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/tickers/types/CommonTickerProps.ts#L21)
 
 A string containing the ticker ID to resume after the animation completes.
 

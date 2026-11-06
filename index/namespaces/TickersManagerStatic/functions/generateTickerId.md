@@ -8,7 +8,7 @@
 
 > **generateTickerId**(...`args`): `string`
 
-Defined in: [src/tickers/TickersManagerStatic.ts:49](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/tickers/TickersManagerStatic.ts#L49)
+Defined in: [src/tickers/TickersManagerStatic.ts:49](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/tickers/TickersManagerStatic.ts#L49)
 
 ## Parameters
 

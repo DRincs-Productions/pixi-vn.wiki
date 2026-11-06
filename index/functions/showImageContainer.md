@@ -8,7 +8,7 @@
 
 > **showImageContainer**(`alias`, `imageUrls`, `options?`): `Promise`\<[`ImageContainer`](../classes/ImageContainer.md)\>
 
-Defined in: [src/canvas/functions/image-container-utility.ts:44](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/functions/image-container-utility.ts#L44)
+Defined in: [src/canvas/functions/image-container-utility.ts:50](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/functions/image-container-utility.ts#L50)
 
 Add a list of images in the container, after that, the images are added and shown in the canvas.
 
@@ -41,5 +41,8 @@ This function returns an [ImageContainer](../classes/ImageContainer.md) that you
 ## Example
 
 ```ts
-let bunny = showImageContainer("bunny", ["https://pixijs.com/assets/bunny-body.png", "https://pixijs.com/assets/bunny-eyes.png"])
+Assets.add({ alias: "bunny-body", src: "https://pixijs.com/assets/bunny-body.png" });
+Assets.add({ alias: "bunny-eyes", src: "https://pixijs.com/assets/bunny-eyes.png" });
+
+const bunny = await showImageContainer("bunny", ["bunny-body", "bunny-eyes"]);
 ```

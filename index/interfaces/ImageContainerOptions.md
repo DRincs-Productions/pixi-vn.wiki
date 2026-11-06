@@ -6,7 +6,7 @@
 
 # Interface: ImageContainerOptions\<C\>
 
-Defined in: [src/canvas/interfaces/canvas-options.ts:20](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/interfaces/canvas-options.ts#L20)
+Defined in: [src/canvas/interfaces/canvas-options.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/interfaces/canvas-options.ts#L21)
 
 ## Extends
 
@@ -233,7 +233,7 @@ container.accessibleType = 'button'; // or 'link', 'checkbox', etc.
 
 > `optional` **align?**: `number` \| `Partial`\<`PointData`\>
 
-Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:13](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/AdditionalPositionsExtension.ts#L13)
+Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:13](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/AdditionalPositionsExtension.ts#L13)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -278,7 +278,7 @@ new Container({ alpha: 1 }); // Fully opaque
 
 #### Inherited from
 
-[`ImageContainerMemory`](ImageContainerMemory.md).[`alpha`](ImageContainerMemory.md#alpha)
+[`AnimatedSpriteMemory`](AnimatedSpriteMemory.md).[`alpha`](AnimatedSpriteMemory.md#alpha)
 
 ***
 
@@ -286,7 +286,7 @@ new Container({ alpha: 1 }); // Fully opaque
 
 > `optional` **anchor?**: `number` \| `PointData`
 
-Defined in: [src/canvas/components/AnchorExtension.ts:4](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/AnchorExtension.ts#L4)
+Defined in: [src/canvas/components/AnchorExtension.ts:4](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/AnchorExtension.ts#L4)
 
 #### Inherited from
 
@@ -314,7 +314,7 @@ new Container({ angle: 90 }); // Rotate 90 degrees
 
 #### Inherited from
 
-[`ImageContainerMemory`](ImageContainerMemory.md).[`angle`](ImageContainerMemory.md#angle)
+[`AnimatedSpriteMemory`](AnimatedSpriteMemory.md).[`angle`](AnimatedSpriteMemory.md#angle)
 
 ***
 
@@ -352,7 +352,7 @@ new Container({ blendMode: 'screen' }); // Screen blend
 
 #### Inherited from
 
-[`ImageContainerMemory`](ImageContainerMemory.md).[`blendMode`](ImageContainerMemory.md#blendmode)
+[`AnimatedSpriteMemory`](AnimatedSpriteMemory.md).[`blendMode`](AnimatedSpriteMemory.md#blendmode)
 
 ***
 
@@ -380,7 +380,7 @@ const container = new Container({
 
 #### Inherited from
 
-[`ImageContainerMemory`](ImageContainerMemory.md).[`boundsArea`](ImageContainerMemory.md#boundsarea)
+[`AnimatedSpriteMemory`](AnimatedSpriteMemory.md).[`boundsArea`](AnimatedSpriteMemory.md#boundsarea)
 
 ***
 
@@ -402,7 +402,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/cacheAsTe
 
 #### Inherited from
 
-[`ContainerMemory`](ContainerMemory.md).[`cacheAsTexture`](ContainerMemory.md#cacheastexture)
+[`AnimatedSpriteMemory`](AnimatedSpriteMemory.md).[`cacheAsTexture`](AnimatedSpriteMemory.md#cacheastexture)
 
 ***
 
@@ -684,7 +684,7 @@ Filter For filter base class
 
 #### Inherited from
 
-[`ContainerMemory`](ContainerMemory.md).[`filters`](ContainerMemory.md#filters)
+[`AnimatedSpriteMemory`](AnimatedSpriteMemory.md).[`filters`](AnimatedSpriteMemory.md#filters)
 
 ***
 
@@ -710,7 +710,7 @@ new Container({ height: 100});
 
 #### Inherited from
 
-[`ContainerMemory`](ContainerMemory.md).[`height`](ContainerMemory.md#height)
+[`AnimatedSpriteMemory`](AnimatedSpriteMemory.md).[`height`](AnimatedSpriteMemory.md#height)
 
 ***
 
@@ -844,7 +844,7 @@ Container#isRenderGroup
 
 #### Inherited from
 
-[`ImageContainerMemory`](ImageContainerMemory.md).[`isRenderGroup`](ImageContainerMemory.md#isrendergroup)
+[`AnimatedSpriteMemory`](AnimatedSpriteMemory.md).[`isRenderGroup`](AnimatedSpriteMemory.md#isrendergroup)
 
 ***
 
@@ -864,7 +864,7 @@ null
 
 #### Inherited from
 
-[`ContainerMemory`](ContainerMemory.md).[`label`](ContainerMemory.md#label)
+[`AnimatedSpriteMemory`](AnimatedSpriteMemory.md).[`label`](AnimatedSpriteMemory.md#label)
 
 ***
 
@@ -889,7 +889,7 @@ sprite.setMask({
 
 #### Inherited from
 
-[`ContainerMemory`](ContainerMemory.md).[`mask`](ContainerMemory.md#mask)
+[`AnimatedSpriteMemory`](AnimatedSpriteMemory.md).[`mask`](AnimatedSpriteMemory.md#mask)
 
 ***
 
@@ -1816,7 +1816,7 @@ Renderer For renderer capabilities
 
 #### Inherited from
 
-[`ContainerMemory`](ContainerMemory.md).[`onRender`](ContainerMemory.md#onrender)
+[`AnimatedSpriteMemory`](AnimatedSpriteMemory.md).[`onRender`](AnimatedSpriteMemory.md#onrender)
 
 ***
 
@@ -2251,7 +2251,7 @@ new Container({ origin: { x: 150, y: 150 } }); // Rotate around point (150, 150)
 
 #### Inherited from
 
-[`ImageContainerMemory`](ImageContainerMemory.md).[`origin`](ImageContainerMemory.md#origin)
+[`AnimatedSpriteMemory`](AnimatedSpriteMemory.md).[`origin`](AnimatedSpriteMemory.md#origin)
 
 ***
 
@@ -2271,7 +2271,7 @@ This represents the parent-child relationship in the display tree.
 
 #### Inherited from
 
-[`ImageContainerMemory`](ImageContainerMemory.md).[`parent`](ImageContainerMemory.md#parent)
+[`AnimatedSpriteMemory`](AnimatedSpriteMemory.md).[`parent`](AnimatedSpriteMemory.md#parent)
 
 ***
 
@@ -2279,7 +2279,7 @@ This represents the parent-child relationship in the display tree.
 
 > `optional` **percentagePosition?**: `number` \| `Partial`\<`PointData`\>
 
-Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:43](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/AdditionalPositionsExtension.ts#L43)
+Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:43](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/AdditionalPositionsExtension.ts#L43)
 
 is a way to set the position of the element in the canvas calculated in percentage.
 For example, if you set the PixiContainer.pivot to 0.5, and:
@@ -2299,7 +2299,7 @@ For example, if you set the PixiContainer.pivot to 0.5, and:
 
 > `optional` **percentageX?**: `number`
 
-Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:53](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/AdditionalPositionsExtension.ts#L53)
+Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:53](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/AdditionalPositionsExtension.ts#L53)
 
 is a way to set the position of the element in the canvas calculated in percentage.
 For example, if you set the PixiContainer.pivot to 0.5, and:
@@ -2319,7 +2319,7 @@ For example, if you set the PixiContainer.pivot to 0.5, and:
 
 > `optional` **percentageY?**: `number`
 
-Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:63](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/AdditionalPositionsExtension.ts#L63)
+Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:63](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/AdditionalPositionsExtension.ts#L63)
 
 is a way to set the position of the element in the canvas calculated in percentage.
 For example, if you set the PixiContainer.pivot to 0.5, and:
@@ -2356,7 +2356,7 @@ new Container({ pivot: { x: 150, y: 150 } }); // Set pivot to (150, 150)
 
 #### Inherited from
 
-[`ImageContainerMemory`](ImageContainerMemory.md).[`pivot`](ImageContainerMemory.md#pivot)
+[`AnimatedSpriteMemory`](AnimatedSpriteMemory.md).[`pivot`](AnimatedSpriteMemory.md#pivot)
 
 ***
 
@@ -2377,7 +2377,7 @@ new Container({ position: { x: 150, y: 150 } }); // Set position to (150, 150)
 
 #### Inherited from
 
-[`ImageContainerMemory`](ImageContainerMemory.md).[`position`](ImageContainerMemory.md#position)
+[`AnimatedSpriteMemory`](AnimatedSpriteMemory.md).[`position`](AnimatedSpriteMemory.md#position)
 
 ***
 
@@ -2410,7 +2410,7 @@ true
 
 #### Inherited from
 
-[`ImageContainerMemory`](ImageContainerMemory.md).[`renderable`](ImageContainerMemory.md#renderable)
+[`AnimatedSpriteMemory`](AnimatedSpriteMemory.md).[`renderable`](AnimatedSpriteMemory.md#renderable)
 
 ***
 
@@ -2434,7 +2434,7 @@ new Container({ rotation: Math.PI / 2 }); // Rotate 90 degrees
 
 #### Inherited from
 
-[`ImageContainerMemory`](ImageContainerMemory.md).[`rotation`](ImageContainerMemory.md#rotation)
+[`AnimatedSpriteMemory`](AnimatedSpriteMemory.md).[`rotation`](AnimatedSpriteMemory.md#rotation)
 
 ***
 
@@ -2458,7 +2458,7 @@ new Container({ scale: { x: 1.5, y: 1.5 } }); // Scale by 1.5x
 
 #### Inherited from
 
-[`ImageContainerMemory`](ImageContainerMemory.md).[`scale`](ImageContainerMemory.md#scale)
+[`AnimatedSpriteMemory`](AnimatedSpriteMemory.md).[`scale`](AnimatedSpriteMemory.md#scale)
 
 ***
 
@@ -2480,7 +2480,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/effectsMi
 
 #### Inherited from
 
-[`ContainerMemory`](ContainerMemory.md).[`setMask`](ContainerMemory.md#setmask)
+[`AnimatedSpriteMemory`](AnimatedSpriteMemory.md).[`setMask`](AnimatedSpriteMemory.md#setmask)
 
 ***
 
@@ -2508,7 +2508,7 @@ new Container({ skew: { x: 0.1, y: 0.2 } }); // Skew by 0.1 radians on x and 0.2
 
 #### Inherited from
 
-[`ImageContainerMemory`](ImageContainerMemory.md).[`skew`](ImageContainerMemory.md#skew)
+[`AnimatedSpriteMemory`](AnimatedSpriteMemory.md).[`skew`](AnimatedSpriteMemory.md#skew)
 
 ***
 
@@ -2541,7 +2541,7 @@ false
 
 #### Inherited from
 
-[`ContainerMemory`](ContainerMemory.md).[`sortableChildren`](ContainerMemory.md#sortablechildren)
+[`AnimatedSpriteMemory`](AnimatedSpriteMemory.md).[`sortableChildren`](AnimatedSpriteMemory.md#sortablechildren)
 
 ***
 
@@ -2566,7 +2566,7 @@ false
 
 #### Inherited from
 
-[`ContainerMemory`](ContainerMemory.md).[`sortDirty`](ContainerMemory.md#sortdirty)
+[`AnimatedSpriteMemory`](AnimatedSpriteMemory.md).[`sortDirty`](AnimatedSpriteMemory.md#sortdirty)
 
 ***
 
@@ -2668,7 +2668,7 @@ true
 
 #### Inherited from
 
-[`ImageContainerMemory`](ImageContainerMemory.md).[`visible`](ImageContainerMemory.md#visible)
+[`AnimatedSpriteMemory`](AnimatedSpriteMemory.md).[`visible`](AnimatedSpriteMemory.md#visible)
 
 ***
 
@@ -2694,7 +2694,7 @@ new Container({ width: 100});
 
 #### Inherited from
 
-[`ContainerMemory`](ContainerMemory.md).[`width`](ContainerMemory.md#width)
+[`AnimatedSpriteMemory`](AnimatedSpriteMemory.md).[`width`](AnimatedSpriteMemory.md#width)
 
 ***
 
@@ -2716,7 +2716,7 @@ new Container({ x: 100 }); // Set x position to 100
 
 #### Inherited from
 
-[`ImageContainerMemory`](ImageContainerMemory.md).[`x`](ImageContainerMemory.md#x)
+[`AnimatedSpriteMemory`](AnimatedSpriteMemory.md).[`x`](AnimatedSpriteMemory.md#x)
 
 ***
 
@@ -2724,7 +2724,7 @@ new Container({ x: 100 }); // Set x position to 100
 
 > `optional` **xAlign?**: `number`
 
-Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:23](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/AdditionalPositionsExtension.ts#L23)
+Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:23](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/AdditionalPositionsExtension.ts#L23)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -2758,7 +2758,7 @@ new Container({ y: 200 }); // Set y position to 200
 
 #### Inherited from
 
-[`ImageContainerMemory`](ImageContainerMemory.md).[`y`](ImageContainerMemory.md#y)
+[`AnimatedSpriteMemory`](AnimatedSpriteMemory.md).[`y`](AnimatedSpriteMemory.md#y)
 
 ***
 
@@ -2766,7 +2766,7 @@ new Container({ y: 200 }); // Set y position to 200
 
 > `optional` **yAlign?**: `number`
 
-Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:33](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/AdditionalPositionsExtension.ts#L33)
+Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:33](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/AdditionalPositionsExtension.ts#L33)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -2819,4 +2819,4 @@ foreground.zIndex = 2;
 
 #### Inherited from
 
-[`ContainerMemory`](ContainerMemory.md).[`zIndex`](ContainerMemory.md#zindex)
+[`AnimatedSpriteMemory`](AnimatedSpriteMemory.md).[`zIndex`](AnimatedSpriteMemory.md#zindex)

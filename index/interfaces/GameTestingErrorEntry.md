@@ -6,7 +6,7 @@
 
 # Interface: GameTestingErrorEntry
 
-Defined in: [src/core/testing.ts:12](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/core/testing.ts#L12)
+Defined in: [src/core/testing.ts:12](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/core/testing.ts#L12)
 
 One error captured by createGameTesting's `enable` while testing is active, via
 `Game.addOnError`.
@@ -17,7 +17,7 @@ One error captured by createGameTesting's `enable` while testing is active, via
 
 > **error**: `unknown`
 
-Defined in: [src/core/testing.ts:13](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/core/testing.ts#L13)
+Defined in: [src/core/testing.ts:13](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/core/testing.ts#L13)
 
 ***
 
@@ -25,4 +25,4 @@ Defined in: [src/core/testing.ts:13](https://github.com/DRincs-Productions/pixi-
 
 > **timestamp**: `number`
 
-Defined in: [src/core/testing.ts:14](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/core/testing.ts#L14)
+Defined in: [src/core/testing.ts:14](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/core/testing.ts#L14)

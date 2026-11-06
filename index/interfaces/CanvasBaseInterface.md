@@ -6,7 +6,7 @@
 
 # Interface: CanvasBaseInterface\<T2\>
 
-Defined in: [src/canvas/interfaces/CanvasBaseInterface.ts:5](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/interfaces/CanvasBaseInterface.ts#L5)
+Defined in: [src/canvas/interfaces/CanvasBaseInterface.ts:5](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/interfaces/CanvasBaseInterface.ts#L5)
 
 This class is used to create a canvas element to add into a Pixi Application.
 You can use [()](CanvasManagerInterface.md#add) to add this element into the application.
@@ -1209,7 +1209,7 @@ null
 
 #### Inherited from
 
-[`ContainerMemory`](ContainerMemory.md).[`label`](ContainerMemory.md#label)
+[`AnimatedSpriteMemory`](AnimatedSpriteMemory.md).[`label`](AnimatedSpriteMemory.md#label)
 
 ***
 
@@ -2307,7 +2307,7 @@ Renderer For renderer capabilities
 
 #### Inherited from
 
-[`ContainerMemory`](ContainerMemory.md).[`onRender`](ContainerMemory.md#onrender)
+[`AnimatedSpriteMemory`](AnimatedSpriteMemory.md).[`onRender`](AnimatedSpriteMemory.md#onrender)
 
 ***
 
@@ -2778,7 +2778,7 @@ If it belongs to a RenderLayer, it will be rendered from the RenderLayer's posit
 
 > **pixivnId**: `string` = `"canvas_element_id_not_set"`
 
-Defined in: [src/canvas/classes/CanvasBaseItem.ts:56](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/classes/CanvasBaseItem.ts#L56)
+Defined in: [src/canvas/classes/CanvasBaseItem.ts:56](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/classes/CanvasBaseItem.ts#L56)
 
 Get the id of the canvas element. This variable is used in the system to get the canvas element by id
 
@@ -2849,7 +2849,7 @@ false
 
 #### Inherited from
 
-[`ContainerMemory`](ContainerMemory.md).[`sortableChildren`](ContainerMemory.md#sortablechildren)
+[`AnimatedSpriteMemory`](AnimatedSpriteMemory.md).[`sortableChildren`](AnimatedSpriteMemory.md#sortablechildren)
 
 ***
 
@@ -2905,7 +2905,7 @@ false
 
 #### Inherited from
 
-[`ContainerMemory`](ContainerMemory.md).[`sortDirty`](ContainerMemory.md#sortdirty)
+[`AnimatedSpriteMemory`](AnimatedSpriteMemory.md).[`sortDirty`](AnimatedSpriteMemory.md#sortdirty)
 
 ***
 
@@ -3035,7 +3035,7 @@ foreground.zIndex = 2;
 
 #### Inherited from
 
-[`ContainerMemory`](ContainerMemory.md).[`zIndex`](ContainerMemory.md#zindex)
+[`AnimatedSpriteMemory`](AnimatedSpriteMemory.md).[`zIndex`](AnimatedSpriteMemory.md#zindex)
 
 ## Accessors
 
@@ -3411,7 +3411,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:888
 
 > **get** **memory**(): `T2`
 
-Defined in: [src/canvas/classes/CanvasBaseItem.ts:37](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/classes/CanvasBaseItem.ts#L37)
+Defined in: [src/canvas/classes/CanvasBaseItem.ts:37](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/classes/CanvasBaseItem.ts#L37)
 
 This method return the memory of the canvas element.
 
@@ -6194,7 +6194,7 @@ sprite.setMask({ mask: null });
 
 > **setMemory**(`_value`): `void` \| `Promise`\<`void`\>
 
-Defined in: [src/canvas/classes/CanvasBaseItem.ts:47](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/classes/CanvasBaseItem.ts#L47)
+Defined in: [src/canvas/classes/CanvasBaseItem.ts:47](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/classes/CanvasBaseItem.ts#L47)
 
 This method set the memory of the canvas element.
 

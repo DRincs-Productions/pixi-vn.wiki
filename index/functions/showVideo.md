@@ -6,46 +6,90 @@
 
 # Function: showVideo()
 
-> **showVideo**(`alias`, `videoUrl?`, `options?`): `Promise`\<[`VideoSprite`](../classes/VideoSprite.md)\>
+## Call Signature
 
-Defined in: [src/canvas/functions/video-utility.ts:69](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/functions/video-utility.ts#L69)
+> **showVideo**(`alias`, `options?`): `Promise`\<[`VideoSprite`](../classes/VideoSprite.md)\>
 
-Add and show a video in the canvas. This function is a combination of [addVideo](addVideo.md).
+Defined in: [src/canvas/functions/video-utility.ts:93](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/functions/video-utility.ts#L93)
 
-## Parameters
+Add and show a video in the canvas, using `alias` as the video alias.
 
-### alias
+### Parameters
 
-`string`
-
-The unique alias of the video. You can use this alias to refer to this video
-
-### videoUrl?
+#### alias
 
 `string`
 
-The url of the video.
+The unique alias of the component, also used as the alias of the asset (it must be registered in the asset cache or manifest).
 
-### options?
+#### options?
 
 [`VideoSpriteOptions`](../interfaces/VideoSpriteOptions.md)
 
 The options of the video.
 
-## Returns
+### Returns
 
 `Promise`\<[`VideoSprite`](../classes/VideoSprite.md)\>
 
 This function returns an [VideoSprite](../classes/VideoSprite.md) that you can use to manipulate the component.
 
-## Throws
+### Throws
+
+when `alias` is not registered in the asset cache.
+
+### Example
+
+```ts
+Assets.add({ alias: "film", src: "https://pixijs.com/assets/video.mp4" });
+await showVideo("film", { xAlign: 0.5 });
+```
+
+## Call Signature
+
+> **showVideo**(`alias`, `videoUrl?`, `options?`): `Promise`\<[`VideoSprite`](../classes/VideoSprite.md)\>
+
+Defined in: [src/canvas/functions/video-utility.ts:111](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/functions/video-utility.ts#L111)
+
+Add and show a video in the canvas. This function is a combination of [addVideo](addVideo.md).
+
+### Parameters
+
+#### alias
+
+`string`
+
+The unique alias of the video. You can use this alias to refer to this video
+
+#### videoUrl?
+
+`string`
+
+The url of the video.
+
+#### options?
+
+[`VideoSpriteOptions`](../interfaces/VideoSpriteOptions.md)
+
+The options of the video.
+
+### Returns
+
+`Promise`\<[`VideoSprite`](../classes/VideoSprite.md)\>
+
+This function returns an [VideoSprite](../classes/VideoSprite.md) that you can use to manipulate the component.
+
+### Throws
 
 when `videoUrl` is not provided and `alias` is not registered in the asset cache.
 
-## Example
+### Example
 
 ```ts
-let video1 = showVideo("video1", "https://pixijs.com/assets/video1.mp4")
-Assets.add({ alias: "video2", src: "https://pixijs.com/assets/video2.png" })
-let video2 = showVideo("video2")
+Assets.add({ alias: "film", src: "https://pixijs.com/assets/video.mp4" });
+
+// "film" is the alias of the component and of the asset
+const film1 = await showVideo("film");
+// a different alias for the component: (alias, assetAlias, options)
+const film2 = await showVideo("film2", "film", { xAlign: 1 });
 ```

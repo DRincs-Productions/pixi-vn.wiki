@@ -8,7 +8,7 @@
 
 > `const` **SYSTEM\_RESERVED\_STORAGE\_KEYS**: `object`
 
-Defined in: [src/constants.ts:24](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/constants.ts#L24)
+Defined in: [src/constants.ts:25](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/constants.ts#L25)
 
 ## Type Declaration
 

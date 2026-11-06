@@ -8,7 +8,7 @@
 
 > **splitOut**(`alias`, `props?`, `priority?`): `string`[] \| `undefined`
 
-Defined in: [src/canvas/functions/canvas-transition.ts:1734](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/functions/canvas-transition.ts#L1734)
+Defined in: [src/canvas/functions/canvas-transition.ts:1734](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/functions/canvas-transition.ts#L1734)
 
 Remove a image from the canvas with a split effect: two mask panels retract apart toward the
 edges to progressively conceal the image. With `direction: "outward"`, the visible region

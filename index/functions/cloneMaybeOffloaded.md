@@ -8,7 +8,7 @@
 
 > **cloneMaybeOffloaded**\<`T`\>(`value`): `Promise`\<`T`\>
 
-Defined in: [src/worker/offload.ts:47](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/worker/offload.ts#L47)
+Defined in: [src/worker/offload.ts:47](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/worker/offload.ts#L47)
 
 Deep-clones `value` (matching `createExportableElement`'s JSON-round-trip semantics), via the
 registered game worker if available, falling back to the main thread otherwise.

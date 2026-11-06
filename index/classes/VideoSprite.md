@@ -6,28 +6,44 @@
 
 # Class: VideoSprite
 
-Defined in: [src/canvas/components/VideoSprite.ts:33](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/VideoSprite.ts#L33)
+Defined in: [src/canvas/components/VideoSprite.ts:83](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/VideoSprite.ts#L83)
 
 This class is a extension of the [ImageSprite](ImageSprite.md) class, it has the same properties and methods,
 but it has some features that make video management easier.
 You need to use [load](#load) to show the video in the canvas.
 This class is used for functions like [addVideo](../functions/addVideo.md) and [showWithDissolve](../functions/showWithDissolve.md).
 
+Listen to the `"ended"` event (see [VideoSpriteEventType](../type-aliases/VideoSpriteEventType.md)) with a handler registered with
+`eventDecorator`, so it is saved:
+```ts
+class Events {
+    \@eventDecorator()
+    static removeFilm(component: VideoSprite) {
+        canvas.remove(component.label);
+    }
+}
+film.on("ended", Events.removeFilm);
+```
+
 ## Examples
 
 ```ts
-let film = new VideoSprite({
-    x: 100,
-    y: 100,
-}, 'https://pixijs.com/assets/video.mp4')
-await film.load()
-canvas.add("film", film)
+Assets.add({ alias: "film", src: "https://pixijs.com/assets/video.mp4" });
+
+const film = new VideoSprite({ x: 100, y: 100 }, "film");
+await film.load();
+canvas.add("film", film);
 ```
 
 ```ts
-let film = addVideo("film", 'https://pixijs.com/assets/video.mp4')
-film.currentTime = 2
-await film.load()
+Assets.add({ alias: "film", src: "https://pixijs.com/assets/video.mp4" });
+
+// the alias of the component is also the alias of the asset
+const film = addVideo("film", { loop: true });
+film.currentTime = 2;
+await film.load();
+// a different alias for the component
+const film2 = await showVideo("film2", "film", { xAlign: 1 });
 ```
 
 ## Extends
@@ -40,7 +56,7 @@ await film.load()
 
 > **new VideoSprite**(`options?`, `textureAlias?`): `VideoSprite`
 
-Defined in: [src/canvas/components/VideoSprite.ts:38](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/VideoSprite.ts#L38)
+Defined in: [src/canvas/components/VideoSprite.ts:88](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/VideoSprite.ts#L88)
 
 #### Parameters
 
@@ -1391,7 +1407,7 @@ null
 
 #### Inherited from
 
-[`ContainerMemory`](../interfaces/ContainerMemory.md).[`label`](../interfaces/ContainerMemory.md#label)
+[`AnimatedSpriteMemory`](../interfaces/AnimatedSpriteMemory.md).[`label`](../interfaces/AnimatedSpriteMemory.md#label)
 
 ***
 
@@ -1645,7 +1661,7 @@ null
 
 > `readonly` **onEventsHandlers**: [`OnEventsHandlers`](../interfaces/OnEventsHandlers.md) = `{}`
 
-Defined in: [src/canvas/components/Sprite.ts:99](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/Sprite.ts#L99)
+Defined in: [src/canvas/components/Sprite.ts:99](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/Sprite.ts#L99)
 
 ListenerExtension
 
@@ -2503,7 +2519,7 @@ Renderer For renderer capabilities
 
 #### Inherited from
 
-[`ContainerMemory`](../interfaces/ContainerMemory.md).[`onRender`](../interfaces/ContainerMemory.md#onrender)
+[`AnimatedSpriteMemory`](../interfaces/AnimatedSpriteMemory.md).[`onRender`](../interfaces/AnimatedSpriteMemory.md#onrender)
 
 ***
 
@@ -2974,7 +2990,7 @@ If it belongs to a RenderLayer, it will be rendered from the RenderLayer's posit
 
 > `readonly` **pixivnId**: `string` = `CANVAS_VIDEO_ID`
 
-Defined in: [src/canvas/components/VideoSprite.ts:55](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/VideoSprite.ts#L55)
+Defined in: [src/canvas/components/VideoSprite.ts:105](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/VideoSprite.ts#L105)
 
 Get the id of the canvas element. This variable is used in the system to get the canvas element by id
 
@@ -3045,7 +3061,7 @@ false
 
 #### Inherited from
 
-[`ContainerMemory`](../interfaces/ContainerMemory.md).[`sortableChildren`](../interfaces/ContainerMemory.md#sortablechildren)
+[`AnimatedSpriteMemory`](../interfaces/AnimatedSpriteMemory.md).[`sortableChildren`](../interfaces/AnimatedSpriteMemory.md#sortablechildren)
 
 ***
 
@@ -3101,7 +3117,7 @@ false
 
 #### Inherited from
 
-[`ContainerMemory`](../interfaces/ContainerMemory.md).[`sortDirty`](../interfaces/ContainerMemory.md#sortdirty)
+[`AnimatedSpriteMemory`](../interfaces/AnimatedSpriteMemory.md).[`sortDirty`](../interfaces/AnimatedSpriteMemory.md#sortdirty)
 
 ***
 
@@ -3231,7 +3247,7 @@ foreground.zIndex = 2;
 
 #### Inherited from
 
-[`ContainerMemory`](../interfaces/ContainerMemory.md).[`zIndex`](../interfaces/ContainerMemory.md#zindex)
+[`AnimatedSpriteMemory`](../interfaces/AnimatedSpriteMemory.md).[`zIndex`](../interfaces/AnimatedSpriteMemory.md#zindex)
 
 ***
 
@@ -3253,7 +3269,7 @@ Defined in: node\_modules/eventemitter3/index.d.ts:9
 
 > **get** **align**(): `number` \| `Partial`\<`PointData`\>
 
-Defined in: [src/canvas/components/Sprite.ts:140](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/Sprite.ts#L140)
+Defined in: [src/canvas/components/Sprite.ts:140](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/Sprite.ts#L140)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -3271,7 +3287,7 @@ For example:
 
 > **set** **align**(`value`): `void`
 
-Defined in: [src/canvas/components/Sprite.ts:128](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/Sprite.ts#L128)
+Defined in: [src/canvas/components/Sprite.ts:128](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/Sprite.ts#L128)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -3596,7 +3612,7 @@ The rectangular bounds of the view
 
 > **get** **currentTime**(): `number`
 
-Defined in: [src/canvas/components/VideoSprite.ts:137](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/VideoSprite.ts#L137)
+Defined in: [src/canvas/components/VideoSprite.ts:276](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/VideoSprite.ts#L276)
 
 The current time of the video.
 
@@ -3608,7 +3624,7 @@ The current time of the video.
 
 > **set** **currentTime**(`value`): `void`
 
-Defined in: [src/canvas/components/VideoSprite.ts:140](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/VideoSprite.ts#L140)
+Defined in: [src/canvas/components/VideoSprite.ts:279](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/VideoSprite.ts#L279)
 
 ##### Parameters
 
@@ -3628,7 +3644,7 @@ Defined in: [src/canvas/components/VideoSprite.ts:140](https://github.com/DRincs
 
 > **get** **duration**(): `number` \| `undefined`
 
-Defined in: [src/canvas/components/VideoSprite.ts:161](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/VideoSprite.ts#L161)
+Defined in: [src/canvas/components/VideoSprite.ts:300](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/VideoSprite.ts#L300)
 
 The duration of the video.
 
@@ -3720,7 +3736,7 @@ Filter For filter base class
 
 > **get** **haveEmptyTexture**(): `boolean`
 
-Defined in: [src/canvas/components/ImageSprite.ts:138](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/ImageSprite.ts#L138)
+Defined in: [src/canvas/components/ImageSprite.ts:139](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/ImageSprite.ts#L139)
 
 Check if the texture is empty.
 
@@ -3872,7 +3888,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:888
 
 > **get** **loadIsStarted**(): `boolean`
 
-Defined in: [src/canvas/components/ImageSprite.ts:96](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/ImageSprite.ts#L96)
+Defined in: [src/canvas/components/ImageSprite.ts:97](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/ImageSprite.ts#L97)
 
 ##### Returns
 
@@ -3890,7 +3906,7 @@ Defined in: [src/canvas/components/ImageSprite.ts:96](https://github.com/DRincs-
 
 > **get** **loop**(): `boolean`
 
-Defined in: [src/canvas/components/VideoSprite.ts:87](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/VideoSprite.ts#L87)
+Defined in: [src/canvas/components/VideoSprite.ts:199](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/VideoSprite.ts#L199)
 
 Set to true if you want the video to loop.
 
@@ -3902,7 +3918,7 @@ Set to true if you want the video to loop.
 
 > **set** **loop**(`value`): `void`
 
-Defined in: [src/canvas/components/VideoSprite.ts:90](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/VideoSprite.ts#L90)
+Defined in: [src/canvas/components/VideoSprite.ts:202](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/VideoSprite.ts#L202)
 
 ##### Parameters
 
@@ -3922,7 +3938,7 @@ Defined in: [src/canvas/components/VideoSprite.ts:90](https://github.com/DRincs-
 
 > **get** **memory**(): [`VideoSpriteMemory`](../interfaces/VideoSpriteMemory.md)
 
-Defined in: [src/canvas/components/VideoSprite.ts:56](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/VideoSprite.ts#L56)
+Defined in: [src/canvas/components/VideoSprite.ts:106](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/VideoSprite.ts#L106)
 
 This method return the memory of the canvas element.
 
@@ -3996,9 +4012,13 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1088
 
 > **get** **paused**(): `boolean`
 
-Defined in: [src/canvas/components/VideoSprite.ts:101](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/VideoSprite.ts#L101)
+Defined in: [src/canvas/components/VideoSprite.ts:224](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/VideoSprite.ts#L224)
 
-Set to true if you want the video to be paused.
+Set to true if you want the video to be paused. This is also the state saved by [memory](#memory).
+
+It reflects the video element, which is shared by every sprite showing it. While `canvas.pause()`
+suspends the video, it is the requested playback state (the one `canvas.resume()` will apply),
+not the temporary suspension. Before the video is loaded, it is the value that [load](#load) applies.
 
 ##### Returns
 
@@ -4008,7 +4028,7 @@ Set to true if you want the video to be paused.
 
 > **set** **paused**(`value`): `void`
 
-Defined in: [src/canvas/components/VideoSprite.ts:104](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/VideoSprite.ts#L104)
+Defined in: [src/canvas/components/VideoSprite.ts:232](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/VideoSprite.ts#L232)
 
 ##### Parameters
 
@@ -4028,7 +4048,7 @@ Defined in: [src/canvas/components/VideoSprite.ts:104](https://github.com/DRincs
 
 > **get** **percentagePosition**(): `number` \| `Partial`\<`PointData`\>
 
-Defined in: [src/canvas/components/Sprite.ts:211](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/Sprite.ts#L211)
+Defined in: [src/canvas/components/Sprite.ts:211](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/Sprite.ts#L211)
 
 is a way to set the position of the element in the canvas calculated in percentage.
 For example, if you set the PixiContainer.pivot to 0.5, and:
@@ -4046,7 +4066,7 @@ For example, if you set the PixiContainer.pivot to 0.5, and:
 
 > **set** **percentagePosition**(`value`): `void`
 
-Defined in: [src/canvas/components/Sprite.ts:199](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/Sprite.ts#L199)
+Defined in: [src/canvas/components/Sprite.ts:199](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/Sprite.ts#L199)
 
 is a way to set the position of the element in the canvas calculated in percentage.
 For example, if you set the PixiContainer.pivot to 0.5, and:
@@ -4086,7 +4106,7 @@ For example, if you set the PixiContainer.pivot to 0.5, and:
 
 > **get** **percentageX**(): `number`
 
-Defined in: [src/canvas/components/Sprite.ts:217](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/Sprite.ts#L217)
+Defined in: [src/canvas/components/Sprite.ts:217](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/Sprite.ts#L217)
 
 is a way to set the position of the element in the canvas calculated in percentage.
 For example, if you set the PixiContainer.pivot to 0.5, and:
@@ -4104,7 +4124,7 @@ For example, if you set the PixiContainer.pivot to 0.5, and:
 
 > **set** **percentageX**(`_value`): `void`
 
-Defined in: [src/canvas/components/Sprite.ts:220](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/Sprite.ts#L220)
+Defined in: [src/canvas/components/Sprite.ts:220](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/Sprite.ts#L220)
 
 is a way to set the position of the element in the canvas calculated in percentage.
 For example, if you set the PixiContainer.pivot to 0.5, and:
@@ -4144,7 +4164,7 @@ For example, if you set the PixiContainer.pivot to 0.5, and:
 
 > **get** **percentageY**(): `number`
 
-Defined in: [src/canvas/components/Sprite.ts:226](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/Sprite.ts#L226)
+Defined in: [src/canvas/components/Sprite.ts:226](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/Sprite.ts#L226)
 
 is a way to set the position of the element in the canvas calculated in percentage.
 For example, if you set the PixiContainer.pivot to 0.5, and:
@@ -4162,7 +4182,7 @@ For example, if you set the PixiContainer.pivot to 0.5, and:
 
 > **set** **percentageY**(`_value`): `void`
 
-Defined in: [src/canvas/components/Sprite.ts:229](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/Sprite.ts#L229)
+Defined in: [src/canvas/components/Sprite.ts:229](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/Sprite.ts#L229)
 
 is a way to set the position of the element in the canvas calculated in percentage.
 For example, if you set the PixiContainer.pivot to 0.5, and:
@@ -4253,7 +4273,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1024
 
 > **get** **position**(): `ObservablePoint`
 
-Defined in: [src/canvas/components/Sprite.ts:301](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/Sprite.ts#L301)
+Defined in: [src/canvas/components/Sprite.ts:301](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/Sprite.ts#L301)
 
 The coordinate of the object relative to the local coordinates of the parent.
 
@@ -4279,7 +4299,7 @@ container.position = { x: 50, y: 75 };
 
 > **set** **position**(`value`): `void`
 
-Defined in: [src/canvas/components/Sprite.ts:304](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/Sprite.ts#L304)
+Defined in: [src/canvas/components/Sprite.ts:304](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/Sprite.ts#L304)
 
 The coordinate of the object relative to the local coordinates of the parent.
 
@@ -4319,7 +4339,7 @@ container.position = { x: 50, y: 75 };
 
 > **get** **positionInfo**(): `object`
 
-Defined in: [src/canvas/components/Sprite.ts:243](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/Sprite.ts#L243)
+Defined in: [src/canvas/components/Sprite.ts:243](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/Sprite.ts#L243)
 
 ##### Returns
 
@@ -4341,7 +4361,7 @@ Defined in: [src/canvas/components/Sprite.ts:243](https://github.com/DRincs-Prod
 
 > **set** **positionInfo**(`value`): `void`
 
-Defined in: [src/canvas/components/Sprite.ts:253](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/Sprite.ts#L253)
+Defined in: [src/canvas/components/Sprite.ts:253](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/Sprite.ts#L253)
 
 ##### Parameters
 
@@ -4375,7 +4395,7 @@ Defined in: [src/canvas/components/Sprite.ts:253](https://github.com/DRincs-Prod
 
 > **get** **positionType**(): `"pixel"` \| `"percentage"` \| `"align"`
 
-Defined in: [src/canvas/components/Sprite.ts:235](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/Sprite.ts#L235)
+Defined in: [src/canvas/components/Sprite.ts:235](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/Sprite.ts#L235)
 
 ##### Returns
 
@@ -4683,7 +4703,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1055
 
 > **get** **texture**(): `Texture`\<`TextureSource`\<`any`\>\>
 
-Defined in: [src/canvas/components/ImageSprite.ts:130](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/ImageSprite.ts#L130)
+Defined in: [src/canvas/components/VideoSprite.ts:172](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/VideoSprite.ts#L172)
 
 The texture that is displayed by the sprite. When changed, automatically updates
 the sprite dimensions and manages texture event listeners.
@@ -4720,7 +4740,7 @@ sprite.texture = Texture.EMPTY;
 
 > **set** **texture**(`value`): `void`
 
-Defined in: [src/canvas/components/ImageSprite.ts:126](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/ImageSprite.ts#L126)
+Defined in: [src/canvas/components/VideoSprite.ts:168](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/VideoSprite.ts#L168)
 
 The texture that is displayed by the sprite. When changed, automatically updates
 the sprite dimensions and manages texture event listeners.
@@ -4759,7 +4779,7 @@ sprite.texture = Texture.EMPTY;
 
 `void`
 
-#### Inherited from
+#### Overrides
 
 [`ImageSprite`](ImageSprite.md).[`texture`](ImageSprite.md#texture)
 
@@ -4771,7 +4791,7 @@ sprite.texture = Texture.EMPTY;
 
 > **get** `protected` **textureAlias**(): `string`
 
-Defined in: [src/canvas/components/ImageSprite.ts:44](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/ImageSprite.ts#L44)
+Defined in: [src/canvas/components/ImageSprite.ts:45](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/ImageSprite.ts#L45)
 
 ##### Returns
 
@@ -5045,7 +5065,7 @@ console.log(`World position: (${worldPos.tx}, ${worldPos.ty})`);
 
 > **get** **x**(): `number`
 
-Defined in: [src/canvas/components/Sprite.ts:309](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/Sprite.ts#L309)
+Defined in: [src/canvas/components/Sprite.ts:309](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/Sprite.ts#L309)
 
 The position of the container on the x axis relative to the local coordinates of the parent.
 
@@ -5066,7 +5086,7 @@ container.x = 100;
 
 > **set** **x**(`value`): `void`
 
-Defined in: [src/canvas/components/Sprite.ts:312](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/Sprite.ts#L312)
+Defined in: [src/canvas/components/Sprite.ts:312](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/Sprite.ts#L312)
 
 The position of the container on the x axis relative to the local coordinates of the parent.
 
@@ -5101,7 +5121,7 @@ container.x = 100;
 
 > **get** **xAlign**(): `number`
 
-Defined in: [src/canvas/components/Sprite.ts:168](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/Sprite.ts#L168)
+Defined in: [src/canvas/components/Sprite.ts:168](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/Sprite.ts#L168)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -5119,7 +5139,7 @@ For example:
 
 > **set** **xAlign**(`value`): `void`
 
-Defined in: [src/canvas/components/Sprite.ts:162](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/Sprite.ts#L162)
+Defined in: [src/canvas/components/Sprite.ts:162](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/Sprite.ts#L162)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -5159,7 +5179,7 @@ For example:
 
 > **get** **y**(): `number`
 
-Defined in: [src/canvas/components/Sprite.ts:317](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/Sprite.ts#L317)
+Defined in: [src/canvas/components/Sprite.ts:317](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/Sprite.ts#L317)
 
 The position of the container on the y axis relative to the local coordinates of the parent.
 
@@ -5180,7 +5200,7 @@ container.y = 200;
 
 > **set** **y**(`value`): `void`
 
-Defined in: [src/canvas/components/Sprite.ts:320](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/Sprite.ts#L320)
+Defined in: [src/canvas/components/Sprite.ts:320](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/Sprite.ts#L320)
 
 The position of the container on the y axis relative to the local coordinates of the parent.
 
@@ -5215,7 +5235,7 @@ container.y = 200;
 
 > **get** **yAlign**(): `number`
 
-Defined in: [src/canvas/components/Sprite.ts:186](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/Sprite.ts#L186)
+Defined in: [src/canvas/components/Sprite.ts:186](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/Sprite.ts#L186)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -5233,7 +5253,7 @@ For example:
 
 > **set** **yAlign**(`value`): `void`
 
-Defined in: [src/canvas/components/Sprite.ts:180](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/Sprite.ts#L180)
+Defined in: [src/canvas/components/Sprite.ts:180](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/Sprite.ts#L180)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -5766,7 +5786,7 @@ console.log('Point is inside:', contains);
 
 > **destroy**(`options?`): `void`
 
-Defined in: node\_modules/pixi.js/lib/scene/sprite/Sprite.d.ts:222
+Defined in: [src/canvas/components/VideoSprite.ts:176](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/VideoSprite.ts#L176)
 
 Destroys this sprite renderable and optionally its texture.
 
@@ -5791,7 +5811,7 @@ sprite.destroy(true);
 sprite.destroy({ texture: true, textureSource: true });
 ```
 
-#### Inherited from
+#### Overrides
 
 [`ImageSprite`](ImageSprite.md).[`destroy`](ImageSprite.md#destroy)
 
@@ -6624,15 +6644,15 @@ Return the listeners registered for a given event.
 
 > **load**(): `Promise`\<`void`\>
 
-Defined in: [src/canvas/components/VideoSprite.ts:76](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/VideoSprite.ts#L76)
+Defined in: [src/canvas/components/VideoSprite.ts:132](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/VideoSprite.ts#L132)
 
-Load the image from the link and set the texture of the sprite.
+Load the video and set the texture of the sprite. The video events are not emitted during the loading.
 
 #### Returns
 
 `Promise`\<`void`\>
 
-A promise that resolves when the image is loaded.
+A promise that resolves when the video is loaded.
 
 #### Overrides
 
@@ -6682,39 +6702,86 @@ Defined in: node\_modules/eventemitter3/index.d.ts:69
 
 ### on()
 
-> **on**\<`T`\>(`event`, `fn`, `context?`): `this`
-
-Defined in: [src/canvas/components/Sprite.ts:100](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/Sprite.ts#L100)
-
 Add a listener for a given event.
 
-#### Type Parameters
+#### Example
 
-##### T
+```ts
+export class Events {
+    \@eventDecorator()
+    static eventExample(event: FederatedEvent, component: Sprite) {
+        // event code here
+    }
+}
 
-`T` *extends* `symbol` \| `object` & `string` \| keyof ContainerEvents\<ContainerChild\>
+sprite.on("pointerdown", Events.eventExample);
+```
 
-#### Parameters
+#### Call Signature
 
-##### event
+> **on**(`event`, `fn`, `context?`): `this`
 
-`T`
+Defined in: [src/canvas/components/VideoSprite.ts:184](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/VideoSprite.ts#L184)
 
-##### fn
+Add a listener for the `"ended"` video event. Register the listener with `eventDecorator` to save it.
 
-(...`args`) => `void`
+##### Parameters
 
-##### context?
+###### event
+
+`"ended"`
+
+###### fn
+
+(`component`) => `void`
+
+###### context?
 
 `any`
 
-#### Returns
+##### Returns
 
 `this`
 
-#### Inherited from
+##### Overrides
 
 [`ImageSprite`](ImageSprite.md).[`on`](ImageSprite.md#on)
+
+#### Call Signature
+
+> **on**\<`T`\>(`event`, `fn`, `context?`): `this`
+
+Defined in: [src/canvas/components/VideoSprite.ts:185](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/VideoSprite.ts#L185)
+
+Add a listener for the `"ended"` video event. Register the listener with `eventDecorator` to save it.
+
+##### Type Parameters
+
+###### T
+
+`T` *extends* [`ListenerEventName`](../type-aliases/ListenerEventName.md)
+
+##### Parameters
+
+###### event
+
+`T`
+
+###### fn
+
+(...`args`) => `void`
+
+###### context?
+
+`any`
+
+##### Returns
+
+`this`
+
+##### Overrides
+
+`ImageSprite.on`
 
 ***
 
@@ -6760,9 +6827,9 @@ Add a one-time listener for a given event.
 
 > **pause**(): `void`
 
-Defined in: [src/canvas/components/VideoSprite.ts:114](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/VideoSprite.ts#L114)
+Defined in: [src/canvas/components/VideoSprite.ts:242](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/VideoSprite.ts#L242)
 
-Pause the video.
+Pause the video. If the video is suspended by `canvas.pause()`, it stays paused after `canvas.resume()`.
 
 #### Returns
 
@@ -6774,9 +6841,9 @@ Pause the video.
 
 > **play**(): `void`
 
-Defined in: [src/canvas/components/VideoSprite.ts:123](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/VideoSprite.ts#L123)
+Defined in: [src/canvas/components/VideoSprite.ts:255](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/VideoSprite.ts#L255)
 
-Play the video.
+Play the video. If this sprite is suspended by `canvas.pause()`, the video starts playing on `canvas.resume()`.
 
 #### Returns
 
@@ -6788,7 +6855,7 @@ Play the video.
 
 > `protected` **reloadPosition**(): `void`
 
-Defined in: [src/canvas/components/Sprite.ts:262](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/Sprite.ts#L262)
+Defined in: [src/canvas/components/Sprite.ts:262](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/Sprite.ts#L262)
 
 #### Returns
 
@@ -7311,7 +7378,7 @@ The new child to add.
 
 > **restart**(): `void`
 
-Defined in: [src/canvas/components/VideoSprite.ts:154](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/VideoSprite.ts#L154)
+Defined in: [src/canvas/components/VideoSprite.ts:293](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/VideoSprite.ts#L293)
 
 Restart the video.
 
@@ -7499,7 +7566,7 @@ sprite.setMask({ mask: null });
 
 > **setMemory**(`value`): `Promise`\<`void`\>
 
-Defined in: [src/canvas/components/VideoSprite.ts:65](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/VideoSprite.ts#L65)
+Defined in: [src/canvas/components/VideoSprite.ts:115](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/VideoSprite.ts#L115)
 
 This method set the memory of the canvas element.
 
@@ -7904,11 +7971,39 @@ button.updateTransform({
 
 ***
 
+### withSilentEvents()
+
+> **withSilentEvents**\<`T`\>(`fn`): `Promise`\<`T`\>
+
+Defined in: [src/canvas/components/VideoSprite.ts:148](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/VideoSprite.ts#L148)
+
+**`Internal`**
+
+Run `fn` without emitting the video events (see [VideoSpriteEventType](../type-aliases/VideoSpriteEventType.md)).
+
+#### Type Parameters
+
+##### T
+
+`T`
+
+#### Parameters
+
+##### fn
+
+() => `T` \| `Promise`\<`T`\>
+
+#### Returns
+
+`Promise`\<`T`\>
+
+***
+
 ### from()
 
 > `static` **from**(`source`, `skipCache?`): `VideoSprite`
 
-Defined in: [src/canvas/components/VideoSprite.ts:69](https://github.com/DRincs-Productions/pixi-vn/blob/0076fe81aecc7b42558398e9407df9c016a655a5/src/canvas/components/VideoSprite.ts#L69)
+Defined in: [src/canvas/components/VideoSprite.ts:121](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/VideoSprite.ts#L121)
 
 Creates a new sprite based on a source texture, image, video, or canvas element.
 This is a convenience method that automatically creates and manages textures.
