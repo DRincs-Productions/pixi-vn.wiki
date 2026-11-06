@@ -8,7 +8,7 @@
 
 > **canvasComponentDecorator**\<`M`, `T`\>(`options?`): (`target`) => `void`
 
-Defined in: [src/canvas/decorators/canvas-element-decorator.ts:51](https://github.com/DRincs-Productions/pixi-vn/blob/0aa04f4766a2fbdd0413f263bd6b541baffd35d0/src/canvas/decorators/canvas-element-decorator.ts#L51)
+Defined in: [src/canvas/decorators/canvas-element-decorator.ts:51](https://github.com/DRincs-Productions/pixi-vn/blob/d7b854d024f3df63f515d6ad32d0bc1299f921ae/src/canvas/decorators/canvas-element-decorator.ts#L51)
 
 Is a decorator that register a canvas component in the game.
 

@@ -6,7 +6,7 @@
 
 # Interface: CanvasHtmlLayersInterface
 
-Defined in: [src/canvas/interfaces/CanvasHtmlLayersInterface.ts:1](https://github.com/DRincs-Productions/pixi-vn/blob/0aa04f4766a2fbdd0413f263bd6b541baffd35d0/src/canvas/interfaces/CanvasHtmlLayersInterface.ts#L1)
+Defined in: [src/canvas/interfaces/CanvasHtmlLayersInterface.ts:1](https://github.com/DRincs-Productions/pixi-vn/blob/d7b854d024f3df63f515d6ad32d0bc1299f921ae/src/canvas/interfaces/CanvasHtmlLayersInterface.ts#L1)
 
 ## Methods
 
@@ -14,7 +14,7 @@ Defined in: [src/canvas/interfaces/CanvasHtmlLayersInterface.ts:1](https://githu
 
 > **add**(`id`, `element`, `style?`): `HTMLDivElement`
 
-Defined in: [src/canvas/interfaces/CanvasHtmlLayersInterface.ts:23](https://github.com/DRincs-Productions/pixi-vn/blob/0aa04f4766a2fbdd0413f263bd6b541baffd35d0/src/canvas/interfaces/CanvasHtmlLayersInterface.ts#L23)
+Defined in: [src/canvas/interfaces/CanvasHtmlLayersInterface.ts:23](https://github.com/DRincs-Productions/pixi-vn/blob/d7b854d024f3df63f515d6ad32d0bc1299f921ae/src/canvas/interfaces/CanvasHtmlLayersInterface.ts#L23)
 
 Add a HTML layer to the canvas.
 
@@ -71,7 +71,7 @@ reactRoot.render(
 
 > **get**(`id`): `HTMLElement` \| `undefined`
 
-Defined in: [src/canvas/interfaces/CanvasHtmlLayersInterface.ts:32](https://github.com/DRincs-Productions/pixi-vn/blob/0aa04f4766a2fbdd0413f263bd6b541baffd35d0/src/canvas/interfaces/CanvasHtmlLayersInterface.ts#L32)
+Defined in: [src/canvas/interfaces/CanvasHtmlLayersInterface.ts:32](https://github.com/DRincs-Productions/pixi-vn/blob/d7b854d024f3df63f515d6ad32d0bc1299f921ae/src/canvas/interfaces/CanvasHtmlLayersInterface.ts#L32)
 
 Get a HTML layer from the canvas.
 
@@ -93,7 +93,7 @@ The id of the layer.
 
 > **remove**(`id`): `void`
 
-Defined in: [src/canvas/interfaces/CanvasHtmlLayersInterface.ts:37](https://github.com/DRincs-Productions/pixi-vn/blob/0aa04f4766a2fbdd0413f263bd6b541baffd35d0/src/canvas/interfaces/CanvasHtmlLayersInterface.ts#L37)
+Defined in: [src/canvas/interfaces/CanvasHtmlLayersInterface.ts:37](https://github.com/DRincs-Productions/pixi-vn/blob/d7b854d024f3df63f515d6ad32d0bc1299f921ae/src/canvas/interfaces/CanvasHtmlLayersInterface.ts#L37)
 
 Remove a HTML layer from the canvas.
 

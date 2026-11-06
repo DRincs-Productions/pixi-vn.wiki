@@ -8,7 +8,7 @@
 
 > **newCloseChoiceOption**(`text`, `options?`): [`CloseChoiceOptionInterface`](../interfaces/CloseChoiceOptionInterface.md)
 
-Defined in: [src/narration/classes/CloseChoiceOption.ts:24](https://github.com/DRincs-Productions/pixi-vn/blob/0aa04f4766a2fbdd0413f263bd6b541baffd35d0/src/narration/classes/CloseChoiceOption.ts#L24)
+Defined in: [src/narration/classes/CloseChoiceOption.ts:24](https://github.com/DRincs-Productions/pixi-vn/blob/d7b854d024f3df63f515d6ad32d0bc1299f921ae/src/narration/classes/CloseChoiceOption.ts#L24)
 
 In addition to `newChoiceOption`, you can use `newCloseChoiceOption` to create a closing option.
 This closes the choice menu and continues with the `steps`, without calling any `label`.

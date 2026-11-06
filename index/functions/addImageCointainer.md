@@ -8,7 +8,7 @@
 
 > **addImageCointainer**(`alias`, `imageUrls`, `options?`): [`ImageContainer`](../classes/ImageContainer.md)
 
-Defined in: [src/canvas/functions/image-container-utility.ts:22](https://github.com/DRincs-Productions/pixi-vn/blob/0aa04f4766a2fbdd0413f263bd6b541baffd35d0/src/canvas/functions/image-container-utility.ts#L22)
+Defined in: [src/canvas/functions/image-container-utility.ts:22](https://github.com/DRincs-Productions/pixi-vn/blob/d7b854d024f3df63f515d6ad32d0bc1299f921ae/src/canvas/functions/image-container-utility.ts#L22)
 
 Add a list of images in the container, after that, the images are added to the canvas.
 Is the same that [showImageContainer](showImageContainer.md), but the image is not shown.

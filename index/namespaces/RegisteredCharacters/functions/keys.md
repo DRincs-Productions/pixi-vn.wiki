@@ -8,7 +8,7 @@
 
 > **keys**(): `string`[]
 
-Defined in: [src/characters/decorators/RegisteredCharacters.ts:91](https://github.com/DRincs-Productions/pixi-vn/blob/0aa04f4766a2fbdd0413f263bd6b541baffd35d0/src/characters/decorators/RegisteredCharacters.ts#L91)
+Defined in: [src/characters/decorators/RegisteredCharacters.ts:91](https://github.com/DRincs-Productions/pixi-vn/blob/d7b854d024f3df63f515d6ad32d0bc1299f921ae/src/characters/decorators/RegisteredCharacters.ts#L91)
 
 Get a list of all character ids registered.
 

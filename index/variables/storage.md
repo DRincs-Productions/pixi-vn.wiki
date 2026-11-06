@@ -8,7 +8,7 @@
 
 > `const` **storage**: [`StorageManagerInterface`](../interfaces/StorageManagerInterface.md)
 
-Defined in: [src/storage/index.ts:18](https://github.com/DRincs-Productions/pixi-vn/blob/0aa04f4766a2fbdd0413f263bd6b541baffd35d0/src/storage/index.ts#L18)
+Defined in: [src/storage/index.ts:18](https://github.com/DRincs-Productions/pixi-vn/blob/d7b854d024f3df63f515d6ad32d0bc1299f921ae/src/storage/index.ts#L18)
 
 The global storage manager instance. It keeps the game variables and flags
 (set/get values, temporary variables) that are saved and restored with the game state.

@@ -10,7 +10,7 @@
 
 > **showVideo**(`alias`, `options?`): `Promise`\<[`VideoSprite`](../classes/VideoSprite.md)\>
 
-Defined in: [src/canvas/functions/video-utility.ts:93](https://github.com/DRincs-Productions/pixi-vn/blob/0aa04f4766a2fbdd0413f263bd6b541baffd35d0/src/canvas/functions/video-utility.ts#L93)
+Defined in: [src/canvas/functions/video-utility.ts:93](https://github.com/DRincs-Productions/pixi-vn/blob/d7b854d024f3df63f515d6ad32d0bc1299f921ae/src/canvas/functions/video-utility.ts#L93)
 
 Add and show a video in the canvas, using `alias` as the video alias.
 
@@ -49,7 +49,7 @@ await showVideo("film", { xAlign: 0.5 });
 
 > **showVideo**(`alias`, `videoUrl?`, `options?`): `Promise`\<[`VideoSprite`](../classes/VideoSprite.md)\>
 
-Defined in: [src/canvas/functions/video-utility.ts:111](https://github.com/DRincs-Productions/pixi-vn/blob/0aa04f4766a2fbdd0413f263bd6b541baffd35d0/src/canvas/functions/video-utility.ts#L111)
+Defined in: [src/canvas/functions/video-utility.ts:111](https://github.com/DRincs-Productions/pixi-vn/blob/d7b854d024f3df63f515d6ad32d0bc1299f921ae/src/canvas/functions/video-utility.ts#L111)
 
 Add and show a video in the canvas. This function is a combination of [addVideo](addVideo.md).
 

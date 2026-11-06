@@ -6,7 +6,7 @@
 
 # Interface: PixivnAssetAliasIds
 
-Defined in: [src/canvas/types/AssetAliasIdType.ts:26](https://github.com/DRincs-Productions/pixi-vn/blob/0aa04f4766a2fbdd0413f263bd6b541baffd35d0/src/canvas/types/AssetAliasIdType.ts#L26)
+Defined in: [src/canvas/types/AssetAliasIdType.ts:26](https://github.com/DRincs-Productions/pixi-vn/blob/d7b854d024f3df63f515d6ad32d0bc1299f921ae/src/canvas/types/AssetAliasIdType.ts#L26)
 
 An empty interface that can be augmented via `declare module '@drincs/pixi-vn/canvas'`
 to constrain the set of valid asset aliases to a known union of string literals.

@@ -6,7 +6,7 @@
 
 # Interface: AnimatedSpriteFrameSource
 
-Defined in: [src/canvas/interfaces/AnimatedSpriteSource.ts:4](https://github.com/DRincs-Productions/pixi-vn/blob/0aa04f4766a2fbdd0413f263bd6b541baffd35d0/src/canvas/interfaces/AnimatedSpriteSource.ts#L4)
+Defined in: [src/canvas/interfaces/AnimatedSpriteSource.ts:4](https://github.com/DRincs-Productions/pixi-vn/blob/d7b854d024f3df63f515d6ad32d0bc1299f921ae/src/canvas/interfaces/AnimatedSpriteSource.ts#L4)
 
 A frame of an [AnimatedSpriteSource](AnimatedSpriteSource.md) with its own duration.
 
@@ -16,7 +16,7 @@ A frame of an [AnimatedSpriteSource](AnimatedSpriteSource.md) with its own durat
 
 > **texture**: `string`
 
-Defined in: [src/canvas/interfaces/AnimatedSpriteSource.ts:8](https://github.com/DRincs-Productions/pixi-vn/blob/0aa04f4766a2fbdd0413f263bd6b541baffd35d0/src/canvas/interfaces/AnimatedSpriteSource.ts#L8)
+Defined in: [src/canvas/interfaces/AnimatedSpriteSource.ts:8](https://github.com/DRincs-Productions/pixi-vn/blob/d7b854d024f3df63f515d6ad32d0bc1299f921ae/src/canvas/interfaces/AnimatedSpriteSource.ts#L8)
 
 The frame name inside the spritesheet, or (when no spritesheet is set) the alias/URL of the texture.
 
@@ -26,6 +26,6 @@ The frame name inside the spritesheet, or (when no spritesheet is set) the alias
 
 > **time**: `number`
 
-Defined in: [src/canvas/interfaces/AnimatedSpriteSource.ts:12](https://github.com/DRincs-Productions/pixi-vn/blob/0aa04f4766a2fbdd0413f263bd6b541baffd35d0/src/canvas/interfaces/AnimatedSpriteSource.ts#L12)
+Defined in: [src/canvas/interfaces/AnimatedSpriteSource.ts:12](https://github.com/DRincs-Productions/pixi-vn/blob/d7b854d024f3df63f515d6ad32d0bc1299f921ae/src/canvas/interfaces/AnimatedSpriteSource.ts#L12)
 
 The duration of the frame, in milliseconds.

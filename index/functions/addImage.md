@@ -10,7 +10,7 @@
 
 > **addImage**(`alias`, `options?`): [`ImageSprite`](../classes/ImageSprite.md)
 
-Defined in: [src/canvas/functions/image-utility.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/0aa04f4766a2fbdd0413f263bd6b541baffd35d0/src/canvas/functions/image-utility.ts#L21)
+Defined in: [src/canvas/functions/image-utility.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/d7b854d024f3df63f515d6ad32d0bc1299f921ae/src/canvas/functions/image-utility.ts#L21)
 
 Add a image in the canvas, using `alias` as the image alias. The image is not shown: use [ImageSprite.load](../classes/ImageSprite.md#load).
 
@@ -50,7 +50,7 @@ await bunny.load();
 
 > **addImage**(`alias`, `imageUrl?`, `options?`): [`ImageSprite`](../classes/ImageSprite.md)
 
-Defined in: [src/canvas/functions/image-utility.ts:43](https://github.com/DRincs-Productions/pixi-vn/blob/0aa04f4766a2fbdd0413f263bd6b541baffd35d0/src/canvas/functions/image-utility.ts#L43)
+Defined in: [src/canvas/functions/image-utility.ts:43](https://github.com/DRincs-Productions/pixi-vn/blob/d7b854d024f3df63f515d6ad32d0bc1299f921ae/src/canvas/functions/image-utility.ts#L43)
 
 Add a image in the canvas.
 Is the same that [showImage](showImage.md), but the image is not shown.

@@ -8,7 +8,7 @@
 
 > **GameStateHookTiming** = `"before"` \| `"after"`
 
-Defined in: [src/interfaces/GameStateHandlers.ts:22](https://github.com/DRincs-Productions/pixi-vn/blob/0aa04f4766a2fbdd0413f263bd6b541baffd35d0/src/interfaces/GameStateHandlers.ts#L22)
+Defined in: [src/interfaces/GameStateHandlers.ts:22](https://github.com/DRincs-Productions/pixi-vn/blob/d7b854d024f3df63f515d6ad32d0bc1299f921ae/src/interfaces/GameStateHandlers.ts#L22)
 
 When a [OnRestoreGameStateHandler](OnRestoreGameStateHandler.md) runs relative to the built-in restoration:
 - `"before"`: before any built-in module (history, narration, storage, canvas, sound) is restored.

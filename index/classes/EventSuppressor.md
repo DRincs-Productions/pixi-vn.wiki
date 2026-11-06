@@ -6,7 +6,7 @@
 
 # Class: EventSuppressor
 
-Defined in: [src/canvas/components/EventSuppressor.ts:32](https://github.com/DRincs-Productions/pixi-vn/blob/0aa04f4766a2fbdd0413f263bd6b541baffd35d0/src/canvas/components/EventSuppressor.ts#L32)
+Defined in: [src/canvas/components/EventSuppressor.ts:32](https://github.com/DRincs-Productions/pixi-vn/blob/d7b854d024f3df63f515d6ad32d0bc1299f921ae/src/canvas/components/EventSuppressor.ts#L32)
 
 Emits the savable events of a canvas component (e.g. `"complete"` of an `AnimatedSprite`, `"ended"`
 of a `VideoSprite`) and silences them while the component is loading or restoring a save, so the
@@ -47,7 +47,7 @@ class MyComponent extends Sprite {
 
 > **get** **silent**(): `boolean`
 
-Defined in: [src/canvas/components/EventSuppressor.ts:37](https://github.com/DRincs-Productions/pixi-vn/blob/0aa04f4766a2fbdd0413f263bd6b541baffd35d0/src/canvas/components/EventSuppressor.ts#L37)
+Defined in: [src/canvas/components/EventSuppressor.ts:37](https://github.com/DRincs-Productions/pixi-vn/blob/d7b854d024f3df63f515d6ad32d0bc1299f921ae/src/canvas/components/EventSuppressor.ts#L37)
 
 `true` while at least one [run](#run) call is in progress.
 
@@ -61,7 +61,7 @@ Defined in: [src/canvas/components/EventSuppressor.ts:37](https://github.com/DRi
 
 > **emit**\<`Event`, `Args`\>(`target`, `event`, ...`args`): `boolean`
 
-Defined in: [src/canvas/components/EventSuppressor.ts:56](https://github.com/DRincs-Productions/pixi-vn/blob/0aa04f4766a2fbdd0413f263bd6b541baffd35d0/src/canvas/components/EventSuppressor.ts#L56)
+Defined in: [src/canvas/components/EventSuppressor.ts:56](https://github.com/DRincs-Productions/pixi-vn/blob/d7b854d024f3df63f515d6ad32d0bc1299f921ae/src/canvas/components/EventSuppressor.ts#L56)
 
 Emit `event` on `target` with `args`, unless the events are silenced.
 
@@ -101,7 +101,7 @@ Emit `event` on `target` with `args`, unless the events are silenced.
 
 > **run**\<`T`\>(`fn`): `Promise`\<`T`\>
 
-Defined in: [src/canvas/components/EventSuppressor.ts:44](https://github.com/DRincs-Productions/pixi-vn/blob/0aa04f4766a2fbdd0413f263bd6b541baffd35d0/src/canvas/components/EventSuppressor.ts#L44)
+Defined in: [src/canvas/components/EventSuppressor.ts:44](https://github.com/DRincs-Productions/pixi-vn/blob/d7b854d024f3df63f515d6ad32d0bc1299f921ae/src/canvas/components/EventSuppressor.ts#L44)
 
 Run `fn` with the events silenced until it (and its returned promise) settles.
 

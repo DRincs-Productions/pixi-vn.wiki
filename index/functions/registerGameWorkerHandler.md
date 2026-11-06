@@ -8,7 +8,7 @@
 
 > **registerGameWorkerHandler**(`kind`, `handler`): `void`
 
-Defined in: [src/worker/GameWorkerHandlerRegistry.ts:29](https://github.com/DRincs-Productions/pixi-vn/blob/0aa04f4766a2fbdd0413f263bd6b541baffd35d0/src/worker/GameWorkerHandlerRegistry.ts#L29)
+Defined in: [src/worker/GameWorkerHandlerRegistry.ts:29](https://github.com/DRincs-Productions/pixi-vn/blob/d7b854d024f3df63f515d6ad32d0bc1299f921ae/src/worker/GameWorkerHandlerRegistry.ts#L29)
 
 Registers (or replaces) the worker-side handler for `kind`. See this file's doc comment.
 
