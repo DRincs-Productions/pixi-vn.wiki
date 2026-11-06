@@ -8,7 +8,7 @@
 
 > **GameWorkerRequest** = \{ `diff`: `Difference`[]; `id`: `number`; `state`: `object`; `type`: `"restore-diff"`; \} \| \{ `after`: `object`; `before`: `object`; `id`: `number`; `type`: `"diff"`; \} \| \{ `id`: `number`; `type`: `"clone"`; `value`: `object`; \} \| \{ `id`: `number`; `kind`: `string`; `payload`: `unknown`; `type`: `"custom"`; \}
 
-Defined in: [src/worker/interfaces/GameWorkerMessage.ts:13](https://github.com/DRincs-Productions/pixi-vn/blob/2562f4f8b62800852b5026ad1af7227a5fbdd0e9/src/worker/interfaces/GameWorkerMessage.ts#L13)
+Defined in: [src/worker/interfaces/GameWorkerMessage.ts:13](https://github.com/DRincs-Productions/pixi-vn/blob/0aa04f4766a2fbdd0413f263bd6b541baffd35d0/src/worker/interfaces/GameWorkerMessage.ts#L13)
 
 Message protocol between the main thread and an optional GameWorker-registered
 Worker. Kept intentionally small: each request names one unit of work Pixi'VN (or a

@@ -6,7 +6,7 @@
 
 # Class: HistoryManagerStatic
 
-Defined in: [src/history/HistoryManagerStatic.ts:16](https://github.com/DRincs-Productions/pixi-vn/blob/2562f4f8b62800852b5026ad1af7227a5fbdd0e9/src/history/HistoryManagerStatic.ts#L16)
+Defined in: [src/history/HistoryManagerStatic.ts:16](https://github.com/DRincs-Productions/pixi-vn/blob/0aa04f4766a2fbdd0413f263bd6b541baffd35d0/src/history/HistoryManagerStatic.ts#L16)
 
 ## Constructors
 
@@ -24,7 +24,7 @@ Defined in: [src/history/HistoryManagerStatic.ts:16](https://github.com/DRincs-P
 
 > `static` **\_diffHistory**: [`CachedMap`](CachedMap.md)\<`number`, `Difference`[]\>
 
-Defined in: [src/history/HistoryManagerStatic.ts:17](https://github.com/DRincs-Productions/pixi-vn/blob/2562f4f8b62800852b5026ad1af7227a5fbdd0e9/src/history/HistoryManagerStatic.ts#L17)
+Defined in: [src/history/HistoryManagerStatic.ts:17](https://github.com/DRincs-Productions/pixi-vn/blob/0aa04f4766a2fbdd0413f263bd6b541baffd35d0/src/history/HistoryManagerStatic.ts#L17)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/history/HistoryManagerStatic.ts:17](https://github.com/DRincs-P
 
 > `static` **\_narrationHistory**: [`CachedMap`](CachedMap.md)\<`number`, [`NarrationHistory`](../interfaces/NarrationHistory.md)\>
 
-Defined in: [src/history/HistoryManagerStatic.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/2562f4f8b62800852b5026ad1af7227a5fbdd0e9/src/history/HistoryManagerStatic.ts#L21)
+Defined in: [src/history/HistoryManagerStatic.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/0aa04f4766a2fbdd0413f263bd6b541baffd35d0/src/history/HistoryManagerStatic.ts#L21)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [src/history/HistoryManagerStatic.ts:21](https://github.com/DRincs-P
 
 > `static` **\_originalStepData**: `GameStepState` \| `undefined` = `undefined`
 
-Defined in: [src/history/HistoryManagerStatic.ts:24](https://github.com/DRincs-Productions/pixi-vn/blob/2562f4f8b62800852b5026ad1af7227a5fbdd0e9/src/history/HistoryManagerStatic.ts#L24)
+Defined in: [src/history/HistoryManagerStatic.ts:24](https://github.com/DRincs-Productions/pixi-vn/blob/0aa04f4766a2fbdd0413f263bd6b541baffd35d0/src/history/HistoryManagerStatic.ts#L24)
 
 ***
 
@@ -48,7 +48,7 @@ Defined in: [src/history/HistoryManagerStatic.ts:24](https://github.com/DRincs-P
 
 > `static` **\_stepsInfoHistory**: [`CachedMap`](CachedMap.md)\<`number`, `Omit`\<[`HistoryStep`](../interfaces/HistoryStep.md), `"diff"`\>\>
 
-Defined in: [src/history/HistoryManagerStatic.ts:20](https://github.com/DRincs-Productions/pixi-vn/blob/2562f4f8b62800852b5026ad1af7227a5fbdd0e9/src/history/HistoryManagerStatic.ts#L20)
+Defined in: [src/history/HistoryManagerStatic.ts:20](https://github.com/DRincs-Productions/pixi-vn/blob/0aa04f4766a2fbdd0413f263bd6b541baffd35d0/src/history/HistoryManagerStatic.ts#L20)
 
 ***
 
@@ -56,7 +56,7 @@ Defined in: [src/history/HistoryManagerStatic.ts:20](https://github.com/DRincs-P
 
 > `static` **goBackMode**: [`HistoryGoBackModeType`](../type-aliases/HistoryGoBackModeType.md) = `"step"`
 
-Defined in: [src/history/HistoryManagerStatic.ts:23](https://github.com/DRincs-Productions/pixi-vn/blob/2562f4f8b62800852b5026ad1af7227a5fbdd0e9/src/history/HistoryManagerStatic.ts#L23)
+Defined in: [src/history/HistoryManagerStatic.ts:23](https://github.com/DRincs-Productions/pixi-vn/blob/0aa04f4766a2fbdd0413f263bd6b541baffd35d0/src/history/HistoryManagerStatic.ts#L23)
 
 ***
 
@@ -64,7 +64,7 @@ Defined in: [src/history/HistoryManagerStatic.ts:23](https://github.com/DRincs-P
 
 > `static` **stepLimitSaved**: `number` = `20`
 
-Defined in: [src/history/HistoryManagerStatic.ts:22](https://github.com/DRincs-Productions/pixi-vn/blob/2562f4f8b62800852b5026ad1af7227a5fbdd0e9/src/history/HistoryManagerStatic.ts#L22)
+Defined in: [src/history/HistoryManagerStatic.ts:22](https://github.com/DRincs-Productions/pixi-vn/blob/0aa04f4766a2fbdd0413f263bd6b541baffd35d0/src/history/HistoryManagerStatic.ts#L22)
 
 ## Accessors
 
@@ -74,7 +74,7 @@ Defined in: [src/history/HistoryManagerStatic.ts:22](https://github.com/DRincs-P
 
 > **get** `static` **originalStepData**(): `GameStepState`
 
-Defined in: [src/history/HistoryManagerStatic.ts:25](https://github.com/DRincs-Productions/pixi-vn/blob/2562f4f8b62800852b5026ad1af7227a5fbdd0e9/src/history/HistoryManagerStatic.ts#L25)
+Defined in: [src/history/HistoryManagerStatic.ts:25](https://github.com/DRincs-Productions/pixi-vn/blob/0aa04f4766a2fbdd0413f263bd6b541baffd35d0/src/history/HistoryManagerStatic.ts#L25)
 
 ##### Returns
 
@@ -84,7 +84,7 @@ Defined in: [src/history/HistoryManagerStatic.ts:25](https://github.com/DRincs-P
 
 > **set** `static` **originalStepData**(`value`): `void`
 
-Defined in: [src/history/HistoryManagerStatic.ts:55](https://github.com/DRincs-Productions/pixi-vn/blob/2562f4f8b62800852b5026ad1af7227a5fbdd0e9/src/history/HistoryManagerStatic.ts#L55)
+Defined in: [src/history/HistoryManagerStatic.ts:55](https://github.com/DRincs-Productions/pixi-vn/blob/0aa04f4766a2fbdd0413f263bd6b541baffd35d0/src/history/HistoryManagerStatic.ts#L55)
 
 ##### Parameters
 

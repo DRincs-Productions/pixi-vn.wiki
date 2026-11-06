@@ -8,7 +8,7 @@
 
 > **AnimatedSpriteEventType** = `"complete"` \| `"loop"` \| `"frameChange"`
 
-Defined in: [src/canvas/components/AnimatedSprite.ts:42](https://github.com/DRincs-Productions/pixi-vn/blob/2562f4f8b62800852b5026ad1af7227a5fbdd0e9/src/canvas/components/AnimatedSprite.ts#L42)
+Defined in: [src/canvas/components/AnimatedSprite.ts:42](https://github.com/DRincs-Productions/pixi-vn/blob/0aa04f4766a2fbdd0413f263bd6b541baffd35d0/src/canvas/components/AnimatedSprite.ts#L42)
 
 The events emitted by an [AnimatedSprite](../classes/AnimatedSprite.md), in addition to the usual PixiJS container events:
 - `"complete"`: the animation reached its last frame and stopped (only with `loop: false`). The listener receives `(component)`.

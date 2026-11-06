@@ -8,4 +8,4 @@
 
 > **StoredChoiceInterface** = [`ChoiceOptionInterface`](../interfaces/ChoiceOptionInterface.md) \| [`CloseChoiceOptionInterface`](../interfaces/CloseChoiceOptionInterface.md)
 
-Defined in: [src/narration/interfaces/StoredChoiceInterface.ts:30](https://github.com/DRincs-Productions/pixi-vn/blob/2562f4f8b62800852b5026ad1af7227a5fbdd0e9/src/narration/interfaces/StoredChoiceInterface.ts#L30)
+Defined in: [src/narration/interfaces/StoredChoiceInterface.ts:30](https://github.com/DRincs-Productions/pixi-vn/blob/0aa04f4766a2fbdd0413f263bd6b541baffd35d0/src/narration/interfaces/StoredChoiceInterface.ts#L30)

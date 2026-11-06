@@ -8,7 +8,7 @@
 
 > **drainCompleteOnStepEndQueue**(): `object`
 
-Defined in: [src/tickers/index.ts:551](https://github.com/DRincs-Productions/pixi-vn/blob/2562f4f8b62800852b5026ad1af7227a5fbdd0e9/src/tickers/index.ts#L551)
+Defined in: [src/tickers/index.ts:551](https://github.com/DRincs-Productions/pixi-vn/blob/0aa04f4766a2fbdd0413f263bd6b541baffd35d0/src/tickers/index.ts#L551)
 
 Drains the `completeOnStepEnd` queue, returning what was in it. Used by `canvas/index.ts`'s
 pre-continue handler, which used to reach into `CanvasManagerStatic._tickersToCompleteOnStepEnd`

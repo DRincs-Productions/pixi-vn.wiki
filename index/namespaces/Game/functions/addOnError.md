@@ -8,7 +8,7 @@
 
 > **addOnError**(`value`): () => `void`
 
-Defined in: [src/index.ts:484](https://github.com/DRincs-Productions/pixi-vn/blob/2562f4f8b62800852b5026ad1af7227a5fbdd0e9/src/index.ts#L484)
+Defined in: [src/index.ts:484](https://github.com/DRincs-Productions/pixi-vn/blob/0aa04f4766a2fbdd0413f263bd6b541baffd35d0/src/index.ts#L484)
 
 Register an error handler. Multiple handlers can be registered; they
 will be executed in registration order.

@@ -8,7 +8,7 @@
 
 > **currentTickersSequence**(): `object`
 
-Defined in: [src/tickers/TickersManagerStatic.ts:34](https://github.com/DRincs-Productions/pixi-vn/blob/2562f4f8b62800852b5026ad1af7227a5fbdd0e9/src/tickers/TickersManagerStatic.ts#L34)
+Defined in: [src/tickers/TickersManagerStatic.ts:34](https://github.com/DRincs-Productions/pixi-vn/blob/0aa04f4766a2fbdd0413f263bd6b541baffd35d0/src/tickers/TickersManagerStatic.ts#L34)
 
 ## Returns
 

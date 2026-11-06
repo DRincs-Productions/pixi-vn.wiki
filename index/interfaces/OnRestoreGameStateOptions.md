@@ -6,7 +6,7 @@
 
 # Interface: OnRestoreGameStateOptions
 
-Defined in: [src/interfaces/GameStateHandlers.ts:27](https://github.com/DRincs-Productions/pixi-vn/blob/2562f4f8b62800852b5026ad1af7227a5fbdd0e9/src/interfaces/GameStateHandlers.ts#L27)
+Defined in: [src/interfaces/GameStateHandlers.ts:27](https://github.com/DRincs-Productions/pixi-vn/blob/0aa04f4766a2fbdd0413f263bd6b541baffd35d0/src/interfaces/GameStateHandlers.ts#L27)
 
 Options for `Game.addOnRestoreGameState`.
 
@@ -16,7 +16,7 @@ Options for `Game.addOnRestoreGameState`.
 
 > `optional` **timing?**: [`GameStateHookTiming`](../type-aliases/GameStateHookTiming.md)
 
-Defined in: [src/interfaces/GameStateHandlers.ts:32](https://github.com/DRincs-Productions/pixi-vn/blob/2562f4f8b62800852b5026ad1af7227a5fbdd0e9/src/interfaces/GameStateHandlers.ts#L32)
+Defined in: [src/interfaces/GameStateHandlers.ts:32](https://github.com/DRincs-Productions/pixi-vn/blob/0aa04f4766a2fbdd0413f263bd6b541baffd35d0/src/interfaces/GameStateHandlers.ts#L32)
 
 When the handler runs relative to the built-in restoration.
 

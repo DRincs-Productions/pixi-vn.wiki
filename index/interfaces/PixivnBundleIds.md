@@ -6,7 +6,7 @@
 
 # Interface: PixivnBundleIds
 
-Defined in: [src/canvas/types/BundleIdType.ts:26](https://github.com/DRincs-Productions/pixi-vn/blob/2562f4f8b62800852b5026ad1af7227a5fbdd0e9/src/canvas/types/BundleIdType.ts#L26)
+Defined in: [src/canvas/types/BundleIdType.ts:26](https://github.com/DRincs-Productions/pixi-vn/blob/0aa04f4766a2fbdd0413f263bd6b541baffd35d0/src/canvas/types/BundleIdType.ts#L26)
 
 An empty interface that can be augmented via `declare module '@drincs/pixi-vn/canvas'`
 to constrain the set of valid asset bundle names to a known union of string literals.
