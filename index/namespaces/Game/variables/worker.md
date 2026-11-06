@@ -8,7 +8,7 @@
 
 > `const` **worker**: `object`
 
-Defined in: [src/index.ts:654](https://github.com/DRincs-Productions/pixi-vn/blob/3a84a00038827c6fe5d109c5e002200f9676af44/src/index.ts#L654)
+Defined in: [src/index.ts:654](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/index.ts#L654)
 
 Optional integration point for offloading Pixi'VN's own heavy, pure computations (state
 diffing/restoring/cloning for `stepHistory.back()`/`add()`/`export()`) to a Worker the game

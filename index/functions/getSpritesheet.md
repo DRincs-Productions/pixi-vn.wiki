@@ -8,7 +8,7 @@
 
 > **getSpritesheet**(`spritesheetAlias?`): `Promise`\<`Spritesheet`\<`SpritesheetData`\>\>
 
-Defined in: [src/canvas/functions/spritesheet-utility.ts:29](https://github.com/DRincs-Productions/pixi-vn/blob/3a84a00038827c6fe5d109c5e002200f9676af44/src/canvas/functions/spritesheet-utility.ts#L29)
+Defined in: [src/canvas/functions/spritesheet-utility.ts:29](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/canvas/functions/spritesheet-utility.ts#L29)
 
 Get a spritesheet from its alias or URL. If it is not in the cache, it is loaded with `Assets.load`.
 

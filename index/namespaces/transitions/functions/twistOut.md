@@ -8,7 +8,7 @@
 
 > **twistOut**(`alias`, `props?`, `priority?`): `string`[] \| `undefined`
 
-Defined in: [src/canvas/functions/canvas-transition.ts:2736](https://github.com/DRincs-Productions/pixi-vn/blob/3a84a00038827c6fe5d109c5e002200f9676af44/src/canvas/functions/canvas-transition.ts#L2736)
+Defined in: [src/canvas/functions/canvas-transition.ts:2736](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/canvas/functions/canvas-transition.ts#L2736)
 
 Remove a image from the canvas with a twist effect: the image winds up into a swirl before being
 removed. See [twistIn](twistIn.md) and [TwistInOutProps](../../../interfaces/TwistInOutProps.md).

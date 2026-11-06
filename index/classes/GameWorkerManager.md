@@ -6,7 +6,7 @@
 
 # Class: GameWorkerManager
 
-Defined in: [src/worker/GameWorkerManager.ts:26](https://github.com/DRincs-Productions/pixi-vn/blob/3a84a00038827c6fe5d109c5e002200f9676af44/src/worker/GameWorkerManager.ts#L26)
+Defined in: [src/worker/GameWorkerManager.ts:26](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/worker/GameWorkerManager.ts#L26)
 
 Optional integration point for offloading Pixi'VN's own heavy, pure (no DOM/PixiJS/audio)
 computations to a Worker the game project registers. Pixi'VN never creates a Worker itself
@@ -36,7 +36,7 @@ function's doc comment for the worker-side half of this.
 
 > **get** `static` **isAvailable**(): `boolean`
 
-Defined in: [src/worker/GameWorkerManager.ts:31](https://github.com/DRincs-Productions/pixi-vn/blob/3a84a00038827c6fe5d109c5e002200f9676af44/src/worker/GameWorkerManager.ts#L31)
+Defined in: [src/worker/GameWorkerManager.ts:31](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/worker/GameWorkerManager.ts#L31)
 
 ##### Returns
 
@@ -48,7 +48,7 @@ Defined in: [src/worker/GameWorkerManager.ts:31](https://github.com/DRincs-Produ
 
 > `static` **clone**\<`T`\>(`value`): `Promise`\<`T`\>
 
-Defined in: [src/worker/GameWorkerManager.ts:108](https://github.com/DRincs-Productions/pixi-vn/blob/3a84a00038827c6fe5d109c5e002200f9676af44/src/worker/GameWorkerManager.ts#L108)
+Defined in: [src/worker/GameWorkerManager.ts:108](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/worker/GameWorkerManager.ts#L108)
 
 Deep-clones `value` (JSON round-trip, matching `createExportableElement`) on the registered worker.
 
@@ -74,7 +74,7 @@ Deep-clones `value` (JSON round-trip, matching `createExportableElement`) on the
 
 > `static` **custom**\<`TResult`\>(`kind`, `payload`): `Promise`\<`TResult`\>
 
-Defined in: [src/worker/GameWorkerManager.ts:118](https://github.com/DRincs-Productions/pixi-vn/blob/3a84a00038827c6fe5d109c5e002200f9676af44/src/worker/GameWorkerManager.ts#L118)
+Defined in: [src/worker/GameWorkerManager.ts:118](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/worker/GameWorkerManager.ts#L118)
 
 Runs the handler a third-party library registered for `kind` (see
 `registerGameWorkerHandler`) on the registered worker, passing it `payload`. Lets a
@@ -107,7 +107,7 @@ see that function's doc comment for the worker-side half of this.
 
 > `static` **diff**(`before`, `after`): `Promise`\<`Difference`[]\>
 
-Defined in: [src/worker/GameWorkerManager.ts:103](https://github.com/DRincs-Productions/pixi-vn/blob/3a84a00038827c6fe5d109c5e002200f9676af44/src/worker/GameWorkerManager.ts#L103)
+Defined in: [src/worker/GameWorkerManager.ts:103](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/worker/GameWorkerManager.ts#L103)
 
 Computes the `microdiff` difference between `before` and `after` on the registered worker.
 
@@ -131,7 +131,7 @@ Computes the `microdiff` difference between `before` and `after` on the register
 
 > `static` **register**(`worker`): `void`
 
-Defined in: [src/worker/GameWorkerManager.ts:40](https://github.com/DRincs-Productions/pixi-vn/blob/3a84a00038827c6fe5d109c5e002200f9676af44/src/worker/GameWorkerManager.ts#L40)
+Defined in: [src/worker/GameWorkerManager.ts:40](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/worker/GameWorkerManager.ts#L40)
 
 Registers the Worker Pixi'VN may use for eligible heavy computations. Replaces any
 previously registered worker (its still-pending requests are rejected, never left
@@ -153,7 +153,7 @@ hanging).
 
 > `static` **restoreDiff**\<`T`\>(`state`, `diff`): `Promise`\<`T`\>
 
-Defined in: [src/worker/GameWorkerManager.ts:98](https://github.com/DRincs-Productions/pixi-vn/blob/3a84a00038827c6fe5d109c5e002200f9676af44/src/worker/GameWorkerManager.ts#L98)
+Defined in: [src/worker/GameWorkerManager.ts:98](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/worker/GameWorkerManager.ts#L98)
 
 Applies `diff` to `state` on the registered worker (see `restoreDiffChanges`).
 
@@ -183,7 +183,7 @@ Applies `diff` to `state` on the registered worker (see `restoreDiffChanges`).
 
 > `static` **unregister**(): `void`
 
-Defined in: [src/worker/GameWorkerManager.ts:47](https://github.com/DRincs-Productions/pixi-vn/blob/3a84a00038827c6fe5d109c5e002200f9676af44/src/worker/GameWorkerManager.ts#L47)
+Defined in: [src/worker/GameWorkerManager.ts:47](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/worker/GameWorkerManager.ts#L47)
 
 Stops using the registered worker (does not terminate it - the caller owns its lifecycle).
 
