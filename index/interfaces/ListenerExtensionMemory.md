@@ -6,7 +6,7 @@
 
 # Interface: ListenerExtensionMemory
 
-Defined in: [src/canvas/components/ListenerExtension.ts:29](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/ListenerExtension.ts#L29)
+Defined in: [src/canvas/components/ListenerExtension.ts:29](https://github.com/DRincs-Productions/pixi-vn/blob/2562f4f8b62800852b5026ad1af7227a5fbdd0e9/src/canvas/components/ListenerExtension.ts#L29)
 
 ## Extended by
 
@@ -20,4 +20,4 @@ Defined in: [src/canvas/components/ListenerExtension.ts:29](https://github.com/D
 
 > `optional` **onEvents?**: [`OnEventsHandlers`](OnEventsHandlers.md)
 
-Defined in: [src/canvas/components/ListenerExtension.ts:30](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/components/ListenerExtension.ts#L30)
+Defined in: [src/canvas/components/ListenerExtension.ts:30](https://github.com/DRincs-Productions/pixi-vn/blob/2562f4f8b62800852b5026ad1af7227a5fbdd0e9/src/canvas/components/ListenerExtension.ts#L30)

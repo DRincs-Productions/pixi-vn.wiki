@@ -8,7 +8,7 @@
 
 > **addOnRestoreGameState**(`handler`, `options?`): () => `void`
 
-Defined in: [src/index.ts:330](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/index.ts#L330)
+Defined in: [src/index.ts:330](https://github.com/DRincs-Productions/pixi-vn/blob/2562f4f8b62800852b5026ad1af7227a5fbdd0e9/src/index.ts#L330)
 
 Register a handler that runs every time [restoreGameState](restoreGameState.md) is called. It receives the
 exact save-state object passed to [restoreGameState](restoreGameState.md), so an external library can read

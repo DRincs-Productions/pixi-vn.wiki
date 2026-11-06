@@ -8,7 +8,7 @@
 
 > **tvIn**(`alias`, `component?`, `props?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
 
-Defined in: [src/canvas/functions/canvas-transition.ts:3087](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/functions/canvas-transition.ts#L3087)
+Defined in: [src/canvas/functions/canvas-transition.ts:3087](https://github.com/DRincs-Productions/pixi-vn/blob/2562f4f8b62800852b5026ad1af7227a5fbdd0e9/src/canvas/functions/canvas-transition.ts#L3087)
 
 Show a image in the canvas like an old TV turning on: a bright dot stretches into a glowing
 horizontal line, which then opens up into the full image, with CRT scanlines. The scale animates

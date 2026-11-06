@@ -6,7 +6,7 @@
 
 # Interface: TickerHistory\<TArgs\>
 
-Defined in: [src/tickers/interfaces/TickerInfo.ts:19](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/tickers/interfaces/TickerInfo.ts#L19)
+Defined in: [src/tickers/interfaces/TickerInfo.ts:19](https://github.com/DRincs-Productions/pixi-vn/blob/2562f4f8b62800852b5026ad1af7227a5fbdd0e9/src/tickers/interfaces/TickerInfo.ts#L19)
 
 ## Type Parameters
 
@@ -20,7 +20,7 @@ Defined in: [src/tickers/interfaces/TickerInfo.ts:19](https://github.com/DRincs-
 
 > **args**: `TArgs`
 
-Defined in: [src/tickers/interfaces/TickerInfo.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/tickers/interfaces/TickerInfo.ts#L21)
+Defined in: [src/tickers/interfaces/TickerInfo.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/2562f4f8b62800852b5026ad1af7227a5fbdd0e9/src/tickers/interfaces/TickerInfo.ts#L21)
 
 ***
 
@@ -28,7 +28,7 @@ Defined in: [src/tickers/interfaces/TickerInfo.ts:21](https://github.com/DRincs-
 
 > **canvasElementAliases**: `string`[]
 
-Defined in: [src/tickers/interfaces/TickerInfo.ts:25](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/tickers/interfaces/TickerInfo.ts#L25)
+Defined in: [src/tickers/interfaces/TickerInfo.ts:25](https://github.com/DRincs-Productions/pixi-vn/blob/2562f4f8b62800852b5026ad1af7227a5fbdd0e9/src/tickers/interfaces/TickerInfo.ts#L25)
 
 The aliases of the canvas elements that are connected to this ticker
 
@@ -38,7 +38,7 @@ The aliases of the canvas elements that are connected to this ticker
 
 > `optional` **duration?**: `number`
 
-Defined in: [src/tickers/interfaces/TickerInfo.ts:27](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/tickers/interfaces/TickerInfo.ts#L27)
+Defined in: [src/tickers/interfaces/TickerInfo.ts:27](https://github.com/DRincs-Productions/pixi-vn/blob/2562f4f8b62800852b5026ad1af7227a5fbdd0e9/src/tickers/interfaces/TickerInfo.ts#L27)
 
 ***
 
@@ -46,7 +46,7 @@ Defined in: [src/tickers/interfaces/TickerInfo.ts:27](https://github.com/DRincs-
 
 > **id**: `string`
 
-Defined in: [src/tickers/interfaces/TickerInfo.ts:20](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/tickers/interfaces/TickerInfo.ts#L20)
+Defined in: [src/tickers/interfaces/TickerInfo.ts:20](https://github.com/DRincs-Productions/pixi-vn/blob/2562f4f8b62800852b5026ad1af7227a5fbdd0e9/src/tickers/interfaces/TickerInfo.ts#L20)
 
 ***
 
@@ -54,7 +54,7 @@ Defined in: [src/tickers/interfaces/TickerInfo.ts:20](https://github.com/DRincs-
 
 > `optional` **paused?**: `boolean`
 
-Defined in: [src/tickers/interfaces/TickerInfo.ts:28](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/tickers/interfaces/TickerInfo.ts#L28)
+Defined in: [src/tickers/interfaces/TickerInfo.ts:28](https://github.com/DRincs-Productions/pixi-vn/blob/2562f4f8b62800852b5026ad1af7227a5fbdd0e9/src/tickers/interfaces/TickerInfo.ts#L28)
 
 ***
 
@@ -62,4 +62,4 @@ Defined in: [src/tickers/interfaces/TickerInfo.ts:28](https://github.com/DRincs-
 
 > `optional` **priority?**: `UPDATE_PRIORITY`
 
-Defined in: [src/tickers/interfaces/TickerInfo.ts:26](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/tickers/interfaces/TickerInfo.ts#L26)
+Defined in: [src/tickers/interfaces/TickerInfo.ts:26](https://github.com/DRincs-Productions/pixi-vn/blob/2562f4f8b62800852b5026ad1af7227a5fbdd0e9/src/tickers/interfaces/TickerInfo.ts#L26)

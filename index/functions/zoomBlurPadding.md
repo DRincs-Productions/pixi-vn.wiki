@@ -8,7 +8,7 @@
 
 > **zoomBlurPadding**(`center`, `strength`, `width`, `height`): `number`
 
-Defined in: [src/tickers/utility/filter-effect-utility.ts:89](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/tickers/utility/filter-effect-utility.ts#L89)
+Defined in: [src/tickers/utility/filter-effect-utility.ts:89](https://github.com/DRincs-Productions/pixi-vn/blob/2562f4f8b62800852b5026ad1af7227a5fbdd0e9/src/tickers/utility/filter-effect-utility.ts#L89)
 
 Padding a `ZoomBlurFilter` needs for its streaks to extend past the component instead of being cut:
 a pixel at distance `d` from the center samples back to `d * (1 - strength)`, so content at distance

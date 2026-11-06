@@ -8,7 +8,7 @@
 
 > **OnExportGameStateHandler** = (`state`) => `void` \| `Promise`\<`void`\>
 
-Defined in: [src/interfaces/GameStateHandlers.ts:8](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/interfaces/GameStateHandlers.ts#L8)
+Defined in: [src/interfaces/GameStateHandlers.ts:8](https://github.com/DRincs-Productions/pixi-vn/blob/2562f4f8b62800852b5026ad1af7227a5fbdd0e9/src/interfaces/GameStateHandlers.ts#L8)
 
 Handler registered with `Game.addOnExportGameState`. It receives the complete save-state object
 built by `Game.exportGameState` and can mutate it (e.g. add custom properties declared through

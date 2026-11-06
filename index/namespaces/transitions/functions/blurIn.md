@@ -8,7 +8,7 @@
 
 > **blurIn**(`alias`, `component?`, `props?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
 
-Defined in: [src/canvas/functions/canvas-transition.ts:1798](https://github.com/DRincs-Productions/pixi-vn/blob/a271a0f2a35e2155f1180e6c0914dffe71bc855f/src/canvas/functions/canvas-transition.ts#L1798)
+Defined in: [src/canvas/functions/canvas-transition.ts:1798](https://github.com/DRincs-Productions/pixi-vn/blob/2562f4f8b62800852b5026ad1af7227a5fbdd0e9/src/canvas/functions/canvas-transition.ts#L1798)
 
 Show a image in the canvas with a blur effect: the image appears already blurred and sharpens
 into focus. A generic blur, not a "dream"/"flashback" transition specifically - combine it with
