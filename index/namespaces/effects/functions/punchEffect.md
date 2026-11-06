@@ -8,7 +8,7 @@
 
 > **punchEffect**(`alias`, `options?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
 
-Defined in: [src/canvas/functions/canvas-effect.ts:414](https://github.com/DRincs-Productions/pixi-vn/blob/d7b854d024f3df63f515d6ad32d0bc1299f921ae/src/canvas/functions/canvas-effect.ts#L414)
+Defined in: [src/canvas/functions/canvas-effect.ts:414](https://github.com/DRincs-Productions/pixi-vn/blob/3a84a00038827c6fe5d109c5e002200f9676af44/src/canvas/functions/canvas-effect.ts#L414)
 
 Punch the canvas element: a single fast impulse (position, rotation, or scale) with a strong
 attack and a short, slightly overshooting recovery back to rest - unlike every other effect here,

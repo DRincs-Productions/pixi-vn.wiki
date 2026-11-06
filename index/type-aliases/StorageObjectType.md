@@ -8,6 +8,6 @@
 
 > **StorageObjectType** = `Record`\<`string` \| `number` \| `symbol`, [`StorageElementType`](StorageElementType.md)\>
 
-Defined in: [src/storage/types/StorageElementType.ts:35](https://github.com/DRincs-Productions/pixi-vn/blob/d7b854d024f3df63f515d6ad32d0bc1299f921ae/src/storage/types/StorageElementType.ts#L35)
+Defined in: [src/storage/types/StorageElementType.ts:35](https://github.com/DRincs-Productions/pixi-vn/blob/3a84a00038827c6fe5d109c5e002200f9676af44/src/storage/types/StorageElementType.ts#L35)
 
 StorageObjectType are all the types that can be stored in the storage

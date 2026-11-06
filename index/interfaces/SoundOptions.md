@@ -6,7 +6,7 @@
 
 # Interface: SoundOptions
 
-Defined in: [src/sound/interfaces/SoundOptions.ts:3](https://github.com/DRincs-Productions/pixi-vn/blob/d7b854d024f3df63f515d6ad32d0bc1299f921ae/src/sound/interfaces/SoundOptions.ts#L3)
+Defined in: [src/sound/interfaces/SoundOptions.ts:3](https://github.com/DRincs-Productions/pixi-vn/blob/3a84a00038827c6fe5d109c5e002200f9676af44/src/sound/interfaces/SoundOptions.ts#L3)
 
 ## Extends
 
@@ -58,7 +58,7 @@ Defined in: node\_modules/tone/build/esm/source/buffer/Player.d.ts:14
 
 > `optional` **filters?**: `ToneAudioNode`\<`ToneWithContextOptions`\>[]
 
-Defined in: [src/sound/interfaces/SoundOptions.ts:34](https://github.com/DRincs-Productions/pixi-vn/blob/d7b854d024f3df63f515d6ad32d0bc1299f921ae/src/sound/interfaces/SoundOptions.ts#L34)
+Defined in: [src/sound/interfaces/SoundOptions.ts:34](https://github.com/DRincs-Productions/pixi-vn/blob/3a84a00038827c6fe5d109c5e002200f9676af44/src/sound/interfaces/SoundOptions.ts#L34)
 
 A collection of audio filters/effects to apply to this sound.
 
@@ -126,7 +126,7 @@ Defined in: node\_modules/tone/build/esm/source/Source.d.ts:10
 
 > `optional` **muted?**: `boolean`
 
-Defined in: [src/sound/interfaces/SoundOptions.ts:42](https://github.com/DRincs-Productions/pixi-vn/blob/d7b854d024f3df63f515d6ad32d0bc1299f921ae/src/sound/interfaces/SoundOptions.ts#L42)
+Defined in: [src/sound/interfaces/SoundOptions.ts:42](https://github.com/DRincs-Productions/pixi-vn/blob/3a84a00038827c6fe5d109c5e002200f9676af44/src/sound/interfaces/SoundOptions.ts#L42)
 
 #### Deprecated
 
@@ -162,7 +162,7 @@ Defined in: node\_modules/tone/build/esm/source/buffer/Player.d.ts:12
 
 > `optional` **speed?**: `number`
 
-Defined in: [src/sound/interfaces/SoundOptions.ts:38](https://github.com/DRincs-Productions/pixi-vn/blob/d7b854d024f3df63f515d6ad32d0bc1299f921ae/src/sound/interfaces/SoundOptions.ts#L38)
+Defined in: [src/sound/interfaces/SoundOptions.ts:38](https://github.com/DRincs-Productions/pixi-vn/blob/3a84a00038827c6fe5d109c5e002200f9676af44/src/sound/interfaces/SoundOptions.ts#L38)
 
 #### Deprecated
 
@@ -174,7 +174,7 @@ Use [playbackRate](#playbackrate) instead.
 
 > `optional` **volume?**: `number`
 
-Defined in: [src/sound/interfaces/SoundOptions.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/d7b854d024f3df63f515d6ad32d0bc1299f921ae/src/sound/interfaces/SoundOptions.ts#L21)
+Defined in: [src/sound/interfaces/SoundOptions.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/3a84a00038827c6fe5d109c5e002200f9676af44/src/sound/interfaces/SoundOptions.ts#L21)
 
 The volume of this sound in the linear range [0, 1], where 0 is silence
 and 1 is full volume.  This is converted to decibels internally before

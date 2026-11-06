@@ -8,7 +8,7 @@
 
 > **pinchIn**(`alias`, `component?`, `props?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
 
-Defined in: [src/canvas/functions/canvas-transition.ts:3175](https://github.com/DRincs-Productions/pixi-vn/blob/d7b854d024f3df63f515d6ad32d0bc1299f921ae/src/canvas/functions/canvas-transition.ts#L3175)
+Defined in: [src/canvas/functions/canvas-transition.ts:3175](https://github.com/DRincs-Productions/pixi-vn/blob/3a84a00038827c6fe5d109c5e002200f9676af44/src/canvas/functions/canvas-transition.ts#L3175)
 
 Show a image in the canvas with a pinch effect: the image emerges from a single point, deforming
 outward as it settles (or puffs out of it with `mode: "bulge"`). See [PinchInOutProps](../../../interfaces/PinchInOutProps.md).

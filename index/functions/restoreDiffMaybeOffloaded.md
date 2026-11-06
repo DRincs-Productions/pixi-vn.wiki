@@ -8,7 +8,7 @@
 
 > **restoreDiffMaybeOffloaded**\<`T`\>(`state`, `stateDiff`): `Promise`\<`T`\>
 
-Defined in: [src/worker/offload.ts:13](https://github.com/DRincs-Productions/pixi-vn/blob/d7b854d024f3df63f515d6ad32d0bc1299f921ae/src/worker/offload.ts#L13)
+Defined in: [src/worker/offload.ts:13](https://github.com/DRincs-Productions/pixi-vn/blob/3a84a00038827c6fe5d109c5e002200f9676af44/src/worker/offload.ts#L13)
 
 Applies `stateDiff` to `state`, via the registered game worker if one is available (see
 `Game.worker`), falling back to computing it synchronously on the main thread otherwise -

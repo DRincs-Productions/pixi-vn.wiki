@@ -6,7 +6,7 @@
 
 # Interface: GameTestingState
 
-Defined in: [src/core/testing.ts:22](https://github.com/DRincs-Productions/pixi-vn/blob/d7b854d024f3df63f515d6ad32d0bc1299f921ae/src/core/testing.ts#L22)
+Defined in: [src/core/testing.ts:22](https://github.com/DRincs-Productions/pixi-vn/blob/3a84a00038827c6fe5d109c5e002200f9676af44/src/core/testing.ts#L22)
 
 A read-only snapshot of everything a test session typically needs to decide its next
 action, gathered from [narrationUtils.narration](../variables/narration.md) and [historyUtils.stepHistory](../variables/stepHistory.md)
@@ -18,7 +18,7 @@ in a single call instead of reading several properties one by one.
 
 > **canContinue**: `boolean`
 
-Defined in: [src/core/testing.ts:31](https://github.com/DRincs-Productions/pixi-vn/blob/d7b854d024f3df63f515d6ad32d0bc1299f921ae/src/core/testing.ts#L31)
+Defined in: [src/core/testing.ts:31](https://github.com/DRincs-Productions/pixi-vn/blob/3a84a00038827c6fe5d109c5e002200f9676af44/src/core/testing.ts#L31)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [src/core/testing.ts:31](https://github.com/DRincs-Productions/pixi-
 
 > **canGoBack**: `boolean`
 
-Defined in: [src/core/testing.ts:32](https://github.com/DRincs-Productions/pixi-vn/blob/d7b854d024f3df63f515d6ad32d0bc1299f921ae/src/core/testing.ts#L32)
+Defined in: [src/core/testing.ts:32](https://github.com/DRincs-Productions/pixi-vn/blob/3a84a00038827c6fe5d109c5e002200f9676af44/src/core/testing.ts#L32)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [src/core/testing.ts:32](https://github.com/DRincs-Productions/pixi-
 
 > **choices**: [`StoredIndexedChoiceInterface`](../type-aliases/StoredIndexedChoiceInterface.md)[] \| `undefined`
 
-Defined in: [src/core/testing.ts:25](https://github.com/DRincs-Productions/pixi-vn/blob/d7b854d024f3df63f515d6ad32d0bc1299f921ae/src/core/testing.ts#L25)
+Defined in: [src/core/testing.ts:25](https://github.com/DRincs-Productions/pixi-vn/blob/3a84a00038827c6fe5d109c5e002200f9676af44/src/core/testing.ts#L25)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [src/core/testing.ts:25](https://github.com/DRincs-Productions/pixi-
 
 > **currentLabelId**: `string` \| `undefined`
 
-Defined in: [src/core/testing.ts:34](https://github.com/DRincs-Productions/pixi-vn/blob/d7b854d024f3df63f515d6ad32d0bc1299f921ae/src/core/testing.ts#L34)
+Defined in: [src/core/testing.ts:34](https://github.com/DRincs-Productions/pixi-vn/blob/3a84a00038827c6fe5d109c5e002200f9676af44/src/core/testing.ts#L34)
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [src/core/testing.ts:34](https://github.com/DRincs-Productions/pixi-
 
 > **dialogue**: [`DialogueInterface`](DialogueInterface.md) \| `undefined`
 
-Defined in: [src/core/testing.ts:23](https://github.com/DRincs-Productions/pixi-vn/blob/d7b854d024f3df63f515d6ad32d0bc1299f921ae/src/core/testing.ts#L23)
+Defined in: [src/core/testing.ts:23](https://github.com/DRincs-Productions/pixi-vn/blob/3a84a00038827c6fe5d109c5e002200f9676af44/src/core/testing.ts#L23)
 
 ***
 
@@ -58,7 +58,7 @@ Defined in: [src/core/testing.ts:23](https://github.com/DRincs-Productions/pixi-
 
 > **dialogueGlue**: `boolean`
 
-Defined in: [src/core/testing.ts:24](https://github.com/DRincs-Productions/pixi-vn/blob/d7b854d024f3df63f515d6ad32d0bc1299f921ae/src/core/testing.ts#L24)
+Defined in: [src/core/testing.ts:24](https://github.com/DRincs-Productions/pixi-vn/blob/3a84a00038827c6fe5d109c5e002200f9676af44/src/core/testing.ts#L24)
 
 ***
 
@@ -66,7 +66,7 @@ Defined in: [src/core/testing.ts:24](https://github.com/DRincs-Productions/pixi-
 
 > **input**: `object`
 
-Defined in: [src/core/testing.ts:26](https://github.com/DRincs-Productions/pixi-vn/blob/d7b854d024f3df63f515d6ad32d0bc1299f921ae/src/core/testing.ts#L26)
+Defined in: [src/core/testing.ts:26](https://github.com/DRincs-Productions/pixi-vn/blob/3a84a00038827c6fe5d109c5e002200f9676af44/src/core/testing.ts#L26)
 
 #### isRequired
 
@@ -86,7 +86,7 @@ Defined in: [src/core/testing.ts:26](https://github.com/DRincs-Productions/pixi-
 
 > **labelsOpened**: [`OpenedLabel`](OpenedLabel.md)[]
 
-Defined in: [src/core/testing.ts:33](https://github.com/DRincs-Productions/pixi-vn/blob/d7b854d024f3df63f515d6ad32d0bc1299f921ae/src/core/testing.ts#L33)
+Defined in: [src/core/testing.ts:33](https://github.com/DRincs-Productions/pixi-vn/blob/3a84a00038827c6fe5d109c5e002200f9676af44/src/core/testing.ts#L33)
 
 ***
 
@@ -94,4 +94,4 @@ Defined in: [src/core/testing.ts:33](https://github.com/DRincs-Productions/pixi-
 
 > **stepCounter**: `number`
 
-Defined in: [src/core/testing.ts:35](https://github.com/DRincs-Productions/pixi-vn/blob/d7b854d024f3df63f515d6ad32d0bc1299f921ae/src/core/testing.ts#L35)
+Defined in: [src/core/testing.ts:35](https://github.com/DRincs-Productions/pixi-vn/blob/3a84a00038827c6fe5d109c5e002200f9676af44/src/core/testing.ts#L35)
