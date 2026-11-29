@@ -8,4 +8,4 @@
 
 > **Rectangle**: *typeof* `Rectangle`
 
-Defined in: [src/canvas/index.ts:8](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/canvas/index.ts#L8)
+Defined in: [src/canvas/index.ts:8](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/index.ts#L8)

@@ -6,7 +6,7 @@
 
 # Interface: ImageContainerOptions\<C\>
 
-Defined in: [src/canvas/interfaces/canvas-options.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/canvas/interfaces/canvas-options.ts#L21)
+Defined in: [src/canvas/interfaces/canvas-options.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/interfaces/canvas-options.ts#L21)
 
 ## Extends
 
@@ -233,7 +233,7 @@ container.accessibleType = 'button'; // or 'link', 'checkbox', etc.
 
 > `optional` **align?**: `number` \| `Partial`\<`PointData`\>
 
-Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:13](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/canvas/components/AdditionalPositionsExtension.ts#L13)
+Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:13](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/components/AdditionalPositionsExtension.ts#L13)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -286,7 +286,7 @@ new Container({ alpha: 1 }); // Fully opaque
 
 > `optional` **anchor?**: `number` \| `PointData`
 
-Defined in: [src/canvas/components/AnchorExtension.ts:4](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/canvas/components/AnchorExtension.ts#L4)
+Defined in: [src/canvas/components/AnchorExtension.ts:4](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/components/AnchorExtension.ts#L4)
 
 #### Inherited from
 
@@ -2279,7 +2279,7 @@ This represents the parent-child relationship in the display tree.
 
 > `optional` **percentagePosition?**: `number` \| `Partial`\<`PointData`\>
 
-Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:43](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/canvas/components/AdditionalPositionsExtension.ts#L43)
+Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:43](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/components/AdditionalPositionsExtension.ts#L43)
 
 is a way to set the position of the element in the canvas calculated in percentage.
 For example, if you set the PixiContainer.pivot to 0.5, and:
@@ -2299,7 +2299,7 @@ For example, if you set the PixiContainer.pivot to 0.5, and:
 
 > `optional` **percentageX?**: `number`
 
-Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:53](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/canvas/components/AdditionalPositionsExtension.ts#L53)
+Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:53](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/components/AdditionalPositionsExtension.ts#L53)
 
 is a way to set the position of the element in the canvas calculated in percentage.
 For example, if you set the PixiContainer.pivot to 0.5, and:
@@ -2319,7 +2319,7 @@ For example, if you set the PixiContainer.pivot to 0.5, and:
 
 > `optional` **percentageY?**: `number`
 
-Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:63](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/canvas/components/AdditionalPositionsExtension.ts#L63)
+Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:63](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/components/AdditionalPositionsExtension.ts#L63)
 
 is a way to set the position of the element in the canvas calculated in percentage.
 For example, if you set the PixiContainer.pivot to 0.5, and:
@@ -2724,7 +2724,7 @@ new Container({ x: 100 }); // Set x position to 100
 
 > `optional` **xAlign?**: `number`
 
-Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:23](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/canvas/components/AdditionalPositionsExtension.ts#L23)
+Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:23](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/components/AdditionalPositionsExtension.ts#L23)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -2766,7 +2766,7 @@ new Container({ y: 200 }); // Set y position to 200
 
 > `optional` **yAlign?**: `number`
 
-Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:33](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/canvas/components/AdditionalPositionsExtension.ts#L33)
+Defined in: [src/canvas/components/AdditionalPositionsExtension.ts:33](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/components/AdditionalPositionsExtension.ts#L33)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:

@@ -8,7 +8,7 @@
 
 > **removeOnError**(`handler`): `void`
 
-Defined in: [src/index.ts:491](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/index.ts#L491)
+Defined in: [src/index.ts:561](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/index.ts#L561)
 
 Remove a previously registered error handler.
 

@@ -72,11 +72,13 @@ Pixi’VN is independent of any distribution technology, but strong emphasis is 
 
 Before starting, you must have the following tools installed:
 
-- [Node.js](https://nodejs.org/) version 20.19.0 or higher.
-- Text editor with TypeScript support, such as:
+- [Node.js](https://nodejs.org/) version 20.19.0 or higher. As a faster alternative, you can install [Bun](https://bun.sh/) instead.
+- Text editor with TypeScript support or AI coding app, such as:
   - [Visual Studio Code](https://code.visualstudio.com/)
   - [Cursor](https://www.cursor.com/)
-  - [VSCodium](https://vscodium.com/)
+  - [ChatGPT](https://chatgpt.com/download/)
+  - [Claude](https://claude.com/download)
+  - [OpenCode](https://opencode.ai/)
 
 ## Installation
 
@@ -154,8 +156,6 @@ body {
 
 Pixi'VN ships a set of [Agent Skills](https://www.skills.sh/) that teach AI coding assistants how to correctly use each part of the engine.
 
-> In LM Studio Bionic, ask the agent to install skills from `https://github.com/DRincs-Productions/pixi-vn`, or add the skill files in **Settings → Skills**. To reuse skills installed for Codex or Claude Code, enable **Settings → Skills → Use skills found in other apps**.
-
 **Codex**:
 
 ```npm
@@ -168,10 +168,10 @@ npx skills@latest add DRincs-Productions/pixi-vn@latest --skill '*' --agent code
 npx skills@latest add DRincs-Productions/pixi-vn@latest --skill '*' --agent claude-code -g -y
 ```
 
-**Other agents**:
+**Other agents (Universal)**:
 
 ```npm
-npx skills@latest add DRincs-Productions/pixi-vn@latest --all -y
+npx skills@latest add DRincs-Productions/pixi-vn@latest --skill '*' --agent universal -g -y
 ```
 
 Available skills:

@@ -6,7 +6,7 @@
 
 # Class: Container\<C, Memory\>
 
-Defined in: [src/canvas/components/Container.ts:42](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/canvas/components/Container.ts#L42)
+Defined in: [src/canvas/components/Container.ts:42](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/components/Container.ts#L42)
 
 This class is a extension of the [PIXI.Container class](https://pixijs.com/8.x/examples/basic/container), it has the same properties and methods,
 but it has the ability to be saved and loaded by the Pixi’VN library.
@@ -57,7 +57,7 @@ but it has the ability to be saved and loaded by the Pixi’VN library.
 
 > **new Container**\<`C`, `Memory`\>(`options?`): `Container`\<`C`, `Memory`\>
 
-Defined in: [src/canvas/components/Container.ts:53](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/canvas/components/Container.ts#L53)
+Defined in: [src/canvas/components/Container.ts:53](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/components/Container.ts#L53)
 
 #### Parameters
 
@@ -1490,7 +1490,7 @@ null
 
 > `readonly` **onEventsHandlers**: [`OnEventsHandlers`](../interfaces/OnEventsHandlers.md) = `{}`
 
-Defined in: [src/canvas/components/Container.ts:93](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/canvas/components/Container.ts#L93)
+Defined in: [src/canvas/components/Container.ts:95](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/components/Container.ts#L95)
 
 ListenerExtension
 
@@ -2819,7 +2819,7 @@ If it belongs to a RenderLayer, it will be rendered from the RenderLayer's posit
 
 > `readonly` **pixivnId**: `string` = `CANVAS_CONTAINER_ID`
 
-Defined in: [src/canvas/components/Container.ts:68](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/canvas/components/Container.ts#L68)
+Defined in: [src/canvas/components/Container.ts:68](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/components/Container.ts#L68)
 
 Get the id of the canvas element. This variable is used in the system to get the canvas element by id
 
@@ -3098,7 +3098,7 @@ Defined in: node\_modules/eventemitter3/index.d.ts:9
 
 > **get** **align**(): `number` \| `Partial`\<`PointData`\>
 
-Defined in: [src/canvas/components/Container.ts:160](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/canvas/components/Container.ts#L160)
+Defined in: [src/canvas/components/Container.ts:162](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/components/Container.ts#L162)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -3116,7 +3116,7 @@ For example:
 
 > **set** **align**(`value`): `void`
 
-Defined in: [src/canvas/components/Container.ts:148](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/canvas/components/Container.ts#L148)
+Defined in: [src/canvas/components/Container.ts:150](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/components/Container.ts#L150)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -3218,7 +3218,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1226
 
 > **get** **anchor**(): `PointData`
 
-Defined in: [src/canvas/components/Container.ts:119](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/canvas/components/Container.ts#L119)
+Defined in: [src/canvas/components/Container.ts:121](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/components/Container.ts#L121)
 
 The anchor sets the origin point of the imageContainer. The default value is taken from the [Texture](../variables/Texture.md)
 and passed to the constructor.
@@ -3248,7 +3248,7 @@ imageContainer.anchor = 0.5;
 
 > **set** **anchor**(`value`): `void`
 
-Defined in: [src/canvas/components/Container.ts:124](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/canvas/components/Container.ts#L124)
+Defined in: [src/canvas/components/Container.ts:126](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/components/Container.ts#L126)
 
 The anchor sets the origin point of the imageContainer. The default value is taken from the [Texture](../variables/Texture.md)
 and passed to the constructor.
@@ -3616,7 +3616,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:888
 
 > **get** **memory**(): `Memory`
 
-Defined in: [src/canvas/components/Container.ts:69](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/canvas/components/Container.ts#L69)
+Defined in: [src/canvas/components/Container.ts:69](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/components/Container.ts#L69)
 
 This method return the memory of the canvas element.
 
@@ -3690,7 +3690,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1088
 
 > **get** **percentagePosition**(): `number` \| `Partial`\<`PointData`\>
 
-Defined in: [src/canvas/components/Container.ts:231](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/canvas/components/Container.ts#L231)
+Defined in: [src/canvas/components/Container.ts:233](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/components/Container.ts#L233)
 
 is a way to set the position of the element in the canvas calculated in percentage.
 For example, if you set the PixiContainer.pivot to 0.5, and:
@@ -3708,7 +3708,7 @@ For example, if you set the PixiContainer.pivot to 0.5, and:
 
 > **set** **percentagePosition**(`value`): `void`
 
-Defined in: [src/canvas/components/Container.ts:219](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/canvas/components/Container.ts#L219)
+Defined in: [src/canvas/components/Container.ts:221](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/components/Container.ts#L221)
 
 is a way to set the position of the element in the canvas calculated in percentage.
 For example, if you set the PixiContainer.pivot to 0.5, and:
@@ -3748,7 +3748,7 @@ For example, if you set the PixiContainer.pivot to 0.5, and:
 
 > **get** **percentageX**(): `number`
 
-Defined in: [src/canvas/components/Container.ts:245](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/canvas/components/Container.ts#L245)
+Defined in: [src/canvas/components/Container.ts:247](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/components/Container.ts#L247)
 
 is a way to set the position of the element in the canvas calculated in percentage.
 For example, if you set the PixiContainer.pivot to 0.5, and:
@@ -3766,7 +3766,7 @@ For example, if you set the PixiContainer.pivot to 0.5, and:
 
 > **set** **percentageX**(`_value`): `void`
 
-Defined in: [src/canvas/components/Container.ts:237](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/canvas/components/Container.ts#L237)
+Defined in: [src/canvas/components/Container.ts:239](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/components/Container.ts#L239)
 
 is a way to set the position of the element in the canvas calculated in percentage.
 For example, if you set the PixiContainer.pivot to 0.5, and:
@@ -3806,7 +3806,7 @@ For example, if you set the PixiContainer.pivot to 0.5, and:
 
 > **get** **percentageY**(): `number`
 
-Defined in: [src/canvas/components/Container.ts:256](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/canvas/components/Container.ts#L256)
+Defined in: [src/canvas/components/Container.ts:258](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/components/Container.ts#L258)
 
 is a way to set the position of the element in the canvas calculated in percentage.
 For example, if you set the PixiContainer.pivot to 0.5, and:
@@ -3824,7 +3824,7 @@ For example, if you set the PixiContainer.pivot to 0.5, and:
 
 > **set** **percentageY**(`_value`): `void`
 
-Defined in: [src/canvas/components/Container.ts:248](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/canvas/components/Container.ts#L248)
+Defined in: [src/canvas/components/Container.ts:250](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/components/Container.ts#L250)
 
 is a way to set the position of the element in the canvas calculated in percentage.
 For example, if you set the PixiContainer.pivot to 0.5, and:
@@ -3864,7 +3864,7 @@ For example, if you set the PixiContainer.pivot to 0.5, and:
 
 > **get** **pivot**(): `ObservablePoint`
 
-Defined in: [src/canvas/components/Container.ts:137](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/canvas/components/Container.ts#L137)
+Defined in: [src/canvas/components/Container.ts:139](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/components/Container.ts#L139)
 
 The center of rotation, scaling, and skewing for this display object in its local space.
 The `position` is the projection of `pivot` in the parent's local space.
@@ -3891,7 +3891,7 @@ container.rotation = Math.PI; // Rotates around center
 
 > **set** **pivot**(`value`): `void`
 
-Defined in: [src/canvas/components/Container.ts:140](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/canvas/components/Container.ts#L140)
+Defined in: [src/canvas/components/Container.ts:142](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/components/Container.ts#L142)
 
 The center of rotation, scaling, and skewing for this display object in its local space.
 The `position` is the projection of `pivot` in the parent's local space.
@@ -3932,7 +3932,7 @@ container.rotation = Math.PI; // Rotates around center
 
 > **get** **position**(): `ObservablePoint`
 
-Defined in: [src/canvas/components/Container.ts:323](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/canvas/components/Container.ts#L323)
+Defined in: [src/canvas/components/Container.ts:325](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/components/Container.ts#L325)
 
 The coordinate of the object relative to the local coordinates of the parent.
 
@@ -3958,7 +3958,7 @@ container.position = { x: 50, y: 75 };
 
 > **set** **position**(`value`): `void`
 
-Defined in: [src/canvas/components/Container.ts:326](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/canvas/components/Container.ts#L326)
+Defined in: [src/canvas/components/Container.ts:328](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/components/Container.ts#L328)
 
 The coordinate of the object relative to the local coordinates of the parent.
 
@@ -3998,7 +3998,7 @@ container.position = { x: 50, y: 75 };
 
 > **get** **positionInfo**(): `object`
 
-Defined in: [src/canvas/components/Container.ts:267](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/canvas/components/Container.ts#L267)
+Defined in: [src/canvas/components/Container.ts:269](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/components/Container.ts#L269)
 
 ##### Returns
 
@@ -4020,7 +4020,7 @@ Defined in: [src/canvas/components/Container.ts:267](https://github.com/DRincs-P
 
 > **set** **positionInfo**(`value`): `void`
 
-Defined in: [src/canvas/components/Container.ts:277](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/canvas/components/Container.ts#L277)
+Defined in: [src/canvas/components/Container.ts:279](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/components/Container.ts#L279)
 
 ##### Parameters
 
@@ -4054,7 +4054,7 @@ Defined in: [src/canvas/components/Container.ts:277](https://github.com/DRincs-P
 
 > **get** **positionType**(): `"pixel"` \| `"percentage"` \| `"align"`
 
-Defined in: [src/canvas/components/Container.ts:259](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/canvas/components/Container.ts#L259)
+Defined in: [src/canvas/components/Container.ts:261](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/components/Container.ts#L261)
 
 ##### Returns
 
@@ -4512,7 +4512,7 @@ console.log(`World position: (${worldPos.tx}, ${worldPos.ty})`);
 
 > **get** **x**(): `number`
 
-Defined in: [src/canvas/components/Container.ts:331](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/canvas/components/Container.ts#L331)
+Defined in: [src/canvas/components/Container.ts:333](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/components/Container.ts#L333)
 
 The position of the container on the x axis relative to the local coordinates of the parent.
 
@@ -4533,7 +4533,7 @@ container.x = 100;
 
 > **set** **x**(`value`): `void`
 
-Defined in: [src/canvas/components/Container.ts:334](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/canvas/components/Container.ts#L334)
+Defined in: [src/canvas/components/Container.ts:336](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/components/Container.ts#L336)
 
 The position of the container on the x axis relative to the local coordinates of the parent.
 
@@ -4568,7 +4568,7 @@ container.x = 100;
 
 > **get** **xAlign**(): `number`
 
-Defined in: [src/canvas/components/Container.ts:188](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/canvas/components/Container.ts#L188)
+Defined in: [src/canvas/components/Container.ts:190](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/components/Container.ts#L190)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -4586,7 +4586,7 @@ For example:
 
 > **set** **xAlign**(`value`): `void`
 
-Defined in: [src/canvas/components/Container.ts:180](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/canvas/components/Container.ts#L180)
+Defined in: [src/canvas/components/Container.ts:182](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/components/Container.ts#L182)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -4626,7 +4626,7 @@ For example:
 
 > **get** **y**(): `number`
 
-Defined in: [src/canvas/components/Container.ts:339](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/canvas/components/Container.ts#L339)
+Defined in: [src/canvas/components/Container.ts:341](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/components/Container.ts#L341)
 
 The position of the container on the y axis relative to the local coordinates of the parent.
 
@@ -4647,7 +4647,7 @@ container.y = 200;
 
 > **set** **y**(`value`): `void`
 
-Defined in: [src/canvas/components/Container.ts:342](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/canvas/components/Container.ts#L342)
+Defined in: [src/canvas/components/Container.ts:344](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/components/Container.ts#L344)
 
 The position of the container on the y axis relative to the local coordinates of the parent.
 
@@ -4682,7 +4682,7 @@ container.y = 200;
 
 > **get** **yAlign**(): `number`
 
-Defined in: [src/canvas/components/Container.ts:207](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/canvas/components/Container.ts#L207)
+Defined in: [src/canvas/components/Container.ts:209](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/components/Container.ts#L209)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -4700,7 +4700,7 @@ For example:
 
 > **set** **yAlign**(`value`): `void`
 
-Defined in: [src/canvas/components/Container.ts:199](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/canvas/components/Container.ts#L199)
+Defined in: [src/canvas/components/Container.ts:201](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/components/Container.ts#L201)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -5967,7 +5967,7 @@ container.getSize(reuseSize);
 
 > `protected` **importChildren**(`value`): `Promise`\<`void`\>
 
-Defined in: [src/canvas/components/Container.ts:83](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/canvas/components/Container.ts#L83)
+Defined in: [src/canvas/components/Container.ts:83](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/components/Container.ts#L83)
 
 #### Parameters
 
@@ -6079,7 +6079,7 @@ Defined in: node\_modules/eventemitter3/index.d.ts:69
 
 > **on**\<`T`\>(`event`, `fn`, `context?`): `this`
 
-Defined in: [src/canvas/components/Container.ts:94](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/canvas/components/Container.ts#L94)
+Defined in: [src/canvas/components/Container.ts:96](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/components/Container.ts#L96)
 
 Add a listener for a given event.
 
@@ -6159,7 +6159,7 @@ Add a one-time listener for a given event.
 
 > `protected` **reloadAnchor**(): `void`
 
-Defined in: [src/canvas/components/Container.ts:132](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/canvas/components/Container.ts#L132)
+Defined in: [src/canvas/components/Container.ts:134](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/components/Container.ts#L134)
 
 #### Returns
 
@@ -6171,7 +6171,7 @@ Defined in: [src/canvas/components/Container.ts:132](https://github.com/DRincs-P
 
 > `protected` **reloadPosition**(): `void`
 
-Defined in: [src/canvas/components/Container.ts:286](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/canvas/components/Container.ts#L286)
+Defined in: [src/canvas/components/Container.ts:288](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/components/Container.ts#L288)
 
 #### Returns
 
@@ -6864,7 +6864,7 @@ sprite.setMask({ mask: null });
 
 > **setMemory**(`value`): `Promise`\<`void`\>
 
-Defined in: [src/canvas/components/Container.ts:77](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/canvas/components/Container.ts#L77)
+Defined in: [src/canvas/components/Container.ts:77](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/components/Container.ts#L77)
 
 This method set the memory of the canvas element.
 

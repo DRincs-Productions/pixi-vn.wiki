@@ -6,7 +6,7 @@
 
 # Interface: BlurPulseEffectProps
 
-Defined in: [src/canvas/interfaces/effect-props.ts:280](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/canvas/interfaces/effect-props.ts#L280)
+Defined in: [src/canvas/interfaces/effect-props.ts:280](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/interfaces/effect-props.ts#L280)
 
 Shared options for the generic, repeated articulated-animation effects ([BounceEffectProps](BounceEffectProps.md),
 [HopEffectProps](HopEffectProps.md), [WiggleEffectProps](WiggleEffectProps.md), [NodEffectProps](NodEffectProps.md), [SwayEffectProps](SwayEffectProps.md)):
@@ -22,7 +22,7 @@ a number of cycles, each one shrinking towards rest by [decay](DecayingEffectPro
 
 > `optional` **aliasToRemoveAfter?**: `string` \| `string`[]
 
-Defined in: [src/tickers/types/CommonTickerProps.ts:6](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/tickers/types/CommonTickerProps.ts#L6)
+Defined in: [src/tickers/types/CommonTickerProps.ts:6](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/tickers/types/CommonTickerProps.ts#L6)
 
 An array of strings containing the aliases of the canvas components to remove after the animation completes.
 
@@ -106,7 +106,7 @@ default.
 
 > `optional` **completeOnContinue?**: `boolean`
 
-Defined in: [src/canvas/interfaces/transition-props.ts:11](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/canvas/interfaces/transition-props.ts#L11)
+Defined in: [src/canvas/interfaces/transition-props.ts:11](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/interfaces/transition-props.ts#L11)
 
 If true, the transition will be completed before the next step.
 For example, if the transition is a dissolve transition, the "alpha" of the texture will be 1 before the next step.
@@ -150,7 +150,7 @@ indefinitely. Set to `10` by default.
 
 > `optional` **decay?**: `number`
 
-Defined in: [src/canvas/interfaces/effect-props.ts:35](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/canvas/interfaces/effect-props.ts#L35)
+Defined in: [src/canvas/interfaces/effect-props.ts:35](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/interfaces/effect-props.ts#L35)
 
 How much each successive cycle shrinks relative to the previous one (`1` = no decay/constant
 amplitude, `0` = the second cycle onward has no amplitude at all).
@@ -400,7 +400,7 @@ A higher power value equals a further target. Set to `0.8` by default.
 
 > `optional` **pulses?**: `number`
 
-Defined in: [src/canvas/interfaces/effect-props.ts:290](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/canvas/interfaces/effect-props.ts#L290)
+Defined in: [src/canvas/interfaces/effect-props.ts:290](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/interfaces/effect-props.ts#L290)
 
 The number of pulses.
 
@@ -416,7 +416,7 @@ The number of pulses.
 
 > `optional` **quality?**: `number`
 
-Defined in: [src/canvas/interfaces/effect-props.ts:296](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/canvas/interfaces/effect-props.ts#L296)
+Defined in: [src/canvas/interfaces/effect-props.ts:296](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/interfaces/effect-props.ts#L296)
 
 The blur filter's own render quality (number of blur passes). Higher looks smoother but costs
 more to render.
@@ -630,7 +630,7 @@ Set to `100` by default.
 
 > `optional` **strength?**: `number`
 
-Defined in: [src/canvas/interfaces/effect-props.ts:285](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/canvas/interfaces/effect-props.ts#L285)
+Defined in: [src/canvas/interfaces/effect-props.ts:285](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/interfaces/effect-props.ts#L285)
 
 The peak blur strength of the first, largest pulse.
 
@@ -646,7 +646,7 @@ The peak blur strength of the first, largest pulse.
 
 > `optional` **tickerAliasToResume?**: `string` \| `string`[]
 
-Defined in: [src/tickers/types/CommonTickerProps.ts:16](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/tickers/types/CommonTickerProps.ts#L16)
+Defined in: [src/tickers/types/CommonTickerProps.ts:16](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/tickers/types/CommonTickerProps.ts#L16)
 
 If you want to resume tickers that were previously paused, provide the aliases of the canvas components whose tickers should be resumed.
 
@@ -666,7 +666,7 @@ If you want to resume tickers that were previously paused, provide the aliases o
 
 > `optional` **tickerIdToResume?**: `string` \| `string`[]
 
-Defined in: [src/tickers/types/CommonTickerProps.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/f55707110b4a4bd56fb1c8547285a9aea26fda31/src/tickers/types/CommonTickerProps.ts#L21)
+Defined in: [src/tickers/types/CommonTickerProps.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/tickers/types/CommonTickerProps.ts#L21)
 
 A string containing the ticker ID to resume after the animation completes.
 
