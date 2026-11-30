@@ -6,7 +6,7 @@
 
 # Interface: NarrationQueriesInterface
 
-Defined in: [src/narration/interfaces/NarrationQueriesInterface.ts:4](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/narration/interfaces/NarrationQueriesInterface.ts#L4)
+Defined in: [src/narration/interfaces/NarrationQueriesInterface.ts:4](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/narration/interfaces/NarrationQueriesInterface.ts#L4)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/narration/interfaces/NarrationQueriesInterface.ts:4](https://gi
 
 > `readonly` **alreadyCurrentStepMadeChoices**: `number`[] \| `undefined`
 
-Defined in: [src/narration/interfaces/NarrationQueriesInterface.ts:22](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/narration/interfaces/NarrationQueriesInterface.ts#L22)
+Defined in: [src/narration/interfaces/NarrationQueriesInterface.ts:29](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/narration/interfaces/NarrationQueriesInterface.ts#L29)
 
 Get the choices already made in the current step. **Attention**: if the choice step index is edited or the code of choice step is edited, the result will be wrong.
 
@@ -24,11 +24,30 @@ The choices already made in the current step. If there are no choices, it will r
 
 ***
 
+### isCurrentLabelAlreadyCompleted
+
+> `readonly` **isCurrentLabelAlreadyCompleted**: `boolean`
+
+Defined in: [src/narration/interfaces/NarrationQueriesInterface.ts:24](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/narration/interfaces/NarrationQueriesInterface.ts#L24)
+
+Check if the current label is already completed. Shortcut for
+[isLabelAlreadyCompleted](#islabelalreadycompleted) applied to the current label ([NarrationManagerInterface.labels](NarrationManagerInterface.md#labels).current).
+
+#### Since
+
+1.9.11
+
+#### Returns
+
+True if there is a current label and it is already completed, false otherwise.
+
+***
+
 ### isCurrentStepAlreadyOpened
 
 > `readonly` **isCurrentStepAlreadyOpened**: `boolean`
 
-Defined in: [src/narration/interfaces/NarrationQueriesInterface.ts:27](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/narration/interfaces/NarrationQueriesInterface.ts#L27)
+Defined in: [src/narration/interfaces/NarrationQueriesInterface.ts:34](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/narration/interfaces/NarrationQueriesInterface.ts#L34)
 
 Check if the current step is already completed.
 
@@ -42,7 +61,7 @@ True if the current step is already completed.
 
 > **isLabelAlreadyCompleted**(`label`): `boolean`
 
-Defined in: [src/narration/interfaces/NarrationQueriesInterface.ts:17](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/narration/interfaces/NarrationQueriesInterface.ts#L17)
+Defined in: [src/narration/interfaces/NarrationQueriesInterface.ts:17](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/narration/interfaces/NarrationQueriesInterface.ts#L17)
 
 Check if the label is already completed, that is if its current version has already run out of
 steps. Closing a label explicitly (`labels.closeCurrent`, `jump`, a choice's
@@ -73,7 +92,7 @@ True if the label is already completed.
 
 > **timesChoiceMade**(`index`): `number`
 
-Defined in: [src/narration/interfaces/NarrationQueriesInterface.ts:39](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/narration/interfaces/NarrationQueriesInterface.ts#L39)
+Defined in: [src/narration/interfaces/NarrationQueriesInterface.ts:46](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/narration/interfaces/NarrationQueriesInterface.ts#L46)
 
 Get times a choice has been made in the current step.
 
@@ -97,7 +116,7 @@ The number of times the choice has been made.
 
 > **timesLabelOpened**(`label`): `number`
 
-Defined in: [src/narration/interfaces/NarrationQueriesInterface.ts:33](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/narration/interfaces/NarrationQueriesInterface.ts#L33)
+Defined in: [src/narration/interfaces/NarrationQueriesInterface.ts:40](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/narration/interfaces/NarrationQueriesInterface.ts#L40)
 
 Get times a label has been opened.
 

@@ -8,7 +8,7 @@
 
 > **setFlag**(`key`, `value`): `void`
 
-Defined in: [src/storage/StorageRegistry.ts:53](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/storage/StorageRegistry.ts#L53)
+Defined in: [src/storage/StorageRegistry.ts:53](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/storage/StorageRegistry.ts#L53)
 
 ## Parameters
 

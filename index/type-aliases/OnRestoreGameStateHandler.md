@@ -8,7 +8,7 @@
 
 > **OnRestoreGameStateHandler** = (`state`) => `void` \| `Promise`\<`void`\>
 
-Defined in: [src/interfaces/GameStateHandlers.ts:15](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/interfaces/GameStateHandlers.ts#L15)
+Defined in: [src/interfaces/GameStateHandlers.ts:15](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/interfaces/GameStateHandlers.ts#L15)
 
 Handler registered with `Game.addOnRestoreGameState`. It receives the exact save-state object
 passed to `Game.restoreGameState`, so an external library can read back the data it added

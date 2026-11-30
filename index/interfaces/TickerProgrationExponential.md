@@ -6,7 +6,7 @@
 
 # Interface: TickerProgrationExponential
 
-Defined in: [src/tickers/interfaces/TickerProgrationType.ts:14](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/tickers/interfaces/TickerProgrationType.ts#L14)
+Defined in: [src/tickers/interfaces/TickerProgrationType.ts:14](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/tickers/interfaces/TickerProgrationType.ts#L14)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/tickers/interfaces/TickerProgrationType.ts:14](https://github.c
 
 > `optional` **limit?**: `number`
 
-Defined in: [src/tickers/interfaces/TickerProgrationType.ts:22](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/tickers/interfaces/TickerProgrationType.ts#L22)
+Defined in: [src/tickers/interfaces/TickerProgrationType.ts:22](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/tickers/interfaces/TickerProgrationType.ts#L22)
 
 The limit of the effect
 
@@ -24,7 +24,7 @@ The limit of the effect
 
 > **percentage**: `number`
 
-Defined in: [src/tickers/interfaces/TickerProgrationType.ts:18](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/tickers/interfaces/TickerProgrationType.ts#L18)
+Defined in: [src/tickers/interfaces/TickerProgrationType.ts:18](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/tickers/interfaces/TickerProgrationType.ts#L18)
 
 The percentage of the speed to increase every frame. if the percentage is 0.1, the speed will increase by 10% every frame.
 
@@ -34,4 +34,4 @@ The percentage of the speed to increase every frame. if the percentage is 0.1, t
 
 > **type**: `"exponential"`
 
-Defined in: [src/tickers/interfaces/TickerProgrationType.ts:23](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/tickers/interfaces/TickerProgrationType.ts#L23)
+Defined in: [src/tickers/interfaces/TickerProgrationType.ts:23](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/tickers/interfaces/TickerProgrationType.ts#L23)

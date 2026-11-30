@@ -8,7 +8,7 @@
 
 > **wiggleEffect**(`alias`, `options?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
 
-Defined in: [src/canvas/functions/canvas-effect.ts:297](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/functions/canvas-effect.ts#L297)
+Defined in: [src/canvas/functions/canvas-effect.ts:297](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/functions/canvas-effect.ts#L297)
 
 Wiggle the canvas element: a decaying rotation oscillation around its current angle.
 

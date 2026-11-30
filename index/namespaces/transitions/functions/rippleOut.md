@@ -8,7 +8,7 @@
 
 > **rippleOut**(`alias`, `props?`, `priority?`): `string`[] \| `undefined`
 
-Defined in: [src/canvas/functions/canvas-transition.ts:2921](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/functions/canvas-transition.ts#L2921)
+Defined in: [src/canvas/functions/canvas-transition.ts:2921](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/functions/canvas-transition.ts#L2921)
 
 Remove a image from the canvas with a ripple effect: a ring of water-like distortion spreads over
 the image as it fades out and is removed. See [rippleIn](rippleIn.md) and [RippleInOutProps](../../../interfaces/RippleInOutProps.md).

@@ -10,7 +10,7 @@
 
 > **addVideo**(`alias`, `options?`): [`VideoSprite`](../classes/VideoSprite.md)
 
-Defined in: [src/canvas/functions/video-utility.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/functions/video-utility.ts#L21)
+Defined in: [src/canvas/functions/video-utility.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/functions/video-utility.ts#L21)
 
 Add a video in the canvas, using `alias` as the video alias. The video is not shown: use [VideoSprite.load](../classes/VideoSprite.md#load).
 
@@ -50,7 +50,7 @@ await film.load();
 
 > **addVideo**(`alias`, `videoUrl?`, `options?`): [`VideoSprite`](../classes/VideoSprite.md)
 
-Defined in: [src/canvas/functions/video-utility.ts:43](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/functions/video-utility.ts#L43)
+Defined in: [src/canvas/functions/video-utility.ts:43](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/functions/video-utility.ts#L43)
 
 Add a video in the canvas.
 Is the same that [showVideo](showVideo.md), but the video is not shown.

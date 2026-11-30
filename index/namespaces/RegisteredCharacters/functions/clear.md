@@ -8,7 +8,7 @@
 
 > **clear**(): `void`
 
-Defined in: [src/characters/decorators/RegisteredCharacters.ts:98](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/characters/decorators/RegisteredCharacters.ts#L98)
+Defined in: [src/characters/decorators/RegisteredCharacters.ts:98](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/characters/decorators/RegisteredCharacters.ts#L98)
 
 Removes all registered characters.
 

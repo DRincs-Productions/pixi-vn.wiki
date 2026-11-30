@@ -8,7 +8,7 @@
 
 > **StepLabelPropsType**\<`T`\> = `StepLabelProps` & `T`
 
-Defined in: [src/narration/types/StepLabelType.ts:16](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/narration/types/StepLabelType.ts#L16)
+Defined in: [src/narration/types/StepLabelType.ts:16](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/narration/types/StepLabelType.ts#L16)
 
 ## Type Parameters
 

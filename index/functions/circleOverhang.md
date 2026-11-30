@@ -8,7 +8,7 @@
 
 > **circleOverhang**(`center`, `radius`, `width`, `height`): `number`
 
-Defined in: [src/tickers/utility/filter-effect-utility.ts:71](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/tickers/utility/filter-effect-utility.ts#L71)
+Defined in: [src/tickers/utility/filter-effect-utility.ts:71](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/tickers/utility/filter-effect-utility.ts#L71)
 
 How far (pixels) content can be pushed past the component's own bounds by a deformation confined to
 a circle of `radius` around `center` (twist, bulge): the circle's overhang beyond the bounds.

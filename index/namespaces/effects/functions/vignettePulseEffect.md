@@ -8,7 +8,7 @@
 
 > **vignettePulseEffect**(`alias`, `options?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
 
-Defined in: [src/canvas/functions/canvas-effect.ts:749](https://github.com/DRincs-Productions/pixi-vn/blob/0d6647668fc1ee9e3289be8440f707b54233766c/src/canvas/functions/canvas-effect.ts#L749)
+Defined in: [src/canvas/functions/canvas-effect.ts:749](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/functions/canvas-effect.ts#L749)
 
 Pulse a vignette on the canvas element: the edges darken and recover, in a repeated, decaying
 pulse - built on [CRTFilter](https://pixijs.io/filters/docs/CRTFilter.html) with its
