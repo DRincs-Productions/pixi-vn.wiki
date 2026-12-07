@@ -8,7 +8,7 @@
 
 > **swayEffect**(`alias`, `options?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
 
-Defined in: [src/canvas/functions/canvas-effect.ts:364](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/functions/canvas-effect.ts#L364)
+Defined in: [src/canvas/functions/canvas-effect.ts:353](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/functions/canvas-effect.ts#L353)
 
 Sway the canvas element: a smooth, optionally combined positional and rotational drift around its
 current state - a gentler, slower cousin of [nodEffect](nodEffect.md)/[wiggleEffect](wiggleEffect.md).

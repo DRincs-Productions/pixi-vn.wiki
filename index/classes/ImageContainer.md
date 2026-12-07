@@ -6,7 +6,7 @@
 
 # Class: ImageContainer
 
-Defined in: [src/canvas/components/ImageContainer.ts:29](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/components/ImageContainer.ts#L29)
+Defined in: [src/canvas/components/ImageContainer.ts:29](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/components/ImageContainer.ts#L29)
 
 This class is a extension of the [Container](Container.md), it has the same properties and methods,
 but this container is composed only of [ImageSprite](ImageSprite.md) and introduces the [load](#load) functionality
@@ -32,7 +32,7 @@ canvas.add("liam", container);
 
 > **new ImageContainer**(`options?`, `textureAliases?`): `ImageContainer`
 
-Defined in: [src/canvas/components/ImageContainer.ts:34](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/components/ImageContainer.ts#L34)
+Defined in: [src/canvas/components/ImageContainer.ts:34](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/components/ImageContainer.ts#L34)
 
 #### Parameters
 
@@ -62,7 +62,7 @@ An array of image URLs or paths. If you have initialized the "asset matrix", you
 
 > `optional` **\_\_devtoolIgnore?**: `boolean`
 
-Defined in: node\_modules/@pixi/devtools/global.d.ts:35
+Defined in: node\_modules/.bun/@pixi+devtools@2.0.1+b331c2047d30fd47/node\_modules/@pixi/devtools/global.d.ts:35
 
 #### Inherited from
 
@@ -74,7 +74,7 @@ Defined in: node\_modules/@pixi/devtools/global.d.ts:35
 
 > `optional` **\_\_devtoolIgnoreChildren?**: `string`
 
-Defined in: node\_modules/@pixi/devtools/global.d.ts:36
+Defined in: node\_modules/.bun/@pixi+devtools@2.0.1+b331c2047d30fd47/node\_modules/@pixi/devtools/global.d.ts:36
 
 #### Inherited from
 
@@ -86,7 +86,7 @@ Defined in: node\_modules/@pixi/devtools/global.d.ts:36
 
 > `optional` **\_\_devtoolLocked?**: `boolean`
 
-Defined in: node\_modules/@pixi/devtools/global.d.ts:37
+Defined in: node\_modules/.bun/@pixi+devtools@2.0.1+b331c2047d30fd47/node\_modules/@pixi/devtools/global.d.ts:37
 
 #### Inherited from
 
@@ -98,7 +98,7 @@ Defined in: node\_modules/@pixi/devtools/global.d.ts:37
 
 > **\_cx**: `number`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:751
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:751
 
 **`Internal`**
 
@@ -115,7 +115,7 @@ the first column of the local transformation matrix without a scale.
 
 > **\_cy**: `number`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:763
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:763
 
 **`Internal`**
 
@@ -132,7 +132,7 @@ the second column of the local transformation matrix without a scale.
 
 > **\_pivot**: `ObservablePoint`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:734
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:734
 
 **`Internal`**
 
@@ -148,7 +148,7 @@ The pivot point of the container that it rotates around.
 
 > **\_position**: `ObservablePoint`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:724
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:724
 
 **`Internal`**
 
@@ -164,7 +164,7 @@ The coordinate of the object relative to the local coordinates of the parent.
 
 > **\_scale**: `ObservablePoint`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:729
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:729
 
 **`Internal`**
 
@@ -180,7 +180,7 @@ The scale factor of the object.
 
 > **\_skew**: `ObservablePoint`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:745
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:745
 
 **`Internal`**
 
@@ -196,7 +196,7 @@ The skew amount, on the x and y axis.
 
 > **\_sx**: `number`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:757
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:757
 
 **`Internal`**
 
@@ -213,7 +213,7 @@ the first column of the local transformation matrix without a scale.
 
 > **\_sy**: `number`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:769
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:769
 
 **`Internal`**
 
@@ -230,7 +230,7 @@ the second column of the local transformation matrix without a scale.
 
 > **\_zIndex**: `number`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/sortMixin.d.ts:60
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/container-mixins/sortMixin.d.ts:60
 
 **`Internal`**
 
@@ -244,7 +244,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/sortMixin
 
 > `optional` **accessible?**: `boolean`
 
-Defined in: node\_modules/pixi.js/lib/accessibility/accessibilityTarget.d.ts:31
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/accessibility/accessibilityTarget.d.ts:31
 
 Flag for if the object is accessible. If true AccessibilityManager will overlay a
 shadow div with attributes set
@@ -272,7 +272,7 @@ container.accessible = true;
 
 > `optional` **accessibleChildren?**: `boolean`
 
-Defined in: node\_modules/pixi.js/lib/accessibility/accessibilityTarget.d.ts:126
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/accessibility/accessibilityTarget.d.ts:126
 
 Setting to false will prevent any children inside this container to
 be accessible. Defaults to true.
@@ -304,7 +304,7 @@ sprite.accessible = true; // This will not work since accessibleChildren is fals
 
 > `optional` **accessibleHint?**: `string` \| `null`
 
-Defined in: node\_modules/pixi.js/lib/accessibility/accessibilityTarget.d.ts:56
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/accessibility/accessibilityTarget.d.ts:56
 
 Sets the aria-label attribute of the shadow div
 
@@ -334,7 +334,7 @@ container.accessibleHint = 'This is a container';
 
 > `optional` **accessiblePointerEvents?**: `PointerEvents`
 
-Defined in: node\_modules/pixi.js/lib/accessibility/accessibilityTarget.d.ts:100
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/accessibility/accessibilityTarget.d.ts:100
 
 Specify the pointer-events the accessible div will use
 Defaults to auto.
@@ -365,7 +365,7 @@ container.accessiblePointerEvents = 'none'; // or 'auto', 'visiblePainted', etc.
 
 > `optional` **accessibleText?**: `string` \| `null`
 
-Defined in: node\_modules/pixi.js/lib/accessibility/accessibilityTarget.d.ts:111
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/accessibility/accessibilityTarget.d.ts:111
 
 Sets the text content of the shadow div
 
@@ -393,7 +393,7 @@ container.accessibleText = 'This is a container';
 
 > `optional` **accessibleTitle?**: `string` \| `null`
 
-Defined in: node\_modules/pixi.js/lib/accessibility/accessibilityTarget.d.ts:44
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/accessibility/accessibilityTarget.d.ts:44
 
 Sets the title attribute of the shadow div
 If accessibleTitle AND accessibleHint has not been this will default to 'container [tabIndex]'
@@ -422,7 +422,7 @@ container.accessibleTitle = 'My Container';
 
 > `optional` **accessibleType?**: keyof HTMLElementTagNameMap
 
-Defined in: node\_modules/pixi.js/lib/accessibility/accessibilityTarget.d.ts:86
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/accessibility/accessibilityTarget.d.ts:86
 
 Specify the type of div the accessible layer is. Screen readers treat the element differently
 depending on this type. Defaults to button.
@@ -453,7 +453,7 @@ container.accessibleType = 'button'; // or 'link', 'checkbox', etc.
 
 > **allowChildren**: `boolean`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/childrenHelperMixin.d.ts:10
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/container-mixins/childrenHelperMixin.d.ts:10
 
 **`Internal`**
 
@@ -467,7 +467,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/childrenH
 
 > **boundsArea**: `Rectangle`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:815
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:815
 
 An optional bounds area for this container. Setting this rectangle will stop the renderer
 from recursively measuring the bounds of each children and instead use this single boundArea.
@@ -494,7 +494,7 @@ container.boundsArea = new Rectangle(0, 0, 500, 500);
 
 > **cacheAsBitmap**: `boolean`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/cacheAsTextureMixin.d.ts:61
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/container-mixins/cacheAsTextureMixin.d.ts:61
 
 Legacy property for backwards compatibility with PixiJS v7 and below.
 Use `cacheAsTexture` instead.
@@ -513,7 +513,7 @@ since 8.0.0
 
 > **cacheAsTexture**: (`val`) => `void`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/cacheAsTextureMixin.d.ts:45
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/container-mixins/cacheAsTextureMixin.d.ts:45
 
 Caches this container as a texture. This allows the container to be rendered as a single texture,
 which can improve performance for complex static containers.
@@ -569,7 +569,7 @@ ui.updateCacheTexture(); // Update if contents change
 
 > `readonly` **children**: [`ImageSprite`](ImageSprite.md)\<[`ImageSpriteMemory`](../interfaces/ImageSpriteMemory.md)\>[]
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:639
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:639
 
 The array of children of this container. Each child must be a Container or extend from it.
 
@@ -598,7 +598,7 @@ const lastChild = container.children[container.children.length - 1];
 
 > `optional` **cullable?**: `boolean`
 
-Defined in: node\_modules/pixi.js/lib/culling/cullingMixin.d.ts:69
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/culling/cullingMixin.d.ts:69
 
 Controls whether this object should be culled when out of view.
 When true, the object will not be rendered if its bounds are outside the visible area.
@@ -637,7 +637,7 @@ false
 
 > `optional` **cullableChildren?**: `boolean`
 
-Defined in: node\_modules/pixi.js/lib/culling/cullingMixin.d.ts:92
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/culling/cullingMixin.d.ts:92
 
 Controls whether children of this container can be culled.
 When false, skips recursive culling checks for better performance.
@@ -679,7 +679,7 @@ true
 
 > `optional` **cullArea?**: `Rectangle`
 
-Defined in: node\_modules/pixi.js/lib/culling/cullingMixin.d.ts:49
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/culling/cullingMixin.d.ts:49
 
 Custom shape used for culling calculations instead of object bounds.
 Defined in local space coordinates relative to the object.
@@ -721,7 +721,7 @@ null
 
 > `optional` **cursor?**: `Cursor` \| `string` & `object`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:187
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:187
 
 The cursor style to display when the mouse pointer is hovering over the object.
 Accepts any valid CSS cursor value or custom cursor URL.
@@ -766,7 +766,7 @@ undefined
 
 > **depthOfChildModified**: () => `void`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/sortMixin.d.ts:74
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/container-mixins/sortMixin.d.ts:74
 
 **`Internal`**
 
@@ -784,7 +784,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/sortMixin
 
 > **destroyed**: `boolean`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:719
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:719
 
 Whether this object has been destroyed. If true, the object should no longer be used.
 After an object is destroyed, all of its functionality is disabled and references are removed.
@@ -817,7 +817,7 @@ false
 
 > `optional` **effects?**: `Effect`[]
 
-Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/effectsMixin.d.ts:183
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/container-mixins/effectsMixin.d.ts:183
 
 todo Needs docs
 
@@ -833,7 +833,7 @@ todo Needs docs
 
 > `optional` **eventMode?**: `EventMode`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:225
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:225
 
 Enable interaction events for the Container. Touch, pointer and mouse events are supported.
 
@@ -886,7 +886,7 @@ Performance tips:
 
 > `optional` **filterArea?**: `Rectangle`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/effectsMixin.d.ts:178
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/container-mixins/effectsMixin.d.ts:178
 
 The area the filter is applied to. This is used as an optimization to define a specific region
 for filter effects instead of calculating the display object bounds each frame.
@@ -913,7 +913,7 @@ container.filterArea = new Rectangle(
 
 #### See
 
- - [Container#filters](VideoSprite.md#filters) For applying filters
+ - [Container#filters](Container.md#filters) For applying filters
  - [Rectangle](../variables/Rectangle.md) For area definition
 
 #### Inherited from
@@ -926,7 +926,7 @@ container.filterArea = new Rectangle(
 
 > **globalDisplayStatus**: `number`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:798
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:798
 
 **`Internal`**
 
@@ -940,7 +940,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:798
 
 > **groupAlpha**: `number`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:780
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:780
 
 **`Internal`**
 
@@ -954,7 +954,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:780
 
 > **groupBlendMode**: `BLEND_MODES`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:788
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:788
 
 **`Internal`**
 
@@ -968,7 +968,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:788
 
 > **groupColor**: `number`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:782
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:782
 
 **`Internal`**
 
@@ -982,7 +982,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:782
 
 > **groupColorAlpha**: `number`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:784
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:784
 
 **`Internal`**
 
@@ -996,7 +996,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:784
 
 > `readonly` **groupTransform**: `Matrix`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:705
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:705
 
 The group transform is a transform relative to the render group it belongs too.
 If this container is render group then this will be an identity matrix. other wise it
@@ -1015,7 +1015,7 @@ Use this value when actually rendering things to the screen
 
 > `optional` **hitArea?**: `IHitArea` \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:297
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:297
 
 Defines a custom hit area for pointer interaction testing. When set, this shape will be used
 for hit testing instead of the container's standard bounds.
@@ -1065,7 +1065,7 @@ sprite.hitArea = {
 
 > `optional` **interactive?**: `boolean`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:238
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:238
 
 Whether this object should fire UI events. This is an alias for `eventMode` set to `'static'` or `'passive'`.
 Setting this to true will enable interaction events like `pointerdown`, `click`, etc.
@@ -1093,7 +1093,7 @@ sprite.interactive = false; // Sets eventMode = 'passive'
 
 > `optional` **interactiveChildren?**: `boolean`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:261
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:261
 
 Controls whether children of this container can receive pointer events.
 
@@ -1133,7 +1133,7 @@ foreground.interactiveChildren = true;
 
 > `readonly` **isCachedAsTexture**: `boolean`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/cacheAsTextureMixin.d.ts:75
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/container-mixins/cacheAsTextureMixin.d.ts:75
 
 Whether this container is currently cached as a texture.
 
@@ -1161,7 +1161,7 @@ if (container.isCachedAsTexture) {
 
 > **isInteractive**: () => `boolean`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:1062
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:1062
 
 Determines if the container is interactive or not
 
@@ -1207,7 +1207,7 @@ sprite.isInteractive(); // false
 
 > **label**: `string`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/findMixin.d.ts:8
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/container-mixins/findMixin.d.ts:8
 
 The instance label of the object.
 
@@ -1227,7 +1227,7 @@ null
 
 > **layerParentId**: `string`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:829
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:829
 
 **`Internal`**
 
@@ -1241,7 +1241,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:829
 
 > **localAlpha**: `number`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:778
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:778
 
 **`Internal`**
 
@@ -1255,7 +1255,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:778
 
 > **localBlendMode**: `BLEND_MODES`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:786
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:786
 
 **`Internal`**
 
@@ -1269,7 +1269,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:786
 
 > **localColor**: `number`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:776
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:776
 
 **`Internal`**
 
@@ -1283,7 +1283,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:776
 
 > **localDisplayStatus**: `number`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:796
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:796
 
 **`Internal`**
 
@@ -1302,7 +1302,7 @@ the first bit represents renderable (0 = not renderable, 1 = renderable) 0b001
 
 > `readonly` **localTransform**: `Matrix`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:688
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:688
 
 Current transform of the object based on local factors: position, scale, other stuff.
 This matrix represents the local transformation without any parent influence.
@@ -1330,7 +1330,7 @@ console.log(localMatrix.toString());
 
 > **mask**: `Mask`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/effectsMixin.d.ts:254
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/container-mixins/effectsMixin.d.ts:254
 
 Sets a mask for the displayObject. A mask is an object that limits the visibility of an
 object to the shape of the mask applied to it.
@@ -1370,7 +1370,7 @@ sprite.mask = null;
 
 > **name**: `string`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/findMixin.d.ts:24
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/container-mixins/findMixin.d.ts:24
 
 The instance name of the object.
 
@@ -1398,7 +1398,7 @@ null
 
 > `optional` **onclick?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:317
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:317
 
 Property-based event handler for the `click` event.
 Fired when a pointer device (mouse, touch, etc.) completes a click action.
@@ -1435,7 +1435,7 @@ null
 
 > `optional` **oncontextmenu?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:338
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:338
 
 Property-based event handler for the `contextmenu` event.
 Fired when the browser is about to open its context menu over the object, such as on a right click.
@@ -1473,7 +1473,7 @@ null
 
 > `readonly` **onEventsHandlers**: [`OnEventsHandlers`](../interfaces/OnEventsHandlers.md) = `{}`
 
-Defined in: [src/canvas/components/Container.ts:95](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/components/Container.ts#L95)
+Defined in: [src/canvas/components/Container.ts:95](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/components/Container.ts#L95)
 
 ListenerExtension
 
@@ -1487,7 +1487,7 @@ ListenerExtension
 
 > `optional` **onglobalmousemove?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:451
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:451
 
 Property-based event handler for the `globalmousemove` event.
 
@@ -1535,7 +1535,7 @@ null
 
 > `optional` **onglobalpointermove?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:658
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:658
 
 Property-based event handler for the `globalpointermove` event.
 
@@ -1581,7 +1581,7 @@ null
 
 > `optional` **onglobaltouchmove?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:969
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:969
 
 Property-based event handler for the `globaltouchmove` event.
 
@@ -1627,7 +1627,7 @@ null
 
 > `optional` **onmousedown?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:360
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:360
 
 Property-based event handler for the `mousedown` event.
 Fired when a mouse button is pressed while the pointer is over the object.
@@ -1666,7 +1666,7 @@ null
 
 > `optional` **onmouseenter?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:380
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:380
 
 Property-based event handler for the `mouseenter` event.
 Fired when the mouse pointer enters the bounds of the object. Does not bubble.
@@ -1703,7 +1703,7 @@ null
 
 > `optional` **onmouseleave?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:400
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:400
 
 Property-based event handler for the `mouseleave` event.
 Fired when the pointer leaves the bounds of the display object. Does not bubble.
@@ -1740,7 +1740,7 @@ null
 
 > `optional` **onmousemove?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:422
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:422
 
 Property-based event handler for the `mousemove` event.
 Fired when the pointer moves while over the display object.
@@ -1779,7 +1779,7 @@ null
 
 > `optional` **onmouseout?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:471
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:471
 
 Property-based event handler for the `mouseout` event.
 Fired when the pointer moves out of the bounds of the display object.
@@ -1816,7 +1816,7 @@ null
 
 > `optional` **onmouseover?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:491
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:491
 
 Property-based event handler for the `mouseover` event.
 Fired when the pointer moves onto the bounds of the display object.
@@ -1853,7 +1853,7 @@ null
 
 > `optional` **onmouseup?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:511
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:511
 
 Property-based event handler for the `mouseup` event.
 Fired when a mouse button is released over the display object.
@@ -1890,7 +1890,7 @@ null
 
 > `optional` **onmouseupoutside?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:532
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:532
 
 Property-based event handler for the `mouseupoutside` event.
 Fired when a mouse button is released outside the display object that initially
@@ -1928,7 +1928,7 @@ null
 
 > `optional` **onpointercancel?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:552
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:552
 
 Property-based event handler for the `pointercancel` event.
 Fired when a pointer device interaction is canceled or lost.
@@ -1965,7 +1965,7 @@ null
 
 > `optional` **onpointerdown?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:572
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:572
 
 Property-based event handler for the `pointerdown` event.
 Fired when a pointer device button (mouse, touch, pen, etc.) is pressed.
@@ -2002,7 +2002,7 @@ null
 
 > `optional` **onpointerenter?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:592
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:592
 
 Property-based event handler for the `pointerenter` event.
 Fired when a pointer device enters the bounds of the display object. Does not bubble.
@@ -2039,7 +2039,7 @@ null
 
 > `optional` **onpointerleave?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:611
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:611
 
 Property-based event handler for the `pointerleave` event.
 Fired when a pointer device leaves the bounds of the display object. Does not bubble.
@@ -2075,7 +2075,7 @@ null
 
 > `optional` **onpointermove?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:631
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:631
 
 Property-based event handler for the `pointermove` event.
 Fired when a pointer device moves while over the display object.
@@ -2112,7 +2112,7 @@ null
 
 > `optional` **onpointerout?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:678
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:678
 
 Property-based event handler for the `pointerout` event.
 Fired when the pointer moves out of the bounds of the display object.
@@ -2149,7 +2149,7 @@ null
 
 > `optional` **onpointerover?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:698
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:698
 
 Property-based event handler for the `pointerover` event.
 Fired when the pointer moves over the bounds of the display object.
@@ -2186,7 +2186,7 @@ null
 
 > `optional` **onpointertap?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:718
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:718
 
 Property-based event handler for the `pointertap` event.
 Fired when a pointer device completes a tap action (e.g., touch or mouse click).
@@ -2223,7 +2223,7 @@ null
 
 > `optional` **onpointerup?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:738
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:738
 
 Property-based event handler for the `pointerup` event.
 Fired when a pointer device button (mouse, touch, pen, etc.) is released.
@@ -2260,7 +2260,7 @@ null
 
 > `optional` **onpointerupoutside?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:759
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:759
 
 Property-based event handler for the `pointerupoutside` event.
 Fired when a pointer device button is released outside the bounds of the display object
@@ -2298,7 +2298,7 @@ null
 
 > **onRender**: ((`renderer`) => `void`) \| `null`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/onRenderMixin.d.ts:25
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/container-mixins/onRenderMixin.d.ts:25
 
 This callback is used when the container is rendered. It runs every frame during the render process,
 making it ideal for per-frame updates and animations.
@@ -2339,7 +2339,7 @@ Renderer For renderer capabilities
 
 > `optional` **onrightclick?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:780
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:780
 
 Property-based event handler for the `rightclick` event.
 Fired when the right mouse button is pressed and released on the object.
@@ -2377,7 +2377,7 @@ null
 
 > `optional` **onrightdown?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:800
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:800
 
 Property-based event handler for the `rightdown` event.
 Fired when a right mouse button is pressed down over the display object.
@@ -2414,7 +2414,7 @@ null
 
 > `optional` **onrightup?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:820
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:820
 
 Property-based event handler for the `rightup` event.
 Fired when a right mouse button is released over the display object.
@@ -2451,7 +2451,7 @@ null
 
 > `optional` **onrightupoutside?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:841
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:841
 
 Property-based event handler for the `rightupoutside` event.
 Fired when a right mouse button is released outside the bounds of the display object
@@ -2489,7 +2489,7 @@ null
 
 > `optional` **ontap?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:861
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:861
 
 Property-based event handler for the `tap` event.
 Fired when a tap action (touch) is completed on the object.
@@ -2526,7 +2526,7 @@ null
 
 > `optional` **ontouchcancel?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:881
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:881
 
 Property-based event handler for the `touchcancel` event.
 Fired when a touch interaction is canceled, such as when the touch is interrupted.
@@ -2563,7 +2563,7 @@ null
 
 > `optional` **ontouchend?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:901
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:901
 
 Property-based event handler for the `touchend` event.
 Fired when a touch interaction ends, such as when the finger is lifted from the screen.
@@ -2600,7 +2600,7 @@ null
 
 > `optional` **ontouchendoutside?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:922
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:922
 
 Property-based event handler for the `touchendoutside` event.
 Fired when a touch interaction ends outside the bounds of the display object
@@ -2638,7 +2638,7 @@ null
 
 > `optional` **ontouchmove?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:942
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:942
 
 Property-based event handler for the `touchmove` event.
 Fired when a touch interaction moves while over the display object.
@@ -2675,7 +2675,7 @@ null
 
 > `optional` **ontouchstart?**: `FederatedEventHandler`\<`FederatedPointerEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:989
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:989
 
 Property-based event handler for the `touchstart` event.
 Fired when a touch interaction starts, such as when a finger touches the screen.
@@ -2712,7 +2712,7 @@ null
 
 > `optional` **onwheel?**: `FederatedEventHandler`\<`FederatedWheelEvent`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:1011
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:1011
 
 Property-based event handler for the `wheel` event.
 Fired when the mouse wheel is scrolled while over the display object.
@@ -2751,7 +2751,7 @@ null
 
 > `readonly` **parent**: `Container`\<`ContainerChild`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:659
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:659
 
 The display object container that contains this display object.
 This represents the parent-child relationship in the display tree.
@@ -2785,7 +2785,7 @@ while (current.parent) {
 
 > `readonly` **parentRenderLayer**: `RenderLayer` \| `null`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:672
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:672
 
 The RenderLayer this container belongs to, if any.
 If it belongs to a RenderLayer, it will be rendered from the RenderLayer's position in the scene.
@@ -2802,7 +2802,7 @@ If it belongs to a RenderLayer, it will be rendered from the RenderLayer's posit
 
 > `readonly` **pixivnId**: `string` = `CANVAS_IMAGE_CONTAINER_ID`
 
-Defined in: [src/canvas/components/ImageContainer.ts:70](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/components/ImageContainer.ts#L70)
+Defined in: [src/canvas/components/ImageContainer.ts:70](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/components/ImageContainer.ts#L70)
 
 Get the id of the canvas element. This variable is used in the system to get the canvas element by id
 
@@ -2816,7 +2816,7 @@ Get the id of the canvas element. This variable is used in the system to get the
 
 > `readonly` **relativeGroupTransform**: `Matrix`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:696
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:696
 
 The relative group transform is a transform relative to the render group it belongs too. It will include all parent
 transforms and up to the render group (think of it as kind of like a stage - but the stage can be nested).
@@ -2834,7 +2834,7 @@ If this container is is self a render group matrix will be relative to its paren
 
 > `readonly` **renderPipeId**: `string`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:800
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:800
 
 **`Internal`**
 
@@ -2848,7 +2848,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:800
 
 > **sortableChildren**: `boolean`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/sortMixin.d.ts:48
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/container-mixins/sortMixin.d.ts:48
 
 If set to true, the container will sort its children by `zIndex` value
 when the next render is called, or manually if `sortChildren()` is called.
@@ -2881,7 +2881,7 @@ false
 
 > **sortChildren**: () => `void`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/sortMixin.d.ts:72
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/container-mixins/sortMixin.d.ts:72
 
 Sorts children by zIndex value. Only sorts if container is marked as dirty.
 
@@ -2912,7 +2912,7 @@ container.sortChildren();
 
 > **sortDirty**: `boolean`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/sortMixin.d.ts:32
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/container-mixins/sortMixin.d.ts:32
 
 **`Internal`**
 
@@ -2937,7 +2937,7 @@ false
 
 > `optional` **tabIndex?**: `number`
 
-Defined in: node\_modules/pixi.js/lib/accessibility/accessibilityTarget.d.ts:72
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/accessibility/accessibilityTarget.d.ts:72
 
 Sets the tabIndex of the shadow div. You can use this to set the order of the
 elements when using the tab key to navigate.
@@ -2970,7 +2970,7 @@ sprite.tabIndex = 1;
 
 > `readonly` **uid**: `number`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:610
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:610
 
 **`Internal`**
 
@@ -2986,7 +2986,7 @@ unique id for this container
 
 > **updateCacheTexture**: () => `void`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/cacheAsTextureMixin.d.ts:55
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/container-mixins/cacheAsTextureMixin.d.ts:55
 
 Updates the cached texture of this container. This will flag the container's cached texture
 to be redrawn on the next render.
@@ -3012,7 +3012,7 @@ container.updateCacheTexture();
 
 > **updateTick**: `number`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:674
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:674
 
 **`Internal`**
 
@@ -3026,7 +3026,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:674
 
 > **zIndex**: `number`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/sortMixin.d.ts:24
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/container-mixins/sortMixin.d.ts:24
 
 The zIndex of the container.
 
@@ -3067,7 +3067,7 @@ foreground.zIndex = 2;
 
 > `static` **prefixed**: `string` \| `boolean`
 
-Defined in: node\_modules/eventemitter3/index.d.ts:9
+Defined in: node\_modules/.bun/eventemitter3@5.0.4/node\_modules/eventemitter3/index.d.ts:9
 
 #### Inherited from
 
@@ -3081,7 +3081,7 @@ Defined in: node\_modules/eventemitter3/index.d.ts:9
 
 > **get** **align**(): `number` \| `Partial`\<`PointData`\>
 
-Defined in: [src/canvas/components/Container.ts:162](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/components/Container.ts#L162)
+Defined in: [src/canvas/components/Container.ts:162](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/components/Container.ts#L162)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -3099,7 +3099,7 @@ For example:
 
 > **set** **align**(`value`): `void`
 
-Defined in: [src/canvas/components/Container.ts:150](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/components/Container.ts#L150)
+Defined in: [src/canvas/components/Container.ts:150](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/components/Container.ts#L150)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -3139,7 +3139,7 @@ For example:
 
 > **get** **alpha**(): `number`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1246
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:1246
 
 The opacity of the object relative to its parent's opacity.
 Value ranges from 0 (fully transparent) to 1 (fully opaque).
@@ -3177,7 +3177,7 @@ container.addChild(child);
 
 > **set** **alpha**(`value`): `void`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1226
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:1226
 
 ##### Parameters
 
@@ -3201,7 +3201,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1226
 
 > **get** **anchor**(): `PointData`
 
-Defined in: [src/canvas/components/Container.ts:121](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/components/Container.ts#L121)
+Defined in: [src/canvas/components/Container.ts:121](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/components/Container.ts#L121)
 
 The anchor sets the origin point of the imageContainer. The default value is taken from the [Texture](../variables/Texture.md)
 and passed to the constructor.
@@ -3231,7 +3231,7 @@ imageContainer.anchor = 0.5;
 
 > **set** **anchor**(`value`): `void`
 
-Defined in: [src/canvas/components/Container.ts:126](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/components/Container.ts#L126)
+Defined in: [src/canvas/components/Container.ts:126](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/components/Container.ts#L126)
 
 The anchor sets the origin point of the imageContainer. The default value is taken from the [Texture](../variables/Texture.md)
 and passed to the constructor.
@@ -3295,7 +3295,7 @@ imageContainer.anchor = 0.5;
 
 > **get** **angle**(): `number`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1008
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:1008
 
 The angle of the object in degrees.
 
@@ -3328,7 +3328,7 @@ sprite.angle = 0;
 
 > **set** **angle**(`value`): `void`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1009
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:1009
 
 ##### Parameters
 
@@ -3352,7 +3352,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1009
 
 > **get** **blendMode**(): `BLEND_MODES`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1289
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:1289
 
 The blend mode to be applied to the sprite. Controls how pixels are blended when rendering.
 
@@ -3390,7 +3390,7 @@ sprite.blendMode = 'normal';     // Normal blending
 
 > **set** **blendMode**(`value`): `void`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1269
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:1269
 
 ##### Parameters
 
@@ -3414,7 +3414,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1269
 
 > **get** **filters**(): readonly `Filter`[]
 
-Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/effectsMixin.d.ts:277
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/container-mixins/effectsMixin.d.ts:277
 
 Sets the filters for the displayObject.
 Filters are visual effects that can be applied to any display object and its children.
@@ -3441,7 +3441,7 @@ readonly `Filter`[]
 
 > **set** **filters**(`value`): `void`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/effectsMixin.d.ts:276
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/container-mixins/effectsMixin.d.ts:276
 
 Sets the filters for the displayObject.
 Filters are visual effects that can be applied to any display object and its children.
@@ -3490,7 +3490,7 @@ Filter For filter base class
 
 > **get** **haveEmptyTexture**(): `boolean`
 
-Defined in: [src/canvas/components/ImageContainer.ts:110](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/components/ImageContainer.ts#L110)
+Defined in: [src/canvas/components/ImageContainer.ts:110](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/components/ImageContainer.ts#L110)
 
 Check if there is a child with the empty texture.
 
@@ -3508,7 +3508,7 @@ A boolean that is true if there is a child with the empty texture.
 
 > **get** **height**(): `number`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1117
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:1117
 
 The height of the Container,
 > [!NOTE] Changing the height will adjust the scale.y property of the container while maintaining its aspect ratio.
@@ -3532,7 +3532,7 @@ container.setSize(100, 200);
 
 > **set** **height**(`value`): `void`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1118
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:1118
 
 ##### Parameters
 
@@ -3556,7 +3556,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1118
 
 > **get** **isRenderable**(): `boolean`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1329
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:1329
 
 Whether or not the object should be rendered.
 
@@ -3578,7 +3578,7 @@ Whether or not the object should be rendered.
 
 > **get** **isRenderGroup**(): `boolean`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:894
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:894
 
 Returns true if this container is a render group.
 This means that it will be rendered as a separate pass, with its own set of instructions
@@ -3593,7 +3593,7 @@ This means that it will be rendered as a separate pass, with its own set of inst
 
 > **set** **isRenderGroup**(`value`): `void`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:888
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:888
 
 ##### Parameters
 
@@ -3617,7 +3617,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:888
 
 > **get** **loadIsStarted**(): `boolean`
 
-Defined in: [src/canvas/components/ImageContainer.ts:72](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/components/ImageContainer.ts#L72)
+Defined in: [src/canvas/components/ImageContainer.ts:72](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/components/ImageContainer.ts#L72)
 
 ##### Returns
 
@@ -3631,7 +3631,7 @@ Defined in: [src/canvas/components/ImageContainer.ts:72](https://github.com/DRin
 
 > **get** **memory**(): [`ImageContainerMemory`](../interfaces/ImageContainerMemory.md)
 
-Defined in: [src/canvas/components/ImageContainer.ts:57](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/components/ImageContainer.ts#L57)
+Defined in: [src/canvas/components/ImageContainer.ts:57](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/components/ImageContainer.ts#L57)
 
 This method return the memory of the canvas element.
 
@@ -3655,7 +3655,7 @@ when the method is not overridden in the subclass.
 
 > **get** **origin**(): `ObservablePoint`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1087
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:1087
 
 **`Experimental`**
 
@@ -3681,7 +3681,7 @@ container.origin.set(0, 0);
 
 > **set** **origin**(`value`): `void`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1088
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:1088
 
 ##### Parameters
 
@@ -3705,7 +3705,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1088
 
 > **get** **percentagePosition**(): `number` \| `Partial`\<`PointData`\>
 
-Defined in: [src/canvas/components/Container.ts:233](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/components/Container.ts#L233)
+Defined in: [src/canvas/components/Container.ts:233](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/components/Container.ts#L233)
 
 is a way to set the position of the element in the canvas calculated in percentage.
 For example, if you set the PixiContainer.pivot to 0.5, and:
@@ -3723,7 +3723,7 @@ For example, if you set the PixiContainer.pivot to 0.5, and:
 
 > **set** **percentagePosition**(`value`): `void`
 
-Defined in: [src/canvas/components/Container.ts:221](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/components/Container.ts#L221)
+Defined in: [src/canvas/components/Container.ts:221](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/components/Container.ts#L221)
 
 is a way to set the position of the element in the canvas calculated in percentage.
 For example, if you set the PixiContainer.pivot to 0.5, and:
@@ -3763,7 +3763,7 @@ For example, if you set the PixiContainer.pivot to 0.5, and:
 
 > **get** **percentageX**(): `number`
 
-Defined in: [src/canvas/components/Container.ts:247](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/components/Container.ts#L247)
+Defined in: [src/canvas/components/Container.ts:247](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/components/Container.ts#L247)
 
 is a way to set the position of the element in the canvas calculated in percentage.
 For example, if you set the PixiContainer.pivot to 0.5, and:
@@ -3781,7 +3781,7 @@ For example, if you set the PixiContainer.pivot to 0.5, and:
 
 > **set** **percentageX**(`_value`): `void`
 
-Defined in: [src/canvas/components/Container.ts:239](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/components/Container.ts#L239)
+Defined in: [src/canvas/components/Container.ts:239](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/components/Container.ts#L239)
 
 is a way to set the position of the element in the canvas calculated in percentage.
 For example, if you set the PixiContainer.pivot to 0.5, and:
@@ -3821,7 +3821,7 @@ For example, if you set the PixiContainer.pivot to 0.5, and:
 
 > **get** **percentageY**(): `number`
 
-Defined in: [src/canvas/components/Container.ts:258](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/components/Container.ts#L258)
+Defined in: [src/canvas/components/Container.ts:258](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/components/Container.ts#L258)
 
 is a way to set the position of the element in the canvas calculated in percentage.
 For example, if you set the PixiContainer.pivot to 0.5, and:
@@ -3839,7 +3839,7 @@ For example, if you set the PixiContainer.pivot to 0.5, and:
 
 > **set** **percentageY**(`_value`): `void`
 
-Defined in: [src/canvas/components/Container.ts:250](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/components/Container.ts#L250)
+Defined in: [src/canvas/components/Container.ts:250](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/components/Container.ts#L250)
 
 is a way to set the position of the element in the canvas calculated in percentage.
 For example, if you set the PixiContainer.pivot to 0.5, and:
@@ -3879,7 +3879,7 @@ For example, if you set the PixiContainer.pivot to 0.5, and:
 
 > **get** **pivot**(): `ObservablePoint`
 
-Defined in: [src/canvas/components/Container.ts:139](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/components/Container.ts#L139)
+Defined in: [src/canvas/components/Container.ts:139](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/components/Container.ts#L139)
 
 The center of rotation, scaling, and skewing for this display object in its local space.
 The `position` is the projection of `pivot` in the parent's local space.
@@ -3906,7 +3906,7 @@ container.rotation = Math.PI; // Rotates around center
 
 > **set** **pivot**(`value`): `void`
 
-Defined in: [src/canvas/components/Container.ts:142](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/components/Container.ts#L142)
+Defined in: [src/canvas/components/Container.ts:142](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/components/Container.ts#L142)
 
 The center of rotation, scaling, and skewing for this display object in its local space.
 The `position` is the projection of `pivot` in the parent's local space.
@@ -3947,7 +3947,7 @@ container.rotation = Math.PI; // Rotates around center
 
 > **get** **position**(): `ObservablePoint`
 
-Defined in: [src/canvas/components/Container.ts:325](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/components/Container.ts#L325)
+Defined in: [src/canvas/components/Container.ts:325](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/components/Container.ts#L325)
 
 The coordinate of the object relative to the local coordinates of the parent.
 
@@ -3973,7 +3973,7 @@ container.position = { x: 50, y: 75 };
 
 > **set** **position**(`value`): `void`
 
-Defined in: [src/canvas/components/Container.ts:328](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/components/Container.ts#L328)
+Defined in: [src/canvas/components/Container.ts:328](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/components/Container.ts#L328)
 
 The coordinate of the object relative to the local coordinates of the parent.
 
@@ -4013,7 +4013,7 @@ container.position = { x: 50, y: 75 };
 
 > **get** **positionInfo**(): `object`
 
-Defined in: [src/canvas/components/Container.ts:269](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/components/Container.ts#L269)
+Defined in: [src/canvas/components/Container.ts:269](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/components/Container.ts#L269)
 
 ##### Returns
 
@@ -4035,7 +4035,7 @@ Defined in: [src/canvas/components/Container.ts:269](https://github.com/DRincs-P
 
 > **set** **positionInfo**(`value`): `void`
 
-Defined in: [src/canvas/components/Container.ts:279](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/components/Container.ts#L279)
+Defined in: [src/canvas/components/Container.ts:279](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/components/Container.ts#L279)
 
 ##### Parameters
 
@@ -4069,7 +4069,7 @@ Defined in: [src/canvas/components/Container.ts:279](https://github.com/DRincs-P
 
 > **get** **positionType**(): `"pixel"` \| `"percentage"` \| `"align"`
 
-Defined in: [src/canvas/components/Container.ts:261](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/components/Container.ts#L261)
+Defined in: [src/canvas/components/Container.ts:261](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/components/Container.ts#L261)
 
 ##### Returns
 
@@ -4087,7 +4087,7 @@ Defined in: [src/canvas/components/Container.ts:261](https://github.com/DRincs-P
 
 > **get** **renderable**(): `boolean`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1323
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:1323
 
 Controls whether this object can be rendered. If false the object will not be drawn,
 but the transform will still be updated. This is different from visible, which skips
@@ -4120,7 +4120,7 @@ true
 
 > **set** **renderable**(`value`): `void`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1324
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:1324
 
 ##### Parameters
 
@@ -4144,7 +4144,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1324
 
 > **get** **rotation**(): `number`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:984
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:984
 
 The rotation of the object in radians.
 
@@ -4178,7 +4178,7 @@ container.rotation = Math.PI; // 180 degrees
 
 > **set** **rotation**(`value`): `void`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:985
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:985
 
 ##### Parameters
 
@@ -4202,7 +4202,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:985
 
 > **get** **scale**(): `ObservablePoint`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1071
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:1071
 
 The scale factors of this object along the local coordinate axes.
 
@@ -4231,7 +4231,7 @@ container.setSize(200, 100); // Sets width to 200 and height to 100
 
 > **set** **scale**(`value`): `void`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1072
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:1072
 
 ##### Parameters
 
@@ -4255,7 +4255,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1072
 
 > **get** **skew**(): `ObservablePoint`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1054
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:1054
 
 The skew factor for the object in radians. Skewing is a transformation that distorts
 the object by rotating it differently at each point, creating a non-uniform shape.
@@ -4302,7 +4302,7 @@ container.skew.set(0.2, 0.2); // Skew the rotated object
 
 > **set** **skew**(`value`): `void`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1055
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:1055
 
 ##### Parameters
 
@@ -4326,7 +4326,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1055
 
 > **get** **texture**(): `Texture`\<`TextureSource`\<`any`\>\>
 
-Defined in: [src/canvas/components/ImageContainer.ts:99](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/components/ImageContainer.ts#L99)
+Defined in: [src/canvas/components/ImageContainer.ts:99](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/components/ImageContainer.ts#L99)
 
 The texture of the first child.
 If there is no child, it returns a new [Texture](../variables/Texture.md).
@@ -4343,7 +4343,7 @@ If there is no child, it returns a new [Texture](../variables/Texture.md).
 
 > **get** **tint**(): `number`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1268
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:1268
 
 The tint applied to the sprite.
 
@@ -4382,7 +4382,7 @@ container.tint = null;     // Also removes tint
 
 > **set** **tint**(`value`): `void`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1247
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:1247
 
 ##### Parameters
 
@@ -4406,7 +4406,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1247
 
 > **get** **visible**(): `boolean`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1303
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:1303
 
 The visibility of the object. If false the object will not be drawn,
 and the transform will not be updated.
@@ -4438,7 +4438,7 @@ true
 
 > **set** **visible**(`value`): `void`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1304
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:1304
 
 ##### Parameters
 
@@ -4462,7 +4462,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1304
 
 > **get** **width**(): `number`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1102
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:1102
 
 The width of the Container, setting this will actually modify the scale to achieve the value set.
 > [!NOTE] Changing the width will adjust the scale.x property of the container while maintaining its aspect ratio.
@@ -4486,7 +4486,7 @@ container.setSize(100, 100);
 
 > **set** **width**(`value`): `void`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1103
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:1103
 
 ##### Parameters
 
@@ -4510,7 +4510,7 @@ Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1103
 
 > **get** **worldTransform**(): `Matrix`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:922
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:922
 
 Current transform of the object based on world (parent) factors.
 
@@ -4544,7 +4544,7 @@ console.log(`World position: (${worldPos.tx}, ${worldPos.ty})`);
 
 > **get** **x**(): `number`
 
-Defined in: [src/canvas/components/Container.ts:333](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/components/Container.ts#L333)
+Defined in: [src/canvas/components/Container.ts:333](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/components/Container.ts#L333)
 
 The position of the container on the x axis relative to the local coordinates of the parent.
 
@@ -4565,7 +4565,7 @@ container.x = 100;
 
 > **set** **x**(`value`): `void`
 
-Defined in: [src/canvas/components/Container.ts:336](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/components/Container.ts#L336)
+Defined in: [src/canvas/components/Container.ts:336](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/components/Container.ts#L336)
 
 The position of the container on the x axis relative to the local coordinates of the parent.
 
@@ -4600,7 +4600,7 @@ container.x = 100;
 
 > **get** **xAlign**(): `number`
 
-Defined in: [src/canvas/components/Container.ts:190](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/components/Container.ts#L190)
+Defined in: [src/canvas/components/Container.ts:190](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/components/Container.ts#L190)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -4618,7 +4618,7 @@ For example:
 
 > **set** **xAlign**(`value`): `void`
 
-Defined in: [src/canvas/components/Container.ts:182](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/components/Container.ts#L182)
+Defined in: [src/canvas/components/Container.ts:182](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/components/Container.ts#L182)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -4658,7 +4658,7 @@ For example:
 
 > **get** **y**(): `number`
 
-Defined in: [src/canvas/components/Container.ts:341](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/components/Container.ts#L341)
+Defined in: [src/canvas/components/Container.ts:341](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/components/Container.ts#L341)
 
 The position of the container on the y axis relative to the local coordinates of the parent.
 
@@ -4679,7 +4679,7 @@ container.y = 200;
 
 > **set** **y**(`value`): `void`
 
-Defined in: [src/canvas/components/Container.ts:344](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/components/Container.ts#L344)
+Defined in: [src/canvas/components/Container.ts:344](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/components/Container.ts#L344)
 
 The position of the container on the y axis relative to the local coordinates of the parent.
 
@@ -4714,7 +4714,7 @@ container.y = 200;
 
 > **get** **yAlign**(): `number`
 
-Defined in: [src/canvas/components/Container.ts:209](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/components/Container.ts#L209)
+Defined in: [src/canvas/components/Container.ts:209](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/components/Container.ts#L209)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -4732,7 +4732,7 @@ For example:
 
 > **set** **yAlign**(`value`): `void`
 
-Defined in: [src/canvas/components/Container.ts:201](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/components/Container.ts#L201)
+Defined in: [src/canvas/components/Container.ts:201](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/components/Container.ts#L201)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -4770,7 +4770,7 @@ For example:
 
 > **\_getGlobalBoundsRecursive**(`factorRenderLayers`, `bounds`, `currentLayer`): `void`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/getFastGlobalBoundsMixin.d.ts:32
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/container-mixins/getFastGlobalBoundsMixin.d.ts:32
 
 **`Internal`**
 
@@ -4811,7 +4811,7 @@ The current render layer being processed.
 
 > **addChild**\<`U`\>(...`children`): `U`\[`0`\]
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:864
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:864
 
 Adds one or more children to the container.
 The children will be rendered as part of this container's display list.
@@ -4865,7 +4865,7 @@ sprite.tint = 'red';
 
 > **addChildAt**\<`U`\>(`child`, `index`): `U`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/childrenHelperMixin.d.ts:161
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/container-mixins/childrenHelperMixin.d.ts:161
 
 Adds a child to the container at a specified index. If the index is out of bounds an error will be thrown.
 If the child is already in this container, it will be moved to the specified index.
@@ -4939,7 +4939,7 @@ If index is out of bounds
 
 > **addEventListener**\<`K`\>(`type`, `listener`, `options?`): `void`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:1094
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:1094
 
 Unlike `on` or `addListener` which are methods from EventEmitter, `addEventListener`
 seeks to be compatible with the DOM's `addEventListener` with support for options.
@@ -5010,7 +5010,7 @@ button.parent.addEventListener('click', function blockClickOnce(e) {
 
 > **addEventListener**(`type`, `listener`, `options?`): `void`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:1095
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:1095
 
 ##### Parameters
 
@@ -5040,7 +5040,7 @@ Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:1095
 
 > **addListener**\<`T`\>(`event`, `fn`, `context?`): `this`
 
-Defined in: node\_modules/eventemitter3/index.d.ts:45
+Defined in: node\_modules/.bun/eventemitter3@5.0.4/node\_modules/eventemitter3/index.d.ts:45
 
 #### Type Parameters
 
@@ -5076,7 +5076,7 @@ Defined in: node\_modules/eventemitter3/index.d.ts:45
 
 > **collectRenderables**(`instructionSet`, `renderer`, `currentLayer`): `void`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/collectRenderablesMixin.d.ts:21
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/container-mixins/collectRenderablesMixin.d.ts:21
 
 **`Internal`**
 
@@ -5117,7 +5117,7 @@ The current render layer being processed.
 
 > **collectRenderablesSimple**(`instructionSet`, `renderer`, `currentLayer`): `void`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/collectRenderablesMixin.d.ts:30
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/container-mixins/collectRenderablesMixin.d.ts:30
 
 **`Internal`**
 
@@ -5158,7 +5158,7 @@ The current render layer being processed.
 
 > **collectRenderablesWithEffects**(`instructionSet`, `renderer`, `currentLayer`): `void`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/collectRenderablesMixin.d.ts:39
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/container-mixins/collectRenderablesMixin.d.ts:39
 
 **`Internal`**
 
@@ -5199,7 +5199,7 @@ The current render layer being processed.
 
 > **destroy**(`options?`): `void`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1343
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:1343
 
 Removes all internal references and listeners as well as removes children from the display list.
 Do not use a Container after calling `destroy`.
@@ -5236,7 +5236,7 @@ container.destroy({ children: true, texture: true, textureSource: true });
 
 > **disableRenderGroup**(): `void`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:906
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:906
 
 This will disable the render group for this container.
 
@@ -5256,7 +5256,7 @@ This will disable the render group for this container.
 
 > **dispatchEvent**(`e`): `boolean`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:1116
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:1116
 
 Dispatch the event on this [Container](Container.md) using the event's EventBoundary.
 
@@ -5293,7 +5293,7 @@ button.dispatchEvent(clickEvent);
 
 > **emit**\<`T`\>(`event`, ...`args`): `boolean`
 
-Defined in: node\_modules/eventemitter3/index.d.ts:32
+Defined in: node\_modules/.bun/eventemitter3@5.0.4/node\_modules/eventemitter3/index.d.ts:32
 
 Calls each of the listeners registered for a given event.
 
@@ -5327,7 +5327,7 @@ Calls each of the listeners registered for a given event.
 
 > **enableRenderGroup**(): `void`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:901
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:901
 
 Calling this enables a render group for this container.
 This means it will be rendered as a separate set of instructions.
@@ -5349,7 +5349,7 @@ The transform of the container will also be handled on the GPU rather than the C
 
 > **eventNames**(): (keyof AnyEvent \| keyof ContainerEvents\<ImageSprite\<ImageSpriteMemory\>\>)[]
 
-Defined in: node\_modules/eventemitter3/index.d.ts:15
+Defined in: node\_modules/.bun/eventemitter3@5.0.4/node\_modules/eventemitter3/index.d.ts:15
 
 Return an array listing the events for which the emitter has registered
 listeners.
@@ -5368,7 +5368,7 @@ listeners.
 
 > **getBounds**(`skipUpdate?`, `bounds?`): `Bounds`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/measureMixin.d.ts:88
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/container-mixins/measureMixin.d.ts:88
 
 Calculates and returns the (world) bounds of the display object as a Rectangle.
 Takes into account transforms and child bounds.
@@ -5432,7 +5432,7 @@ const fastBounds = sprite.getBounds(true);
 
 > **getChildAt**\<`U`\>(`index`): `U`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/childrenHelperMixin.d.ts:85
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/container-mixins/childrenHelperMixin.d.ts:85
 
 Returns the child at the specified index.
 
@@ -5492,7 +5492,7 @@ If index is out of bounds
 
 > **getChildByLabel**(`label`, `deep?`): `Container`\<`ContainerChild`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/findMixin.d.ts:53
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/container-mixins/findMixin.d.ts:53
 
 Returns the first child in the container with the specified label.
 Recursive searches are done in a pre-order traversal.
@@ -5545,7 +5545,7 @@ const deepChild = container.getChildByLabel('powerup', true);
 
 > **getChildByName**(`label`, `deep?`): `Container`\<`ContainerChild`\> \| `null`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/findMixin.d.ts:32
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/container-mixins/findMixin.d.ts:32
 
 #### Parameters
 
@@ -5585,7 +5585,7 @@ Container#getChildByLabel
 
 > **getChildIndex**(`child`): `number`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/childrenHelperMixin.d.ts:130
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/container-mixins/childrenHelperMixin.d.ts:130
 
 Returns the index position of a child Container instance.
 
@@ -5637,7 +5637,7 @@ If child is not in this container
 
 > **getChildrenByLabel**(`label`, `deep?`, `out?`): `Container`\<`ContainerChild`\>[]
 
-Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/findMixin.d.ts:74
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/container-mixins/findMixin.d.ts:74
 
 Returns all children in the container with the specified label.
 Recursive searches are done in a pre-order traversal.
@@ -5695,7 +5695,7 @@ container.getChildrenByLabel('button', true, buttons);
 
 > **getFastGlobalBounds**(`factorRenderLayers?`, `bounds?`): `Bounds`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/getFastGlobalBoundsMixin.d.ts:23
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/container-mixins/getFastGlobalBoundsMixin.d.ts:23
 
 Computes an approximate global bounding box for the container and its children.
 This method is optimized for speed by using axis-aligned bounding boxes (AABBs),
@@ -5736,7 +5736,7 @@ The computed bounds.
 
 > **getGlobalAlpha**(`skipUpdate?`): `number`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/getGlobalMixin.d.ts:35
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/container-mixins/getGlobalMixin.d.ts:35
 
 Returns the global (compound) alpha of the container within the scene.
 
@@ -5776,7 +5776,7 @@ const cachedAlpha = container.getGlobalAlpha(true);
 
 > **getGlobalPosition**(`point?`, `skipUpdate?`): `Point`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/toLocalGlobalMixin.d.ts:36
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/container-mixins/toLocalGlobalMixin.d.ts:36
 
 Returns the global position of the container, taking into account the container hierarchy.
 
@@ -5830,7 +5830,7 @@ const fastPos = container.getGlobalPosition(undefined, true);
 
 > **getGlobalTint**(`skipUpdate?`): `number`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/getGlobalMixin.d.ts:72
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/container-mixins/getGlobalMixin.d.ts:72
 
 Returns the global (compound) tint color of the container within the scene.
 
@@ -5870,7 +5870,7 @@ const cachedTint = container.getGlobalTint(true);
 
 > **getGlobalTransform**(`matrix?`, `skipUpdate?`): `Matrix`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/getGlobalMixin.d.ts:56
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/container-mixins/getGlobalMixin.d.ts:56
 
 Returns the global transform matrix of the container within the scene.
 
@@ -5920,7 +5920,7 @@ container.getGlobalTransform(existingMatrix);
 
 > **getLocalBounds**(): `Bounds`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/measureMixin.d.ts:58
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/container-mixins/measureMixin.d.ts:58
 
 Retrieves the local bounds of the container as a Bounds object.
 Uses cached values when possible for better performance.
@@ -5957,7 +5957,7 @@ console.log(bounds === cachedBounds); // true
 
 > **getSize**(`out?`): `Size`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1136
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:1136
 
 Retrieves the size of the container as a [Size]Size object.
 
@@ -5999,7 +5999,7 @@ container.getSize(reuseSize);
 
 > `protected` **importChildren**(`value`): `Promise`\<`void`\>
 
-Defined in: [src/canvas/components/Container.ts:83](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/components/Container.ts#L83)
+Defined in: [src/canvas/components/Container.ts:83](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/components/Container.ts#L83)
 
 #### Parameters
 
@@ -6021,7 +6021,7 @@ Defined in: [src/canvas/components/Container.ts:83](https://github.com/DRincs-Pr
 
 > **listenerCount**(`event`): `number`
 
-Defined in: node\_modules/eventemitter3/index.d.ts:27
+Defined in: node\_modules/.bun/eventemitter3@5.0.4/node\_modules/eventemitter3/index.d.ts:27
 
 Return the number of listeners listening to a given event.
 
@@ -6045,7 +6045,7 @@ keyof AnyEvent \| keyof ContainerEvents\<ImageSprite\<ImageSpriteMemory\>\>
 
 > **listeners**\<`T`\>(`event`): ((...`args`) => `void`)[]
 
-Defined in: node\_modules/eventemitter3/index.d.ts:20
+Defined in: node\_modules/.bun/eventemitter3@5.0.4/node\_modules/eventemitter3/index.d.ts:20
 
 Return the listeners registered for a given event.
 
@@ -6075,7 +6075,7 @@ Return the listeners registered for a given event.
 
 > **load**(): `Promise`\<`void`\>
 
-Defined in: [src/canvas/components/ImageContainer.ts:79](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/components/ImageContainer.ts#L79)
+Defined in: [src/canvas/components/ImageContainer.ts:79](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/components/ImageContainer.ts#L79)
 
 Load the children images.
 
@@ -6091,7 +6091,7 @@ A promise that resolves when the images are loaded.
 
 > **off**\<`T`\>(`event`, `fn?`, `context?`, `once?`): `this`
 
-Defined in: node\_modules/eventemitter3/index.d.ts:69
+Defined in: node\_modules/.bun/eventemitter3@5.0.4/node\_modules/eventemitter3/index.d.ts:69
 
 #### Type Parameters
 
@@ -6131,7 +6131,7 @@ Defined in: node\_modules/eventemitter3/index.d.ts:69
 
 > **on**\<`T`\>(`event`, `fn`, `context?`): `this`
 
-Defined in: [src/canvas/components/Container.ts:96](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/components/Container.ts#L96)
+Defined in: [src/canvas/components/Container.ts:96](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/components/Container.ts#L96)
 
 Add a listener for a given event.
 
@@ -6169,7 +6169,7 @@ Add a listener for a given event.
 
 > **once**\<`T`\>(`event`, `fn`, `context?`): `this`
 
-Defined in: node\_modules/eventemitter3/index.d.ts:54
+Defined in: node\_modules/.bun/eventemitter3@5.0.4/node\_modules/eventemitter3/index.d.ts:54
 
 Add a one-time listener for a given event.
 
@@ -6207,7 +6207,7 @@ Add a one-time listener for a given event.
 
 > `protected` **reloadAnchor**(): `void`
 
-Defined in: [src/canvas/components/Container.ts:134](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/components/Container.ts#L134)
+Defined in: [src/canvas/components/Container.ts:134](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/components/Container.ts#L134)
 
 #### Returns
 
@@ -6223,7 +6223,7 @@ Defined in: [src/canvas/components/Container.ts:134](https://github.com/DRincs-P
 
 > `protected` **reloadPosition**(): `void`
 
-Defined in: [src/canvas/components/Container.ts:288](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/components/Container.ts#L288)
+Defined in: [src/canvas/components/Container.ts:288](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/components/Container.ts#L288)
 
 #### Returns
 
@@ -6239,7 +6239,7 @@ Defined in: [src/canvas/components/Container.ts:288](https://github.com/DRincs-P
 
 > **removeAllListeners**(`event?`): `this`
 
-Defined in: node\_modules/eventemitter3/index.d.ts:79
+Defined in: node\_modules/.bun/eventemitter3@5.0.4/node\_modules/eventemitter3/index.d.ts:79
 
 Remove all listeners, or those of the specified event.
 
@@ -6263,7 +6263,7 @@ keyof AnyEvent \| keyof ContainerEvents\<ImageSprite\<ImageSpriteMemory\>\>
 
 > **removeChild**\<`U`\>(...`children`): `U`\[`0`\]
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:885
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:885
 
 Removes one or more children from the container.
 When removing multiple children, events will be triggered for each child in sequence.
@@ -6317,7 +6317,7 @@ sprite.texture = newTexture;
 
 > **removeChildAt**\<`U`\>(`index`): `U`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/childrenHelperMixin.d.ts:61
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/container-mixins/childrenHelperMixin.d.ts:61
 
 Removes a child from the specified index position.
 
@@ -6377,7 +6377,7 @@ If index is out of bounds
 
 > **removeChildren**(`beginIndex?`, `endIndex?`): [`ImageSprite`](ImageSprite.md)\<[`ImageSpriteMemory`](../interfaces/ImageSpriteMemory.md)\>[]
 
-Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/childrenHelperMixin.d.ts:37
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/container-mixins/childrenHelperMixin.d.ts:37
 
 Removes all children from this container that are within the begin and end indexes.
 
@@ -6393,7 +6393,7 @@ The beginning position
 
 `number`
 
-The ending position. Default is container size
+The exclusive ending position. Default is container size
 
 #### Returns
 
@@ -6439,7 +6439,7 @@ If begin/end indexes are invalid
 
 > **removeEventListener**\<`K`\>(`type`, `listener`, `options?`): `void`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:1104
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:1104
 
 Unlike `off` or `removeListener` which are methods from EventEmitter, `removeEventListener`
 seeks to be compatible with the DOM's `removeEventListener` with support for options.
@@ -6483,7 +6483,7 @@ This is required to deregister a capture phase listener.
 
 > **removeEventListener**(`type`, `listener`, `options?`): `void`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:1105
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:1105
 
 ##### Parameters
 
@@ -6513,7 +6513,7 @@ Defined in: node\_modules/pixi.js/lib/events/FederatedEventTarget.d.ts:1105
 
 > **removeFromParent**(): `void`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/childrenHelperMixin.d.ts:203
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/container-mixins/childrenHelperMixin.d.ts:203
 
 Remove the Container from its parent Container. If the Container has no parent, do nothing.
 
@@ -6548,7 +6548,7 @@ if (sprite.parent) {
 
 > **removeListener**\<`T`\>(`event`, `fn?`, `context?`, `once?`): `this`
 
-Defined in: node\_modules/eventemitter3/index.d.ts:63
+Defined in: node\_modules/.bun/eventemitter3@5.0.4/node\_modules/eventemitter3/index.d.ts:63
 
 Remove the listeners of a given event.
 
@@ -6590,7 +6590,7 @@ Remove the listeners of a given event.
 
 > **reparentChild**\<`U`\>(...`child`): `U`\[`0`\]
 
-Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/childrenHelperMixin.d.ts:224
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/container-mixins/childrenHelperMixin.d.ts:224
 
 Reparent a child or multiple children to this container while preserving their world transform.
 This ensures that the visual position and rotation of the children remain the same even when changing parents.
@@ -6644,7 +6644,7 @@ newContainer.reparentChild(...batch);
 
 > **reparentChildAt**\<`U`\>(`child`, `index`): `U`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/childrenHelperMixin.d.ts:243
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/container-mixins/childrenHelperMixin.d.ts:243
 
 Reparent the child to this container at the specified index while preserving its world transform.
 This ensures that the visual position and rotation of the child remain the same even when changing parents.
@@ -6704,7 +6704,7 @@ If index is out of bounds
 
 > **replaceChild**\<`U`, `T`\>(`oldChild`, `newChild`): `void`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/childrenHelperMixin.d.ts:249
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/container-mixins/childrenHelperMixin.d.ts:249
 
 Replace a child in the container with a new child. Copying the local transform from the old child to the new one.
 
@@ -6746,7 +6746,7 @@ The new child to add.
 
 > **setChildIndex**(`child`, `index`): `void`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/childrenHelperMixin.d.ts:108
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/container-mixins/childrenHelperMixin.d.ts:108
 
 Changes the position of an existing child in the container.
 
@@ -6806,7 +6806,7 @@ If child is not in container
 
 > **setFromMatrix**(`matrix`): `void`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1223
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:1223
 
 Updates the local transform properties by decomposing the given matrix.
 Extracts position, scale, rotation, and skew from a transformation matrix.
@@ -6860,7 +6860,7 @@ container.setFromMatrix(Matrix.IDENTITY);
 
 > **setMask**(`options`): `void`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/effectsMixin.d.ts:229
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/container-mixins/effectsMixin.d.ts:229
 
 Used to set mask and control mask options on a display object.
 Allows for more detailed control over masking behavior compared to the mask property.
@@ -6920,7 +6920,7 @@ sprite.setMask({ mask: null });
 
 > **setMemory**(`value`): `Promise`\<`void`\>
 
-Defined in: [src/canvas/components/ImageContainer.ts:64](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/components/ImageContainer.ts#L64)
+Defined in: [src/canvas/components/ImageContainer.ts:64](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/components/ImageContainer.ts#L64)
 
 This method set the memory of the canvas element.
 
@@ -6948,7 +6948,7 @@ when the method is not overridden in the subclass.
 
 > **setSize**(`value`, `height?`): `void`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1151
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:1151
 
 Sets the size of the container to the specified width and height.
 This is more efficient than setting width and height separately as it only recalculates bounds once.
@@ -6991,7 +6991,7 @@ container.setSize(100); // Sets both width and height to 100
 
 > **swapChildren**\<`U`\>(`child`, `child2`): `void`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/childrenHelperMixin.d.ts:187
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/container-mixins/childrenHelperMixin.d.ts:187
 
 Swaps the position of 2 Containers within this container.
 
@@ -7059,7 +7059,7 @@ If either child is not in container
 
 > **toGlobal**\<`P`\>(`position`, `point?`, `skipUpdate?`): `P`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/toLocalGlobalMixin.d.ts:64
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/container-mixins/toLocalGlobalMixin.d.ts:64
 
 Calculates the global position of a point relative to this container.
 Takes into account the container hierarchy and transforms.
@@ -7130,7 +7130,7 @@ const fastPoint = container.toGlobal(
 
 > **toLocal**\<`P`\>(`position`, `from?`, `point?`, `skipUpdate?`): `P`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/container-mixins/toLocalGlobalMixin.d.ts:100
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/container-mixins/toLocalGlobalMixin.d.ts:100
 
 Calculates the local position of the container relative to another point.
 Converts coordinates from any coordinate space to this container's local coordinate space.
@@ -7214,7 +7214,7 @@ const fastLocal = container.toLocal(
 
 > **updateLocalTransform**(): `void`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1225
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:1225
 
 Updates the local transform.
 
@@ -7232,7 +7232,7 @@ Updates the local transform.
 
 > **updateTransform**(`opts`): `this`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:1195
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:1195
 
 Updates the transform properties of the container.
 Allows partial updates of transform properties for optimized manipulation.
@@ -7292,7 +7292,7 @@ button.updateTransform({
 
 > `static` **mixin**(`source`): `void`
 
-Defined in: node\_modules/pixi.js/lib/scene/container/Container.d.ts:605
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/container/Container.d.ts:605
 
 Mixes all enumerable properties and methods from a source object to Container.
 

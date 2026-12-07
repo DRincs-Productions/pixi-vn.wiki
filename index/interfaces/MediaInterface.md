@@ -6,7 +6,7 @@
 
 # Interface: MediaInterface
 
-Defined in: [src/sound/interfaces/MediaInterface.ts:3](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/sound/interfaces/MediaInterface.ts#L3)
+Defined in: [src/sound/interfaces/MediaInterface.ts:3](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/sound/interfaces/MediaInterface.ts#L3)
 
 ## Extends
 
@@ -18,7 +18,7 @@ Defined in: [src/sound/interfaces/MediaInterface.ts:3](https://github.com/DRincs
 
 > **blockTime**: `number`
 
-Defined in: node\_modules/tone/build/esm/core/context/ToneWithContext.d.ts:57
+Defined in: node\_modules/.bun/tone@15.1.22/node\_modules/tone/build/esm/core/context/ToneWithContext.d.ts:57
 
 #### Inherited from
 
@@ -30,7 +30,7 @@ Defined in: node\_modules/tone/build/esm/core/context/ToneWithContext.d.ts:57
 
 > **disposed**: `boolean`
 
-Defined in: node\_modules/tone/build/esm/core/Tone.d.ts:52
+Defined in: node\_modules/.bun/tone@15.1.22/node\_modules/tone/build/esm/core/Tone.d.ts:52
 
 #### Inherited from
 
@@ -42,7 +42,7 @@ Defined in: node\_modules/tone/build/esm/core/Tone.d.ts:52
 
 > **loaded**: `boolean`
 
-Defined in: node\_modules/tone/build/esm/source/buffer/Player.d.ts:189
+Defined in: node\_modules/.bun/tone@15.1.22/node\_modules/tone/build/esm/source/buffer/Player.d.ts:189
 
 #### Inherited from
 
@@ -54,7 +54,7 @@ Defined in: node\_modules/tone/build/esm/source/buffer/Player.d.ts:189
 
 > **loop**: `boolean`
 
-Defined in: node\_modules/tone/build/esm/source/buffer/Player.d.ts:163
+Defined in: node\_modules/.bun/tone@15.1.22/node\_modules/tone/build/esm/source/buffer/Player.d.ts:163
 
 #### Inherited from
 
@@ -66,7 +66,7 @@ Defined in: node\_modules/tone/build/esm/source/buffer/Player.d.ts:163
 
 > **loopEnd**: `Time`
 
-Defined in: node\_modules/tone/build/esm/source/buffer/Player.d.ts:149
+Defined in: node\_modules/.bun/tone@15.1.22/node\_modules/tone/build/esm/source/buffer/Player.d.ts:149
 
 #### Inherited from
 
@@ -78,7 +78,7 @@ Defined in: node\_modules/tone/build/esm/source/buffer/Player.d.ts:149
 
 > **loopStart**: `Time`
 
-Defined in: node\_modules/tone/build/esm/source/buffer/Player.d.ts:144
+Defined in: node\_modules/.bun/tone@15.1.22/node\_modules/tone/build/esm/source/buffer/Player.d.ts:144
 
 #### Inherited from
 
@@ -90,7 +90,7 @@ Defined in: node\_modules/tone/build/esm/source/buffer/Player.d.ts:144
 
 > **mute**: `boolean`
 
-Defined in: node\_modules/tone/build/esm/source/Source.d.ts:97
+Defined in: node\_modules/.bun/tone@15.1.22/node\_modules/tone/build/esm/source/Source.d.ts:97
 
 #### Inherited from
 
@@ -98,23 +98,11 @@ Defined in: node\_modules/tone/build/esm/source/Source.d.ts:97
 
 ***
 
-### ~~muted~~
-
-> **muted**: `boolean`
-
-Defined in: [src/sound/interfaces/MediaInterface.ts:31](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/sound/interfaces/MediaInterface.ts#L31)
-
-#### Deprecated
-
-Use [mute](#mute) instead.
-
-***
-
 ### paused
 
 > **paused**: `boolean`
 
-Defined in: [src/sound/interfaces/MediaInterface.ts:27](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/sound/interfaces/MediaInterface.ts#L27)
+Defined in: [src/sound/interfaces/MediaInterface.ts:27](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/sound/interfaces/MediaInterface.ts#L27)
 
 Whether the sound is currently paused.
 
@@ -124,7 +112,7 @@ Whether the sound is currently paused.
 
 > **playbackRate**: `number`
 
-Defined in: node\_modules/tone/build/esm/source/buffer/Player.d.ts:174
+Defined in: node\_modules/.bun/tone@15.1.22/node\_modules/tone/build/esm/source/buffer/Player.d.ts:174
 
 #### Inherited from
 
@@ -136,7 +124,7 @@ Defined in: node\_modules/tone/build/esm/source/buffer/Player.d.ts:174
 
 > **reverse**: `boolean`
 
-Defined in: node\_modules/tone/build/esm/source/buffer/Player.d.ts:184
+Defined in: node\_modules/.bun/tone@15.1.22/node\_modules/tone/build/esm/source/buffer/Player.d.ts:184
 
 #### Inherited from
 
@@ -144,23 +132,11 @@ Defined in: node\_modules/tone/build/esm/source/buffer/Player.d.ts:184
 
 ***
 
-### ~~speed~~
-
-> **speed**: `number`
-
-Defined in: [src/sound/interfaces/MediaInterface.ts:35](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/sound/interfaces/MediaInterface.ts#L35)
-
-#### Deprecated
-
-Use [playbackRate](#playbackrate) instead.
-
-***
-
 ### state
 
 > **state**: `BasicPlaybackState`
 
-Defined in: node\_modules/tone/build/esm/source/Source.d.ts:89
+Defined in: node\_modules/.bun/tone@15.1.22/node\_modules/tone/build/esm/source/Source.d.ts:89
 
 #### Inherited from
 
@@ -172,7 +148,7 @@ Defined in: node\_modules/tone/build/esm/source/Source.d.ts:89
 
 > **volume**: `Param`\<`"decibels"`\>
 
-Defined in: node\_modules/tone/build/esm/source/Source.d.ts:49
+Defined in: node\_modules/.bun/tone@15.1.22/node\_modules/tone/build/esm/source/Source.d.ts:49
 
 The volume of the output in decibels.
 
@@ -193,7 +169,7 @@ source.volume.value = -6;
 
 > **chain**(...`nodes`): `this`
 
-Defined in: node\_modules/tone/build/esm/core/context/ToneAudioNode.d.ts:125
+Defined in: node\_modules/.bun/tone@15.1.22/node\_modules/tone/build/esm/core/context/ToneAudioNode.d.ts:125
 
 Connect the output of this node to the rest of the nodes in series.
 
@@ -228,7 +204,7 @@ player.chain(filter, distortion, Tone.Destination);
 
 > **disconnect**(`destination?`, `outputNum?`, `inputNum?`): `this`
 
-Defined in: node\_modules/tone/build/esm/core/context/ToneAudioNode.d.ts:114
+Defined in: node\_modules/.bun/tone@15.1.22/node\_modules/tone/build/esm/core/context/ToneAudioNode.d.ts:114
 
 disconnect the output
 
@@ -260,7 +236,7 @@ disconnect the output
 
 > **now**(): `number`
 
-Defined in: node\_modules/tone/build/esm/core/context/ToneWithContext.d.ts:39
+Defined in: node\_modules/.bun/tone@15.1.22/node\_modules/tone/build/esm/core/context/ToneWithContext.d.ts:39
 
 Return the current time of the Context clock plus the lookAhead.
 
@@ -286,7 +262,7 @@ setInterval(() => {
 
 > **restart**(`time?`, `offset?`, `duration?`): `this`
 
-Defined in: node\_modules/tone/build/esm/source/buffer/Player.d.ts:114
+Defined in: node\_modules/.bun/tone@15.1.22/node\_modules/tone/build/esm/source/buffer/Player.d.ts:114
 
 Stop and then restart the player from the beginning (or offset)
 
@@ -325,7 +301,7 @@ How long the sample should play. If no duration is given,
 
 > **start**(`time?`, `offset?`, `duration?`): `this`
 
-Defined in: node\_modules/tone/build/esm/source/buffer/Player.d.ts:98
+Defined in: node\_modules/.bun/tone@15.1.22/node\_modules/tone/build/esm/source/buffer/Player.d.ts:98
 
 Play the buffer at the given startTime. Optionally add an offset
 and/or duration which will play the buffer from a position
@@ -365,7 +341,7 @@ How long the sample should play. If no duration is given, it will default to the
 
 > **stop**(`time?`): `this`
 
-Defined in: node\_modules/tone/build/esm/source/Source.d.ts:125
+Defined in: node\_modules/.bun/tone@15.1.22/node\_modules/tone/build/esm/source/Source.d.ts:125
 
 Stop the source at the specified time. If no time is given,
 stop the source now.

@@ -6,7 +6,7 @@
 
 # Interface: SoundManagerInterface
 
-Defined in: [src/sound/interfaces/SoundManagerInterface.ts:9](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/sound/interfaces/SoundManagerInterface.ts#L9)
+Defined in: [src/sound/interfaces/SoundManagerInterface.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/sound/interfaces/SoundManagerInterface.ts#L7)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/sound/interfaces/SoundManagerInterface.ts:9](https://github.com
 
 > `readonly` **channels**: [`SoundChannelsInterface`](SoundChannelsInterface.md)
 
-Defined in: [src/sound/interfaces/SoundManagerInterface.ts:152](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/sound/interfaces/SoundManagerInterface.ts#L152)
+Defined in: [src/sound/interfaces/SoundManagerInterface.ts:87](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/sound/interfaces/SoundManagerInterface.ts#L87)
 
 Namespace for operations on audio channels.
 
@@ -24,7 +24,7 @@ Namespace for operations on audio channels.
 
 > **defaultChannelAlias**: `string`
 
-Defined in: [src/sound/interfaces/SoundManagerInterface.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/sound/interfaces/SoundManagerInterface.ts#L21)
+Defined in: [src/sound/interfaces/SoundManagerInterface.ts:15](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/sound/interfaces/SoundManagerInterface.ts#L15)
 
 The default channel alias used when playing a sound without specifying a
 channel. Defaults to `"general"`.
@@ -35,21 +35,9 @@ channel. Defaults to `"general"`.
 
 > `readonly` **muted**: `boolean`
 
-Defined in: [src/sound/interfaces/SoundManagerInterface.ts:80](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/sound/interfaces/SoundManagerInterface.ts#L80)
+Defined in: [src/sound/interfaces/SoundManagerInterface.ts:58](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/sound/interfaces/SoundManagerInterface.ts#L58)
 
 Whether all sounds are currently muted. Note that individual channels or media instances may still be muted or unmuted; this is just the global master mute state.
-
-***
-
-### ~~speedAll~~
-
-> **speedAll**: `number`
-
-Defined in: [src/sound/interfaces/SoundManagerInterface.ts:15](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/sound/interfaces/SoundManagerInterface.ts#L15)
-
-#### Deprecated
-
-Global playback speed. This is not a well-supported feature and may be removed in a future release. Use individual sound speed options instead.
 
 ***
 
@@ -57,7 +45,7 @@ Global playback speed. This is not a well-supported feature and may be removed i
 
 > `readonly` **unsaved**: [`SoundUnsavedInterface`](SoundUnsavedInterface.md)
 
-Defined in: [src/sound/interfaces/SoundManagerInterface.ts:121](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/sound/interfaces/SoundManagerInterface.ts#L121)
+Defined in: [src/sound/interfaces/SoundManagerInterface.ts:72](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/sound/interfaces/SoundManagerInterface.ts#L72)
 
 Namespace for operations on unsaved / transient playback state (not tracked in save/export state).
 
@@ -67,72 +55,17 @@ Namespace for operations on unsaved / transient playback state (not tracked in s
 
 > **volumeAll**: `number`
 
-Defined in: [src/sound/interfaces/SoundManagerInterface.ts:11](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/sound/interfaces/SoundManagerInterface.ts#L11)
+Defined in: [src/sound/interfaces/SoundManagerInterface.ts:9](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/sound/interfaces/SoundManagerInterface.ts#L9)
 
 Master volume in the range [0, 1].
 
 ## Methods
 
-### ~~add()~~
-
-> **add**(`alias`, `options`): `void`
-
-Defined in: [src/sound/interfaces/SoundManagerInterface.ts:26](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/sound/interfaces/SoundManagerInterface.ts#L26)
-
-#### Parameters
-
-##### alias
-
-`string`
-
-##### options
-
-`string`
-
-#### Returns
-
-`void`
-
-#### Deprecated
-
-Register sound assets directly via `PIXI.Assets` instead.
-
-***
-
-### ~~addChannel()~~
-
-> **addChannel**(`alias`, `options?`): [`AudioChannelInterface`](AudioChannelInterface.md) \| `undefined`
-
-Defined in: [src/sound/interfaces/SoundManagerInterface.ts:138](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/sound/interfaces/SoundManagerInterface.ts#L138)
-
-Add a new audio channel.
-Returns the created channel, or `undefined` if the alias already exists.
-
-#### Parameters
-
-##### alias
-
-`string` \| `string`[]
-
-##### options?
-
-[`ChannelOptions`](ChannelOptions.md)
-
-#### Returns
-
-[`AudioChannelInterface`](AudioChannelInterface.md) \| `undefined`
-
-#### Deprecated
-
-Use [channels](#channels).add instead.
-
-***
-
 ### backgroundLoad()
 
 > **backgroundLoad**(...`alias`): `Promise`\<`void`\>
 
-Defined in: [src/sound/interfaces/SoundManagerInterface.ts:126](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/sound/interfaces/SoundManagerInterface.ts#L126)
+Defined in: [src/sound/interfaces/SoundManagerInterface.ts:77](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/sound/interfaces/SoundManagerInterface.ts#L77)
 
 Trigger background loading of one or more sound assets.
 
@@ -152,7 +85,7 @@ Trigger background loading of one or more sound assets.
 
 > **backgroundLoadBundle**(`alias`): `Promise`\<`void`\>
 
-Defined in: [src/sound/interfaces/SoundManagerInterface.ts:128](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/sound/interfaces/SoundManagerInterface.ts#L128)
+Defined in: [src/sound/interfaces/SoundManagerInterface.ts:79](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/sound/interfaces/SoundManagerInterface.ts#L79)
 
 Trigger background loading of a sound bundle.
 
@@ -172,7 +105,7 @@ Trigger background loading of a sound bundle.
 
 > **clear**(): `void`
 
-Defined in: [src/sound/interfaces/SoundManagerInterface.ts:131](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/sound/interfaces/SoundManagerInterface.ts#L131)
+Defined in: [src/sound/interfaces/SoundManagerInterface.ts:82](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/sound/interfaces/SoundManagerInterface.ts#L82)
 
 Stop all sounds and clear internal state.
 
@@ -186,7 +119,7 @@ Stop all sounds and clear internal state.
 
 > **duration**(`alias`): `number`
 
-Defined in: [src/sound/interfaces/SoundManagerInterface.ts:73](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/sound/interfaces/SoundManagerInterface.ts#L73)
+Defined in: [src/sound/interfaces/SoundManagerInterface.ts:51](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/sound/interfaces/SoundManagerInterface.ts#L51)
 
 Duration in seconds of the loaded sound with the given alias.
 
@@ -206,7 +139,7 @@ Duration in seconds of the loaded sound with the given alias.
 
 > **export**(): [`SoundGameState`](SoundGameState.md)
 
-Defined in: [src/sound/interfaces/SoundManagerInterface.ts:157](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/sound/interfaces/SoundManagerInterface.ts#L157)
+Defined in: [src/sound/interfaces/SoundManagerInterface.ts:92](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/sound/interfaces/SoundManagerInterface.ts#L92)
 
 Export the current sound state, including currently playing sounds and their options, for saving or debugging purposes. This is not guaranteed to be stable across versions and may contain implementation details; it is not intended for use in general application code.
 
@@ -220,7 +153,7 @@ Export the current sound state, including currently playing sounds and their opt
 
 > **find**(`alias`): [`MediaInterface`](MediaInterface.md) \| `undefined`
 
-Defined in: [src/sound/interfaces/SoundManagerInterface.ts:55](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/sound/interfaces/SoundManagerInterface.ts#L55)
+Defined in: [src/sound/interfaces/SoundManagerInterface.ts:33](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/sound/interfaces/SoundManagerInterface.ts#L33)
 
 Find a tracked media instance by alias.
 
@@ -236,35 +169,11 @@ Find a tracked media instance by alias.
 
 ***
 
-### ~~findChannel()~~
-
-> **findChannel**(`alias`): [`AudioChannelInterface`](AudioChannelInterface.md)
-
-Defined in: [src/sound/interfaces/SoundManagerInterface.ts:147](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/sound/interfaces/SoundManagerInterface.ts#L147)
-
-Find the channel for the given alias, creating it if it does not yet exist.
-
-#### Parameters
-
-##### alias
-
-`string`
-
-#### Returns
-
-[`AudioChannelInterface`](AudioChannelInterface.md)
-
-#### Deprecated
-
-Use [channels](#channels).find instead.
-
-***
-
 ### load()
 
 > **load**(...`alias`): `Promise`\<`void`\>
 
-Defined in: [src/sound/interfaces/SoundManagerInterface.ts:124](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/sound/interfaces/SoundManagerInterface.ts#L124)
+Defined in: [src/sound/interfaces/SoundManagerInterface.ts:75](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/sound/interfaces/SoundManagerInterface.ts#L75)
 
 Load one or more sound assets.
 
@@ -284,7 +193,7 @@ Load one or more sound assets.
 
 > **muteAll**(): `this`
 
-Defined in: [src/sound/interfaces/SoundManagerInterface.ts:82](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/sound/interfaces/SoundManagerInterface.ts#L82)
+Defined in: [src/sound/interfaces/SoundManagerInterface.ts:60](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/sound/interfaces/SoundManagerInterface.ts#L60)
 
 Mute all sounds.
 
@@ -298,7 +207,7 @@ Mute all sounds.
 
 > **pause**(`alias`): [`MediaInterface`](MediaInterface.md) \| `undefined`
 
-Defined in: [src/sound/interfaces/SoundManagerInterface.ts:65](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/sound/interfaces/SoundManagerInterface.ts#L65)
+Defined in: [src/sound/interfaces/SoundManagerInterface.ts:43](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/sound/interfaces/SoundManagerInterface.ts#L43)
 
 Pause a tracked media instance.
 
@@ -318,7 +227,7 @@ Pause a tracked media instance.
 
 > **pauseAll**(): `this`
 
-Defined in: [src/sound/interfaces/SoundManagerInterface.ts:88](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/sound/interfaces/SoundManagerInterface.ts#L88)
+Defined in: [src/sound/interfaces/SoundManagerInterface.ts:66](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/sound/interfaces/SoundManagerInterface.ts#L66)
 
 Pause all sounds.
 
@@ -328,46 +237,13 @@ Pause all sounds.
 
 ***
 
-### ~~pauseUnsavedAll()~~
-
-> **pauseUnsavedAll**(`channel?`): `this`
-
-Defined in: [src/sound/interfaces/SoundManagerInterface.ts:104](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/sound/interfaces/SoundManagerInterface.ts#L104)
-
-Temporarily pause all currently-playing sounds (or just those in the given
-channel) without persisting the paused state. Useful for overlays / pause
-menus.
-
-Only sounds that are **actively playing** at the time of the call are paused;
-sounds that were already paused beforehand are left untouched so that they
-remain paused when [resumeUnsavedAll](#resumeunsavedall) is called later.
-
-When called without a channel argument all transient players started with
-[playTransient](#playtransient) are also stopped.
-
-#### Parameters
-
-##### channel?
-
-`string`
-
-#### Returns
-
-`this`
-
-#### Deprecated
-
-Use [unsaved](#unsaved).pauseAll instead.
-
-***
-
 ### play()
 
 #### Call Signature
 
 > **play**(`alias`, `options?`): `Promise`\<[`MediaInterface`](MediaInterface.md)\>
 
-Defined in: [src/sound/interfaces/SoundManagerInterface.ts:34](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/sound/interfaces/SoundManagerInterface.ts#L34)
+Defined in: [src/sound/interfaces/SoundManagerInterface.ts:23](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/sound/interfaces/SoundManagerInterface.ts#L23)
 
 Plays a sound.
 
@@ -395,7 +271,7 @@ The media instance (resolves immediately if already loaded).
 
 > **play**(`mediaAlias`, `soundAlias`, `options?`): `Promise`\<[`MediaInterface`](MediaInterface.md)\>
 
-Defined in: [src/sound/interfaces/SoundManagerInterface.ts:35](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/sound/interfaces/SoundManagerInterface.ts#L35)
+Defined in: [src/sound/interfaces/SoundManagerInterface.ts:24](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/sound/interfaces/SoundManagerInterface.ts#L24)
 
 ##### Parameters
 
@@ -417,41 +293,11 @@ Defined in: [src/sound/interfaces/SoundManagerInterface.ts:35](https://github.co
 
 ***
 
-### ~~playTransient()~~
-
-> **playTransient**(`alias`, `options?`): `Promise`\<`Player`\>
-
-Defined in: [src/sound/interfaces/SoundManagerInterface.ts:47](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/sound/interfaces/SoundManagerInterface.ts#L47)
-
-Plays a non-persistent ("transient") sound (e.g. UI / menu sounds).
-Transient playback is not tracked in save/export state.
-Pass `channel` to route the player through an audio channel.
-
-#### Parameters
-
-##### alias
-
-`string`
-
-##### options?
-
-`Partial`\<`PlayerOptions`\> & `object`
-
-#### Returns
-
-`Promise`\<`Player`\>
-
-#### Deprecated
-
-Use [unsaved](#unsaved).playTransient instead.
-
-***
-
 ### restore()
 
 > **restore**(`data`): `Promise`\<`void`\>
 
-Defined in: [src/sound/interfaces/SoundManagerInterface.ts:161](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/sound/interfaces/SoundManagerInterface.ts#L161)
+Defined in: [src/sound/interfaces/SoundManagerInterface.ts:96](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/sound/interfaces/SoundManagerInterface.ts#L96)
 
 Restore a sound state exported by [export](#export). This will stop any currently playing sounds and replace them with the sounds specified in the exported state. This is not guaranteed to be stable across versions and may contain implementation details; it is not intended for use in general application code.
 
@@ -471,7 +317,7 @@ Restore a sound state exported by [export](#export). This will stop any currentl
 
 > **resume**(`alias`): [`MediaInterface`](MediaInterface.md) \| `undefined`
 
-Defined in: [src/sound/interfaces/SoundManagerInterface.ts:70](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/sound/interfaces/SoundManagerInterface.ts#L70)
+Defined in: [src/sound/interfaces/SoundManagerInterface.ts:48](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/sound/interfaces/SoundManagerInterface.ts#L48)
 
 Resume a paused media instance.
 
@@ -491,7 +337,7 @@ Resume a paused media instance.
 
 > **resumeAll**(): `this`
 
-Defined in: [src/sound/interfaces/SoundManagerInterface.ts:90](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/sound/interfaces/SoundManagerInterface.ts#L90)
+Defined in: [src/sound/interfaces/SoundManagerInterface.ts:68](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/sound/interfaces/SoundManagerInterface.ts#L68)
 
 Resume all sounds.
 
@@ -501,37 +347,11 @@ Resume all sounds.
 
 ***
 
-### ~~resumeUnsavedAll()~~
-
-> **resumeUnsavedAll**(`channel?`): `this`
-
-Defined in: [src/sound/interfaces/SoundManagerInterface.ts:111](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/sound/interfaces/SoundManagerInterface.ts#L111)
-
-Resume all sounds (or just those in the given channel) that were paused by
-the most recent call to [pauseUnsavedAll](#pauseunsavedall). Sounds that were already
-paused before `pauseUnsavedAll` was called are **not** resumed.
-
-#### Parameters
-
-##### channel?
-
-`string`
-
-#### Returns
-
-`this`
-
-#### Deprecated
-
-Use [unsaved](#unsaved).resumeAll instead.
-
-***
-
 ### stop()
 
 > **stop**(`alias`): `void`
 
-Defined in: [src/sound/interfaces/SoundManagerInterface.ts:60](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/sound/interfaces/SoundManagerInterface.ts#L60)
+Defined in: [src/sound/interfaces/SoundManagerInterface.ts:38](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/sound/interfaces/SoundManagerInterface.ts#L38)
 
 Stop a tracked media instance and remove it from the manager.
 
@@ -551,7 +371,7 @@ Stop a tracked media instance and remove it from the manager.
 
 > **stopAll**(): `this`
 
-Defined in: [src/sound/interfaces/SoundManagerInterface.ts:86](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/sound/interfaces/SoundManagerInterface.ts#L86)
+Defined in: [src/sound/interfaces/SoundManagerInterface.ts:64](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/sound/interfaces/SoundManagerInterface.ts#L64)
 
 Stop all sounds.
 
@@ -561,29 +381,11 @@ Stop all sounds.
 
 ***
 
-### ~~stopTransientAll()~~
-
-> **stopTransientAll**(): `this`
-
-Defined in: [src/sound/interfaces/SoundManagerInterface.ts:116](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/sound/interfaces/SoundManagerInterface.ts#L116)
-
-Stop all transient media instances started with [playTransient](#playtransient).
-
-#### Returns
-
-`this`
-
-#### Deprecated
-
-Use [unsaved](#unsaved).stopTransientAll instead.
-
-***
-
 ### toggleMuteAll()
 
 > **toggleMuteAll**(): `boolean`
 
-Defined in: [src/sound/interfaces/SoundManagerInterface.ts:76](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/sound/interfaces/SoundManagerInterface.ts#L76)
+Defined in: [src/sound/interfaces/SoundManagerInterface.ts:54](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/sound/interfaces/SoundManagerInterface.ts#L54)
 
 Toggle mute on all sounds. Returns the new muted state.
 
@@ -597,7 +399,7 @@ Toggle mute on all sounds. Returns the new muted state.
 
 > **unmuteAll**(): `this`
 
-Defined in: [src/sound/interfaces/SoundManagerInterface.ts:84](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/sound/interfaces/SoundManagerInterface.ts#L84)
+Defined in: [src/sound/interfaces/SoundManagerInterface.ts:62](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/sound/interfaces/SoundManagerInterface.ts#L62)
 
 Unmute all sounds.
 

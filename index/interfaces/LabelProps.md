@@ -6,7 +6,7 @@
 
 # Interface: LabelProps\<T, StepIdType\>
 
-Defined in: [src/narration/interfaces/LabelProps.ts:3](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/narration/interfaces/LabelProps.ts#L3)
+Defined in: [src/narration/interfaces/LabelProps.ts:3](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/narration/interfaces/LabelProps.ts#L3)
 
 ## Type Parameters
 
@@ -24,11 +24,11 @@ Defined in: [src/narration/interfaces/LabelProps.ts:3](https://github.com/DRincs
 
 > `optional` **onLoadingLabel?**: (`stepId`, `label`) => `void` \| `Promise`\<`void`\>
 
-Defined in: [src/narration/interfaces/LabelProps.ts:44](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/narration/interfaces/LabelProps.ts#L44)
+Defined in: [src/narration/interfaces/LabelProps.ts:44](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/narration/interfaces/LabelProps.ts#L44)
 
 Is a function that will be executed in [onStepStart](#onstepstart) if the id of the step is 0
 and when the user laods a save file.
-When you load a save file, will be executed all onLoadingLabel functions of the [narration.openedLabels](NarrationManagerInterface.md#openedlabels).
+When you load a save file, will be executed all onLoadingLabel functions of the [narration.labels.opened](NarrationLabelsInterface.md#opened).
 It is useful for example to make sure all images used have been cached
 
 #### Parameters
@@ -66,7 +66,7 @@ newLabel("start", [], {
 
 > `optional` **onStepEnd?**: (`stepId`, `label`) => `void` \| `Promise`\<`void`\>
 
-Defined in: [src/narration/interfaces/LabelProps.ts:65](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/narration/interfaces/LabelProps.ts#L65)
+Defined in: [src/narration/interfaces/LabelProps.ts:65](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/narration/interfaces/LabelProps.ts#L65)
 
 A function executed after each `step`. See more <DynamicLink href="/start/labels-advanced#onstepend">here</DynamicLink>.
 
@@ -110,7 +110,7 @@ const startLabel = newLabel("start", [
 
 > `optional` **onStepStart?**: (`stepId`, `label`) => `void` \| `Promise`\<`void`\>
 
-Defined in: [src/narration/interfaces/LabelProps.ts:25](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/narration/interfaces/LabelProps.ts#L25)
+Defined in: [src/narration/interfaces/LabelProps.ts:25](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/narration/interfaces/LabelProps.ts#L25)
 
 A function executed before each `step`.
 

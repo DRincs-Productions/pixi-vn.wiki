@@ -8,7 +8,7 @@
 
 > **get**\<`T`, `T2`\>(`id`): `T` \| `undefined`
 
-Defined in: [src/narration/decorators/RegisteredLabels.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/narration/decorators/RegisteredLabels.ts#L21)
+Defined in: [src/narration/decorators/RegisteredLabels.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/narration/decorators/RegisteredLabels.ts#L21)
 
 Gets a label by its id
 

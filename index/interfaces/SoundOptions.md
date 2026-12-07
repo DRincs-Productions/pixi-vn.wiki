@@ -6,7 +6,7 @@
 
 # Interface: SoundOptions
 
-Defined in: [src/sound/interfaces/SoundOptions.ts:3](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/sound/interfaces/SoundOptions.ts#L3)
+Defined in: [src/sound/interfaces/SoundOptions.ts:3](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/sound/interfaces/SoundOptions.ts#L3)
 
 ## Extends
 
@@ -22,7 +22,7 @@ Defined in: [src/sound/interfaces/SoundOptions.ts:3](https://github.com/DRincs-P
 
 > `optional` **autostart?**: `boolean`
 
-Defined in: node\_modules/tone/build/esm/source/buffer/Player.d.ts:9
+Defined in: node\_modules/.bun/tone@15.1.22/node\_modules/tone/build/esm/source/buffer/Player.d.ts:9
 
 #### Inherited from
 
@@ -34,7 +34,7 @@ Defined in: node\_modules/tone/build/esm/source/buffer/Player.d.ts:9
 
 > `optional` **fadeIn?**: `Time`
 
-Defined in: node\_modules/tone/build/esm/source/buffer/Player.d.ts:13
+Defined in: node\_modules/.bun/tone@15.1.22/node\_modules/tone/build/esm/source/buffer/Player.d.ts:13
 
 #### Inherited from
 
@@ -46,7 +46,7 @@ Defined in: node\_modules/tone/build/esm/source/buffer/Player.d.ts:13
 
 > `optional` **fadeOut?**: `Time`
 
-Defined in: node\_modules/tone/build/esm/source/buffer/Player.d.ts:14
+Defined in: node\_modules/.bun/tone@15.1.22/node\_modules/tone/build/esm/source/buffer/Player.d.ts:14
 
 #### Inherited from
 
@@ -58,7 +58,7 @@ Defined in: node\_modules/tone/build/esm/source/buffer/Player.d.ts:14
 
 > `optional` **filters?**: `ToneAudioNode`\<`ToneWithContextOptions`\>[]
 
-Defined in: [src/sound/interfaces/SoundOptions.ts:34](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/sound/interfaces/SoundOptions.ts#L34)
+Defined in: [src/sound/interfaces/SoundOptions.ts:34](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/sound/interfaces/SoundOptions.ts#L34)
 
 A collection of audio filters/effects to apply to this sound.
 
@@ -78,7 +78,7 @@ const filters = [new Tone.FeedbackDelay("8n", 0.5)];
 
 > `optional` **loop?**: `boolean`
 
-Defined in: node\_modules/tone/build/esm/source/buffer/Player.d.ts:8
+Defined in: node\_modules/.bun/tone@15.1.22/node\_modules/tone/build/esm/source/buffer/Player.d.ts:8
 
 #### Inherited from
 
@@ -90,7 +90,7 @@ Defined in: node\_modules/tone/build/esm/source/buffer/Player.d.ts:8
 
 > `optional` **loopEnd?**: `Time`
 
-Defined in: node\_modules/tone/build/esm/source/buffer/Player.d.ts:11
+Defined in: node\_modules/.bun/tone@15.1.22/node\_modules/tone/build/esm/source/buffer/Player.d.ts:11
 
 #### Inherited from
 
@@ -102,7 +102,7 @@ Defined in: node\_modules/tone/build/esm/source/buffer/Player.d.ts:11
 
 > `optional` **loopStart?**: `Time`
 
-Defined in: node\_modules/tone/build/esm/source/buffer/Player.d.ts:10
+Defined in: node\_modules/.bun/tone@15.1.22/node\_modules/tone/build/esm/source/buffer/Player.d.ts:10
 
 #### Inherited from
 
@@ -114,7 +114,7 @@ Defined in: node\_modules/tone/build/esm/source/buffer/Player.d.ts:10
 
 > `optional` **mute?**: `boolean`
 
-Defined in: node\_modules/tone/build/esm/source/Source.d.ts:10
+Defined in: node\_modules/.bun/tone@15.1.22/node\_modules/tone/build/esm/source/Source.d.ts:10
 
 #### Inherited from
 
@@ -122,23 +122,11 @@ Defined in: node\_modules/tone/build/esm/source/Source.d.ts:10
 
 ***
 
-### ~~muted?~~
-
-> `optional` **muted?**: `boolean`
-
-Defined in: [src/sound/interfaces/SoundOptions.ts:42](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/sound/interfaces/SoundOptions.ts#L42)
-
-#### Deprecated
-
-Use [mute](#mute) instead.
-
-***
-
 ### playbackRate?
 
 > `optional` **playbackRate?**: `number`
 
-Defined in: node\_modules/tone/build/esm/source/buffer/Player.d.ts:7
+Defined in: node\_modules/.bun/tone@15.1.22/node\_modules/tone/build/esm/source/buffer/Player.d.ts:7
 
 #### Inherited from
 
@@ -150,7 +138,7 @@ Defined in: node\_modules/tone/build/esm/source/buffer/Player.d.ts:7
 
 > `optional` **reverse?**: `boolean`
 
-Defined in: node\_modules/tone/build/esm/source/buffer/Player.d.ts:12
+Defined in: node\_modules/.bun/tone@15.1.22/node\_modules/tone/build/esm/source/buffer/Player.d.ts:12
 
 #### Inherited from
 
@@ -158,23 +146,11 @@ Defined in: node\_modules/tone/build/esm/source/buffer/Player.d.ts:12
 
 ***
 
-### ~~speed?~~
-
-> `optional` **speed?**: `number`
-
-Defined in: [src/sound/interfaces/SoundOptions.ts:38](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/sound/interfaces/SoundOptions.ts#L38)
-
-#### Deprecated
-
-Use [playbackRate](#playbackrate) instead.
-
-***
-
 ### volume?
 
 > `optional` **volume?**: `number`
 
-Defined in: [src/sound/interfaces/SoundOptions.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/sound/interfaces/SoundOptions.ts#L21)
+Defined in: [src/sound/interfaces/SoundOptions.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/sound/interfaces/SoundOptions.ts#L21)
 
 The volume of this sound in the linear range [0, 1], where 0 is silence
 and 1 is full volume.  This is converted to decibels internally before

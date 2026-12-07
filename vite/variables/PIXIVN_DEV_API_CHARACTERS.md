@@ -8,8 +8,8 @@
 
 > `const` **PIXIVN\_DEV\_API\_CHARACTERS**: `"/__pixi-vn/characters"` = `"/__pixi-vn/characters"`
 
-Defined in: [src/vite/costants.ts:2](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/vite/costants.ts#L2)
+Defined in: [src/vite/costants.ts:2](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/vite/costants.ts#L2)
 
 ## Const
 
-API endpoint for characters data - GET to retrieve, POST to update
+API endpoint for characters data - GET to retrieve (read-only)

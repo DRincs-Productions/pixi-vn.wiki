@@ -8,7 +8,7 @@
 
 > **OnErrorHandler** = (`error`, `props`) => `void` \| `Promise`\<`void`\>
 
-Defined in: [src/core/OnErrorHandler.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/core/OnErrorHandler.ts#L7)
+Defined in: [src/core/OnErrorHandler.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/core/OnErrorHandler.ts#L7)
 
 Type for on-error handlers. Handlers accept the error object and the step
 props; they may be synchronous or asynchronous.

@@ -8,7 +8,7 @@
 
 > **default**: `object`
 
-Defined in: [src/index.ts:753](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/index.ts#L753)
+Defined in: [src/index.ts:784](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/index.ts#L784)
 
 ## Type Declaration
 
@@ -68,7 +68,7 @@ Is a special alias to indicate the game layer.
 
 ### tickers
 
-> **tickers**: [`CanvasTickersInterface`](../interfaces/CanvasTickersInterface.md)
+> **tickers**: [`TickersInterface`](../interfaces/TickersInterface.md)
 
 Namespace for operations on tickers - the frame-by-frame animation primitive every Pixi'VN
 animation (`canvas.animate`, transitions, custom `TickerBase` subclasses) is built on.

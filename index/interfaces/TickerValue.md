@@ -6,7 +6,7 @@
 
 # Interface: TickerValue
 
-Defined in: node\_modules/pixi.js/lib/ticker/Ticker.d.ts:67
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/ticker/Ticker.d.ts:67
 
 A Ticker class that runs an update loop that other objects listen to.
 Used for managing animation frames and timing in a PixiJS application.
@@ -67,7 +67,7 @@ ticker.addOnce(() => {
 
 > **autoStart**: `boolean`
 
-Defined in: node\_modules/pixi.js/lib/ticker/Ticker.d.ts:118
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/ticker/Ticker.d.ts:118
 
 Whether or not this ticker should invoke the method [start](#start)
 automatically when a listener is added.
@@ -107,7 +107,7 @@ false
 
 > **deltaMS**: `number`
 
-Defined in: node\_modules/pixi.js/lib/ticker/Ticker.d.ts:160
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/ticker/Ticker.d.ts:160
 
 Scalar time elapsed in milliseconds from last frame to this frame.
 Provides precise timing for animations and updates.
@@ -145,7 +145,7 @@ ticker.add((ticker) => {
 
 > **deltaTime**: `number`
 
-Defined in: node\_modules/pixi.js/lib/ticker/Ticker.d.ts:135
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/ticker/Ticker.d.ts:135
 
 Scalar representing the delta time factor.
 This is a dimensionless value representing the fraction of a frame at the target framerate.
@@ -170,7 +170,7 @@ ticker.add((ticker) => {
 
 > **elapsedMS**: `number`
 
-Defined in: node\_modules/pixi.js/lib/ticker/Ticker.d.ts:173
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/ticker/Ticker.d.ts:173
 
 Time elapsed in milliseconds from the last frame to this frame.
 This value is not capped or scaled and provides raw timing information.
@@ -191,7 +191,7 @@ ticker.add((ticker) => {
 
 > **lastTime**: `number`
 
-Defined in: node\_modules/pixi.js/lib/ticker/Ticker.d.ts:188
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/ticker/Ticker.d.ts:188
 
 The last time update was invoked, in milliseconds since epoch.
 Similar to performance.now() timestamp format.
@@ -214,7 +214,7 @@ ticker.add((ticker) => {
 
 > **speed**: `number`
 
-Defined in: node\_modules/pixi.js/lib/ticker/Ticker.d.ts:208
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/ticker/Ticker.d.ts:208
 
 Factor of current [deltaTime](#deltatime).
 Used to scale time for slow motion or fast-forward effects.
@@ -242,7 +242,7 @@ function slowMotion() {
 
 > **started**: `boolean`
 
-Defined in: node\_modules/pixi.js/lib/ticker/Ticker.d.ts:229
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/ticker/Ticker.d.ts:229
 
 Whether or not this ticker has been started.
 
@@ -273,7 +273,7 @@ console.log(ticker.started); // true
 
 > **get** **count**(): `number`
 
-Defined in: node\_modules/pixi.js/lib/ticker/Ticker.d.ts:397
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/ticker/Ticker.d.ts:397
 
 The number of listeners on this ticker, calculated by walking through linked list.
 
@@ -311,7 +311,7 @@ console.log(ticker.count); // 0
 
 > **get** **FPS**(): `number`
 
-Defined in: node\_modules/pixi.js/lib/ticker/Ticker.d.ts:479
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/ticker/Ticker.d.ts:479
 
 The frames per second at which this ticker is running.
 The default is approximately 60 in most modern browsers.
@@ -340,7 +340,7 @@ ticker.add(() => {
 
 > **get** **maxFPS**(): `number`
 
-Defined in: node\_modules/pixi.js/lib/ticker/Ticker.d.ts:535
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/ticker/Ticker.d.ts:535
 
 Manages the minimum amount of milliseconds required to
 elapse between invoking [update](#update).
@@ -382,7 +382,7 @@ ticker.maxFPS = 20; // minFPS is now also 20
 
 > **set** **maxFPS**(`fps`): `void`
 
-Defined in: node\_modules/pixi.js/lib/ticker/Ticker.d.ts:536
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/ticker/Ticker.d.ts:536
 
 ##### Parameters
 
@@ -402,7 +402,7 @@ Defined in: node\_modules/pixi.js/lib/ticker/Ticker.d.ts:536
 
 > **get** **minFPS**(): `number`
 
-Defined in: node\_modules/pixi.js/lib/ticker/Ticker.d.ts:507
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/ticker/Ticker.d.ts:507
 
 Manages the maximum amount of milliseconds allowed to
 elapse between invoking [update](#update).
@@ -445,7 +445,7 @@ ticker.minFPS = 50; // maxFPS is raised to 50
 
 > **set** **minFPS**(`fps`): `void`
 
-Defined in: node\_modules/pixi.js/lib/ticker/Ticker.d.ts:508
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/ticker/Ticker.d.ts:508
 
 ##### Parameters
 
@@ -463,7 +463,7 @@ Defined in: node\_modules/pixi.js/lib/ticker/Ticker.d.ts:508
 
 > **add**\<`T`\>(`fn`, `context?`, `priority?`): `this`
 
-Defined in: node\_modules/pixi.js/lib/ticker/Ticker.d.ts:296
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/ticker/Ticker.d.ts:296
 
 Register a handler for tick events.
 
@@ -519,7 +519,7 @@ ticker.add((ticker) => {
 
 > **addOnce**\<`T`\>(`fn`, `context?`, `priority?`): `this`
 
-Defined in: node\_modules/pixi.js/lib/ticker/Ticker.d.ts:332
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/ticker/Ticker.d.ts:332
 
 Add a handler for the tick event which is only executed once on the next frame.
 
@@ -594,7 +594,7 @@ ticker.addOnce(
 
 > **destroy**(): `void`
 
-Defined in: node\_modules/pixi.js/lib/ticker/Ticker.d.ts:439
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/ticker/Ticker.d.ts:439
 
 Destroy the ticker and don't use after this. Calling this method removes all references to internal events.
 
@@ -622,7 +622,7 @@ ticker.destroy(); // Removes all listeners
 
 > **remove**\<`T`\>(`fn`, `context?`): `this`
 
-Defined in: node\_modules/pixi.js/lib/ticker/Ticker.d.ts:375
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/ticker/Ticker.d.ts:375
 
 Removes any handlers matching the function and context parameters.
 If no handlers are left after removing, then it cancels the animation frame.
@@ -690,7 +690,7 @@ ticker.remove(onTick); // Removes all instances
 
 > **start**(): `void`
 
-Defined in: node\_modules/pixi.js/lib/ticker/Ticker.d.ts:413
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/ticker/Ticker.d.ts:413
 
 Starts the ticker. If the ticker has listeners a new animation frame is requested at this point.
 
@@ -721,7 +721,7 @@ ticker.start();
 
 > **stop**(): `void`
 
-Defined in: node\_modules/pixi.js/lib/ticker/Ticker.d.ts:426
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/ticker/Ticker.d.ts:426
 
 Stops the ticker. If the ticker has requested an animation frame it is canceled at this point.
 
@@ -749,7 +749,7 @@ ticker.stop();
 
 > **update**(`currentTime?`): `void`
 
-Defined in: node\_modules/pixi.js/lib/ticker/Ticker.d.ts:463
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/ticker/Ticker.d.ts:463
 
 Triggers an update.
 

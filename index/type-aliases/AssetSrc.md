@@ -8,7 +8,7 @@
 
 > **AssetSrc** = `ArrayOr`\<`string`\> \| `ArrayOr`\<[`ResolvedSrc`](../interfaces/ResolvedSrc.md)\> & `object`
 
-Defined in: node\_modules/pixi.js/lib/assets/types.d.ts:164
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/assets/types.d.ts:164
 
 A valid asset source specification. This can be a URL string, a [ResolvedSrc](../interfaces/ResolvedSrc.md),
 or an array of either. The source defines where and how to load an asset.

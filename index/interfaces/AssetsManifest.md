@@ -6,7 +6,7 @@
 
 # Interface: AssetsManifest
 
-Defined in: node\_modules/pixi.js/lib/assets/types.d.ts:308
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/assets/types.d.ts:308
 
 The manifest format for defining all assets in your application. Manifests provide a
 structured way to organize and manage your assets through bundles.
@@ -62,6 +62,6 @@ await Assets.loadBundle('game');
 
 > **bundles**: [`AssetsBundle`](AssetsBundle.md)[]
 
-Defined in: node\_modules/pixi.js/lib/assets/types.d.ts:310
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/assets/types.d.ts:310
 
 Array of asset bundles that make up the manifest

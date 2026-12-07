@@ -10,7 +10,7 @@
 
 > **addAnimatedSprite**(`alias`, `options?`): [`AnimatedSprite`](../classes/AnimatedSprite.md)
 
-Defined in: [src/canvas/functions/animated-sprite-utility.ts:77](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/functions/animated-sprite-utility.ts#L77)
+Defined in: [src/canvas/functions/animated-sprite-utility.ts:77](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/functions/animated-sprite-utility.ts#L77)
 
 Add an animated sprite in the canvas, using `alias` as the spritesheet alias. The frames are not loaded: use [AnimatedSprite.load](../classes/AnimatedSprite.md#load).
 
@@ -50,7 +50,7 @@ await fighter.load();
 
 > **addAnimatedSprite**(`alias`, `source?`, `options?`): [`AnimatedSprite`](../classes/AnimatedSprite.md)
 
-Defined in: [src/canvas/functions/animated-sprite-utility.ts:98](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/functions/animated-sprite-utility.ts#L98)
+Defined in: [src/canvas/functions/animated-sprite-utility.ts:98](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/functions/animated-sprite-utility.ts#L98)
 
 Add an animated sprite in the canvas.
 Is the same that [showAnimatedSprite](showAnimatedSprite.md), but the frames are not loaded.

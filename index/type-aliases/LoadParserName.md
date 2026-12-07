@@ -8,7 +8,7 @@
 
 > **LoadParserName** = `"loadJson"` \| `"loadSvg"` \| `"loadTextures"` \| `"loadTxt"` \| `"loadVideo"` \| `"loadWebFont"` \| `string` & `object`
 
-Defined in: node\_modules/pixi.js/lib/assets/types.d.ts:12
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/assets/types.d.ts:12
 
 ## Deprecated
 

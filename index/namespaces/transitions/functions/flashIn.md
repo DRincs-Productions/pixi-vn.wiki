@@ -8,7 +8,7 @@
 
 > **flashIn**(`alias`, `component?`, `props?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
 
-Defined in: [src/canvas/functions/canvas-transition.ts:2062](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/functions/canvas-transition.ts#L2062)
+Defined in: [src/canvas/functions/canvas-transition.ts:1929](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/functions/canvas-transition.ts#L1929)
 
 Show a image in the canvas with a flash effect, with a configurable solid-color overlay (not
 limited to a white flash). White reads as a camera/explosion-like flash, black as a blink/cut, and

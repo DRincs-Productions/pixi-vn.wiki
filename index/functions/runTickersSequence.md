@@ -8,11 +8,12 @@
 
 > **runTickersSequence**\<`TArgs`\>(`alias`, `key`): `void`
 
-Defined in: [src/tickers/index.ts:120](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/tickers/index.ts#L120)
+Defined in: [src/tickers/index.ts:95](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/tickers/index.ts#L95)
 
-Runs (or resumes) a single step of a ticker sequence. Exported (beyond the [tickers](../variables/tickers.md) public
-surface) because `CanvasManager.restore()` reconstructs sequences from serialized save data at a
-lower level than addSequence operates at.
+Runs (or resumes) a single step of a ticker sequence. Ticker sequences can no longer be created
+through the public API (`tickers.addSequence` was removed in v1.10.0), but saves can still contain
+them: exported (beyond the [tickers](../variables/tickers.md) public surface) because `CanvasManager.restore()`
+reconstructs them from the serialized `tickersSteps` save data.
 
 ## Type Parameters
 

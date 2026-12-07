@@ -6,7 +6,7 @@
 
 # Interface: ApplicationOptions
 
-Defined in: node\_modules/pixi.js/lib/app/Application.d.ts:107
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/app/Application.d.ts:107
 
 Application options supplied to the Application#init method.
 These options configure how your PixiJS application behaves.
@@ -61,7 +61,7 @@ await app.init({
 
 > `optional` **accessibilityOptions?**: `AccessibilityOptions`
 
-Defined in: node\_modules/pixi.js/lib/accessibility/AccessibilityMixins.d.ts:32
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/accessibility/AccessibilityMixins.d.ts:32
 
 Options for the accessibility system. The accessibility system is registered as an
 extension rather than as a shared system, so its options are declared here to make
@@ -92,7 +92,7 @@ await app.init({
 
 > `optional` **antialias?**: `boolean`
 
-Defined in: node\_modules/pixi.js/lib/rendering/renderers/shared/view/ViewSystem.d.ts:43
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/rendering/renderers/shared/view/ViewSystem.d.ts:44
 
 Whether to enable anti-aliasing. This may affect performance.
 
@@ -106,7 +106,7 @@ Whether to enable anti-aliasing. This may affect performance.
 
 > `optional` **autoDensity?**: `boolean`
 
-Defined in: node\_modules/pixi.js/lib/rendering/renderers/shared/view/ViewSystem.d.ts:39
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/rendering/renderers/shared/view/ViewSystem.d.ts:40
 
 Resizes renderer view in CSS pixels to allow for resolutions other than 1.
 
@@ -123,7 +123,7 @@ and will be ignored if the canvas is an OffscreenCanvas.
 
 > `optional` **autoStart?**: `boolean`
 
-Defined in: node\_modules/pixi.js/lib/app/TickerPlugin.d.ts:55
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/app/TickerPlugin.d.ts:55
 
 Controls whether the animation loop starts automatically after initialization.
 > [!IMPORTANT]
@@ -157,7 +157,7 @@ true
 
 > `optional` **background?**: `ColorSource`
 
-Defined in: node\_modules/pixi.js/lib/rendering/renderers/shared/background/BackgroundSystem.d.ts:17
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/rendering/renderers/shared/background/BackgroundSystem.d.ts:17
 
 Alias for `backgroundColor`
 
@@ -171,7 +171,7 @@ Alias for `backgroundColor`
 
 > `optional` **backgroundAlpha?**: `number`
 
-Defined in: node\_modules/pixi.js/lib/rendering/renderers/shared/background/BackgroundSystem.d.ts:25
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/rendering/renderers/shared/background/BackgroundSystem.d.ts:25
 
 Transparency of the background color, value from `0` (fully transparent) to `1` (fully opaque).
 This value determines whether the canvas is initialized with alpha transparency support.
@@ -194,7 +194,7 @@ even if a transparent background color is set later.
 
 > **backgroundColor**: `ColorSource`
 
-Defined in: node\_modules/pixi.js/lib/rendering/renderers/shared/background/BackgroundSystem.d.ts:15
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/rendering/renderers/shared/background/BackgroundSystem.d.ts:15
 
 The background color used to clear the canvas. See ColorSource for accepted color values.
 
@@ -214,7 +214,7 @@ The background color used to clear the canvas. See ColorSource for accepted colo
 
 > **bezierSmoothness**: `number`
 
-Defined in: node\_modules/pixi.js/lib/scene/graphics/GraphicsMixins.d.ts:35
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/graphics/GraphicsMixins.d.ts:35
 
 A value from 0 to 1 that controls the smoothness of bezier curves (the higher the smoother)
 
@@ -234,7 +234,7 @@ A value from 0 to 1 that controls the smoothness of bezier curves (the higher th
 
 > `optional` **canvas?**: `ICanvas`
 
-Defined in: node\_modules/pixi.js/lib/rendering/renderers/shared/view/ViewSystem.d.ts:27
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/rendering/renderers/shared/view/ViewSystem.d.ts:28
 
 The canvas to use as a view, optional.
 
@@ -248,7 +248,7 @@ The canvas to use as a view, optional.
 
 > `optional` **canvasOptions?**: `Partial`\<`CanvasOptions`\>
 
-Defined in: node\_modules/pixi.js/lib/rendering/renderers/autoDetectRenderer.d.ts:32
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/rendering/renderers/autoDetectRenderer.d.ts:32
 
 Optional CanvasOptions to pass only to the Canvas renderer
 
@@ -262,7 +262,7 @@ Optional CanvasOptions to pass only to the Canvas renderer
 
 > `optional` **clearBeforeRender?**: `boolean`
 
-Defined in: node\_modules/pixi.js/lib/rendering/renderers/shared/background/BackgroundSystem.d.ts:30
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/rendering/renderers/shared/background/BackgroundSystem.d.ts:30
 
 Whether to clear the canvas before new render passes.
 
@@ -282,7 +282,7 @@ true
 
 > **context**: `WebGL2RenderingContext` \| `null`
 
-Defined in: node\_modules/pixi.js/lib/rendering/renderers/gl/context/GlContextSystem.d.ts:29
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/rendering/renderers/gl/context/GlContextSystem.d.ts:29
 
 User-provided WebGL rendering context object.
 
@@ -302,7 +302,7 @@ null
 
 > `optional` **culler?**: `object`
 
-Defined in: node\_modules/pixi.js/lib/culling/CullerPlugin.d.ts:34
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/culling/CullerPlugin.d.ts:34
 
 Options for the culler behavior.
 
@@ -352,7 +352,7 @@ await app.init({
 
 > `optional` **depth?**: `boolean`
 
-Defined in: node\_modules/pixi.js/lib/rendering/renderers/shared/view/ViewSystem.d.ts:45
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/rendering/renderers/shared/view/ViewSystem.d.ts:46
 
 Whether to ensure the main view has can make use of the depth buffer. Always true for WebGL renderer.
 
@@ -366,7 +366,7 @@ Whether to ensure the main view has can make use of the depth buffer. Always tru
 
 > `optional` **eventFeatures?**: `Partial`\<`EventSystemFeatures`\>
 
-Defined in: node\_modules/pixi.js/lib/events/EventsMixins.d.ts:73
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/EventsMixins.d.ts:73
 
 Configuration for enabling/disabling specific event features.
 Use this to optimize performance by turning off unused functionality.
@@ -401,7 +401,7 @@ await app.init({
 
 > `optional` **eventMode?**: `EventMode`
 
-Defined in: node\_modules/pixi.js/lib/events/EventsMixins.d.ts:53
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/EventsMixins.d.ts:53
 
 The type of interaction behavior for a Container. This is set via the [Container#eventMode](../classes/VideoSprite.md#eventmode) property.
 
@@ -450,7 +450,7 @@ Performance tips:
 
 > `optional` **failIfMajorPerformanceCaveat?**: `boolean`
 
-Defined in: node\_modules/pixi.js/lib/rendering/RenderingMixins.d.ts:15
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/rendering/RenderingMixins.d.ts:15
 
 #### Inherited from
 
@@ -462,7 +462,7 @@ Defined in: node\_modules/pixi.js/lib/rendering/RenderingMixins.d.ts:15
 
 > **forceFallbackAdapter**: `boolean`
 
-Defined in: node\_modules/pixi.js/lib/rendering/renderers/gpu/GpuDeviceSystem.d.ts:41
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/rendering/renderers/gpu/GpuDeviceSystem.d.ts:41
 
 Force the use of the fallback adapter
 
@@ -478,11 +478,35 @@ false
 
 ***
 
+### format?
+
+> `optional` **format?**: `TEXTURE_FORMATS`
+
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/rendering/renderers/shared/view/ViewSystem.d.ts:64
+
+WebGPU only. The format the canvas is set up with: `bgra8unorm`, `rgba8unorm` or `rgba16float`.
+WebGL and the canvas renderer ignore it.
+Defaults to the browser's preferred canvas format (`bgra8unorm` on most desktops, `rgba8unorm` on Android),
+as the other 8-bit format can cost the browser an extra full-screen copy every frame.
+Pass `rgba16float` for an HDR canvas; it never costs that copy.
+
+#### Default
+
+```ts
+navigator.gpu.getPreferredCanvasFormat()
+```
+
+#### Inherited from
+
+`AutoDetectOptions.format`
+
+***
+
 ### gcActive
 
 > **gcActive**: `boolean`
 
-Defined in: node\_modules/pixi.js/lib/rendering/renderers/shared/GCSystem.d.ts:50
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/rendering/renderers/shared/GCSystem.d.ts:50
 
 If set to true, this will enable the garbage collector.
 
@@ -502,7 +526,7 @@ true
 
 > **gcFrequency**: `number`
 
-Defined in: node\_modules/pixi.js/lib/rendering/renderers/shared/GCSystem.d.ts:60
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/rendering/renderers/shared/GCSystem.d.ts:60
 
 How frequently to run garbage collection in milliseconds.
 
@@ -522,7 +546,7 @@ How frequently to run garbage collection in milliseconds.
 
 > **gcMaxUnusedTime**: `number`
 
-Defined in: node\_modules/pixi.js/lib/rendering/renderers/shared/GCSystem.d.ts:55
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/rendering/renderers/shared/GCSystem.d.ts:55
 
 The maximum time in milliseconds a resource can be unused before being garbage collected.
 
@@ -542,7 +566,7 @@ The maximum time in milliseconds a resource can be unused before being garbage c
 
 > `optional` **gpu?**: `GPU`
 
-Defined in: node\_modules/pixi.js/lib/rendering/renderers/gpu/GpuDeviceSystem.d.ts:43
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/rendering/renderers/gpu/GpuDeviceSystem.d.ts:43
 
 Using shared device and adaptor from other engine
 
@@ -556,7 +580,7 @@ Using shared device and adaptor from other engine
 
 > `optional` **height?**: `number`
 
-Defined in: node\_modules/pixi.js/lib/rendering/renderers/shared/view/ViewSystem.d.ts:25
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/rendering/renderers/shared/view/ViewSystem.d.ts:26
 
 The height of the screen.
 
@@ -576,7 +600,7 @@ The height of the screen.
 
 > **hello**: `boolean`
 
-Defined in: node\_modules/pixi.js/lib/rendering/renderers/shared/startup/HelloSystem.d.ts:15
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/rendering/renderers/shared/startup/HelloSystem.d.ts:15
 
 Whether to log the version and type information of renderer to console.
 
@@ -596,7 +620,7 @@ false
 
 > `optional` **manageImports?**: `boolean`
 
-Defined in: node\_modules/pixi.js/lib/rendering/renderers/shared/system/SharedSystems.d.ts:74
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/rendering/renderers/shared/system/SharedSystems.d.ts:74
 
 #### Default
 
@@ -622,7 +646,7 @@ since 8.1.6
 
 > **multiView**: `boolean`
 
-Defined in: node\_modules/pixi.js/lib/rendering/renderers/gl/context/GlContextSystem.d.ts:60
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/rendering/renderers/gl/context/GlContextSystem.d.ts:60
 
 Whether to enable multi-view rendering. Set to true when rendering to multiple
 canvases on the dom.
@@ -643,7 +667,7 @@ false
 
 > `optional` **powerPreference?**: `GpuPowerPreference`
 
-Defined in: node\_modules/pixi.js/lib/rendering/renderers/gl/context/GlContextSystem.d.ts:37
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/rendering/renderers/gl/context/GlContextSystem.d.ts:37
 
 An optional hint indicating what configuration of GPU is suitable for the WebGL context,
 can be `'high-performance'` or `'low-power'`.
@@ -666,7 +690,7 @@ undefined
 
 > `optional` **preference?**: `RendererPreference` \| `RendererPreference`[]
 
-Defined in: node\_modules/pixi.js/lib/rendering/renderers/autoDetectRenderer.d.ts:26
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/rendering/renderers/autoDetectRenderer.d.ts:26
 
 The preferred renderer type(s).
 
@@ -686,7 +710,7 @@ The preferred renderer type(s).
 
 > `optional` **preferWebGLVersion?**: `1` \| `2`
 
-Defined in: node\_modules/pixi.js/lib/rendering/renderers/gl/context/GlContextSystem.d.ts:54
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/rendering/renderers/gl/context/GlContextSystem.d.ts:54
 
 The preferred WebGL version to use.
 
@@ -706,7 +730,7 @@ The preferred WebGL version to use.
 
 > **premultipliedAlpha**: `boolean`
 
-Defined in: node\_modules/pixi.js/lib/rendering/renderers/gl/context/GlContextSystem.d.ts:42
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/rendering/renderers/gl/context/GlContextSystem.d.ts:42
 
 Whether the compositor will assume the drawing buffer contains colors with premultiplied alpha.
 
@@ -726,7 +750,7 @@ true
 
 > **preserveDrawingBuffer**: `boolean`
 
-Defined in: node\_modules/pixi.js/lib/rendering/renderers/gl/context/GlContextSystem.d.ts:48
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/rendering/renderers/gl/context/GlContextSystem.d.ts:48
 
 Whether to enable drawing buffer preservation. If enabled, the drawing buffer will preserve
 its value until cleared or overwritten. Enable this if you need to call `toDataUrl` on the WebGL context.
@@ -747,7 +771,7 @@ false
 
 > **renderableGCActive**: `boolean`
 
-Defined in: node\_modules/pixi.js/lib/rendering/renderers/shared/texture/RenderableGCSystem.d.ts:20
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/rendering/renderers/shared/texture/RenderableGCSystem.d.ts:20
 
 If set to true, this will enable the garbage collector on the GPU.
 
@@ -767,7 +791,7 @@ true
 
 > **renderableGCFrequency**: `number`
 
-Defined in: node\_modules/pixi.js/lib/rendering/renderers/shared/texture/RenderableGCSystem.d.ts:30
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/rendering/renderers/shared/texture/RenderableGCSystem.d.ts:30
 
 Frames between two garbage collections.
 
@@ -787,7 +811,7 @@ Frames between two garbage collections.
 
 > **renderableGCMaxUnusedTime**: `number`
 
-Defined in: node\_modules/pixi.js/lib/rendering/renderers/shared/texture/RenderableGCSystem.d.ts:25
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/rendering/renderers/shared/texture/RenderableGCSystem.d.ts:25
 
 The maximum idle frames before a texture is destroyed by garbage collection.
 
@@ -807,7 +831,7 @@ The maximum idle frames before a texture is destroyed by garbage collection.
 
 > `optional` **resizeTo?**: `HTMLElement` \| `Window`
 
-Defined in: node\_modules/pixi.js/lib/app/ResizePlugin.d.ts:34
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/app/ResizePlugin.d.ts:34
 
 Element to automatically resize the renderer to.
 
@@ -840,7 +864,7 @@ null
 
 > `optional` **resolution?**: `number`
 
-Defined in: node\_modules/pixi.js/lib/rendering/renderers/shared/view/ViewSystem.d.ts:41
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/rendering/renderers/shared/view/ViewSystem.d.ts:42
 
 The resolution / device pixel ratio of the renderer.
 
@@ -854,7 +878,7 @@ The resolution / device pixel ratio of the renderer.
 
 > `optional` **roundPixels?**: `boolean`
 
-Defined in: node\_modules/pixi.js/lib/rendering/RenderingMixins.d.ts:16
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/rendering/RenderingMixins.d.ts:16
 
 #### Inherited from
 
@@ -862,11 +886,32 @@ Defined in: node\_modules/pixi.js/lib/rendering/RenderingMixins.d.ts:16
 
 ***
 
+### safariFontDelay
+
+> **safariFontDelay**: `number`
+
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/text-html/TextHTMLMixins.d.ts:22
+
+How long to wait in milliseconds before drawing an HTMLText in Safari when it uses a font family.
+Set it to 0 if every font is already loaded in the document.
+
+#### Default
+
+```ts
+100
+```
+
+#### Inherited from
+
+`AutoDetectOptions.safariFontDelay`
+
+***
+
 ### sharedTicker?
 
 > `optional` **sharedTicker?**: `boolean`
 
-Defined in: node\_modules/pixi.js/lib/app/TickerPlugin.d.ts:80
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/app/TickerPlugin.d.ts:80
 
 Controls whether to use the shared global ticker or create a new instance.
 
@@ -908,7 +953,7 @@ false
 
 > `optional` **skipExtensionImports?**: `boolean`
 
-Defined in: node\_modules/pixi.js/lib/rendering/renderers/shared/system/SharedSystems.d.ts:68
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/rendering/renderers/shared/system/SharedSystems.d.ts:68
 
 Whether to stop PixiJS from dynamically importing default extensions for the renderer.
 It is false by default, and means PixiJS will load all the default extensions, based
@@ -952,7 +997,7 @@ false
 
 > **textureGCActive**: `boolean`
 
-Defined in: node\_modules/pixi.js/lib/rendering/renderers/shared/texture/TextureGCSystem.d.ts:17
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/rendering/renderers/shared/texture/TextureGCSystem.d.ts:17
 
 If set to true, this will enable the garbage collector on the GPU.
 
@@ -976,7 +1021,7 @@ since 8.15.0
 
 > **textureGCAMaxIdle**: `number`
 
-Defined in: node\_modules/pixi.js/lib/rendering/renderers/shared/texture/TextureGCSystem.d.ts:22
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/rendering/renderers/shared/texture/TextureGCSystem.d.ts:22
 
 #### Deprecated
 
@@ -996,7 +1041,7 @@ since 8.3.0
 
 > **textureGCCheckCountMax**: `number`
 
-Defined in: node\_modules/pixi.js/lib/rendering/renderers/shared/texture/TextureGCSystem.d.ts:34
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/rendering/renderers/shared/texture/TextureGCSystem.d.ts:34
 
 Frames between two garbage collections.
 
@@ -1020,7 +1065,7 @@ since 8.15.0
 
 > **textureGCMaxIdle**: `number`
 
-Defined in: node\_modules/pixi.js/lib/rendering/renderers/shared/texture/TextureGCSystem.d.ts:28
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/rendering/renderers/shared/texture/TextureGCSystem.d.ts:28
 
 The maximum idle frames before a texture is destroyed by garbage collection.
 
@@ -1044,7 +1089,7 @@ since 8.15.0
 
 > `optional` **transient?**: `boolean`
 
-Defined in: node\_modules/pixi.js/lib/rendering/renderers/shared/view/ViewSystem.d.ts:54
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/rendering/renderers/shared/view/ViewSystem.d.ts:55
 
 WebGPU only, with `antialias`. WebGL ignores it. Discards the canvas's multisample buffers at the end of each pass
 instead of writing them to memory: depth/stencil, and colour on GPUs that aren't tile-based (tile-based GPUs
@@ -1068,7 +1113,7 @@ false
 
 > `optional` **useBackBuffer?**: `boolean`
 
-Defined in: node\_modules/pixi.js/lib/rendering/renderers/gl/GlBackBufferSystem.d.ts:17
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/rendering/renderers/gl/GlBackBufferSystem.d.ts:17
 
 if true will use the back buffer where required
 
@@ -1088,7 +1133,7 @@ false
 
 > `optional` **view?**: `ICanvas`
 
-Defined in: node\_modules/pixi.js/lib/rendering/renderers/shared/view/ViewSystem.d.ts:32
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/rendering/renderers/shared/view/ViewSystem.d.ts:33
 
 Alias for `canvas`.
 
@@ -1106,7 +1151,7 @@ since 8.0.0
 
 > `optional` **webgl?**: `Partial`\<`WebGLOptions`\>
 
-Defined in: node\_modules/pixi.js/lib/rendering/renderers/autoDetectRenderer.d.ts:30
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/rendering/renderers/autoDetectRenderer.d.ts:30
 
 Optional WebGLOptions to pass only to the WebGL renderer
 
@@ -1120,7 +1165,7 @@ Optional WebGLOptions to pass only to the WebGL renderer
 
 > `optional` **webgpu?**: `Partial`\<`WebGPUOptions`\>
 
-Defined in: node\_modules/pixi.js/lib/rendering/renderers/autoDetectRenderer.d.ts:28
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/rendering/renderers/autoDetectRenderer.d.ts:28
 
 Optional WebGPUOptions to pass only to WebGPU renderer.
 
@@ -1134,7 +1179,7 @@ Optional WebGPUOptions to pass only to WebGPU renderer.
 
 > `optional` **width?**: `number`
 
-Defined in: node\_modules/pixi.js/lib/rendering/renderers/shared/view/ViewSystem.d.ts:20
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/rendering/renderers/shared/view/ViewSystem.d.ts:21
 
 The width of the screen.
 

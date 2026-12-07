@@ -8,15 +8,18 @@
 
 > **setupPixivnViteData**(): `Promise`\<`void`\>
 
-Defined in: [src/vite-listener/plugins.ts:86](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/vite-listener/plugins.ts#L86)
+Defined in: [src/vite-listener/plugins.ts:70](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/vite-listener/plugins.ts#L70)
 
 Initializes Pixi VN development tools by syncing game state with the Vite dev server.
-Sends assets manifest and canvas options.
+Sends the canvas options (the canvas size), if the canvas is initialized.
+
+The assets manifest, characters and labels are not sent: the Vite plugin reads them from its
+`assetsManifest`, `characters`, `labels` and `content` options.
 
 **Note:** This function only operates in Vite development mode and is a no-op in production.
 
-**Call this function:** After RegisteredCharacters and RegisteredLabels are populated,
-typically in your client-side initialization code.
+**Call this function:** After the canvas is initialized, typically in your client-side
+initialization code.
 
 ## Returns
 

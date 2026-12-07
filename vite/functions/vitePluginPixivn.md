@@ -8,7 +8,7 @@
 
 > **vitePluginPixivn**(`options?`): `Plugin`
 
-Defined in: [src/vite/plugins.ts:420](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/vite/plugins.ts#L420)
+Defined in: [src/vite/plugins.ts:417](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/vite/plugins.ts#L417)
 
 Creates a Vite plugin for Pixi'VN integration.
 
@@ -69,17 +69,15 @@ them through SSR-loaded modules:
 
 **Dev-server HTTP endpoints**
 
-- `GET  /__pixi-vn/characters` — retrieve registered characters
-- `POST /__pixi-vn/characters` — *(deprecated)* update from client; use the `characters` option instead
-- `GET  /__pixi-vn/labels` — retrieve narration labels
-- `POST /__pixi-vn/labels` — *(deprecated)* update from client; use the `labels` / `content` option instead
-- `GET  /__pixi-vn/assets/manifest` — retrieve PIXI assets manifest (immediately available
-  when the `assetsManifest` option is set or `api.setAssetsManifest` has been called; otherwise
-  404 until a client `POST`)
-- `POST /__pixi-vn/assets/manifest` — *(deprecated)* update from client; use the
-  `assetsManifest` option instead
+- `GET  /__pixi-vn/characters` — retrieve registered characters (from the `characters` / `content` option)
+- `GET  /__pixi-vn/labels` — retrieve narration labels (from the `labels` / `content` option)
+- `GET  /__pixi-vn/assets/manifest` — retrieve PIXI assets manifest (available once the
+  `assetsManifest` option is set or `api.setAssetsManifest` has been called; otherwise 404)
 - `GET  /__pixi-vn/canvas-options` — retrieve canvas rendering options
 - `POST /__pixi-vn/canvas-options` — update canvas options from client
+
+The characters, labels and assets manifest endpoints are read-only: a `POST` to them answers
+`405 Method Not Allowed`.
 
 **Plugin API** (consumed by `vitePluginInk`):
 - `api.contentLoaded` — `Promise<void>` that resolves once all content modules have finished

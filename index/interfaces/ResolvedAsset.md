@@ -6,7 +6,7 @@
 
 # Interface: ResolvedAsset\<T\>
 
-Defined in: node\_modules/pixi.js/lib/assets/types.d.ts:56
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/assets/types.d.ts:56
 
 A fully resolved asset, with all the information needed to load it.
 This represents an asset that has been processed by the resolver and is ready to be loaded.
@@ -51,7 +51,7 @@ const asset: ResolvedAsset = {
 
 > `optional` **alias?**: `string`[]
 
-Defined in: node\_modules/pixi.js/lib/assets/types.d.ts:58
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/assets/types.d.ts:58
 
 Array of alternative names for this asset. Used for looking up the same asset by different keys.
 
@@ -61,7 +61,7 @@ Array of alternative names for this asset. Used for looking up the same asset by
 
 > `optional` **data?**: `T`
 
-Defined in: node\_modules/pixi.js/lib/assets/types.d.ts:65
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/assets/types.d.ts:65
 
 Optional data passed to the asset loader.
 Can include texture settings, parser options, or other asset-specific data.
@@ -72,7 +72,7 @@ Can include texture settings, parser options, or other asset-specific data.
 
 > `optional` **format?**: `string`
 
-Defined in: node\_modules/pixi.js/lib/assets/types.d.ts:67
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/assets/types.d.ts:67
 
 File format of the asset, usually the file extension. Used to determine which loader parser to use.
 
@@ -82,7 +82,7 @@ File format of the asset, usually the file extension. Used to determine which lo
 
 > `optional` **loadParser?**: [`LoadParserName`](../type-aliases/LoadParserName.md)
 
-Defined in: node\_modules/pixi.js/lib/assets/types.d.ts:71
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/assets/types.d.ts:71
 
 #### Deprecated
 
@@ -94,7 +94,7 @@ Use `parser` instead.
 
 > `optional` **parser?**: `AssetParser`
 
-Defined in: node\_modules/pixi.js/lib/assets/types.d.ts:73
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/assets/types.d.ts:73
 
 Override to specify which parser should load this asset. Useful when file extensions don't match the content type.
 
@@ -104,7 +104,7 @@ Override to specify which parser should load this asset. Useful when file extens
 
 > `optional` **progressSize?**: `number`
 
-Defined in: node\_modules/pixi.js/lib/assets/types.d.ts:79
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/assets/types.d.ts:79
 
 The amount of progress an asset will contribute to the onProgress event when loading.
 This can be any arbitrary value but typically represents the file size.
@@ -121,6 +121,6 @@ This can be any arbitrary value but typically represents the file size.
 
 > `optional` **src?**: `string`
 
-Defined in: node\_modules/pixi.js/lib/assets/types.d.ts:60
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/assets/types.d.ts:60
 
 The URL or relative path to the asset. This is the final, resolved path that will be used for loading.

@@ -6,7 +6,7 @@
 
 # Interface: NoiseDissolveInOutProps
 
-Defined in: [src/canvas/interfaces/transition-props.ts:314](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/interfaces/transition-props.ts#L314)
+Defined in: [src/canvas/interfaces/transition-props.ts:314](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/interfaces/transition-props.ts#L314)
 
 Shared options for the filter-based reveal/conceal transitions ([GlitchInOutProps](GlitchInOutProps.md),
 [TwistInOutProps](TwistInOutProps.md), [WarpInOutProps](WarpInOutProps.md), [RippleInOutProps](RippleInOutProps.md),
@@ -22,7 +22,7 @@ NoiseDissolveInOutProps, [PinchInOutProps](PinchInOutProps.md)).
 
 > `optional` **aliasToRemoveAfter?**: `string` \| `string`[]
 
-Defined in: [src/tickers/types/CommonTickerProps.ts:6](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/tickers/types/CommonTickerProps.ts#L6)
+Defined in: [src/tickers/types/CommonTickerProps.ts:6](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/tickers/types/CommonTickerProps.ts#L6)
 
 An array of strings containing the aliases of the canvas components to remove after the animation completes.
 
@@ -38,11 +38,23 @@ An array of strings containing the aliases of the canvas components to remove af
 
 ***
 
+### alternate?
+
+> `optional` **alternate?**: `boolean`
+
+Defined in: node\_modules/.bun/animejs@5.0.0/node\_modules/animejs/dist/modules/types/index.d.ts:128
+
+#### Inherited from
+
+[`FilterFadeTransitionProps`](FilterFadeTransitionProps.md).[`alternate`](FilterFadeTransitionProps.md#alternate)
+
+***
+
 ### animateOldComponentOut?
 
 > `optional` **animateOldComponentOut?**: `boolean`
 
-Defined in: [src/canvas/interfaces/transition-props.ts:25](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/interfaces/transition-props.ts#L25)
+Defined in: [src/canvas/interfaces/transition-props.ts:25](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/interfaces/transition-props.ts#L25)
 
 If true, the component being replaced leaves with the matching out animation (`moveOut`, `wipeOut`,
 ...), started at the same time as the in animation. If false, it stays untouched under the new
@@ -59,7 +71,15 @@ The default depends on the transition: `false` for `moveIn`/`zoomIn`, `true` for
 
 > `optional` **autoplay?**: `boolean`
 
-Defined in: node\_modules/motion-dom/dist/index.d.ts:2212
+Defined in: [src/animejs/interfaces/AnimationOptions.ts:28](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/animejs/interfaces/AnimationOptions.ts#L28)
+
+If `false`, the animation is created paused and starts only when it is played.
+
+#### Default
+
+```ts
+true
+```
 
 #### Inherited from
 
@@ -67,63 +87,11 @@ Defined in: node\_modules/motion-dom/dist/index.d.ts:2212
 
 ***
 
-### bounce?
-
-> `optional` **bounce?**: `number`
-
-Defined in: node\_modules/motion-dom/dist/index.d.ts:2035
-
-`bounce` determines the "bounciness" of a spring animation.
-
-`0` is no bounce, and `1` is extremely bouncy.
-
-If `duration` is set, this defaults to `0.25`.
-
-Note: `bounce` and `duration` will be overridden if `stiffness`, `damping` or `mass` are set.
-
-#### Inherited from
-
-[`FilterFadeTransitionProps`](FilterFadeTransitionProps.md).[`bounce`](FilterFadeTransitionProps.md#bounce)
-
-***
-
-### bounceDamping?
-
-> `optional` **bounceDamping?**: `number`
-
-Defined in: node\_modules/motion-dom/dist/index.d.ts:2109
-
-If `min` or `max` is set, this affects the damping of the bounce spring.
-If set to `0`, spring will oscillate indefinitely. Set to `10` by
-default.
-
-#### Inherited from
-
-[`FilterFadeTransitionProps`](FilterFadeTransitionProps.md).[`bounceDamping`](FilterFadeTransitionProps.md#bouncedamping)
-
-***
-
-### bounceStiffness?
-
-> `optional` **bounceStiffness?**: `number`
-
-Defined in: node\_modules/motion-dom/dist/index.d.ts:2101
-
-If `min` or `max` is set, this affects the stiffness of the bounce
-spring. Higher values will create more sudden movement. Set to `500` by
-default.
-
-#### Inherited from
-
-[`FilterFadeTransitionProps`](FilterFadeTransitionProps.md).[`bounceStiffness`](FilterFadeTransitionProps.md#bouncestiffness)
-
-***
-
 ### completeOnContinue?
 
 > `optional` **completeOnContinue?**: `boolean`
 
-Defined in: [src/canvas/interfaces/transition-props.ts:11](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/interfaces/transition-props.ts#L11)
+Defined in: [src/canvas/interfaces/transition-props.ts:11](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/interfaces/transition-props.ts#L11)
 
 If true, the transition will be completed before the next step.
 For example, if the transition is a dissolve transition, the "alpha" of the texture will be 1 before the next step.
@@ -140,34 +108,13 @@ true
 
 ***
 
-### damping?
-
-> `optional` **damping?**: `number`
-
-Defined in: node\_modules/motion-dom/dist/index.d.ts:2055
-
-Strength of opposing force. If set to 0, spring will oscillate
-indefinitely. Set to `10` by default.
-
-#### Default
-
-```ts
-10
-
-@public
-```
-
-#### Inherited from
-
-[`FilterFadeTransitionProps`](FilterFadeTransitionProps.md).[`damping`](FilterFadeTransitionProps.md#damping)
-
-***
-
 ### delay?
 
-> `optional` **delay?**: `number` \| `DynamicOption`\<`number`\>
+> `optional` **delay?**: `number`
 
-Defined in: node\_modules/motion-dom/dist/index.d.ts:2343
+Defined in: [src/animejs/interfaces/AnimationOptions.ts:24](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/animejs/interfaces/AnimationOptions.ts#L24)
+
+Delay before the animation starts, in seconds.
 
 #### Inherited from
 
@@ -175,42 +122,13 @@ Defined in: node\_modules/motion-dom/dist/index.d.ts:2343
 
 ***
 
-### delayChildren?
-
-> `optional` **delayChildren?**: `number` \| `DynamicOption`\<`number`\>
-
-Defined in: node\_modules/motion-dom/dist/index.d.ts:2151
-
-When using variants, children animations will start after this duration
-(in seconds). You can add the `transition` property to both the `motion.div` and the
-`variant` directly. Adding it to the `variant` generally offers more flexibility,
-as it allows you to customize the delay per visual state.
-
-#### Inherited from
-
-[`FilterFadeTransitionProps`](FilterFadeTransitionProps.md).[`delayChildren`](FilterFadeTransitionProps.md#delaychildren)
-
-***
-
-### driver?
-
-> `optional` **driver?**: `Driver`
-
-Defined in: node\_modules/motion-dom/dist/index.d.ts:2197
-
-#### Inherited from
-
-[`FilterFadeTransitionProps`](FilterFadeTransitionProps.md).[`driver`](FilterFadeTransitionProps.md#driver)
-
-***
-
 ### duration?
 
 > `optional` **duration?**: `number`
 
-Defined in: node\_modules/motion-dom/dist/index.d.ts:2211
+Defined in: [src/animejs/interfaces/AnimationOptions.ts:22](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/animejs/interfaces/AnimationOptions.ts#L22)
 
-The duration of the tween animation. Set to `0.3` by default, 0r `0.8` if animating a series of keyframes.
+Duration of one iteration, in seconds.
 
 #### Inherited from
 
@@ -220,9 +138,13 @@ The duration of the tween animation. Set to `0.3` by default, 0r `0.8` if animat
 
 ### ease?
 
-> `optional` **ease?**: `Easing` \| `Easing`[]
+> `optional` **ease?**: `string` & `object` \| `EaseStringParamNames` \| \[`number`, `number`, `number`, `number`\]
 
-Defined in: node\_modules/motion-dom/dist/index.d.ts:2182
+Defined in: [src/animejs/interfaces/AnimationOptions.ts:34](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/animejs/interfaces/AnimationOptions.ts#L34)
+
+The name of an [Anime.js ease](https://animejs.com/documentation/easings) (`"linear"`, `"outQuad"`,
+`"inOutSine"`, `"out(3)"`, `"outBack(2)"`, ...), or the four control points of a cubic Bézier curve
+(`[0.7, 0.1, 0.5, 0.9]`). An unknown name is treated as `"linear"` by Anime.js.
 
 #### Inherited from
 
@@ -234,7 +156,7 @@ Defined in: node\_modules/motion-dom/dist/index.d.ts:2182
 
 > `optional` **edge?**: `"hard"` \| `"soft"`
 
-Defined in: [src/canvas/interfaces/transition-props.ts:320](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/interfaces/transition-props.ts#L320)
+Defined in: [src/canvas/interfaces/transition-props.ts:320](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/interfaces/transition-props.ts#L320)
 
 `"hard"`: the component appears/disappears in crisp noise-shaped blotches. `"soft"`: a cloudy,
 gradual dissolve.
@@ -247,26 +169,11 @@ gradual dissolve.
 
 ***
 
-### elapsed?
-
-> `optional` **elapsed?**: `number`
-
-Defined in: node\_modules/motion-dom/dist/index.d.ts:2196
-
-The duration of time already elapsed in the animation. Set to `0` by
-default.
-
-#### Inherited from
-
-[`FilterFadeTransitionProps`](FilterFadeTransitionProps.md).[`elapsed`](FilterFadeTransitionProps.md#elapsed)
-
-***
-
 ### fadeComponent?
 
 > `optional` **fadeComponent?**: `boolean`
 
-Defined in: [src/canvas/interfaces/transition-props.ts:235](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/interfaces/transition-props.ts#L235)
+Defined in: [src/canvas/interfaces/transition-props.ts:235](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/interfaces/transition-props.ts#L235)
 
 Whether the component itself also fades in (`xIn`) or out (`xOut`) alongside the filter effect,
 at a quarter of the effect's own duration, mirrored to the start of `xIn` or the end of `xOut`
@@ -278,117 +185,65 @@ at a quarter of the effect's own duration, mirrored to the start of `xIn` or the
 
 ***
 
-### from?
+### frameRate?
 
-> `optional` **from?**: `any`
+> `optional` **frameRate?**: `number`
 
-Defined in: node\_modules/motion-dom/dist/index.d.ts:2214
+Defined in: node\_modules/.bun/animejs@5.0.0/node\_modules/animejs/dist/modules/types/index.d.ts:131
 
 #### Inherited from
 
-[`FilterFadeTransitionProps`](FilterFadeTransitionProps.md).[`from`](FilterFadeTransitionProps.md#from)
+[`FilterFadeTransitionProps`](FilterFadeTransitionProps.md).[`frameRate`](FilterFadeTransitionProps.md#framerate)
 
 ***
 
-### inherit?
+### id?
 
-> `optional` **inherit?**: `boolean`
+> `optional` **id?**: `string` \| `number`
 
-Defined in: node\_modules/motion-dom/dist/index.d.ts:2221
-
-If true, this transition will shallow-merge with its parent transition
-instead of replacing it. Inner keys win.
+Defined in: node\_modules/.bun/animejs@5.0.0/node\_modules/animejs/dist/modules/types/index.d.ts:123
 
 #### Inherited from
 
-[`FilterFadeTransitionProps`](FilterFadeTransitionProps.md).[`inherit`](FilterFadeTransitionProps.md#inherit)
+[`FilterFadeTransitionProps`](FilterFadeTransitionProps.md).[`id`](FilterFadeTransitionProps.md#id)
 
 ***
 
-### isSync?
+### loop?
 
-> `optional` **isSync?**: `boolean`
+> `optional` **loop?**: `number` \| `boolean`
 
-Defined in: node\_modules/motion-dom/dist/index.d.ts:1955
+Defined in: node\_modules/.bun/animejs@5.0.0/node\_modules/animejs/dist/modules/types/index.d.ts:129
 
 #### Inherited from
 
-[`FilterFadeTransitionProps`](FilterFadeTransitionProps.md).[`isSync`](FilterFadeTransitionProps.md#issync)
+[`FilterFadeTransitionProps`](FilterFadeTransitionProps.md).[`loop`](FilterFadeTransitionProps.md#loop)
 
 ***
 
-### mass?
+### loopDelay?
 
-> `optional` **mass?**: `number`
+> `optional` **loopDelay?**: `number`
 
-Defined in: node\_modules/motion-dom/dist/index.d.ts:2064
+Defined in: [src/animejs/interfaces/AnimationOptions.ts:26](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/animejs/interfaces/AnimationOptions.ts#L26)
 
-Mass of the moving object. Higher values will result in more lethargic
-movement. Set to `1` by default.
-
-#### Default
-
-```ts
-1
-
-@public
-```
+Pause between two iterations of a loop, in seconds.
 
 #### Inherited from
 
-[`FilterFadeTransitionProps`](FilterFadeTransitionProps.md).[`mass`](FilterFadeTransitionProps.md#mass)
+[`FilterFadeTransitionProps`](FilterFadeTransitionProps.md).[`loopDelay`](FilterFadeTransitionProps.md#loopdelay)
 
 ***
 
-### max?
+### muted?
 
-> `optional` **max?**: `number`
+> `optional` **muted?**: `boolean`
 
-Defined in: node\_modules/motion-dom/dist/index.d.ts:2121
-
-Maximum constraint. If set, the value will "bump" against this value (or immediately snap to it, if the initial animation value exceeds this value).
+Defined in: node\_modules/.bun/animejs@5.0.0/node\_modules/animejs/dist/modules/types/index.d.ts:122
 
 #### Inherited from
 
-[`FilterFadeTransitionProps`](FilterFadeTransitionProps.md).[`max`](FilterFadeTransitionProps.md#max)
-
-***
-
-### min?
-
-> `optional` **min?**: `number`
-
-Defined in: node\_modules/motion-dom/dist/index.d.ts:2115
-
-Minimum constraint. If set, the value will "bump" against this value (or immediately spring to it if the animation starts as less than this value).
-
-#### Inherited from
-
-[`FilterFadeTransitionProps`](FilterFadeTransitionProps.md).[`min`](FilterFadeTransitionProps.md#min)
-
-***
-
-### modifyTarget?
-
-> `optional` **modifyTarget?**: (`v`) => `number`
-
-Defined in: node\_modules/motion-dom/dist/index.d.ts:2091
-
-A function that receives the automatically-calculated target and returns a new one. Useful for snapping the target to a grid.
-
-#### Parameters
-
-##### v
-
-`number`
-
-#### Returns
-
-`number`
-
-#### Inherited from
-
-[`FilterFadeTransitionProps`](FilterFadeTransitionProps.md).[`modifyTarget`](FilterFadeTransitionProps.md#modifytarget)
+[`FilterFadeTransitionProps`](FilterFadeTransitionProps.md).[`muted`](FilterFadeTransitionProps.md#muted)
 
 ***
 
@@ -396,7 +251,7 @@ A function that receives the automatically-calculated target and returns a new o
 
 > `optional` **noiseScale?**: `number`
 
-Defined in: [src/canvas/interfaces/transition-props.ts:325](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/interfaces/transition-props.ts#L325)
+Defined in: [src/canvas/interfaces/transition-props.ts:325](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/interfaces/transition-props.ts#L325)
 
 The scale of the noise pattern - higher values give smaller, more numerous blotches.
 
@@ -408,136 +263,39 @@ The scale of the noise pattern - higher values give smaller, more numerous blotc
 
 ***
 
-### path?
+### playbackRate?
 
-> `optional` **path?**: `MotionPath` \| `MotionPath` & `ValueTransition`
+> `optional` **playbackRate?**: `number`
 
-Defined in: node\_modules/motion-dom/dist/index.d.ts:2240
-
-The path the element travels between its old and new x/y positions.
-Slot in a path factory (e.g. `arc()`) to swap the default
-straight-line interpolation for something curved.
-
-Can be used in keyframe animations (`transition.path`) and layout
-animations (`transition.layout.path`), including with `useAnimate`.
+Defined in: node\_modules/.bun/animejs@5.0.0/node\_modules/animejs/dist/modules/types/index.d.ts:132
 
 #### Inherited from
 
-[`FilterFadeTransitionProps`](FilterFadeTransitionProps.md).[`path`](FilterFadeTransitionProps.md#path)
+[`FilterFadeTransitionProps`](FilterFadeTransitionProps.md).[`playbackRate`](FilterFadeTransitionProps.md#playbackrate)
 
 ***
 
-### power?
+### priority?
 
-> `optional` **power?**: `number`
+> `optional` **priority?**: `number`
 
-Defined in: node\_modules/motion-dom/dist/index.d.ts:2078
-
-A higher power value equals a further target. Set to `0.8` by default.
+Defined in: node\_modules/.bun/animejs@5.0.0/node\_modules/animejs/dist/modules/types/index.d.ts:133
 
 #### Inherited from
 
-[`FilterFadeTransitionProps`](FilterFadeTransitionProps.md).[`power`](FilterFadeTransitionProps.md#power)
+[`FilterFadeTransitionProps`](FilterFadeTransitionProps.md).[`priority`](FilterFadeTransitionProps.md#priority)
 
 ***
 
-### reduceMotion?
+### reversed?
 
-> `optional` **reduceMotion?**: `boolean`
+> `optional` **reversed?**: `boolean`
 
-Defined in: node\_modules/motion-dom/dist/index.d.ts:2353
-
-Whether to reduce motion for transform/layout animations.
-
-- `true`: Skip transform/layout animations (instant transition)
-- `false`: Always animate transforms/layout
-- `undefined`: Use device preference (default behavior)
+Defined in: node\_modules/.bun/animejs@5.0.0/node\_modules/animejs/dist/modules/types/index.d.ts:127
 
 #### Inherited from
 
-[`FilterFadeTransitionProps`](FilterFadeTransitionProps.md).[`reduceMotion`](FilterFadeTransitionProps.md#reducemotion)
-
-***
-
-### repeat?
-
-> `optional` **repeat?**: `number`
-
-Defined in: node\_modules/motion-dom/dist/index.d.ts:1966
-
-The number of times to repeat the transition. Set to `Infinity` for perpetual repeating.
-
-Without setting `repeatType`, this will loop the animation.
-
-#### Inherited from
-
-[`FilterFadeTransitionProps`](FilterFadeTransitionProps.md).[`repeat`](FilterFadeTransitionProps.md#repeat)
-
-***
-
-### repeatDelay?
-
-> `optional` **repeatDelay?**: `number`
-
-Defined in: node\_modules/motion-dom/dist/index.d.ts:1985
-
-When repeating an animation, `repeatDelay` will set the
-duration of the time to wait, in seconds, between each repetition.
-
-#### Inherited from
-
-[`FilterFadeTransitionProps`](FilterFadeTransitionProps.md).[`repeatDelay`](FilterFadeTransitionProps.md#repeatdelay)
-
-***
-
-### repeatType?
-
-> `optional` **repeatType?**: `RepeatType`
-
-Defined in: node\_modules/motion-dom/dist/index.d.ts:1978
-
-How to repeat the animation. This can be either:
-
-"loop": Repeats the animation from the start
-
-"reverse": Alternates between forward and backwards playback
-
-"mirror": Switches `from` and `to` alternately
-
-#### Inherited from
-
-[`FilterFadeTransitionProps`](FilterFadeTransitionProps.md).[`repeatType`](FilterFadeTransitionProps.md#repeattype)
-
-***
-
-### restDelta?
-
-> `optional` **restDelta?**: `number`
-
-Defined in: node\_modules/motion-dom/dist/index.d.ts:2003
-
-End animation if distance is below this value and speed is below
-`restSpeed`. When animation ends, spring gets "snapped" to. Set to
-`0.01` by default.
-
-#### Inherited from
-
-[`FilterFadeTransitionProps`](FilterFadeTransitionProps.md).[`restDelta`](FilterFadeTransitionProps.md#restdelta)
-
-***
-
-### restSpeed?
-
-> `optional` **restSpeed?**: `number`
-
-Defined in: node\_modules/motion-dom/dist/index.d.ts:1995
-
-End animation if absolute speed (in units per second) drops below this
-value and delta is smaller than `restDelta`. Set to `0.01` by default.
-
-#### Inherited from
-
-[`FilterFadeTransitionProps`](FilterFadeTransitionProps.md).[`restSpeed`](FilterFadeTransitionProps.md#restspeed)
+[`FilterFadeTransitionProps`](FilterFadeTransitionProps.md).[`reversed`](FilterFadeTransitionProps.md#reversed)
 
 ***
 
@@ -545,106 +303,24 @@ value and delta is smaller than `restDelta`. Set to `0.01` by default.
 
 > `optional` **seed?**: `number`
 
-Defined in: [src/canvas/interfaces/transition-props.ts:329](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/canvas/interfaces/transition-props.ts#L329)
+Defined in: [src/canvas/interfaces/transition-props.ts:329](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/interfaces/transition-props.ts#L329)
 
 Picks the noise pattern. Random by default, so every dissolve looks different.
 
 ***
 
-### skipAnimations?
+### spring?
 
-> `optional` **skipAnimations?**: `boolean`
+> `optional` **spring?**: `SpringParams`
 
-Defined in: node\_modules/motion-dom/dist/index.d.ts:2229
+Defined in: [src/animejs/interfaces/AnimationOptions.ts:39](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/animejs/interfaces/AnimationOptions.ts#L39)
 
-If true, the animation skips straight to its final value instead of
-tweening. Used by `MotionConfig`'s `skipAnimations` to opt entire
-subtrees out of animation (e.g. for E2E screenshot stability).
-
-#### Inherited from
-
-[`FilterFadeTransitionProps`](FilterFadeTransitionProps.md).[`skipAnimations`](FilterFadeTransitionProps.md#skipanimations)
-
-***
-
-### ~~staggerChildren?~~
-
-> `optional` **staggerChildren?**: `number`
-
-Defined in: node\_modules/motion-dom/dist/index.d.ts:2164
-
-When using variants, animations of child components can be staggered by this
-duration (in seconds).
-
-For instance, if `staggerChildren` is `0.01`, the first child will be
-delayed by `0` seconds, the second by `0.01`, the third by `0.02` and so
-on.
-
-The calculated stagger delay will be added to `delayChildren`.
-
-#### Deprecated
-
-- Use `delayChildren: stagger(interval)` instead.
+Uses an Anime.js spring as ease (overrides [ease](#ease)). The animation lasts as long as the spring takes to
+settle. Its `duration` (the perceived duration) is in seconds too.
 
 #### Inherited from
 
-[`FilterFadeTransitionProps`](FilterFadeTransitionProps.md).[`staggerChildren`](FilterFadeTransitionProps.md#staggerchildren)
-
-***
-
-### ~~staggerDirection?~~
-
-> `optional` **staggerDirection?**: `number`
-
-Defined in: node\_modules/motion-dom/dist/index.d.ts:2173
-
-The direction in which to stagger children.
-
-A value of `1` staggers from the first to the last while `-1`
-staggers from the last to the first.
-
-#### Deprecated
-
-- Use `delayChildren: stagger(interval, { from: "last" })` instead.
-
-#### Inherited from
-
-[`FilterFadeTransitionProps`](FilterFadeTransitionProps.md).[`staggerDirection`](FilterFadeTransitionProps.md#staggerdirection)
-
-***
-
-### startTime?
-
-> `optional` **startTime?**: `number`
-
-Defined in: node\_modules/motion-dom/dist/index.d.ts:2213
-
-#### Inherited from
-
-[`FilterFadeTransitionProps`](FilterFadeTransitionProps.md).[`startTime`](FilterFadeTransitionProps.md#starttime)
-
-***
-
-### stiffness?
-
-> `optional` **stiffness?**: `number`
-
-Defined in: node\_modules/motion-dom/dist/index.d.ts:2046
-
-Stiffness of the spring. Higher values will create more sudden movement.
-Set to `100` by default.
-
-#### Default
-
-```ts
-100
-
-@public
-```
-
-#### Inherited from
-
-[`FilterFadeTransitionProps`](FilterFadeTransitionProps.md).[`stiffness`](FilterFadeTransitionProps.md#stiffness)
+[`FilterFadeTransitionProps`](FilterFadeTransitionProps.md).[`spring`](FilterFadeTransitionProps.md#spring)
 
 ***
 
@@ -652,7 +328,7 @@ Set to `100` by default.
 
 > `optional` **tickerAliasToResume?**: `string` \| `string`[]
 
-Defined in: [src/tickers/types/CommonTickerProps.ts:16](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/tickers/types/CommonTickerProps.ts#L16)
+Defined in: [src/tickers/types/CommonTickerProps.ts:16](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/tickers/types/CommonTickerProps.ts#L16)
 
 If you want to resume tickers that were previously paused, provide the aliases of the canvas components whose tickers should be resumed.
 
@@ -672,7 +348,7 @@ If you want to resume tickers that were previously paused, provide the aliases o
 
 > `optional` **tickerIdToResume?**: `string` \| `string`[]
 
-Defined in: [src/tickers/types/CommonTickerProps.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/tickers/types/CommonTickerProps.ts#L21)
+Defined in: [src/tickers/types/CommonTickerProps.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/tickers/types/CommonTickerProps.ts#L21)
 
 A string containing the ticker ID to resume after the animation completes.
 
@@ -685,102 +361,3 @@ A string containing the ticker ID to resume after the animation completes.
 #### Inherited from
 
 `FilterFadeTransitionProps.tickerIdToResume`
-
-***
-
-### timeConstant?
-
-> `optional` **timeConstant?**: `number`
-
-Defined in: node\_modules/motion-dom/dist/index.d.ts:2085
-
-Adjusting the time constant will change the duration of the
-deceleration, thereby affecting its feel. Set to `700` by default.
-
-#### Inherited from
-
-[`FilterFadeTransitionProps`](FilterFadeTransitionProps.md).[`timeConstant`](FilterFadeTransitionProps.md#timeconstant)
-
-***
-
-### times?
-
-> `optional` **times?**: `number`[]
-
-Defined in: node\_modules/motion-dom/dist/index.d.ts:2183
-
-#### Inherited from
-
-[`FilterFadeTransitionProps`](FilterFadeTransitionProps.md).[`times`](FilterFadeTransitionProps.md#times)
-
-***
-
-### type?
-
-> `optional` **type?**: `AnimationGeneratorType`
-
-Defined in: node\_modules/motion-dom/dist/index.d.ts:2205
-
-Type of animation to use.
-
-- "tween": Duration-based animation with ease curve
-- "spring": Physics or duration-based spring animation
-- false: Use an instant animation
-
-#### Inherited from
-
-[`FilterFadeTransitionProps`](FilterFadeTransitionProps.md).[`type`](FilterFadeTransitionProps.md#type)
-
-***
-
-### velocity?
-
-> `optional` **velocity?**: `number`
-
-Defined in: node\_modules/motion-dom/dist/index.d.ts:1988
-
-#### Inherited from
-
-[`FilterFadeTransitionProps`](FilterFadeTransitionProps.md).[`velocity`](FilterFadeTransitionProps.md#velocity)
-
-***
-
-### visualDuration?
-
-> `optional` **visualDuration?**: `number`
-
-Defined in: node\_modules/motion-dom/dist/index.d.ts:2023
-
-If visualDuration is set, this will override duration.
-
-The visual duration is a time, set in seconds, that the animation will take to visually appear to reach its target.
-
-In other words, the bulk of the transition will occur before this time, and the "bouncy bit" will mostly happen after.
-
-This makes it easier to edit a spring, as well as visually coordinate it with other time-based animations.
-
-#### Inherited from
-
-[`FilterFadeTransitionProps`](FilterFadeTransitionProps.md).[`visualDuration`](FilterFadeTransitionProps.md#visualduration)
-
-***
-
-### when?
-
-> `optional` **when?**: `string` \| `false`
-
-Defined in: node\_modules/motion-dom/dist/index.d.ts:2142
-
-Describes the relationship between the transition and its children. Set
-to `false` by default.
-
-#### Remarks
-
-When using variants, the transition can be scheduled in relation to its
-children with either `"beforeChildren"` to finish this transition before
-starting children transitions, `"afterChildren"` to finish children
-transitions before starting this transition.
-
-#### Inherited from
-
-[`FilterFadeTransitionProps`](FilterFadeTransitionProps.md).[`when`](FilterFadeTransitionProps.md#when)

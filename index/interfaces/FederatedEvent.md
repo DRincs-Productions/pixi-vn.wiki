@@ -6,7 +6,7 @@
 
 # Interface: FederatedEvent\<N\>
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:105
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:105
 
 A DOM-compatible synthetic event implementation for PixiJS's event system.
 This class implements the standard DOM Event interface while providing additional
@@ -65,7 +65,7 @@ The type of native event held. Can be either a UIEvent or PixiTouch.
 
 > `readonly` **AT\_TARGET**: `2` = `2`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:291
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:291
 
 The event propagation phase AT_TARGET that indicates that the event is at the target.
 
@@ -87,7 +87,7 @@ The event propagation phase AT_TARGET that indicates that the event is at the ta
 
 > **bubbles**: `boolean`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:107
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:107
 
 Flags whether this event bubbles. This will take effect only if it is set before propagation.
 
@@ -101,7 +101,7 @@ Flags whether this event bubbles. This will take effect only if it is set before
 
 > `readonly` **BUBBLING\_PHASE**: `3` = `3`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:297
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:297
 
 The event propagation phase BUBBLING_PHASE that indicates that the event is in the bubbling phase.
 
@@ -123,7 +123,7 @@ The event propagation phase BUBBLING_PHASE that indicates that the event is in t
 
 > `readonly` **cancelable**: `false` = `false`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:114
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:114
 
 Flags whether this event can be canceled using [FederatedEvent.preventDefault](#preventdefault). This is always
 false (for now).
@@ -138,7 +138,7 @@ false (for now).
 
 > **cancelBubble**: `boolean`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:109
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:109
 
 #### Deprecated
 
@@ -154,7 +154,7 @@ since 7.0.0
 
 > `readonly` **CAPTURING\_PHASE**: `1` = `1`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:285
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:285
 
 The event propagation phase CAPTURING_PHASE that indicates that the event is in the capturing phase.
 
@@ -176,7 +176,7 @@ The event propagation phase CAPTURING_PHASE that indicates that the event is in 
 
 > **currentTarget**: `Container`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:123
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:123
 
 The listeners of the event target that are being notified.
 
@@ -190,7 +190,7 @@ The listeners of the event target that are being notified.
 
 > **defaultPrevented**: `boolean`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:125
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:125
 
 Flags whether the default response of the user agent was prevent through this event.
 
@@ -204,7 +204,7 @@ Flags whether the default response of the user agent was prevent through this ev
 
 > **detail**: `number`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:156
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:156
 
 Event-specific detail
 
@@ -218,7 +218,7 @@ Event-specific detail
 
 > **eventPhase**: `number`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:130
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:130
 
 The propagation phase.
 
@@ -236,7 +236,7 @@ The propagation phase.
 
 > **isTrusted**: `boolean`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:132
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:132
 
 Flags whether this is a user-trusted event
 
@@ -250,7 +250,7 @@ Flags whether this is a user-trusted event
 
 > **layer**: `Point`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:166
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:166
 
 The coordinates of the event relative to the nearest DOM layer. This is a non-standard property.
 
@@ -260,7 +260,7 @@ The coordinates of the event relative to the nearest DOM layer. This is a non-st
 
 > `readonly` **manager**: `EventBoundary`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:154
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:154
 
 The EventBoundary that manages this event. Null for root events.
 
@@ -270,7 +270,7 @@ The EventBoundary that manages this event. Null for root events.
 
 > **nativeEvent**: `N`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:144
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:144
 
 The native event that caused the foremost original event.
 
@@ -280,7 +280,7 @@ The native event that caused the foremost original event.
 
 > `readonly` **NONE**: `0` = `0`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:279
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:279
 
 The event propagation phase NONE that indicates that the event is not in any phase.
 
@@ -302,7 +302,7 @@ The event propagation phase NONE that indicates that the event is not in any pha
 
 > **originalEvent**: `FederatedEvent`\<`N`\>
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:146
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:146
 
 The original event that caused this event, if any.
 
@@ -312,7 +312,7 @@ The original event that caused this event, if any.
 
 > **page**: `Point`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:172
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:172
 
 The coordinates of the event relative to the DOM document. This is a non-standard property.
 
@@ -322,7 +322,7 @@ The coordinates of the event relative to the DOM document. This is a non-standar
 
 > **path**: `Container`\<`ContainerChild`\>[]
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:152
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:152
 
 The composed path of the event's propagation. The `target` is at the end.
 
@@ -332,7 +332,7 @@ The composed path of the event's propagation. The `target` is at the end.
 
 > **propagationImmediatelyStopped**: `boolean`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:150
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:150
 
 Flags whether propagation was immediately stopped.
 
@@ -342,7 +342,7 @@ Flags whether propagation was immediately stopped.
 
 > **propagationStopped**: `boolean`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:148
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:148
 
 Flags whether propagation was stopped.
 
@@ -352,7 +352,7 @@ Flags whether propagation was stopped.
 
 > **returnValue**: `boolean`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:134
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:134
 
 #### Deprecated
 
@@ -368,7 +368,7 @@ since 7.0.0
 
 > **srcElement**: `EventTarget`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:136
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:136
 
 #### Deprecated
 
@@ -384,7 +384,7 @@ since 7.0.0
 
 > **target**: `Container`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:138
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:138
 
 The event target that this will be dispatched to.
 
@@ -398,7 +398,7 @@ The event target that this will be dispatched to.
 
 > **timeStamp**: `number`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:140
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:140
 
 The timestamp of when the event was created.
 
@@ -412,7 +412,7 @@ The timestamp of when the event was created.
 
 > **type**: `string`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:142
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:142
 
 The type of event, e.g. `"mouseup"`.
 
@@ -426,7 +426,7 @@ The type of event, e.g. `"mouseup"`.
 
 > **view**: `Window`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:158
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:158
 
 The global Window object.
 
@@ -442,7 +442,7 @@ The global Window object.
 
 > **get** **data**(): `this`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:186
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:186
 
 Fallback for the deprecated `InteractionEvent.data`.
 
@@ -462,7 +462,7 @@ since 7.0.0
 
 > **get** **layerX**(): `number`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:168
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:168
 
 ##### Returns
 
@@ -476,7 +476,7 @@ Defined in: node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:168
 
 > **get** **layerY**(): `number`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:170
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:170
 
 ##### Returns
 
@@ -490,7 +490,7 @@ Defined in: node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:170
 
 > **get** **pageX**(): `number`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:174
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:174
 
 ##### Returns
 
@@ -504,7 +504,7 @@ Defined in: node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:174
 
 > **get** **pageY**(): `number`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:176
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:176
 
 ##### Returns
 
@@ -516,7 +516,7 @@ Defined in: node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:176
 
 > **composedPath**(): `Container`\<`ContainerChild`\>[]
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:191
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:191
 
 The propagation path for this event. Alias for EventBoundary.propagationPath.
 
@@ -536,7 +536,7 @@ The propagation path for this event. Alias for EventBoundary.propagationPath.
 
 > **preventDefault**(): `void`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:229
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:229
 
 Prevent default behavior of both PixiJS and the user agent.
 
@@ -572,7 +572,7 @@ sprite.on('click', (event) => {
 
 > **stopImmediatePropagation**(): `void`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:249
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:249
 
 Stop this event from propagating to any additional listeners, including those
 on the current target and any following targets in the propagation path.
@@ -610,7 +610,7 @@ container.on('pointerdown', (event) => {
 
 > **stopPropagation**(): `void`
 
-Defined in: node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:273
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/events/FederatedEvent.d.ts:273
 
 Stop this event from propagating to the next target in the propagation path.
 The rest of the listeners on the current target will still be notified.

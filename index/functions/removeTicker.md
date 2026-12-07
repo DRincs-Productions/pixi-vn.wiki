@@ -8,11 +8,10 @@
 
 > **removeTicker**(`tickerId`, `options?`): `void`
 
-Defined in: [src/tickers/index.ts:334](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/tickers/index.ts#L334)
+Defined in: [src/tickers/index.ts:309](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/tickers/index.ts#L309)
 
 Removes one or more tickers by id, with an extra `stopTicker` option beyond what
-[tickers](../variables/tickers.md).remove exposes - kept as its own named export for `CanvasManager`'s deprecated
-`removeTicker(tickerId, options)` flat method, which historically supported it.
+[tickers](../variables/tickers.md).remove exposes.
 
 ## Parameters
 

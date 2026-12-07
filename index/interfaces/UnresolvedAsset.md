@@ -6,7 +6,7 @@
 
 # Interface: UnresolvedAsset\<T\>
 
-Defined in: node\_modules/pixi.js/lib/assets/types.d.ts:216
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/assets/types.d.ts:216
 
 An asset that has not been resolved yet. This is the initial format used when adding assets
 to the Assets system before they are processed into a [ResolvedAsset](ResolvedAsset.md).
@@ -78,7 +78,7 @@ const asset: UnresolvedAsset = {
 
 > `optional` **alias?**: `ArrayOr`\<`string`\>
 
-Defined in: node\_modules/pixi.js/lib/assets/types.d.ts:218
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/assets/types.d.ts:218
 
 Aliases associated with asset
 
@@ -88,7 +88,7 @@ Aliases associated with asset
 
 > `optional` **data?**: `T`
 
-Defined in: node\_modules/pixi.js/lib/assets/types.d.ts:65
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/assets/types.d.ts:65
 
 Optional data passed to the asset loader.
 Can include texture settings, parser options, or other asset-specific data.
@@ -99,7 +99,7 @@ Can include texture settings, parser options, or other asset-specific data.
 
 > `optional` **format?**: `string`
 
-Defined in: node\_modules/pixi.js/lib/assets/types.d.ts:67
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/assets/types.d.ts:67
 
 File format of the asset, usually the file extension. Used to determine which loader parser to use.
 
@@ -109,7 +109,7 @@ File format of the asset, usually the file extension. Used to determine which lo
 
 > `optional` **loadParser?**: [`LoadParserName`](../type-aliases/LoadParserName.md)
 
-Defined in: node\_modules/pixi.js/lib/assets/types.d.ts:71
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/assets/types.d.ts:71
 
 #### Deprecated
 
@@ -121,7 +121,7 @@ Use `parser` instead.
 
 > `optional` **parser?**: `AssetParser`
 
-Defined in: node\_modules/pixi.js/lib/assets/types.d.ts:73
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/assets/types.d.ts:73
 
 Override to specify which parser should load this asset. Useful when file extensions don't match the content type.
 
@@ -131,6 +131,6 @@ Override to specify which parser should load this asset. Useful when file extens
 
 > `optional` **src?**: [`AssetSrc`](../type-aliases/AssetSrc.md)
 
-Defined in: node\_modules/pixi.js/lib/assets/types.d.ts:220
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/assets/types.d.ts:220
 
 The URL or relative path to the asset

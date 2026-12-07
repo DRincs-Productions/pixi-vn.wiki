@@ -6,7 +6,7 @@
 
 # Abstract Class: LabelAbstract\<TLabel, TProps, StepIdType\>
 
-Defined in: [src/narration/classes/LabelAbstract.ts:5](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/narration/classes/LabelAbstract.ts#L5)
+Defined in: [src/narration/classes/LabelAbstract.ts:5](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/narration/classes/LabelAbstract.ts#L5)
 
 ## Extended by
 
@@ -36,7 +36,7 @@ Defined in: [src/narration/classes/LabelAbstract.ts:5](https://github.com/DRincs
 
 > **new LabelAbstract**\<`TLabel`, `TProps`, `StepIdType`\>(`id`, `props?`): `LabelAbstract`\<`TLabel`, `TProps`, `StepIdType`\>
 
-Defined in: [src/narration/classes/LabelAbstract.ts:12](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/narration/classes/LabelAbstract.ts#L12)
+Defined in: [src/narration/classes/LabelAbstract.ts:12](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/narration/classes/LabelAbstract.ts#L12)
 
 #### Parameters
 
@@ -62,7 +62,7 @@ is the properties of the label
 
 > `readonly` **id**: `string`
 
-Defined in: [src/narration/classes/LabelAbstract.ts:22](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/narration/classes/LabelAbstract.ts#L22)
+Defined in: [src/narration/classes/LabelAbstract.ts:22](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/narration/classes/LabelAbstract.ts#L22)
 
 Get the id of the label. This variable is used in the system to get the label by id, [RegisteredLabels.get](../namespaces/RegisteredLabels/functions/get.md)
 
@@ -74,7 +74,7 @@ Get the id of the label. This variable is used in the system to get the label by
 
 > **get** **hasDynamicSteps**(): `boolean`
 
-Defined in: [src/narration/classes/LabelAbstract.ts:46](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/narration/classes/LabelAbstract.ts#L46)
+Defined in: [src/narration/classes/LabelAbstract.ts:46](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/narration/classes/LabelAbstract.ts#L46)
 
 Whether the steps (and so their sha) of this label instance can change over time, for example
 because they are generated from the game state. The steps of a label that is not dynamic are
@@ -102,11 +102,11 @@ false
 
 > **get** **onLoadingLabel**(): ((`stepId`, `label`) => `void` \| `Promise`\<`void`\>) \| `undefined`
 
-Defined in: [src/narration/classes/LabelAbstract.ts:74](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/narration/classes/LabelAbstract.ts#L74)
+Defined in: [src/narration/classes/LabelAbstract.ts:74](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/narration/classes/LabelAbstract.ts#L74)
 
 Is a function that will be executed in [onStepStart](../interfaces/LabelProps.md#onstepstart) if the id of the step is 0
 and when the user laods a save file.
-When you load a save file, will be executed all onLoadingLabel functions of the [narration.openedLabels](../interfaces/NarrationManagerInterface.md#openedlabels).
+When you load a save file, will be executed all onLoadingLabel functions of the [narration.labels.opened](../interfaces/NarrationLabelsInterface.md#opened).
 It is useful for example to make sure all images used have been cached
 
 ##### Example
@@ -126,7 +126,7 @@ newLabel("start", [], {
 
 Is a function that will be executed in [onStepStart](../interfaces/LabelProps.md#onstepstart) if the id of the step is 0
 and when the user laods a save file.
-When you load a save file, will be executed all onLoadingLabel functions of the [narration.openedLabels](../interfaces/NarrationManagerInterface.md#openedlabels).
+When you load a save file, will be executed all onLoadingLabel functions of the [narration.labels.opened](../interfaces/NarrationLabelsInterface.md#opened).
 It is useful for example to make sure all images used have been cached
 
 #### Example
@@ -152,7 +152,7 @@ newLabel("start", [], {
 
 > **get** **onStepEnd**(): ((`stepId`, `label`) => `void` \| `Promise`\<`void`\>) \| `undefined`
 
-Defined in: [src/narration/classes/LabelAbstract.ts:81](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/narration/classes/LabelAbstract.ts#L81)
+Defined in: [src/narration/classes/LabelAbstract.ts:81](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/narration/classes/LabelAbstract.ts#L81)
 
 A function executed after each `step`. See more <DynamicLink href="/start/labels-advanced#onstepend">here</DynamicLink>.
 
@@ -206,7 +206,7 @@ const startLabel = newLabel("start", [
 
 > **get** **onStepStart**(): ((`stepId`, `label`) => `void` \| `Promise`\<`void`\>) \| `undefined`
 
-Defined in: [src/narration/classes/LabelAbstract.ts:58](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/narration/classes/LabelAbstract.ts#L58)
+Defined in: [src/narration/classes/LabelAbstract.ts:58](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/narration/classes/LabelAbstract.ts#L58)
 
 A function executed before each `step`.
 
@@ -262,7 +262,7 @@ const startLabel = newLabel("start", [
 
 > **get** `abstract` **stepCount**(): `number`
 
-Defined in: [src/narration/classes/LabelAbstract.ts:28](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/narration/classes/LabelAbstract.ts#L28)
+Defined in: [src/narration/classes/LabelAbstract.ts:28](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/narration/classes/LabelAbstract.ts#L28)
 
 Get the number of steps in the label. This variable is used in the system to get the number of steps in the label.
 
@@ -278,7 +278,7 @@ The number of steps in the label
 
 > `abstract` **getStepById**(`stepId`): [`StepLabelType`](../type-aliases/StepLabelType.md)\<`TProps`\> \| `undefined`
 
-Defined in: [src/narration/classes/LabelAbstract.ts:55](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/narration/classes/LabelAbstract.ts#L55)
+Defined in: [src/narration/classes/LabelAbstract.ts:55](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/narration/classes/LabelAbstract.ts#L55)
 
 Get the step by id
 
@@ -302,7 +302,7 @@ The step or undefined if it does not exist
 
 > `abstract` **getStepSha**(`stepId`): `string` \| `undefined`
 
-Defined in: [src/narration/classes/LabelAbstract.ts:34](https://github.com/DRincs-Productions/pixi-vn/blob/b450af27061cfdc46ff9f240d5c5b0f6bbcd6ee0/src/narration/classes/LabelAbstract.ts#L34)
+Defined in: [src/narration/classes/LabelAbstract.ts:34](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/narration/classes/LabelAbstract.ts#L34)
 
 Get the sha of the step
 

@@ -6,7 +6,7 @@
 
 # Interface: AssetsBundle
 
-Defined in: node\_modules/pixi.js/lib/assets/types.d.ts:258
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/assets/types.d.ts:258
 
 Structure of a bundle found in a [AssetsManifest](AssetsManifest.md) file. Bundles allow you to
 group related assets together for easier management and loading.
@@ -53,7 +53,7 @@ const bundle: AssetsBundle = {
 
 > **assets**: [`UnresolvedAsset`](UnresolvedAsset.md)\<`any`\>[] \| `Record`\<`string`, `ArrayOr`\<`string`\> \| [`UnresolvedAsset`](UnresolvedAsset.md)\<`any`\>\>
 
-Defined in: node\_modules/pixi.js/lib/assets/types.d.ts:262
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/assets/types.d.ts:262
 
 Assets contained in the bundle. Can be an array of assets or a record mapping aliases to sources.
 
@@ -63,6 +63,6 @@ Assets contained in the bundle. Can be an array of assets or a record mapping al
 
 > **name**: `string`
 
-Defined in: node\_modules/pixi.js/lib/assets/types.d.ts:260
+Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/assets/types.d.ts:260
 
 Unique identifier for the bundle
