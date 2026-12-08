@@ -6,7 +6,7 @@
 
 # Interface: OpenedLabelsValidation
 
-Defined in: [src/narration/interfaces/OpenedLabelsValidation.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/narration/interfaces/OpenedLabelsValidation.ts#L7)
+Defined in: [src/narration/interfaces/OpenedLabelsValidation.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/narration/interfaces/OpenedLabelsValidation.ts#L7)
 
 Result of checking an opened-labels stack against the labels currently registered
 (see `NarrationManagerStatic.validateOpenedLabels`).
@@ -17,7 +17,7 @@ Result of checking an opened-labels stack against the labels currently registere
 
 > **openedLabels**: [`OpenedLabel`](OpenedLabel.md)[]
 
-Defined in: [src/narration/interfaces/OpenedLabelsValidation.ts:19](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/narration/interfaces/OpenedLabelsValidation.ts#L19)
+Defined in: [src/narration/interfaces/OpenedLabelsValidation.ts:19](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/narration/interfaces/OpenedLabelsValidation.ts#L19)
 
 The checked stack, with relocated indexes applied (the given stack unchanged when
 [status](#status) is `"invalid"`).
@@ -28,7 +28,7 @@ The checked stack, with relocated indexes applied (the given stack unchanged whe
 
 > **status**: `"invalid"` \| `"valid"` \| `"relocated"`
 
-Defined in: [src/narration/interfaces/OpenedLabelsValidation.ts:14](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/narration/interfaces/OpenedLabelsValidation.ts#L14)
+Defined in: [src/narration/interfaces/OpenedLabelsValidation.ts:14](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/narration/interfaces/OpenedLabelsValidation.ts#L14)
 
 - `"valid"`: every entry still points to the same step.
 - `"relocated"`: some steps were moved (steps added or removed before them) and their

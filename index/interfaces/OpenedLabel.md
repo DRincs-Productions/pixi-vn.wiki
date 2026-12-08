@@ -6,7 +6,7 @@
 
 # Interface: OpenedLabel
 
-Defined in: [src/narration/interfaces/OpenedLabel.ts:3](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/narration/interfaces/OpenedLabel.ts#L3)
+Defined in: [src/narration/interfaces/OpenedLabel.ts:3](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/narration/interfaces/OpenedLabel.ts#L3)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/narration/interfaces/OpenedLabel.ts:3](https://github.com/DRinc
 
 > **currentStepIndex**: `number`
 
-Defined in: [src/narration/interfaces/OpenedLabel.ts:5](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/narration/interfaces/OpenedLabel.ts#L5)
+Defined in: [src/narration/interfaces/OpenedLabel.ts:5](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/narration/interfaces/OpenedLabel.ts#L5)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [src/narration/interfaces/OpenedLabel.ts:5](https://github.com/DRinc
 
 > **label**: `string`
 
-Defined in: [src/narration/interfaces/OpenedLabel.ts:4](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/narration/interfaces/OpenedLabel.ts#L4)
+Defined in: [src/narration/interfaces/OpenedLabel.ts:4](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/narration/interfaces/OpenedLabel.ts#L4)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [src/narration/interfaces/OpenedLabel.ts:4](https://github.com/DRinc
 
 > `optional` **stepSha1?**: `string`
 
-Defined in: [src/narration/interfaces/OpenedLabel.ts:14](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/narration/interfaces/OpenedLabel.ts#L14)
+Defined in: [src/narration/interfaces/OpenedLabel.ts:14](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/narration/interfaces/OpenedLabel.ts#L14)
 
 The sha1 of the step at [currentStepIndex](#currentstepindex), recorded when that step starts running.
 When a save is loaded it is compared with the sha1 of the same step in the current version

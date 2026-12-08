@@ -8,7 +8,7 @@
 
 > **twistIn**(`alias`, `component?`, `props?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
 
-Defined in: [src/canvas/functions/canvas-transition.ts:2560](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/functions/canvas-transition.ts#L2560)
+Defined in: [src/canvas/functions/canvas-transition.ts:2560](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/canvas/functions/canvas-transition.ts#L2560)
 
 Show a image in the canvas with a twist effect: the image unwinds out of a swirl, like coming
 through a vortex or portal. See [TwistInOutProps](../../../interfaces/TwistInOutProps.md).

@@ -8,7 +8,7 @@
 
 > **removeOnRestoreGameState**(`handler`): `void`
 
-Defined in: [src/index.ts:379](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/index.ts#L379)
+Defined in: [src/index.ts:379](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/index.ts#L379)
 
 Remove a handler previously registered with [addOnRestoreGameState](addOnRestoreGameState.md), whatever its
 timing. Other handlers stay registered.

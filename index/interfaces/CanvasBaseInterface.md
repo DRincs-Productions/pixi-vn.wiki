@@ -6,7 +6,7 @@
 
 # Interface: CanvasBaseInterface\<T2\>
 
-Defined in: [src/canvas/interfaces/CanvasBaseInterface.ts:5](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/interfaces/CanvasBaseInterface.ts#L5)
+Defined in: [src/canvas/interfaces/CanvasBaseInterface.ts:5](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/canvas/interfaces/CanvasBaseInterface.ts#L5)
 
 This class is used to create a canvas element to add into a Pixi Application.
 You can use [()](CanvasManagerInterface.md#add) to add this element into the application.
@@ -2778,7 +2778,7 @@ If it belongs to a RenderLayer, it will be rendered from the RenderLayer's posit
 
 > **pixivnId**: `string` = `"canvas_element_id_not_set"`
 
-Defined in: [src/canvas/classes/CanvasBaseItem.ts:56](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/classes/CanvasBaseItem.ts#L56)
+Defined in: [src/canvas/classes/CanvasBaseItem.ts:56](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/canvas/classes/CanvasBaseItem.ts#L56)
 
 Get the id of the canvas element. This variable is used in the system to get the canvas element by id
 
@@ -3411,7 +3411,7 @@ Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/co
 
 > **get** **memory**(): `T2`
 
-Defined in: [src/canvas/classes/CanvasBaseItem.ts:37](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/classes/CanvasBaseItem.ts#L37)
+Defined in: [src/canvas/classes/CanvasBaseItem.ts:37](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/canvas/classes/CanvasBaseItem.ts#L37)
 
 This method return the memory of the canvas element.
 
@@ -6194,7 +6194,7 @@ sprite.setMask({ mask: null });
 
 > **setMemory**(`_value`): `void` \| `Promise`\<`void`\>
 
-Defined in: [src/canvas/classes/CanvasBaseItem.ts:47](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/classes/CanvasBaseItem.ts#L47)
+Defined in: [src/canvas/classes/CanvasBaseItem.ts:47](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/canvas/classes/CanvasBaseItem.ts#L47)
 
 This method set the memory of the canvas element.
 

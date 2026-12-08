@@ -8,7 +8,7 @@
 
 > **getTexture**(`textureAlias?`): `Promise`\<`Texture`\<`TextureSource`\<`any`\>\> \| `undefined`\>
 
-Defined in: [src/canvas/functions/texture-utility.ts:12](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/functions/texture-utility.ts#L12)
+Defined in: [src/canvas/functions/texture-utility.ts:12](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/canvas/functions/texture-utility.ts#L12)
 
 Get a texture from a url.
 

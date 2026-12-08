@@ -8,7 +8,7 @@
 
 > **wipeOut**(`alias`, `props?`, `priority?`): `string`[] \| `undefined`
 
-Defined in: [src/canvas/functions/canvas-transition.ts:1308](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/functions/canvas-transition.ts#L1308)
+Defined in: [src/canvas/functions/canvas-transition.ts:1308](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/canvas/functions/canvas-transition.ts#L1308)
 
 Remove a image from the canvas with a wipe effect: the image is progressively concealed by a
 moving boundary. See [wipeIn](wipeIn.md) and [WipeInOutProps](../../../interfaces/WipeInOutProps.md).

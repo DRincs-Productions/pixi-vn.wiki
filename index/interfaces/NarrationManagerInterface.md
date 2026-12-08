@@ -6,7 +6,7 @@
 
 # Interface: NarrationManagerInterface
 
-Defined in: [src/narration/interfaces/NarrationManagerInterface.ts:16](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/narration/interfaces/NarrationManagerInterface.ts#L16)
+Defined in: [src/narration/interfaces/NarrationManagerInterface.ts:16](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/narration/interfaces/NarrationManagerInterface.ts#L16)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/narration/interfaces/NarrationManagerInterface.ts:16](https://g
 
 > `readonly` **canContinue**: `boolean`
 
-Defined in: [src/narration/interfaces/NarrationManagerInterface.ts:82](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/narration/interfaces/NarrationManagerInterface.ts#L82)
+Defined in: [src/narration/interfaces/NarrationManagerInterface.ts:82](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/narration/interfaces/NarrationManagerInterface.ts#L82)
 
 Return if can go to the next step. It's `false` when:
 - A `step` is running
@@ -31,7 +31,7 @@ True if can go to the next step.
 
 > **continue**: (`props`, `options?`) => `Promise`\<[`StepLabelResultType`](../type-aliases/StepLabelResultType.md)\>
 
-Defined in: [src/narration/interfaces/NarrationManagerInterface.ts:108](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/narration/interfaces/NarrationManagerInterface.ts#L108)
+Defined in: [src/narration/interfaces/NarrationManagerInterface.ts:108](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/narration/interfaces/NarrationManagerInterface.ts#L108)
 
 Execute the next step and add it to the history. If a step is already running, it will put the request in the queue,
 and when the step is finished, it will execute the next step.
@@ -100,7 +100,7 @@ StepLabelResultType or undefined.
 
 > **currentStepTimesCounter**: `number`
 
-Defined in: [src/narration/interfaces/NarrationManagerInterface.ts:27](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/narration/interfaces/NarrationManagerInterface.ts#L27)
+Defined in: [src/narration/interfaces/NarrationManagerInterface.ts:27](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/narration/interfaces/NarrationManagerInterface.ts#L27)
 
 Counter of execution times of the current step. Current execution is also included. Starts from 1.
 
@@ -117,7 +117,7 @@ narration.currentStepTimesCounter = 0
 
 > **dialogGlue**: `boolean`
 
-Defined in: [src/narration/interfaces/NarrationManagerInterface.ts:209](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/narration/interfaces/NarrationManagerInterface.ts#L209)
+Defined in: [src/narration/interfaces/NarrationManagerInterface.ts:209](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/narration/interfaces/NarrationManagerInterface.ts#L209)
 
 If true, the next dialogue text will be added to the current dialogue text.
 
@@ -127,7 +127,7 @@ If true, the next dialogue text will be added to the current dialogue text.
 
 > `readonly` **input**: [`NarrationInputInterface`](NarrationInputInterface.md)
 
-Defined in: [src/narration/interfaces/NarrationManagerInterface.ts:63](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/narration/interfaces/NarrationManagerInterface.ts#L63)
+Defined in: [src/narration/interfaces/NarrationManagerInterface.ts:63](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/narration/interfaces/NarrationManagerInterface.ts#L63)
 
 Namespace for operations on the input requested to the player.
 
@@ -137,7 +137,7 @@ Namespace for operations on the input requested to the player.
 
 > `readonly` **labels**: [`NarrationLabelsInterface`](NarrationLabelsInterface.md)
 
-Defined in: [src/narration/interfaces/NarrationManagerInterface.ts:67](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/narration/interfaces/NarrationManagerInterface.ts#L67)
+Defined in: [src/narration/interfaces/NarrationManagerInterface.ts:67](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/narration/interfaces/NarrationManagerInterface.ts#L67)
 
 Namespace for operations on the opened labels.
 
@@ -147,7 +147,7 @@ Namespace for operations on the opened labels.
 
 > `readonly` **queries**: [`NarrationQueriesInterface`](NarrationQueriesInterface.md)
 
-Defined in: [src/narration/interfaces/NarrationManagerInterface.ts:71](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/narration/interfaces/NarrationManagerInterface.ts#L71)
+Defined in: [src/narration/interfaces/NarrationManagerInterface.ts:71](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/narration/interfaces/NarrationManagerInterface.ts#L71)
 
 Namespace for queries about the current state of the narration.
 
@@ -157,7 +157,7 @@ Namespace for queries about the current state of the narration.
 
 > `readonly` **stepCounter**: `number`
 
-Defined in: [src/narration/interfaces/NarrationManagerInterface.ts:51](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/narration/interfaces/NarrationManagerInterface.ts#L51)
+Defined in: [src/narration/interfaces/NarrationManagerInterface.ts:51](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/narration/interfaces/NarrationManagerInterface.ts#L51)
 
 This counter corresponds to the total number of steps that have been executed so far.
 
@@ -171,7 +171,7 @@ This counter corresponds to the total number of steps that have been executed so
 
 > **get** **choices**(): [`NarrationChoicesInterface`](NarrationChoicesInterface.md)
 
-Defined in: [src/narration/interfaces/NarrationManagerInterface.ts:190](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/narration/interfaces/NarrationManagerInterface.ts#L190)
+Defined in: [src/narration/interfaces/NarrationManagerInterface.ts:190](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/narration/interfaces/NarrationManagerInterface.ts#L190)
 
 Namespace for operations on the choices to be shown in the game.
 
@@ -183,7 +183,7 @@ Namespace for operations on the choices to be shown in the game.
 
 > **set** **choices**(`data`): `void`
 
-Defined in: [src/narration/interfaces/NarrationManagerInterface.ts:205](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/narration/interfaces/NarrationManagerInterface.ts#L205)
+Defined in: [src/narration/interfaces/NarrationManagerInterface.ts:205](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/narration/interfaces/NarrationManagerInterface.ts#L205)
 
 Shortcut for [NarrationChoicesInterface.list](NarrationChoicesInterface.md#list).
 
@@ -221,7 +221,7 @@ narration.choices = [
 
 > **get** **dialogue**(): [`DialogueInterface`](DialogueInterface.md) \| `undefined`
 
-Defined in: [src/narration/interfaces/NarrationManagerInterface.ts:181](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/narration/interfaces/NarrationManagerInterface.ts#L181)
+Defined in: [src/narration/interfaces/NarrationManagerInterface.ts:181](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/narration/interfaces/NarrationManagerInterface.ts#L181)
 
 Dialogue to be shown in the game
 
@@ -233,7 +233,7 @@ Dialogue to be shown in the game
 
 > **set** **dialogue**(`props`): `void`
 
-Defined in: [src/narration/interfaces/NarrationManagerInterface.ts:186](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/narration/interfaces/NarrationManagerInterface.ts#L186)
+Defined in: [src/narration/interfaces/NarrationManagerInterface.ts:186](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/narration/interfaces/NarrationManagerInterface.ts#L186)
 
 Dialogue to be shown in the game
 
@@ -257,7 +257,7 @@ when the dialogue contains functions or class instances that cannot be serialize
 
 > **addCurrentStepToHistory**(): `Promise`\<`void`\>
 
-Defined in: [src/narration/interfaces/NarrationManagerInterface.ts:59](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/narration/interfaces/NarrationManagerInterface.ts#L59)
+Defined in: [src/narration/interfaces/NarrationManagerInterface.ts:59](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/narration/interfaces/NarrationManagerInterface.ts#L59)
 
 Save the current step to the history.
 
@@ -273,7 +273,7 @@ A promise that resolves once the history is saved and the step counter is update
 
 > **call**\<`T`\>(`label`, `props`): `Promise`\<[`StepLabelResultType`](../type-aliases/StepLabelResultType.md)\>
 
-Defined in: [src/narration/interfaces/NarrationManagerInterface.ts:145](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/narration/interfaces/NarrationManagerInterface.ts#L145)
+Defined in: [src/narration/interfaces/NarrationManagerInterface.ts:145](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/narration/interfaces/NarrationManagerInterface.ts#L145)
 
 Execute the label, add the label to the history and execute the next step of the label.
 
@@ -330,7 +330,7 @@ return narration.call(startLabel).then((result) => {
 
 > **clear**(): `void`
 
-Defined in: [src/narration/interfaces/NarrationManagerInterface.ts:214](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/narration/interfaces/NarrationManagerInterface.ts#L214)
+Defined in: [src/narration/interfaces/NarrationManagerInterface.ts:214](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/narration/interfaces/NarrationManagerInterface.ts#L214)
 
 Clear all narration data
 
@@ -344,7 +344,7 @@ Clear all narration data
 
 > **export**(): [`NarrationGameState`](NarrationGameState.md)
 
-Defined in: [src/narration/interfaces/NarrationManagerInterface.ts:222](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/narration/interfaces/NarrationManagerInterface.ts#L222)
+Defined in: [src/narration/interfaces/NarrationManagerInterface.ts:222](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/narration/interfaces/NarrationManagerInterface.ts#L222)
 
 Export the narration to an object.
 
@@ -360,7 +360,7 @@ The narration in an object.
 
 > **getRandomNumber**(`min`, `max`, `options?`): `number` \| `undefined`
 
-Defined in: [src/narration/interfaces/NarrationManagerInterface.ts:35](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/narration/interfaces/NarrationManagerInterface.ts#L35)
+Defined in: [src/narration/interfaces/NarrationManagerInterface.ts:35](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/narration/interfaces/NarrationManagerInterface.ts#L35)
 
 Get a random number between min and max.
 
@@ -406,7 +406,7 @@ The random number or undefined. If options.onceonly is true and all numbers betw
 
 > **jump**\<`T`\>(`label`, `props`): `Promise`\<[`StepLabelResultType`](../type-aliases/StepLabelResultType.md)\>
 
-Defined in: [src/narration/interfaces/NarrationManagerInterface.ts:171](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/narration/interfaces/NarrationManagerInterface.ts#L171)
+Defined in: [src/narration/interfaces/NarrationManagerInterface.ts:171](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/narration/interfaces/NarrationManagerInterface.ts#L171)
 
 Execute the label, replace the current label in the history with the new label and execute the next step of the label.
 
@@ -463,7 +463,7 @@ return narration.jump(startLabel).then((result) => {
 
 > **restore**(`data`, `lastHistoryStep`): `Promise`\<`void`\>
 
-Defined in: [src/narration/interfaces/NarrationManagerInterface.ts:227](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/narration/interfaces/NarrationManagerInterface.ts#L227)
+Defined in: [src/narration/interfaces/NarrationManagerInterface.ts:227](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/narration/interfaces/NarrationManagerInterface.ts#L227)
 
 Restore the narration from an object.
 

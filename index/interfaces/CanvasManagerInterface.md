@@ -6,7 +6,7 @@
 
 # Interface: CanvasManagerInterface
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:23](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/interfaces/CanvasManagerInterface.ts#L23)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:23](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/canvas/interfaces/CanvasManagerInterface.ts#L23)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:23](https://github.
 
 > `readonly` **app**: `Application`
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:28](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/interfaces/CanvasManagerInterface.ts#L28)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:28](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/canvas/interfaces/CanvasManagerInterface.ts#L28)
 
 The PIXI Application instance.
 It not recommended to use this property directly.
@@ -25,7 +25,7 @@ It not recommended to use this property directly.
 
 > `readonly` **children**: `ContainerChild`[]
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:86](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/interfaces/CanvasManagerInterface.ts#L86)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:86](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/canvas/interfaces/CanvasManagerInterface.ts#L86)
 
 The children of the canvas.
 
@@ -35,7 +35,7 @@ The children of the canvas.
 
 > `readonly` **height**: `number`
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:41](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/interfaces/CanvasManagerInterface.ts#L41)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:41](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/canvas/interfaces/CanvasManagerInterface.ts#L41)
 
 The height of the canvas.
 
@@ -45,7 +45,7 @@ The height of the canvas.
 
 > `readonly` **htmlLayers**: [`CanvasHtmlLayersInterface`](CanvasHtmlLayersInterface.md)
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:284](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/interfaces/CanvasManagerInterface.ts#L284)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:284](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/canvas/interfaces/CanvasManagerInterface.ts#L284)
 
 Namespace for operations on canvas HTML layers.
 
@@ -55,7 +55,7 @@ Namespace for operations on canvas HTML layers.
 
 > `readonly` **isInitialized**: `boolean`
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:32](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/interfaces/CanvasManagerInterface.ts#L32)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:32](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/canvas/interfaces/CanvasManagerInterface.ts#L32)
 
 If the manager is initialized.
 
@@ -65,7 +65,7 @@ If the manager is initialized.
 
 > `readonly` **layers**: [`CanvasLayersInterface`](CanvasLayersInterface.md)
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:280](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/interfaces/CanvasManagerInterface.ts#L280)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:280](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/canvas/interfaces/CanvasManagerInterface.ts#L280)
 
 Namespace for operations on canvas layers.
 
@@ -75,7 +75,7 @@ Namespace for operations on canvas layers.
 
 > `readonly` **screen**: `Rectangle`
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:45](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/interfaces/CanvasManagerInterface.ts#L45)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:45](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/canvas/interfaces/CanvasManagerInterface.ts#L45)
 
 The screen of the canvas (Application.screen).
 
@@ -85,7 +85,7 @@ The screen of the canvas (Application.screen).
 
 > `readonly` **width**: `number`
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:37](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/interfaces/CanvasManagerInterface.ts#L37)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:37](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/canvas/interfaces/CanvasManagerInterface.ts#L37)
 
 The width of the canvas.
 
@@ -95,7 +95,7 @@ The width of the canvas.
 
 > **add**(`alias`, `canvasComponent`, `options?`): `void`
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:121](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/interfaces/CanvasManagerInterface.ts#L121)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:121](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/canvas/interfaces/CanvasManagerInterface.ts#L121)
 
 Add a canvas element to the canvas.
 If there is a canvas element with the same alias, all "style", zIndex, and [TickerBase](../classes/TickerBase.md) will be transferred to the new canvas element,
@@ -163,7 +163,7 @@ canvas.add("bunny", sprite);
 
 > **animate**\<`T`\>(`components`, `keyframes`, `options?`, `priority?`): `string` \| `undefined`
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:241](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/interfaces/CanvasManagerInterface.ts#L241)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:241](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/canvas/interfaces/CanvasManagerInterface.ts#L241)
 
 Animate a Pixi’VN component or components with [Anime.js](https://animejs.com/documentation/animation).
 The Anime.js engine is driven by a PixiJS ticker by default (see the `animationDriver` option of `Game.init`).
@@ -231,7 +231,7 @@ canvas.animate("alien", { x: 300, alpha: [0, 1] }, { duration: 1, ease: "outQuad
 
 > **animate**\<`T`\>(`components`, `sequence`, `options?`, `priority?`): `string` \| `undefined`
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:269](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/interfaces/CanvasManagerInterface.ts#L269)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:269](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/canvas/interfaces/CanvasManagerInterface.ts#L269)
 
 Animate a Pixi’VN component with a sequence of segments, played one after the other with
 [Anime.js](https://animejs.com/documentation/timeline) (unless a segment sets its own `position`).
@@ -302,7 +302,7 @@ canvas.animate("alien", [
 
 > **canvasElementIsOnCanvas**\<`T`\>(`pixiElement`): `boolean`
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:173](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/interfaces/CanvasManagerInterface.ts#L173)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:173](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/canvas/interfaces/CanvasManagerInterface.ts#L173)
 
 Check if a DisplayObject is on the canvas.
 
@@ -332,7 +332,7 @@ If the DisplayObject is on the canvas.
 
 > **clear**(): `void`
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:297](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/interfaces/CanvasManagerInterface.ts#L297)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:297](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/canvas/interfaces/CanvasManagerInterface.ts#L297)
 
 Clear the canvas and the tickers.
 
@@ -346,7 +346,7 @@ Clear the canvas and the tickers.
 
 > **copyCanvasElementProperty**\<`T`\>(`oldAlias`, `newAlias`, `options?`): `Promise`\<`void`\>
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:94](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/interfaces/CanvasManagerInterface.ts#L94)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:94](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/canvas/interfaces/CanvasManagerInterface.ts#L94)
 
 Copy the properties of an old canvas element to a new canvas element.
 
@@ -390,7 +390,7 @@ If provided, the properties returned by this function will not be copied from th
 
 > **editAlias**(`oldAlias`, `newAlias`, `options?`): `void`
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:184](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/interfaces/CanvasManagerInterface.ts#L184)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:184](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/canvas/interfaces/CanvasManagerInterface.ts#L184)
 
 Edit the alias of a canvas element. The tickers that are connected to the canvas element will be transferred.
 
@@ -434,7 +434,7 @@ false
 
 > **export**(): [`CanvasGameState`](CanvasGameState.md)
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:305](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/interfaces/CanvasManagerInterface.ts#L305)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:305](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/canvas/interfaces/CanvasManagerInterface.ts#L305)
 
 Export the canvas and the tickers to an object.
 
@@ -450,7 +450,7 @@ The object.
 
 > **extractImage**(): `Promise`\<`string`\>
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:292](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/interfaces/CanvasManagerInterface.ts#L292)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:292](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/canvas/interfaces/CanvasManagerInterface.ts#L292)
 
 Extract the canvas as an image.
 
@@ -466,7 +466,7 @@ The image as a base64 string.
 
 > **find**\<`T`\>(`alias`): `T` \| `undefined`
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:167](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/interfaces/CanvasManagerInterface.ts#L167)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:167](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/canvas/interfaces/CanvasManagerInterface.ts#L167)
 
 Get a canvas element by the alias.
 
@@ -502,7 +502,7 @@ const sprite = canvas.find<Sprite>("bunny");
 
 > **init**(`element`, `options`, `devtoolsOptions?`): `Promise`\<`void`\>
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:67](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/interfaces/CanvasManagerInterface.ts#L67)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:67](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/canvas/interfaces/CanvasManagerInterface.ts#L67)
 
 Initialize the PixiJS Application and the interface div.
 This method should be called before any other method.
@@ -551,7 +551,7 @@ await canvas.init(body, {
 
 > **pause**(): `void`
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:211](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/interfaces/CanvasManagerInterface.ts#L211)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:211](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/canvas/interfaces/CanvasManagerInterface.ts#L211)
 
 Pause the rendering of gameLayer, pause currently running tickers and suspend the
 `AnimatedSprite`s and videos inside gameLayer (including nested containers).
@@ -577,7 +577,7 @@ stopped/paused, and [resume](#resume) restarts the ones that were playing.
 
 > **remove**(`alias`, `options?`): `void`
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:148](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/interfaces/CanvasManagerInterface.ts#L148)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:148](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/canvas/interfaces/CanvasManagerInterface.ts#L148)
 
 Remove a canvas element from the canvas.
 And remove all tickers that are not connected to any canvas element.
@@ -622,7 +622,7 @@ canvas.remove("bunny");
 
 > **removeAll**(): `void`
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:177](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/interfaces/CanvasManagerInterface.ts#L177)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:177](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/canvas/interfaces/CanvasManagerInterface.ts#L177)
 
 Remove all canvas elements from the canvas.
 
@@ -636,7 +636,7 @@ Remove all canvas elements from the canvas.
 
 > **restore**(`data`): `Promise`\<`void`\>
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:310](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/interfaces/CanvasManagerInterface.ts#L310)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:310](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/canvas/interfaces/CanvasManagerInterface.ts#L310)
 
 Restore the canvas and the tickers from an object.
 
@@ -658,7 +658,7 @@ The object.
 
 > **resume**(): `void`
 
-Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:219](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/canvas/interfaces/CanvasManagerInterface.ts#L219)
+Defined in: [src/canvas/interfaces/CanvasManagerInterface.ts:219](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/canvas/interfaces/CanvasManagerInterface.ts#L219)
 
 Resume the rendering of gameLayer, resume tickers that were paused by [pause](#pause) and end the
 suspension of animations and videos, applying their requested playback state: animations and

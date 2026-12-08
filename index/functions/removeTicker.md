@@ -8,7 +8,7 @@
 
 > **removeTicker**(`tickerId`, `options?`): `void`
 
-Defined in: [src/tickers/index.ts:309](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/tickers/index.ts#L309)
+Defined in: [src/tickers/index.ts:309](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/tickers/index.ts#L309)
 
 Removes one or more tickers by id, with an extra `stopTicker` option beyond what
 [tickers](../variables/tickers.md).remove exposes.

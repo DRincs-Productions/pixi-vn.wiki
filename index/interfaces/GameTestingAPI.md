@@ -6,7 +6,7 @@
 
 # Interface: GameTestingAPI\<TGame, T\>
 
-Defined in: [src/core/testing.ts:47](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/core/testing.ts#L47)
+Defined in: [src/core/testing.ts:47](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/core/testing.ts#L47)
 
 The object attached to `window` (and returned) by `enable`. Every action method
 merges the most recent props passed to `setProps` with any `extraProps` given here,
@@ -32,7 +32,7 @@ covered by the action methods (e.g. `storage.set(...)`, `Game.exportGameState()`
 
 > `readonly` **errors**: [`GameTestingErrorEntry`](GameTestingErrorEntry.md)[]
 
-Defined in: [src/core/testing.ts:108](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/core/testing.ts#L108)
+Defined in: [src/core/testing.ts:108](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/core/testing.ts#L108)
 
 Errors caught via `Game.addOnError` since `enable()` was called (or since the last [clearErrors](#clearerrors)).
 
@@ -42,7 +42,7 @@ Errors caught via `Game.addOnError` since `enable()` was called (or since the la
 
 > `readonly` **Game**: `TGame`
 
-Defined in: [src/core/testing.ts:48](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/core/testing.ts#L48)
+Defined in: [src/core/testing.ts:48](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/core/testing.ts#L48)
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [src/core/testing.ts:48](https://github.com/DRincs-Productions/pixi-
 
 > `readonly` **narration**: [`NarrationManagerInterface`](NarrationManagerInterface.md)
 
-Defined in: [src/core/testing.ts:49](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/core/testing.ts#L49)
+Defined in: [src/core/testing.ts:49](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/core/testing.ts#L49)
 
 ***
 
@@ -58,7 +58,7 @@ Defined in: [src/core/testing.ts:49](https://github.com/DRincs-Productions/pixi-
 
 > `readonly` `optional` **navigate?**: (`screen`) => `Promise`\<`void`\>
 
-Defined in: [src/core/testing.ts:106](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/core/testing.ts#L106)
+Defined in: [src/core/testing.ts:106](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/core/testing.ts#L106)
 
 Present only when the application registers a screen navigation action.
 
@@ -78,7 +78,7 @@ Present only when the application registers a screen navigation action.
 
 > `readonly` **props**: [`StepLabelPropsType`](../type-aliases/StepLabelPropsType.md)\<`T`\>
 
-Defined in: [src/core/testing.ts:58](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/core/testing.ts#L58)
+Defined in: [src/core/testing.ts:58](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/core/testing.ts#L58)
 
 The most recent props passed to `setProps` — whatever your app's `StepLabelProps`
 augmentation defines (e.g. `navigate`, `toast`). Useful to drive the app's UI directly
@@ -91,7 +91,7 @@ for full control over what's on screen.
 
 > `readonly` **stepHistory**: [`HistoryManagerInterface`](HistoryManagerInterface.md)
 
-Defined in: [src/core/testing.ts:51](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/core/testing.ts#L51)
+Defined in: [src/core/testing.ts:51](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/core/testing.ts#L51)
 
 ***
 
@@ -99,7 +99,7 @@ Defined in: [src/core/testing.ts:51](https://github.com/DRincs-Productions/pixi-
 
 > `readonly` **storage**: [`StorageManagerInterface`](StorageManagerInterface.md)
 
-Defined in: [src/core/testing.ts:50](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/core/testing.ts#L50)
+Defined in: [src/core/testing.ts:50](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/core/testing.ts#L50)
 
 ## Methods
 
@@ -107,7 +107,7 @@ Defined in: [src/core/testing.ts:50](https://github.com/DRincs-Productions/pixi-
 
 > **call**(`label`, `extraProps?`): `Promise`\<[`StepLabelResultType`](../type-aliases/StepLabelResultType.md)\>
 
-Defined in: [src/core/testing.ts:70](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/core/testing.ts#L70)
+Defined in: [src/core/testing.ts:70](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/core/testing.ts#L70)
 
 [narrationUtils.NarrationManagerInterface.call](NarrationManagerInterface.md#call) using the live props plus any `extraProps`.
 
@@ -131,7 +131,7 @@ Defined in: [src/core/testing.ts:70](https://github.com/DRincs-Productions/pixi-
 
 > **clearErrors**(): `void`
 
-Defined in: [src/core/testing.ts:109](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/core/testing.ts#L109)
+Defined in: [src/core/testing.ts:109](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/core/testing.ts#L109)
 
 #### Returns
 
@@ -143,7 +143,7 @@ Defined in: [src/core/testing.ts:109](https://github.com/DRincs-Productions/pixi
 
 > **closeAllLabels**(): `void`
 
-Defined in: [src/core/testing.ts:98](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/core/testing.ts#L98)
+Defined in: [src/core/testing.ts:98](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/core/testing.ts#L98)
 
 [narrationUtils.NarrationLabelsInterface.closeAll](NarrationLabelsInterface.md#closeall). **Can end the game.**
 
@@ -157,7 +157,7 @@ Defined in: [src/core/testing.ts:98](https://github.com/DRincs-Productions/pixi-
 
 > **closeCurrentLabel**(): `void`
 
-Defined in: [src/core/testing.ts:96](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/core/testing.ts#L96)
+Defined in: [src/core/testing.ts:96](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/core/testing.ts#L96)
 
 [narrationUtils.NarrationLabelsInterface.closeCurrent](NarrationLabelsInterface.md#closecurrent)
 
@@ -171,7 +171,7 @@ Defined in: [src/core/testing.ts:96](https://github.com/DRincs-Productions/pixi-
 
 > **continue**(`extraProps?`, `options?`): `Promise`\<[`StepLabelResultType`](../type-aliases/StepLabelResultType.md)\>
 
-Defined in: [src/core/testing.ts:65](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/core/testing.ts#L65)
+Defined in: [src/core/testing.ts:65](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/core/testing.ts#L65)
 
 [narrationUtils.NarrationManagerInterface.continue](NarrationManagerInterface.md#continue) using the live props plus any `extraProps`.
 
@@ -201,7 +201,7 @@ Defined in: [src/core/testing.ts:65](https://github.com/DRincs-Productions/pixi-
 
 > **getAssetIds**(): `string`[]
 
-Defined in: [src/core/testing.ts:104](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/core/testing.ts#L104)
+Defined in: [src/core/testing.ts:104](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/core/testing.ts#L104)
 
 Registered resolver aliases, including assets that have not been loaded.
 
@@ -215,7 +215,7 @@ Registered resolver aliases, including assets that have not been loaded.
 
 > **getLabelIds**(): `string`[]
 
-Defined in: [src/core/testing.ts:102](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/core/testing.ts#L102)
+Defined in: [src/core/testing.ts:102](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/core/testing.ts#L102)
 
 All registered labels, including labels not currently open.
 
@@ -229,7 +229,7 @@ All registered labels, including labels not currently open.
 
 > **getState**(): [`GameTestingState`](GameTestingState.md)
 
-Defined in: [src/core/testing.ts:100](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/core/testing.ts#L100)
+Defined in: [src/core/testing.ts:100](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/core/testing.ts#L100)
 
 A snapshot of dialogue/choices/input/canContinue/canGoBack/labels — see [GameTestingState](GameTestingState.md).
 
@@ -243,7 +243,7 @@ A snapshot of dialogue/choices/input/canContinue/canGoBack/labels — see [GameT
 
 > **goBack**(`extraProps?`, `options?`): `Promise`\<[`StepLabelResultType`](../type-aliases/StepLabelResultType.md)\>
 
-Defined in: [src/core/testing.ts:91](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/core/testing.ts#L91)
+Defined in: [src/core/testing.ts:91](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/core/testing.ts#L91)
 
 [historyUtils.HistoryManagerInterface.back](HistoryManagerInterface.md#back) using the live props plus any `extraProps`.
 
@@ -269,7 +269,7 @@ Defined in: [src/core/testing.ts:91](https://github.com/DRincs-Productions/pixi-
 
 > **jump**(`label`, `extraProps?`): `Promise`\<[`StepLabelResultType`](../type-aliases/StepLabelResultType.md)\>
 
-Defined in: [src/core/testing.ts:75](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/core/testing.ts#L75)
+Defined in: [src/core/testing.ts:75](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/core/testing.ts#L75)
 
 [narrationUtils.NarrationManagerInterface.jump](NarrationManagerInterface.md#jump) using the live props plus any `extraProps`.
 
@@ -293,7 +293,7 @@ Defined in: [src/core/testing.ts:75](https://github.com/DRincs-Productions/pixi-
 
 > **selectChoice**(`choiceIndex`, `extraProps?`): `Promise`\<[`StepLabelResultType`](../type-aliases/StepLabelResultType.md)\>
 
-Defined in: [src/core/testing.ts:84](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/core/testing.ts#L84)
+Defined in: [src/core/testing.ts:84](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/core/testing.ts#L84)
 
 Selects the currently open choice with this `choiceIndex` (as seen in
 `getState().choices`), using the live props plus any `extraProps`.
@@ -322,7 +322,7 @@ when no open choice has that index.
 
 > **setInput**(`value`): `void`
 
-Defined in: [src/core/testing.ts:89](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/core/testing.ts#L89)
+Defined in: [src/core/testing.ts:89](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/core/testing.ts#L89)
 
 Resolves a pending `narration.input.request(...)` with `value`, exactly like the player typing an answer and confirming.
 
@@ -342,7 +342,7 @@ Resolves a pending `narration.input.request(...)` with `value`, exactly like the
 
 > **start**(`label`, `extraProps?`): `Promise`\<[`StepLabelResultType`](../type-aliases/StepLabelResultType.md)\>
 
-Defined in: [src/core/testing.ts:60](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/core/testing.ts#L60)
+Defined in: [src/core/testing.ts:60](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/core/testing.ts#L60)
 
 `Game.start` using the live props plus any `extraProps`.
 

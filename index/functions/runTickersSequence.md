@@ -8,7 +8,7 @@
 
 > **runTickersSequence**\<`TArgs`\>(`alias`, `key`): `void`
 
-Defined in: [src/tickers/index.ts:95](https://github.com/DRincs-Productions/pixi-vn/blob/7da79ba48b90a23fe0dd76875f4c89389da57bd2/src/tickers/index.ts#L95)
+Defined in: [src/tickers/index.ts:95](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/tickers/index.ts#L95)
 
 Runs (or resumes) a single step of a ticker sequence. Ticker sequences can no longer be created
 through the public API (`tickers.addSequence` was removed in v1.10.0), but saves can still contain
