@@ -8,7 +8,7 @@
 
 > **ColorType** = `string` \| `number` \| `number`[] \| [`RgbColorType`](../interfaces/RgbColorType.md) \| [`RgbaColorType`](../interfaces/RgbaColorType.md) \| [`HslColorType`](../interfaces/HslColorType.md) \| [`HslaColorType`](../interfaces/HslaColorType.md) \| [`HsvColorType`](../interfaces/HsvColorType.md) \| [`HsvaColorType`](../interfaces/HsvaColorType.md)
 
-Defined in: [src/canvas/types/ColorType.ts:39](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/canvas/types/ColorType.ts#L39)
+Defined in: [src/canvas/types/ColorType.ts:39](https://github.com/DRincs-Productions/pixi-vn/blob/4d0ccdf42d8bd067b937b21f009a9bea5e3401d4/src/canvas/types/ColorType.ts#L39)
 
 A color, accepted wherever Pixi'VN takes one (e.g. [FlashInOutProps.color](../interfaces/FlashInOutProps.md#color)): a hex number
 (`0xff0000`), a CSS-style string (`"#f00"`, `"red"`, `"rgb(255, 0, 0)"`, ...), an `[r, g, b]`/

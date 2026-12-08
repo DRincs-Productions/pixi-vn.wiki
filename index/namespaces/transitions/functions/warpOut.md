@@ -8,7 +8,7 @@
 
 > **warpOut**(`alias`, `props?`, `priority?`): `string`[] \| `undefined`
 
-Defined in: [src/canvas/functions/canvas-transition.ts:2681](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/canvas/functions/canvas-transition.ts#L2681)
+Defined in: [src/canvas/functions/canvas-transition.ts:2681](https://github.com/DRincs-Productions/pixi-vn/blob/4d0ccdf42d8bd067b937b21f009a9bea5e3401d4/src/canvas/functions/canvas-transition.ts#L2681)
 
 Remove a image from the canvas with a warp effect: the image streaks away in a radial zoom blur
 before being removed. See [warpIn](warpIn.md) and [WarpInOutProps](../../../interfaces/WarpInOutProps.md).

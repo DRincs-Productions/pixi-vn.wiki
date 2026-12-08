@@ -8,7 +8,7 @@
 
 > **TimingOptions** = `Omit`\<`TimerOptions`, `"duration"` \| `"delay"` \| `"autoplay"` \| `"loopDelay"`\> & `object`
 
-Defined in: [src/animejs/interfaces/AnimationOptions.ts:20](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/animejs/interfaces/AnimationOptions.ts#L20)
+Defined in: [src/animejs/interfaces/AnimationOptions.ts:20](https://github.com/DRincs-Productions/pixi-vn/blob/4d0ccdf42d8bd067b937b21f009a9bea5e3401d4/src/animejs/interfaces/AnimationOptions.ts#L20)
 
 The [Anime.js timer options](https://animejs.com/documentation/timer/timer-playback-settings) Pixi'VN accepts
 (`loop`, `loopDelay`, `alternate`, `reversed`, `playbackRate`, `priority`, ...), restricted to plain,

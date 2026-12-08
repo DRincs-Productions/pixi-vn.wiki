@@ -6,7 +6,7 @@
 
 # Interface: OldComponentOutProps
 
-Defined in: [src/canvas/interfaces/transition-props.ts:18](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/canvas/interfaces/transition-props.ts#L18)
+Defined in: [src/canvas/interfaces/transition-props.ts:18](https://github.com/DRincs-Productions/pixi-vn/blob/4d0ccdf42d8bd067b937b21f009a9bea5e3401d4/src/canvas/interfaces/transition-props.ts#L18)
 
 Shared by every `xIn` transition that can replace an existing component (same alias): whether the
 replaced component leaves with its own out animation, started together with the new component's in.
@@ -28,7 +28,7 @@ replaced component leaves with its own out animation, started together with the 
 
 > `optional` **animateOldComponentOut?**: `boolean`
 
-Defined in: [src/canvas/interfaces/transition-props.ts:25](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/canvas/interfaces/transition-props.ts#L25)
+Defined in: [src/canvas/interfaces/transition-props.ts:25](https://github.com/DRincs-Productions/pixi-vn/blob/4d0ccdf42d8bd067b937b21f009a9bea5e3401d4/src/canvas/interfaces/transition-props.ts#L25)
 
 If true, the component being replaced leaves with the matching out animation (`moveOut`, `wipeOut`,
 ...), started at the same time as the in animation. If false, it stays untouched under the new

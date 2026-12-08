@@ -6,7 +6,7 @@
 
 # Interface: TickerProgrationLinear
 
-Defined in: [src/tickers/interfaces/TickerProgrationType.ts:3](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/tickers/interfaces/TickerProgrationType.ts#L3)
+Defined in: [src/tickers/interfaces/TickerProgrationType.ts:3](https://github.com/DRincs-Productions/pixi-vn/blob/4d0ccdf42d8bd067b937b21f009a9bea5e3401d4/src/tickers/interfaces/TickerProgrationType.ts#L3)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/tickers/interfaces/TickerProgrationType.ts:3](https://github.co
 
 > **amt**: `number`
 
-Defined in: [src/tickers/interfaces/TickerProgrationType.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/tickers/interfaces/TickerProgrationType.ts#L7)
+Defined in: [src/tickers/interfaces/TickerProgrationType.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/4d0ccdf42d8bd067b937b21f009a9bea5e3401d4/src/tickers/interfaces/TickerProgrationType.ts#L7)
 
 The amount of the speed to increase every frame.
 
@@ -24,7 +24,7 @@ The amount of the speed to increase every frame.
 
 > `optional` **limit?**: `number`
 
-Defined in: [src/tickers/interfaces/TickerProgrationType.ts:11](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/tickers/interfaces/TickerProgrationType.ts#L11)
+Defined in: [src/tickers/interfaces/TickerProgrationType.ts:11](https://github.com/DRincs-Productions/pixi-vn/blob/4d0ccdf42d8bd067b937b21f009a9bea5e3401d4/src/tickers/interfaces/TickerProgrationType.ts#L11)
 
 The limit of the effect
 
@@ -34,4 +34,4 @@ The limit of the effect
 
 > **type**: `"linear"`
 
-Defined in: [src/tickers/interfaces/TickerProgrationType.ts:12](https://github.com/DRincs-Productions/pixi-vn/blob/d99cdb87a9bb921e115ab5e0622111e850dd9484/src/tickers/interfaces/TickerProgrationType.ts#L12)
+Defined in: [src/tickers/interfaces/TickerProgrationType.ts:12](https://github.com/DRincs-Productions/pixi-vn/blob/4d0ccdf42d8bd067b937b21f009a9bea5e3401d4/src/tickers/interfaces/TickerProgrationType.ts#L12)
