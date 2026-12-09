@@ -8,7 +8,7 @@
 
 > **DriverMode** = `"pixi"` \| `"animejs"` \| `"pixi-auto"`
 
-Defined in: [src/animejs/driver.ts:15](https://github.com/DRincs-Productions/pixi-vn/blob/4d0ccdf42d8bd067b937b21f009a9bea5e3401d4/src/animejs/driver.ts#L15)
+Defined in: [src/animejs/driver.ts:15](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/animejs/driver.ts#L15)
 
 Who advances Anime.js's global `engine` (the single clock behind every animation and timeline):
 - `"pixi"`: one PixiJS ticker calls `engine.update()` on every frame, for as long as it runs. Synchronized with

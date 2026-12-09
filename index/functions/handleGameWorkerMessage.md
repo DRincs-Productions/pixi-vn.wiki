@@ -8,7 +8,7 @@
 
 > **handleGameWorkerMessage**(`request`): `Promise`\<[`GameWorkerResponse`](../type-aliases/GameWorkerResponse.md)\>
 
-Defined in: [src/worker/handleGameWorkerMessage.ts:26](https://github.com/DRincs-Productions/pixi-vn/blob/4d0ccdf42d8bd067b937b21f009a9bea5e3401d4/src/worker/handleGameWorkerMessage.ts#L26)
+Defined in: [src/worker/handleGameWorkerMessage.ts:26](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/worker/handleGameWorkerMessage.ts#L26)
 
 The worker-side half of the [GameWorkerManager](../classes/GameWorkerManager.md) protocol. The game project creates its
 own Worker (so it controls the bundler-specific setup) and points its `message` handling here:

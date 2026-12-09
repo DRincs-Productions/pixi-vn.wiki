@@ -8,7 +8,7 @@
 
 > **unregisterGameWorkerHandler**(`kind`): `void`
 
-Defined in: [src/worker/GameWorkerHandlerRegistry.ts:34](https://github.com/DRincs-Productions/pixi-vn/blob/4d0ccdf42d8bd067b937b21f009a9bea5e3401d4/src/worker/GameWorkerHandlerRegistry.ts#L34)
+Defined in: [src/worker/GameWorkerHandlerRegistry.ts:34](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/worker/GameWorkerHandlerRegistry.ts#L34)
 
 Removes the worker-side handler previously registered for `kind`, if any.
 

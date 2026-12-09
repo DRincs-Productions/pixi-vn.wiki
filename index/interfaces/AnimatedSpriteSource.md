@@ -6,7 +6,7 @@
 
 # Interface: AnimatedSpriteSource
 
-Defined in: [src/canvas/interfaces/AnimatedSpriteSource.ts:41](https://github.com/DRincs-Productions/pixi-vn/blob/4d0ccdf42d8bd067b937b21f009a9bea5e3401d4/src/canvas/interfaces/AnimatedSpriteSource.ts#L41)
+Defined in: [src/canvas/interfaces/AnimatedSpriteSource.ts:41](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/interfaces/AnimatedSpriteSource.ts#L41)
 
 A serializable description of the frames of an [AnimatedSprite](../classes/AnimatedSprite.md).
 It only contains asset aliases/URLs and frame names, so it can be saved in the game state and used to
@@ -41,7 +41,7 @@ const flag: AnimatedSpriteSource = { frames: ["flag1", "flag2", "flag3"] };
 
 > `optional` **animation?**: `string`
 
-Defined in: [src/canvas/interfaces/AnimatedSpriteSource.ts:50](https://github.com/DRincs-Productions/pixi-vn/blob/4d0ccdf42d8bd067b937b21f009a9bea5e3401d4/src/canvas/interfaces/AnimatedSpriteSource.ts#L50)
+Defined in: [src/canvas/interfaces/AnimatedSpriteSource.ts:50](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/interfaces/AnimatedSpriteSource.ts#L50)
 
 The name of an animation defined in the `animations` field of the spritesheet.
 Requires [spritesheet](#spritesheet).
@@ -52,7 +52,7 @@ Requires [spritesheet](#spritesheet).
 
 > `optional` **frames?**: (`string` \| [`AnimatedSpriteFrameSource`](AnimatedSpriteFrameSource.md))[]
 
-Defined in: [src/canvas/interfaces/AnimatedSpriteSource.ts:56](https://github.com/DRincs-Productions/pixi-vn/blob/4d0ccdf42d8bd067b937b21f009a9bea5e3401d4/src/canvas/interfaces/AnimatedSpriteSource.ts#L56)
+Defined in: [src/canvas/interfaces/AnimatedSpriteSource.ts:56](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/interfaces/AnimatedSpriteSource.ts#L56)
 
 The frames to use, in order. If [spritesheet](#spritesheet) is set, they are frame names of the spritesheet,
 otherwise they are texture aliases or URLs. Use an [AnimatedSpriteFrameSource](AnimatedSpriteFrameSource.md) to set the duration
@@ -64,7 +64,7 @@ of a single frame.
 
 > `optional` **spritesheet?**: `string`
 
-Defined in: [src/canvas/interfaces/AnimatedSpriteSource.ts:45](https://github.com/DRincs-Productions/pixi-vn/blob/4d0ccdf42d8bd067b937b21f009a9bea5e3401d4/src/canvas/interfaces/AnimatedSpriteSource.ts#L45)
+Defined in: [src/canvas/interfaces/AnimatedSpriteSource.ts:45](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/interfaces/AnimatedSpriteSource.ts#L45)
 
 The alias or URL of a spritesheet JSON (a PixiJS `Spritesheet`).
 
@@ -74,7 +74,7 @@ The alias or URL of a spritesheet JSON (a PixiJS `Spritesheet`).
 
 > `optional` **useFrameDurations?**: `boolean`
 
-Defined in: [src/canvas/interfaces/AnimatedSpriteSource.ts:63](https://github.com/DRincs-Productions/pixi-vn/blob/4d0ccdf42d8bd067b937b21f009a9bea5e3401d4/src/canvas/interfaces/AnimatedSpriteSource.ts#L63)
+Defined in: [src/canvas/interfaces/AnimatedSpriteSource.ts:63](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/interfaces/AnimatedSpriteSource.ts#L63)
 
 If `true`, each frame uses the `duration` (in milliseconds) stored in the spritesheet JSON, as exported
 by Aseprite or TexturePacker. A frame without a `duration` lasts [DEFAULT\_ANIMATED\_SPRITE\_FRAME\_TIME](../variables/DEFAULT_ANIMATED_SPRITE_FRAME_TIME.md) ms.

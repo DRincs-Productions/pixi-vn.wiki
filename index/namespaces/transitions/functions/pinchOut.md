@@ -8,7 +8,7 @@
 
 > **pinchOut**(`alias`, `props?`, `priority?`): `string`[] \| `undefined`
 
-Defined in: [src/canvas/functions/canvas-transition.ts:3070](https://github.com/DRincs-Productions/pixi-vn/blob/4d0ccdf42d8bd067b937b21f009a9bea5e3401d4/src/canvas/functions/canvas-transition.ts#L3070)
+Defined in: [src/canvas/functions/canvas-transition.ts:3070](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/functions/canvas-transition.ts#L3070)
 
 Remove a image from the canvas with a pinch effect: the image is sucked into a single point (or
 puffs out with `mode: "bulge"`) and removed. See [pinchIn](pinchIn.md) and [PinchInOutProps](../../../interfaces/PinchInOutProps.md).

@@ -8,7 +8,7 @@
 
 > **values**(): *typeof* [`CanvasBaseItem`](../../../classes/CanvasBaseItem.md)[]
 
-Defined in: [src/canvas/decorators/canvas-element-decorator.ts:282](https://github.com/DRincs-Productions/pixi-vn/blob/4d0ccdf42d8bd067b937b21f009a9bea5e3401d4/src/canvas/decorators/canvas-element-decorator.ts#L282)
+Defined in: [src/canvas/decorators/canvas-element-decorator.ts:282](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/decorators/canvas-element-decorator.ts#L282)
 
 Get a list of all canvas components registered.
 

@@ -8,7 +8,7 @@
 
 > **pixelateIn**(`alias`, `component?`, `props?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
 
-Defined in: [src/canvas/functions/canvas-transition.ts:1783](https://github.com/DRincs-Productions/pixi-vn/blob/4d0ccdf42d8bd067b937b21f009a9bea5e3401d4/src/canvas/functions/canvas-transition.ts#L1783)
+Defined in: [src/canvas/functions/canvas-transition.ts:1783](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/functions/canvas-transition.ts#L1783)
 
 Show a image in the canvas with a pixelate effect: the image appears pixelated and resolves into
 focus. Useful for retro effects, digital transitions, censorship/stylization, or scene changes -

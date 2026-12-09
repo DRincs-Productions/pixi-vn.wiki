@@ -8,7 +8,7 @@
 
 > **noiseDissolveIn**(`alias`, `component?`, `props?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
 
-Defined in: [src/canvas/functions/canvas-transition.ts:2832](https://github.com/DRincs-Productions/pixi-vn/blob/4d0ccdf42d8bd067b937b21f009a9bea5e3401d4/src/canvas/functions/canvas-transition.ts#L2832)
+Defined in: [src/canvas/functions/canvas-transition.ts:2832](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/functions/canvas-transition.ts#L2832)
 
 Show a image in the canvas with a noise dissolve: the image appears in organic, noise-shaped
 blotches (or a cloudy fade with `edge: "soft"`) - the classic visual-novel image dissolve. See

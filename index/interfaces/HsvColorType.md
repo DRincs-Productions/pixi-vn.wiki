@@ -6,7 +6,7 @@
 
 # Interface: HsvColorType
 
-Defined in: [src/canvas/types/ColorType.ts:17](https://github.com/DRincs-Productions/pixi-vn/blob/4d0ccdf42d8bd067b937b21f009a9bea5e3401d4/src/canvas/types/ColorType.ts#L17)
+Defined in: [src/canvas/types/ColorType.ts:17](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/types/ColorType.ts#L17)
 
 ## Extended by
 
@@ -18,7 +18,7 @@ Defined in: [src/canvas/types/ColorType.ts:17](https://github.com/DRincs-Product
 
 > **h**: `number`
 
-Defined in: [src/canvas/types/ColorType.ts:18](https://github.com/DRincs-Productions/pixi-vn/blob/4d0ccdf42d8bd067b937b21f009a9bea5e3401d4/src/canvas/types/ColorType.ts#L18)
+Defined in: [src/canvas/types/ColorType.ts:18](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/types/ColorType.ts#L18)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [src/canvas/types/ColorType.ts:18](https://github.com/DRincs-Product
 
 > **s**: `number`
 
-Defined in: [src/canvas/types/ColorType.ts:19](https://github.com/DRincs-Productions/pixi-vn/blob/4d0ccdf42d8bd067b937b21f009a9bea5e3401d4/src/canvas/types/ColorType.ts#L19)
+Defined in: [src/canvas/types/ColorType.ts:19](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/types/ColorType.ts#L19)
 
 ***
 
@@ -34,4 +34,4 @@ Defined in: [src/canvas/types/ColorType.ts:19](https://github.com/DRincs-Product
 
 > **v**: `number`
 
-Defined in: [src/canvas/types/ColorType.ts:20](https://github.com/DRincs-Productions/pixi-vn/blob/4d0ccdf42d8bd067b937b21f009a9bea5e3401d4/src/canvas/types/ColorType.ts#L20)
+Defined in: [src/canvas/types/ColorType.ts:20](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/types/ColorType.ts#L20)

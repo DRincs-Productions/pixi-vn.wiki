@@ -8,7 +8,7 @@
 
 > **chromaticAberrationEffect**(`alias`, `options?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
 
-Defined in: [src/canvas/functions/canvas-effect.ts:532](https://github.com/DRincs-Productions/pixi-vn/blob/4d0ccdf42d8bd067b937b21f009a9bea5e3401d4/src/canvas/functions/canvas-effect.ts#L532)
+Defined in: [src/canvas/functions/canvas-effect.ts:532](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/functions/canvas-effect.ts#L532)
 
 Chromatic-aberration the canvas element: the red and blue color channels split apart in opposite
 directions and snap back, in a decaying burst

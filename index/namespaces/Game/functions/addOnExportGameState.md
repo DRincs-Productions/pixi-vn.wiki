@@ -8,7 +8,7 @@
 
 > **addOnExportGameState**(`handler`): () => `void`
 
-Defined in: [src/index.ts:325](https://github.com/DRincs-Productions/pixi-vn/blob/4d0ccdf42d8bd067b937b21f009a9bea5e3401d4/src/index.ts#L325)
+Defined in: [src/index.ts:370](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/index.ts#L370)
 
 Register a handler that runs every time [exportGameState](exportGameState.md) is called. It receives the
 complete save-state object and can mutate it (add or update properties) before it is

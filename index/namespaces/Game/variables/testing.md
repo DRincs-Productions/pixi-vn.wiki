@@ -8,7 +8,7 @@
 
 > `const` **testing**: `object`
 
-Defined in: [src/index.ts:781](https://github.com/DRincs-Productions/pixi-vn/blob/4d0ccdf42d8bd067b937b21f009a9bea5e3401d4/src/index.ts#L781)
+Defined in: [src/index.ts:826](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/index.ts#L826)
 
 Lets an AI agent (or any external script/browser console) drive and inspect a running game
 through `window`, without needing to know the app's own UI wiring. Not enabled by default —

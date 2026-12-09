@@ -10,7 +10,7 @@
 
 > **showImage**(`alias`, `options?`): `Promise`\<[`ImageSprite`](../classes/ImageSprite.md)\<[`ImageSpriteMemory`](../interfaces/ImageSpriteMemory.md)\>\>
 
-Defined in: [src/canvas/functions/image-utility.ts:93](https://github.com/DRincs-Productions/pixi-vn/blob/4d0ccdf42d8bd067b937b21f009a9bea5e3401d4/src/canvas/functions/image-utility.ts#L93)
+Defined in: [src/canvas/functions/image-utility.ts:93](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/functions/image-utility.ts#L93)
 
 Add and show a image in the canvas, using `alias` as the image alias.
 
@@ -49,7 +49,7 @@ await showImage("bunny", { xAlign: 0.5 });
 
 > **showImage**(`alias`, `imageUrl?`, `options?`): `Promise`\<[`ImageSprite`](../classes/ImageSprite.md)\<[`ImageSpriteMemory`](../interfaces/ImageSpriteMemory.md)\>\>
 
-Defined in: [src/canvas/functions/image-utility.ts:111](https://github.com/DRincs-Productions/pixi-vn/blob/4d0ccdf42d8bd067b937b21f009a9bea5e3401d4/src/canvas/functions/image-utility.ts#L111)
+Defined in: [src/canvas/functions/image-utility.ts:111](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/functions/image-utility.ts#L111)
 
 Add and show a image in the canvas. This function is a combination of [addImage](addImage.md).
 

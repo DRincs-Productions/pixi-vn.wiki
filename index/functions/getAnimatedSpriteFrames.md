@@ -8,7 +8,7 @@
 
 > **getAnimatedSpriteFrames**(`source`): `Promise`\<`Texture`\<`TextureSource`\<`any`\>\>[] \| `FrameObject`[]\>
 
-Defined in: [src/canvas/functions/spritesheet-utility.ts:112](https://github.com/DRincs-Productions/pixi-vn/blob/4d0ccdf42d8bd067b937b21f009a9bea5e3401d4/src/canvas/functions/spritesheet-utility.ts#L112)
+Defined in: [src/canvas/functions/spritesheet-utility.ts:112](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/functions/spritesheet-utility.ts#L112)
 
 Resolve an [AnimatedSpriteSource](../interfaces/AnimatedSpriteSource.md) into the frames of a PixiJS `AnimatedSprite`.
 

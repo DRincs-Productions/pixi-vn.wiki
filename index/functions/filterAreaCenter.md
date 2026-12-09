@@ -8,7 +8,7 @@
 
 > **filterAreaCenter**(`bounds`, `origin`, `filters`, `viewport?`): `object`
 
-Defined in: [src/tickers/utility/filter-effect-utility.ts:37](https://github.com/DRincs-Productions/pixi-vn/blob/4d0ccdf42d8bd067b937b21f009a9bea5e3401d4/src/tickers/utility/filter-effect-utility.ts#L37)
+Defined in: [src/tickers/utility/filter-effect-utility.ts:37](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/tickers/utility/filter-effect-utility.ts#L37)
 
 Where an `origin` normalized (0-1) to the component's bounds lands, in pixels, inside the area
 PixiJS renders the component's filters into - the coordinates `ShockwaveFilter`/`ZoomBlurFilter`

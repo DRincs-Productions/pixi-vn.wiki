@@ -13,6 +13,7 @@
 
 ## Functions
 
+- [addOnClear](functions/addOnClear.md)
 - [addOnError](functions/addOnError.md)
 - [addOnExportGameState](functions/addOnExportGameState.md)
 - [addOnPreContinue](functions/addOnPreContinue.md)
@@ -28,6 +29,7 @@
 - [onNavigate](functions/onNavigate.md)
 - [onStepEnd](functions/onStepEnd.md)
 - [onStepStart](functions/onStepStart.md)
+- [removeOnClear](functions/removeOnClear.md)
 - [removeOnError](functions/removeOnError.md)
 - [removeOnExportGameState](functions/removeOnExportGameState.md)
 - [removeOnPreContinue](functions/removeOnPreContinue.md)

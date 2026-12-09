@@ -226,6 +226,7 @@
 - [Layer](type-aliases/Layer.md)
 - [ListenerEventArgs](type-aliases/ListenerEventArgs.md)
 - [ListenerEventName](type-aliases/ListenerEventName.md)
+- [OnClearHandler](type-aliases/OnClearHandler.md)
 - [OnErrorHandler](type-aliases/OnErrorHandler.md)
 - [OnExportGameStateHandler](type-aliases/OnExportGameStateHandler.md)
 - [OnRestoreGameStateHandler](type-aliases/OnRestoreGameStateHandler.md)

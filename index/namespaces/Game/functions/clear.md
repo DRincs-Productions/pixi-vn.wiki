@@ -8,9 +8,11 @@
 
 > **clear**(): `void`
 
-Defined in: [src/index.ts:284](https://github.com/DRincs-Productions/pixi-vn/blob/4d0ccdf42d8bd067b937b21f009a9bea5e3401d4/src/index.ts#L284)
+Defined in: [src/index.ts:289](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/index.ts#L289)
 
 Clear all game data. This function is used to reset the game.
+It is also called at the beginning of [start](start.md). Handlers registered with
+[addOnClear](addOnClear.md) run after the built-in modules have been cleared.
 
 ## Returns
 
