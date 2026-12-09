@@ -8,7 +8,7 @@
 
 > **flashOut**(`alias`, `props?`, `priority?`): `string`[] \| `undefined`
 
-Defined in: [src/canvas/functions/canvas-transition.ts:2001](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/functions/canvas-transition.ts#L2001)
+Defined in: [src/canvas/functions/canvas-transition.ts:2001](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/functions/canvas-transition.ts#L2001)
 
 Remove a image from the canvas with a flash effect: a configurable solid-color overlay fades up to
 `color` and back down to normal, and the image is removed the instant that finishes - the removal

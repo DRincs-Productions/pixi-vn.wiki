@@ -8,7 +8,7 @@
 
 > **glitchOut**(`alias`, `props?`, `priority?`): `string`[] \| `undefined`
 
-Defined in: [src/canvas/functions/canvas-transition.ts:2497](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/functions/canvas-transition.ts#L2497)
+Defined in: [src/canvas/functions/canvas-transition.ts:2497](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/functions/canvas-transition.ts#L2497)
 
 Remove a image from the canvas with a glitch effect: digital-corruption bursts build up until the
 image is removed. See [glitchIn](glitchIn.md) and [GlitchInOutProps](../../../interfaces/GlitchInOutProps.md).

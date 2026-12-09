@@ -8,7 +8,7 @@
 
 > **removeOnClear**(`handler`): `void`
 
-Defined in: [src/index.ts:331](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/index.ts#L331)
+Defined in: [src/index.ts:336](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/index.ts#L336)
 
 Remove a handler previously registered with [addOnClear](addOnClear.md). Other handlers stay
 registered.

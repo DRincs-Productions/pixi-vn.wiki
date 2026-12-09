@@ -6,7 +6,7 @@
 
 # Class: AnimatedSprite
 
-Defined in: [src/canvas/components/AnimatedSprite.ts:87](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/components/AnimatedSprite.ts#L87)
+Defined in: [src/canvas/components/AnimatedSprite.ts:87](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/components/AnimatedSprite.ts#L87)
 
 This class is a extension of the [PIXI.AnimatedSprite class](https://pixijs.com/8.x/examples/sprite/animated-sprite-jet),
 it has the same properties and methods, but it has the ability to be saved and loaded by the Pixi’VN library.
@@ -69,7 +69,7 @@ const myFighter = await showAnimatedSprite("myFighter", "fighter", { xAlign: 1 }
 
 > **new AnimatedSprite**(`options?`, `source?`): `AnimatedSprite`
 
-Defined in: [src/canvas/components/AnimatedSprite.ts:99](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/components/AnimatedSprite.ts#L99)
+Defined in: [src/canvas/components/AnimatedSprite.ts:99](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/components/AnimatedSprite.ts#L99)
 
 #### Parameters
 
@@ -1803,7 +1803,7 @@ null
 
 > `readonly` **onEventsHandlers**: [`OnEventsHandlers`](../interfaces/OnEventsHandlers.md) = `{}`
 
-Defined in: [src/canvas/components/AnimatedSprite.ts:292](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/components/AnimatedSprite.ts#L292)
+Defined in: [src/canvas/components/AnimatedSprite.ts:292](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/components/AnimatedSprite.ts#L292)
 
 ListenerExtension
 
@@ -3194,7 +3194,7 @@ If it belongs to a RenderLayer, it will be rendered from the RenderLayer's posit
 
 > `readonly` **pixivnId**: `string` = `CANVAS_ANIMATED_SPRITE_ID`
 
-Defined in: [src/canvas/components/AnimatedSprite.ts:123](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/components/AnimatedSprite.ts#L123)
+Defined in: [src/canvas/components/AnimatedSprite.ts:123](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/components/AnimatedSprite.ts#L123)
 
 Get the id of the canvas element. This variable is used in the system to get the canvas element by id
 
@@ -3329,7 +3329,7 @@ false
 
 > **systemPaused**: `boolean` = `false`
 
-Defined in: [src/canvas/components/AnimatedSprite.ts:274](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/components/AnimatedSprite.ts#L274)
+Defined in: [src/canvas/components/AnimatedSprite.ts:274](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/components/AnimatedSprite.ts#L274)
 
 **`Internal`**
 
@@ -3518,7 +3518,7 @@ Defined in: node\_modules/.bun/eventemitter3@5.0.4/node\_modules/eventemitter3/i
 
 > **get** **align**(): `number` \| `Partial`\<`PointData`\>
 
-Defined in: [src/canvas/components/AnimatedSprite.ts:331](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/components/AnimatedSprite.ts#L331)
+Defined in: [src/canvas/components/AnimatedSprite.ts:331](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/components/AnimatedSprite.ts#L331)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -3536,7 +3536,7 @@ For example:
 
 > **set** **align**(`value`): `void`
 
-Defined in: [src/canvas/components/AnimatedSprite.ts:319](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/components/AnimatedSprite.ts#L319)
+Defined in: [src/canvas/components/AnimatedSprite.ts:319](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/components/AnimatedSprite.ts#L319)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -4076,7 +4076,7 @@ Filter For filter base class
 
 > **get** **haveEmptyTexture**(): `boolean`
 
-Defined in: [src/canvas/components/AnimatedSprite.ts:263](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/components/AnimatedSprite.ts#L263)
+Defined in: [src/canvas/components/AnimatedSprite.ts:263](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/components/AnimatedSprite.ts#L263)
 
 Check if the frames are not loaded yet.
 
@@ -4224,7 +4224,7 @@ Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/co
 
 > **get** **loadIsStarted**(): `boolean`
 
-Defined in: [src/canvas/components/AnimatedSprite.ts:190](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/components/AnimatedSprite.ts#L190)
+Defined in: [src/canvas/components/AnimatedSprite.ts:190](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/components/AnimatedSprite.ts#L190)
 
 ##### Returns
 
@@ -4238,7 +4238,7 @@ Defined in: [src/canvas/components/AnimatedSprite.ts:190](https://github.com/DRi
 
 > **get** **memory**(): [`AnimatedSpriteMemory`](../interfaces/AnimatedSpriteMemory.md)
 
-Defined in: [src/canvas/components/AnimatedSprite.ts:145](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/components/AnimatedSprite.ts#L145)
+Defined in: [src/canvas/components/AnimatedSprite.ts:145](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/components/AnimatedSprite.ts#L145)
 
 This method return the memory of the canvas element.
 
@@ -4312,7 +4312,7 @@ Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/co
 
 > **get** **percentagePosition**(): `number` \| `Partial`\<`PointData`\>
 
-Defined in: [src/canvas/components/AnimatedSprite.ts:402](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/components/AnimatedSprite.ts#L402)
+Defined in: [src/canvas/components/AnimatedSprite.ts:402](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/components/AnimatedSprite.ts#L402)
 
 is a way to set the position of the element in the canvas calculated in percentage.
 For example, if you set the PixiContainer.pivot to 0.5, and:
@@ -4330,7 +4330,7 @@ For example, if you set the PixiContainer.pivot to 0.5, and:
 
 > **set** **percentagePosition**(`value`): `void`
 
-Defined in: [src/canvas/components/AnimatedSprite.ts:390](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/components/AnimatedSprite.ts#L390)
+Defined in: [src/canvas/components/AnimatedSprite.ts:390](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/components/AnimatedSprite.ts#L390)
 
 is a way to set the position of the element in the canvas calculated in percentage.
 For example, if you set the PixiContainer.pivot to 0.5, and:
@@ -4370,7 +4370,7 @@ For example, if you set the PixiContainer.pivot to 0.5, and:
 
 > **get** **percentageX**(): `number`
 
-Defined in: [src/canvas/components/AnimatedSprite.ts:408](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/components/AnimatedSprite.ts#L408)
+Defined in: [src/canvas/components/AnimatedSprite.ts:408](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/components/AnimatedSprite.ts#L408)
 
 is a way to set the position of the element in the canvas calculated in percentage.
 For example, if you set the PixiContainer.pivot to 0.5, and:
@@ -4388,7 +4388,7 @@ For example, if you set the PixiContainer.pivot to 0.5, and:
 
 > **set** **percentageX**(`_value`): `void`
 
-Defined in: [src/canvas/components/AnimatedSprite.ts:411](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/components/AnimatedSprite.ts#L411)
+Defined in: [src/canvas/components/AnimatedSprite.ts:411](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/components/AnimatedSprite.ts#L411)
 
 is a way to set the position of the element in the canvas calculated in percentage.
 For example, if you set the PixiContainer.pivot to 0.5, and:
@@ -4428,7 +4428,7 @@ For example, if you set the PixiContainer.pivot to 0.5, and:
 
 > **get** **percentageY**(): `number`
 
-Defined in: [src/canvas/components/AnimatedSprite.ts:417](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/components/AnimatedSprite.ts#L417)
+Defined in: [src/canvas/components/AnimatedSprite.ts:417](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/components/AnimatedSprite.ts#L417)
 
 is a way to set the position of the element in the canvas calculated in percentage.
 For example, if you set the PixiContainer.pivot to 0.5, and:
@@ -4446,7 +4446,7 @@ For example, if you set the PixiContainer.pivot to 0.5, and:
 
 > **set** **percentageY**(`_value`): `void`
 
-Defined in: [src/canvas/components/AnimatedSprite.ts:420](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/components/AnimatedSprite.ts#L420)
+Defined in: [src/canvas/components/AnimatedSprite.ts:420](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/components/AnimatedSprite.ts#L420)
 
 is a way to set the position of the element in the canvas calculated in percentage.
 For example, if you set the PixiContainer.pivot to 0.5, and:
@@ -4578,7 +4578,7 @@ True if the animation is currently playing
 
 > **get** **position**(): `ObservablePoint`
 
-Defined in: [src/canvas/components/AnimatedSprite.ts:492](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/components/AnimatedSprite.ts#L492)
+Defined in: [src/canvas/components/AnimatedSprite.ts:492](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/components/AnimatedSprite.ts#L492)
 
 The coordinate of the object relative to the local coordinates of the parent.
 
@@ -4604,7 +4604,7 @@ container.position = { x: 50, y: 75 };
 
 > **set** **position**(`value`): `void`
 
-Defined in: [src/canvas/components/AnimatedSprite.ts:495](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/components/AnimatedSprite.ts#L495)
+Defined in: [src/canvas/components/AnimatedSprite.ts:495](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/components/AnimatedSprite.ts#L495)
 
 The coordinate of the object relative to the local coordinates of the parent.
 
@@ -4644,7 +4644,7 @@ container.position = { x: 50, y: 75 };
 
 > **get** **positionInfo**(): `object`
 
-Defined in: [src/canvas/components/AnimatedSprite.ts:434](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/components/AnimatedSprite.ts#L434)
+Defined in: [src/canvas/components/AnimatedSprite.ts:434](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/components/AnimatedSprite.ts#L434)
 
 ##### Returns
 
@@ -4666,7 +4666,7 @@ Defined in: [src/canvas/components/AnimatedSprite.ts:434](https://github.com/DRi
 
 > **set** **positionInfo**(`value`): `void`
 
-Defined in: [src/canvas/components/AnimatedSprite.ts:444](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/components/AnimatedSprite.ts#L444)
+Defined in: [src/canvas/components/AnimatedSprite.ts:444](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/components/AnimatedSprite.ts#L444)
 
 ##### Parameters
 
@@ -4700,7 +4700,7 @@ Defined in: [src/canvas/components/AnimatedSprite.ts:444](https://github.com/DRi
 
 > **get** **positionType**(): `"pixel"` \| `"percentage"` \| `"align"`
 
-Defined in: [src/canvas/components/AnimatedSprite.ts:426](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/components/AnimatedSprite.ts#L426)
+Defined in: [src/canvas/components/AnimatedSprite.ts:426](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/components/AnimatedSprite.ts#L426)
 
 ##### Returns
 
@@ -5008,7 +5008,7 @@ Defined in: node\_modules/.bun/pixi.js@8.23.0/node\_modules/pixi.js/lib/scene/co
 
 > **get** **source**(): [`AnimatedSpriteSource`](../interfaces/AnimatedSpriteSource.md) \| `undefined`
 
-Defined in: [src/canvas/components/AnimatedSprite.ts:139](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/components/AnimatedSprite.ts#L139)
+Defined in: [src/canvas/components/AnimatedSprite.ts:139](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/components/AnimatedSprite.ts#L139)
 
 The description of the frames, used by [load](#load) and saved in the memory.
 
@@ -5020,7 +5020,7 @@ The description of the frames, used by [load](#load) and saved in the memory.
 
 > **set** **source**(`value`): `void`
 
-Defined in: [src/canvas/components/AnimatedSprite.ts:142](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/components/AnimatedSprite.ts#L142)
+Defined in: [src/canvas/components/AnimatedSprite.ts:142](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/components/AnimatedSprite.ts#L142)
 
 ##### Parameters
 
@@ -5040,7 +5040,7 @@ Defined in: [src/canvas/components/AnimatedSprite.ts:142](https://github.com/DRi
 
 > **get** **texture**(): `Texture`\<`TextureSource`\<`any`\>\>
 
-Defined in: [src/canvas/components/AnimatedSprite.ts:286](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/components/AnimatedSprite.ts#L286)
+Defined in: [src/canvas/components/AnimatedSprite.ts:286](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/components/AnimatedSprite.ts#L286)
 
 The texture that is displayed by the sprite. When changed, automatically updates
 the sprite dimensions and manages texture event listeners.
@@ -5077,7 +5077,7 @@ sprite.texture = Texture.EMPTY;
 
 > **set** **texture**(`value`): `void`
 
-Defined in: [src/canvas/components/AnimatedSprite.ts:282](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/components/AnimatedSprite.ts#L282)
+Defined in: [src/canvas/components/AnimatedSprite.ts:282](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/components/AnimatedSprite.ts#L282)
 
 The texture that is displayed by the sprite. When changed, automatically updates
 the sprite dimensions and manages texture event listeners.
@@ -5494,7 +5494,7 @@ console.log(`World position: (${worldPos.tx}, ${worldPos.ty})`);
 
 > **get** **x**(): `number`
 
-Defined in: [src/canvas/components/AnimatedSprite.ts:500](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/components/AnimatedSprite.ts#L500)
+Defined in: [src/canvas/components/AnimatedSprite.ts:500](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/components/AnimatedSprite.ts#L500)
 
 The position of the container on the x axis relative to the local coordinates of the parent.
 
@@ -5515,7 +5515,7 @@ container.x = 100;
 
 > **set** **x**(`value`): `void`
 
-Defined in: [src/canvas/components/AnimatedSprite.ts:503](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/components/AnimatedSprite.ts#L503)
+Defined in: [src/canvas/components/AnimatedSprite.ts:503](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/components/AnimatedSprite.ts#L503)
 
 The position of the container on the x axis relative to the local coordinates of the parent.
 
@@ -5550,7 +5550,7 @@ container.x = 100;
 
 > **get** **xAlign**(): `number`
 
-Defined in: [src/canvas/components/AnimatedSprite.ts:359](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/components/AnimatedSprite.ts#L359)
+Defined in: [src/canvas/components/AnimatedSprite.ts:359](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/components/AnimatedSprite.ts#L359)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -5568,7 +5568,7 @@ For example:
 
 > **set** **xAlign**(`value`): `void`
 
-Defined in: [src/canvas/components/AnimatedSprite.ts:353](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/components/AnimatedSprite.ts#L353)
+Defined in: [src/canvas/components/AnimatedSprite.ts:353](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/components/AnimatedSprite.ts#L353)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -5608,7 +5608,7 @@ For example:
 
 > **get** **y**(): `number`
 
-Defined in: [src/canvas/components/AnimatedSprite.ts:508](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/components/AnimatedSprite.ts#L508)
+Defined in: [src/canvas/components/AnimatedSprite.ts:508](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/components/AnimatedSprite.ts#L508)
 
 The position of the container on the y axis relative to the local coordinates of the parent.
 
@@ -5629,7 +5629,7 @@ container.y = 200;
 
 > **set** **y**(`value`): `void`
 
-Defined in: [src/canvas/components/AnimatedSprite.ts:511](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/components/AnimatedSprite.ts#L511)
+Defined in: [src/canvas/components/AnimatedSprite.ts:511](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/components/AnimatedSprite.ts#L511)
 
 The position of the container on the y axis relative to the local coordinates of the parent.
 
@@ -5664,7 +5664,7 @@ container.y = 200;
 
 > **get** **yAlign**(): `number`
 
-Defined in: [src/canvas/components/AnimatedSprite.ts:377](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/components/AnimatedSprite.ts#L377)
+Defined in: [src/canvas/components/AnimatedSprite.ts:377](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/components/AnimatedSprite.ts#L377)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -5682,7 +5682,7 @@ For example:
 
 > **set** **yAlign**(`value`): `void`
 
-Defined in: [src/canvas/components/AnimatedSprite.ts:371](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/components/AnimatedSprite.ts#L371)
+Defined in: [src/canvas/components/AnimatedSprite.ts:371](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/components/AnimatedSprite.ts#L371)
 
 is a way to set the position of the element in the canvas. compared to position, align, it is a percentage used to determine the proximity from the edges of the canvas.
 For example:
@@ -7175,7 +7175,7 @@ Return the listeners registered for a given event.
 
 > **load**(): `Promise`\<`void`\>
 
-Defined in: [src/canvas/components/AnimatedSprite.ts:202](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/components/AnimatedSprite.ts#L202)
+Defined in: [src/canvas/components/AnimatedSprite.ts:202](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/components/AnimatedSprite.ts#L202)
 
 Load the frames described by [source](#source) and set them as the textures of the component.
 The current frame and the playing state set before the loading are kept.
@@ -7249,7 +7249,7 @@ sprite.on("pointerdown", Events.eventExample);
 
 > **on**(`event`, `fn`, `context?`): `this`
 
-Defined in: [src/canvas/components/AnimatedSprite.ts:296](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/components/AnimatedSprite.ts#L296)
+Defined in: [src/canvas/components/AnimatedSprite.ts:296](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/components/AnimatedSprite.ts#L296)
 
 Add a listener for the `"complete"` or `"loop"` animation event. Register the listener with `eventDecorator` to save it.
 
@@ -7283,7 +7283,7 @@ Add a listener for the `"complete"` or `"loop"` animation event. Register the li
 
 > **on**(`event`, `fn`, `context?`): `this`
 
-Defined in: [src/canvas/components/AnimatedSprite.ts:300](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/components/AnimatedSprite.ts#L300)
+Defined in: [src/canvas/components/AnimatedSprite.ts:300](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/components/AnimatedSprite.ts#L300)
 
 Add a listener for the `"frameChange"` animation event. Register the listener with `eventDecorator` to save it.
 
@@ -7317,7 +7317,7 @@ Add a listener for the `"frameChange"` animation event. Register the listener wi
 
 > **on**\<`T`\>(`event`, `fn`, `context?`): `this`
 
-Defined in: [src/canvas/components/AnimatedSprite.ts:305](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/components/AnimatedSprite.ts#L305)
+Defined in: [src/canvas/components/AnimatedSprite.ts:305](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/components/AnimatedSprite.ts#L305)
 
 Add a listener for the `"complete"` or `"loop"` animation event. Register the listener with `eventDecorator` to save it.
 
@@ -7448,7 +7448,7 @@ app.ticker.add(() => {
 
 > `protected` **reloadPosition**(): `void`
 
-Defined in: [src/canvas/components/AnimatedSprite.ts:453](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/components/AnimatedSprite.ts#L453)
+Defined in: [src/canvas/components/AnimatedSprite.ts:453](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/components/AnimatedSprite.ts#L453)
 
 #### Returns
 
@@ -8027,7 +8027,7 @@ If child is not in container
 
 > **setFrame**(`frameNumber`, `play?`): `void`
 
-Defined in: [src/canvas/components/AnimatedSprite.ts:242](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/components/AnimatedSprite.ts#L242)
+Defined in: [src/canvas/components/AnimatedSprite.ts:242](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/components/AnimatedSprite.ts#L242)
 
 Go to a frame. If the frames are not loaded yet, the frame is applied by [load](#load).
 
@@ -8169,7 +8169,7 @@ sprite.setMask({ mask: null });
 
 > **setMemory**(`value`): `Promise`\<`void`\>
 
-Defined in: [src/canvas/components/AnimatedSprite.ts:162](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/components/AnimatedSprite.ts#L162)
+Defined in: [src/canvas/components/AnimatedSprite.ts:162](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/components/AnimatedSprite.ts#L162)
 
 This method set the memory of the canvas element.
 
@@ -8555,7 +8555,7 @@ Unloads the GPU data from the view.
 
 > **update**(`ticker`): `void`
 
-Defined in: [src/canvas/components/AnimatedSprite.ts:275](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/components/AnimatedSprite.ts#L275)
+Defined in: [src/canvas/components/AnimatedSprite.ts:275](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/components/AnimatedSprite.ts#L275)
 
 Updates the object transform for rendering. This method handles animation timing, frame updates,
 and manages looping behavior.
@@ -8685,7 +8685,7 @@ button.updateTransform({
 
 > **withSilentEvents**\<`T`\>(`fn`): `Promise`\<`T`\>
 
-Defined in: [src/canvas/components/AnimatedSprite.ts:132](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/components/AnimatedSprite.ts#L132)
+Defined in: [src/canvas/components/AnimatedSprite.ts:132](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/components/AnimatedSprite.ts#L132)
 
 **`Internal`**
 
@@ -8768,7 +8768,7 @@ const sprite = Sprite.from(canvas, true); // Skip caching new texture
 
 > `static` **fromFrames**(`_frames`): `AnimatedSprite`
 
-Defined in: [src/canvas/components/AnimatedSprite.ts:171](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/components/AnimatedSprite.ts#L171)
+Defined in: [src/canvas/components/AnimatedSprite.ts:171](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/components/AnimatedSprite.ts#L171)
 
 Not supported: the frames of an AnimatedSprite must be described by an [AnimatedSpriteSource](../interfaces/AnimatedSpriteSource.md),
 so they can be saved. Use `new AnimatedSprite(options, { frames })` and [load](#load) instead.
@@ -8797,7 +8797,7 @@ always.
 
 > `static` **fromImages**(`_images`): `AnimatedSprite`
 
-Defined in: [src/canvas/components/AnimatedSprite.ts:182](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/components/AnimatedSprite.ts#L182)
+Defined in: [src/canvas/components/AnimatedSprite.ts:182](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/components/AnimatedSprite.ts#L182)
 
 Not supported: the frames of an AnimatedSprite must be described by an [AnimatedSpriteSource](../interfaces/AnimatedSpriteSource.md),
 so they can be saved. Use `new AnimatedSprite(options, { frames })` and [load](#load) instead.

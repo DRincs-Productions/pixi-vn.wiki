@@ -6,7 +6,7 @@
 
 # Interface: CanvasBaseItemMemory
 
-Defined in: [src/canvas/interfaces/memory/CanvasBaseItemMemory.ts:6](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/interfaces/memory/CanvasBaseItemMemory.ts#L6)
+Defined in: [src/canvas/interfaces/memory/CanvasBaseItemMemory.ts:6](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/interfaces/memory/CanvasBaseItemMemory.ts#L6)
 
 Interface for the canvas base memory
 
@@ -22,7 +22,7 @@ Interface for the canvas base memory
 
 > `optional` **index?**: `number`
 
-Defined in: [src/canvas/interfaces/memory/CanvasBaseItemMemory.ts:11](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/interfaces/memory/CanvasBaseItemMemory.ts#L11)
+Defined in: [src/canvas/interfaces/memory/CanvasBaseItemMemory.ts:11](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/interfaces/memory/CanvasBaseItemMemory.ts#L11)
 
 The index of the container in its parent, if it has one
 
@@ -32,7 +32,7 @@ The index of the container in its parent, if it has one
 
 > `optional` **label?**: `string`
 
-Defined in: [src/canvas/interfaces/memory/CanvasBaseItemMemory.ts:16](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/interfaces/memory/CanvasBaseItemMemory.ts#L16)
+Defined in: [src/canvas/interfaces/memory/CanvasBaseItemMemory.ts:16](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/interfaces/memory/CanvasBaseItemMemory.ts#L16)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [src/canvas/interfaces/memory/CanvasBaseItemMemory.ts:16](https://gi
 
 > `optional` **parentLabel?**: `string`
 
-Defined in: [src/canvas/interfaces/memory/CanvasBaseItemMemory.ts:15](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/interfaces/memory/CanvasBaseItemMemory.ts#L15)
+Defined in: [src/canvas/interfaces/memory/CanvasBaseItemMemory.ts:15](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/interfaces/memory/CanvasBaseItemMemory.ts#L15)
 
 The label of the parent container, if it has one
 
@@ -50,7 +50,7 @@ The label of the parent container, if it has one
 
 > `optional` **pixivnFilters?**: `FilterMemory`[]
 
-Defined in: [src/canvas/interfaces/memory/CanvasBaseItemMemory.ts:25](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/interfaces/memory/CanvasBaseItemMemory.ts#L25)
+Defined in: [src/canvas/interfaces/memory/CanvasBaseItemMemory.ts:25](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/interfaces/memory/CanvasBaseItemMemory.ts#L25)
 
 The filters applied to this element, if any - kept separate from the real, live `Filter[]`
 `.filters` (inherited from the PixiJS options types this memory interface also extends) since a
@@ -64,7 +64,7 @@ on `.filters` is skipped (with a warning) when exporting.
 
 > **pixivnId**: `string`
 
-Defined in: [src/canvas/interfaces/memory/CanvasBaseItemMemory.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/interfaces/memory/CanvasBaseItemMemory.ts#L7)
+Defined in: [src/canvas/interfaces/memory/CanvasBaseItemMemory.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/interfaces/memory/CanvasBaseItemMemory.ts#L7)
 
 ***
 
@@ -72,4 +72,4 @@ Defined in: [src/canvas/interfaces/memory/CanvasBaseItemMemory.ts:7](https://git
 
 > `optional` **zIndex?**: `number`
 
-Defined in: [src/canvas/interfaces/memory/CanvasBaseItemMemory.ts:17](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/interfaces/memory/CanvasBaseItemMemory.ts#L17)
+Defined in: [src/canvas/interfaces/memory/CanvasBaseItemMemory.ts:17](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/interfaces/memory/CanvasBaseItemMemory.ts#L17)

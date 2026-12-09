@@ -8,7 +8,7 @@
 
 > `const` **tickers**: [`TickersInterface`](../interfaces/TickersInterface.md)
 
-Defined in: [src/tickers/index.ts:545](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/tickers/index.ts#L545)
+Defined in: [src/tickers/index.ts:545](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/tickers/index.ts#L545)
 
 Namespace for operations on tickers - the frame-by-frame animation primitive every Pixi'VN
 animation (`canvas.animate`, transitions, custom `TickerBase` subclasses) is built on.

@@ -8,7 +8,7 @@
 
 > **restoreGameState**(`data`): `Promise`\<`void`\>
 
-Defined in: [src/index.ts:475](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/index.ts#L475)
+Defined in: [src/index.ts:596](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/index.ts#L596)
 
 Load the save data.
 Handlers registered with [addOnRestoreGameState](addOnRestoreGameState.md) run before and/or after the built-in

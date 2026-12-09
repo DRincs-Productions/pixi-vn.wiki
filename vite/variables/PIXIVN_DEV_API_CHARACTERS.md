@@ -8,7 +8,7 @@
 
 > `const` **PIXIVN\_DEV\_API\_CHARACTERS**: `"/__pixi-vn/characters"` = `"/__pixi-vn/characters"`
 
-Defined in: [src/vite/costants.ts:2](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/vite/costants.ts#L2)
+Defined in: [src/vite/costants.ts:2](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/vite/costants.ts#L2)
 
 ## Const
 

@@ -6,7 +6,7 @@
 
 # Interface: PunchEffectProps
 
-Defined in: [src/canvas/interfaces/effect-props.ts:143](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/interfaces/effect-props.ts#L143)
+Defined in: [src/canvas/interfaces/effect-props.ts:143](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/interfaces/effect-props.ts#L143)
 
 Options of a single Anime.js animation on one or more canvas elements.
 
@@ -21,7 +21,7 @@ Options of a single Anime.js animation on one or more canvas elements.
 
 > `optional` **aliasToRemoveAfter?**: `string` \| `string`[]
 
-Defined in: [src/tickers/types/CommonTickerProps.ts:6](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/tickers/types/CommonTickerProps.ts#L6)
+Defined in: [src/tickers/types/CommonTickerProps.ts:6](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/tickers/types/CommonTickerProps.ts#L6)
 
 An array of strings containing the aliases of the canvas components to remove after the animation completes.
 
@@ -53,7 +53,7 @@ Defined in: node\_modules/.bun/animejs@5.0.0/node\_modules/animejs/dist/modules/
 
 > `optional` **autoplay?**: `boolean`
 
-Defined in: [src/animejs/interfaces/AnimationOptions.ts:28](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/animejs/interfaces/AnimationOptions.ts#L28)
+Defined in: [src/animejs/interfaces/AnimationOptions.ts:28](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/animejs/interfaces/AnimationOptions.ts#L28)
 
 If `false`, the animation is created paused and starts only when it is played.
 
@@ -73,7 +73,7 @@ true
 
 > `optional` **completeOnContinue?**: `boolean`
 
-Defined in: [src/canvas/interfaces/transition-props.ts:11](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/interfaces/transition-props.ts#L11)
+Defined in: [src/canvas/interfaces/transition-props.ts:11](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/interfaces/transition-props.ts#L11)
 
 If true, the transition will be completed before the next step.
 For example, if the transition is a dissolve transition, the "alpha" of the texture will be 1 before the next step.
@@ -94,7 +94,7 @@ true
 
 > `optional` **delay?**: `number`
 
-Defined in: [src/animejs/interfaces/AnimationOptions.ts:24](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/animejs/interfaces/AnimationOptions.ts#L24)
+Defined in: [src/animejs/interfaces/AnimationOptions.ts:24](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/animejs/interfaces/AnimationOptions.ts#L24)
 
 Delay before the animation starts, in seconds.
 
@@ -108,7 +108,7 @@ Delay before the animation starts, in seconds.
 
 > `optional` **duration?**: `number`
 
-Defined in: [src/animejs/interfaces/AnimationOptions.ts:22](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/animejs/interfaces/AnimationOptions.ts#L22)
+Defined in: [src/animejs/interfaces/AnimationOptions.ts:22](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/animejs/interfaces/AnimationOptions.ts#L22)
 
 Duration of one iteration, in seconds.
 
@@ -122,7 +122,7 @@ Duration of one iteration, in seconds.
 
 > `optional` **ease?**: `string` & `object` \| `EaseStringParamNames` \| \[`number`, `number`, `number`, `number`\]
 
-Defined in: [src/animejs/interfaces/AnimationOptions.ts:34](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/animejs/interfaces/AnimationOptions.ts#L34)
+Defined in: [src/animejs/interfaces/AnimationOptions.ts:34](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/animejs/interfaces/AnimationOptions.ts#L34)
 
 The name of an [Anime.js ease](https://animejs.com/documentation/easings) (`"linear"`, `"outQuad"`,
 `"inOutSine"`, `"out(3)"`, `"outBack(2)"`, ...), or the four control points of a cubic Bézier curve
@@ -174,7 +174,7 @@ Defined in: node\_modules/.bun/animejs@5.0.0/node\_modules/animejs/dist/modules/
 
 > `optional` **loopDelay?**: `number`
 
-Defined in: [src/animejs/interfaces/AnimationOptions.ts:26](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/animejs/interfaces/AnimationOptions.ts#L26)
+Defined in: [src/animejs/interfaces/AnimationOptions.ts:26](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/animejs/interfaces/AnimationOptions.ts#L26)
 
 Pause between two iterations of a loop, in seconds.
 
@@ -188,7 +188,7 @@ Pause between two iterations of a loop, in seconds.
 
 > `optional` **mode?**: `"scale"` \| `"x"` \| `"y"` \| `"rotation"`
 
-Defined in: [src/canvas/interfaces/effect-props.ts:148](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/interfaces/effect-props.ts#L148)
+Defined in: [src/canvas/interfaces/effect-props.ts:148](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/interfaces/effect-props.ts#L148)
 
 Which property the punch animates.
 
@@ -216,7 +216,7 @@ Defined in: node\_modules/.bun/animejs@5.0.0/node\_modules/animejs/dist/modules/
 
 > `optional` **overshoot?**: `number`
 
-Defined in: [src/canvas/interfaces/effect-props.ts:160](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/interfaces/effect-props.ts#L160)
+Defined in: [src/canvas/interfaces/effect-props.ts:160](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/interfaces/effect-props.ts#L160)
 
 How far the recovery overshoots past rest, in the opposite direction, as a fraction of
 [strength](#strength) (`0` = no overshoot, settles straight back to rest).
@@ -269,7 +269,7 @@ Defined in: node\_modules/.bun/animejs@5.0.0/node\_modules/animejs/dist/modules/
 
 > `optional` **spring?**: `SpringParams`
 
-Defined in: [src/animejs/interfaces/AnimationOptions.ts:39](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/animejs/interfaces/AnimationOptions.ts#L39)
+Defined in: [src/animejs/interfaces/AnimationOptions.ts:39](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/animejs/interfaces/AnimationOptions.ts#L39)
 
 Uses an Anime.js spring as ease (overrides [ease](#ease)). The animation lasts as long as the spring takes to
 settle. Its `duration` (the perceived duration) is in seconds too.
@@ -284,7 +284,7 @@ settle. Its `duration` (the perceived duration) is in seconds too.
 
 > `optional` **strength?**: `number`
 
-Defined in: [src/canvas/interfaces/effect-props.ts:154](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/interfaces/effect-props.ts#L154)
+Defined in: [src/canvas/interfaces/effect-props.ts:154](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/interfaces/effect-props.ts#L154)
 
 The strength of the punch's attack - a pixel distance for `x`/`y`, degrees for `rotation`, or a
 scale multiplier delta for `scale` (e.g. `0.3` peaks at 1.3x the current scale).
@@ -301,7 +301,7 @@ scale multiplier delta for `scale` (e.g. `0.3` peaks at 1.3x the current scale).
 
 > `optional` **tickerAliasToResume?**: `string` \| `string`[]
 
-Defined in: [src/tickers/types/CommonTickerProps.ts:16](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/tickers/types/CommonTickerProps.ts#L16)
+Defined in: [src/tickers/types/CommonTickerProps.ts:16](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/tickers/types/CommonTickerProps.ts#L16)
 
 If you want to resume tickers that were previously paused, provide the aliases of the canvas components whose tickers should be resumed.
 
@@ -321,7 +321,7 @@ If you want to resume tickers that were previously paused, provide the aliases o
 
 > `optional` **tickerIdToResume?**: `string` \| `string`[]
 
-Defined in: [src/tickers/types/CommonTickerProps.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/tickers/types/CommonTickerProps.ts#L21)
+Defined in: [src/tickers/types/CommonTickerProps.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/tickers/types/CommonTickerProps.ts#L21)
 
 A string containing the ticker ID to resume after the animation completes.
 

@@ -8,7 +8,7 @@
 
 > **fromAnimeSequence**(`steps`, `parameters?`): `object`
 
-Defined in: [src/animejs/functions/from-anime.ts:110](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/animejs/functions/from-anime.ts#L110)
+Defined in: [src/animejs/functions/from-anime.ts:110](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/animejs/functions/from-anime.ts#L110)
 
 Converts declarative Anime.js timeline steps and playback settings for `animejs.sequence`.
 

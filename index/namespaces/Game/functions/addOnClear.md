@@ -8,7 +8,7 @@
 
 > **addOnClear**(`handler`): () => `void`
 
-Defined in: [src/index.ts:321](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/index.ts#L321)
+Defined in: [src/index.ts:326](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/index.ts#L326)
 
 Register a handler that runs every time [clear](clear.md) resets the game, including when a new
 game begins with [start](start.md). Use it to reset state that your game or an external library

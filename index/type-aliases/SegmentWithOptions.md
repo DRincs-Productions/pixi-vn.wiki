@@ -8,7 +8,7 @@
 
 > **SegmentWithOptions**\<`T`\> = \[[`Keyframes`](Keyframes.md)\<`T`\>, [`SegmentOptions`](SegmentOptions.md)\]
 
-Defined in: [src/animejs/interfaces/AnimationOptions.ts:87](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/animejs/interfaces/AnimationOptions.ts#L87)
+Defined in: [src/animejs/interfaces/AnimationOptions.ts:87](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/animejs/interfaces/AnimationOptions.ts#L87)
 
 A segment of the sequence form of `animejs.animate` (and `canvas.animate`), with its own timing and position.
 

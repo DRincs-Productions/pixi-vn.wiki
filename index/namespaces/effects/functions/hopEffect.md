@@ -8,7 +8,7 @@
 
 > **hopEffect**(`alias`, `options?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
 
-Defined in: [src/canvas/functions/canvas-effect.ts:247](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/functions/canvas-effect.ts#L247)
+Defined in: [src/canvas/functions/canvas-effect.ts:247](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/functions/canvas-effect.ts#L247)
 
 Hop the canvas element: one deliberate displacement-and-return, optionally followed by smaller,
 decaying secondary hops.

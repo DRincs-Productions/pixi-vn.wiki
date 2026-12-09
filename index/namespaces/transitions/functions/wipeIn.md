@@ -8,7 +8,7 @@
 
 > **wipeIn**(`alias`, `component?`, `props?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
 
-Defined in: [src/canvas/functions/canvas-transition.ts:1229](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/functions/canvas-transition.ts#L1229)
+Defined in: [src/canvas/functions/canvas-transition.ts:1229](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/functions/canvas-transition.ts#L1229)
 
 Show a image in the canvas with a wipe effect: the image is progressively revealed by a moving
 boundary. The direction/angle and inversion are all configurable, so the same primitive can

@@ -6,7 +6,7 @@
 
 # Interface: SequenceLabel
 
-Defined in: [src/animejs/interfaces/AnimationOptions.ts:73](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/animejs/interfaces/AnimationOptions.ts#L73)
+Defined in: [src/animejs/interfaces/AnimationOptions.ts:73](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/animejs/interfaces/AnimationOptions.ts#L73)
 
 A named point of the timeline of a sequence, usable as `position` of the following steps.
 
@@ -16,7 +16,7 @@ A named point of the timeline of a sequence, usable as `position` of the followi
 
 > **label**: `string`
 
-Defined in: [src/animejs/interfaces/AnimationOptions.ts:74](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/animejs/interfaces/AnimationOptions.ts#L74)
+Defined in: [src/animejs/interfaces/AnimationOptions.ts:74](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/animejs/interfaces/AnimationOptions.ts#L74)
 
 ***
 
@@ -24,4 +24,4 @@ Defined in: [src/animejs/interfaces/AnimationOptions.ts:74](https://github.com/D
 
 > `optional` **position?**: `TimelinePosition`
 
-Defined in: [src/animejs/interfaces/AnimationOptions.ts:75](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/animejs/interfaces/AnimationOptions.ts#L75)
+Defined in: [src/animejs/interfaces/AnimationOptions.ts:75](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/animejs/interfaces/AnimationOptions.ts#L75)

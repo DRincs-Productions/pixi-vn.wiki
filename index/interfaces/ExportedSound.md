@@ -6,7 +6,7 @@
 
 # Interface: ExportedSound
 
-Defined in: [src/sound/interfaces/SoundGameState.ts:6](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/sound/interfaces/SoundGameState.ts#L6)
+Defined in: [src/sound/interfaces/SoundGameState.ts:6](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/sound/interfaces/SoundGameState.ts#L6)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/sound/interfaces/SoundGameState.ts:6](https://github.com/DRincs
 
 > `optional` **filters?**: `SoundFilterMemory`[]
 
-Defined in: [src/sound/interfaces/SoundGameState.ts:11](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/sound/interfaces/SoundGameState.ts#L11)
+Defined in: [src/sound/interfaces/SoundGameState.ts:11](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/sound/interfaces/SoundGameState.ts#L11)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [src/sound/interfaces/SoundGameState.ts:11](https://github.com/DRinc
 
 > **options**: [`SoundOptions`](SoundOptions.md) & `object`
 
-Defined in: [src/sound/interfaces/SoundGameState.ts:10](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/sound/interfaces/SoundGameState.ts#L10)
+Defined in: [src/sound/interfaces/SoundGameState.ts:10](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/sound/interfaces/SoundGameState.ts#L10)
 
 Options of a legacy save: `speed` and `muted` are the pre-v1.10.0 names of `playbackRate` and `mute`.
 

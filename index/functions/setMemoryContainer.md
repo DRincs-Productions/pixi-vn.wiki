@@ -8,7 +8,7 @@
 
 > **setMemoryContainer**\<`T`\>(`element`, `memory`, `options?`): `Promise`\<`void`\>
 
-Defined in: [src/canvas/decorators/canvas-element-decorator.ts:84](https://github.com/DRincs-Productions/pixi-vn/blob/cad46162d754068aadcfa103ebe3f19670625643/src/canvas/decorators/canvas-element-decorator.ts#L84)
+Defined in: [src/canvas/decorators/canvas-element-decorator.ts:84](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/decorators/canvas-element-decorator.ts#L84)
 
 ## Type Parameters
 
