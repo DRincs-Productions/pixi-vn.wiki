@@ -6,41 +6,70 @@
 
 # Function: twistIn()
 
-> **twistIn**(`alias`, `component?`, `props?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
+## Call Signature
 
-Defined in: [src/canvas/functions/canvas-transition.ts:2560](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/functions/canvas-transition.ts#L2560)
+> **twistIn**(`target`, `props?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
+
+Defined in: [src/canvas/functions/canvas-transition.ts:2792](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/functions/canvas-transition.ts#L2792)
 
 Show a image in the canvas with a twist effect: the image unwinds out of a swirl, like coming
 through a vortex or portal. See [TwistInOutProps](../../../interfaces/TwistInOutProps.md).
 
-## Parameters
+### Parameters
 
-### alias
+#### target
 
-`string`
+[`TransitionTarget`](../../../type-aliases/TransitionTarget.md)
 
-The unique alias of the image. You can use this alias to refer to this image
+The alias of the canvas element, which is also the asset to show, or `{ alias, component }` to show a different asset (an asset alias or URL, an array of them for an [ImageContainer](../../../classes/ImageContainer.md), or an existing canvas element) under that alias. A video URL adds a [VideoSprite](../../../classes/VideoSprite.md).
 
-### component?
+#### props?
 
-`TComponent`
-
-The imageUrl, array of imageUrl or the canvas component. If you don't provide the component, then the alias is used as the url.
-
-### props?
-
-[`TwistInOutProps`](../../../interfaces/TwistInOutProps.md) = `{}`
+[`TwistInOutProps`](../../../interfaces/TwistInOutProps.md)
 
 The properties of the effect
 
-### priority?
+#### priority?
 
 `UPDATE_PRIORITY`
 
 The priority of the effect
 
-## Returns
+### Returns
 
 `Promise`\<`string`[] \| `undefined`\>
 
 A promise that contains the ids of the tickers that are used in the effect. The promise is resolved when the image is loaded.
+
+## Call Signature
+
+> **twistIn**(`alias`, `component?`, `props?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
+
+Defined in: [src/canvas/functions/canvas-transition.ts:2801](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/functions/canvas-transition.ts#L2801)
+
+### Parameters
+
+#### alias
+
+`string`
+
+#### component?
+
+[`TransitionComponent`](../../../type-aliases/TransitionComponent.md)
+
+#### props?
+
+[`TwistInOutProps`](../../../interfaces/TwistInOutProps.md)
+
+#### priority?
+
+`UPDATE_PRIORITY`
+
+### Returns
+
+`Promise`\<`string`[] \| `undefined`\>
+
+### Deprecated
+
+Use `twistIn({ alias, component }, props, priority)`, or `twistIn(alias, props, priority)`
+when the alias is also the asset.

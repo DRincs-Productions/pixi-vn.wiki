@@ -6,43 +6,70 @@
 
 # Function: moveIn()
 
-> **moveIn**(`alias`, `component?`, `props?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
+## Call Signature
 
-Defined in: [src/canvas/functions/canvas-transition.ts:631](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/functions/canvas-transition.ts#L631)
+> **moveIn**(`target`, `props?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
+
+Defined in: [src/canvas/functions/canvas-transition.ts:718](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/functions/canvas-transition.ts#L718)
 
 Show a image in the canvas with a move effect. The image is moved from outside the canvas to the x and y position of the image.
 If there is a/more ticker(s) with the same alias, then the ticker(s) is/are paused.
 
-## Parameters
+### Parameters
 
-### alias
+#### target
 
-`string`
+[`TransitionTarget`](../../../type-aliases/TransitionTarget.md)
 
-The unique alias of the image. You can use this alias to refer to this image
+The alias of the canvas element, which is also the asset to show, or `{ alias, component }` to show a different asset (an asset alias or URL, an array of them for an [ImageContainer](../../../classes/ImageContainer.md), or an existing canvas element) under that alias. A video URL adds a [VideoSprite](../../../classes/VideoSprite.md).
 
-### component?
+#### props?
 
-`TComponent`
-
-The imageUrl, array of imageUrl or the canvas component. If imageUrl is a video, then the [VideoSprite](../../../classes/VideoSprite.md) is added to the canvas.
-If imageUrl is an array, then the [ImageContainer](../../../classes/ImageContainer.md) is added to the canvas.
-If you don't provide the component, then the alias is used as the url.
-
-### props?
-
-[`MoveInOutProps`](../../../interfaces/MoveInOutProps.md) = `{}`
+[`MoveInOutProps`](../../../interfaces/MoveInOutProps.md)
 
 The properties of the effect
 
-### priority?
+#### priority?
 
 `UPDATE_PRIORITY`
 
 The priority of the effect
 
-## Returns
+### Returns
 
 `Promise`\<`string`[] \| `undefined`\>
 
 A promise that contains the ids of the tickers that are used in the effect. The promise is resolved when the image is loaded.
+
+## Call Signature
+
+> **moveIn**(`alias`, `component?`, `props?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
+
+Defined in: [src/canvas/functions/canvas-transition.ts:727](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/functions/canvas-transition.ts#L727)
+
+### Parameters
+
+#### alias
+
+`string`
+
+#### component?
+
+[`TransitionComponent`](../../../type-aliases/TransitionComponent.md)
+
+#### props?
+
+[`MoveInOutProps`](../../../interfaces/MoveInOutProps.md)
+
+#### priority?
+
+`UPDATE_PRIORITY`
+
+### Returns
+
+`Promise`\<`string`[] \| `undefined`\>
+
+### Deprecated
+
+Use `moveIn({ alias, component }, props, priority)`, or `moveIn(alias, props, priority)`
+when the alias is also the asset.

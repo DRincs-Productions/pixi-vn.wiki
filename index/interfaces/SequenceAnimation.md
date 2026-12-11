@@ -6,7 +6,7 @@
 
 # Interface: SequenceAnimation
 
-Defined in: [src/animejs/interfaces/AnimationOptions.ts:60](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/animejs/interfaces/AnimationOptions.ts#L60)
+Defined in: [src/animejs/interfaces/AnimationOptions.ts:113](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/animejs/interfaces/AnimationOptions.ts#L113)
 
 A step of a sequence: the animation of one or more canvas elements, placed on the timeline.
 
@@ -16,7 +16,7 @@ A step of a sequence: the animation of one or more canvas elements, placed on th
 
 > **keyframes**: [`Keyframes`](../type-aliases/Keyframes.md)
 
-Defined in: [src/animejs/interfaces/AnimationOptions.ts:63](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/animejs/interfaces/AnimationOptions.ts#L63)
+Defined in: [src/animejs/interfaces/AnimationOptions.ts:116](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/animejs/interfaces/AnimationOptions.ts#L116)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/animejs/interfaces/AnimationOptions.ts:63](https://github.com/D
 
 > `optional` **options?**: [`TimingOptions`](../type-aliases/TimingOptions.md)
 
-Defined in: [src/animejs/interfaces/AnimationOptions.ts:64](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/animejs/interfaces/AnimationOptions.ts#L64)
+Defined in: [src/animejs/interfaces/AnimationOptions.ts:117](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/animejs/interfaces/AnimationOptions.ts#L117)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/animejs/interfaces/AnimationOptions.ts:64](https://github.com/D
 
 > `optional` **position?**: `TimelinePosition`
 
-Defined in: [src/animejs/interfaces/AnimationOptions.ts:69](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/animejs/interfaces/AnimationOptions.ts#L69)
+Defined in: [src/animejs/interfaces/AnimationOptions.ts:122](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/animejs/interfaces/AnimationOptions.ts#L122)
 
 Where the step starts on the timeline: a number (seconds from the start), `"+=0.5"`, `"-=0.5"`, a label,
 `"<<"` (start of the previous step), `"<"` (end of the previous step), ... By default the step starts when the previous one ends.
@@ -43,6 +43,6 @@ Where the step starts on the timeline: a number (seconds from the start), `"+=0.
 
 > **target**: `string` \| `string`[]
 
-Defined in: [src/animejs/interfaces/AnimationOptions.ts:62](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/animejs/interfaces/AnimationOptions.ts#L62)
+Defined in: [src/animejs/interfaces/AnimationOptions.ts:115](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/animejs/interfaces/AnimationOptions.ts#L115)
 
 The alias(es) of the canvas element(s) to animate.

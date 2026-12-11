@@ -8,7 +8,7 @@
 
 > **shakeEffect**(`alias`, `options?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
 
-Defined in: [src/canvas/functions/canvas-effect.ts:96](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/functions/canvas-effect.ts#L96)
+Defined in: [src/canvas/functions/canvas-effect.ts:97](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/functions/canvas-effect.ts#L97)
 
 Shake the canvas element.
 If there is a/more ticker(s) with the same alias, then the ticker(s) is/are paused.

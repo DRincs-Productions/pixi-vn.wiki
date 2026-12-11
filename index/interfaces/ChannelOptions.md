@@ -6,7 +6,7 @@
 
 # Interface: ChannelOptions
 
-Defined in: [src/sound/interfaces/SoundOptions.ts:59](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/sound/interfaces/SoundOptions.ts#L59)
+Defined in: [src/sound/interfaces/SoundOptions.ts:59](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/sound/interfaces/SoundOptions.ts#L59)
 
 ## Extends
 
@@ -18,7 +18,7 @@ Defined in: [src/sound/interfaces/SoundOptions.ts:59](https://github.com/DRincs-
 
 > `optional` **background?**: `boolean`
 
-Defined in: [src/sound/interfaces/SoundOptions.ts:70](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/sound/interfaces/SoundOptions.ts#L70)
+Defined in: [src/sound/interfaces/SoundOptions.ts:70](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/sound/interfaces/SoundOptions.ts#L70)
 
 Whether this channel is a background channel.
 Background channels are special: media playing on them is not stopped
@@ -30,7 +30,7 @@ when a scene changes, but continues in the background.
 
 > `optional` **filters?**: `ToneAudioNode`\<`ToneWithContextOptions`\>[]
 
-Defined in: [src/sound/interfaces/SoundOptions.ts:34](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/sound/interfaces/SoundOptions.ts#L34)
+Defined in: [src/sound/interfaces/SoundOptions.ts:34](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/sound/interfaces/SoundOptions.ts#L34)
 
 A collection of audio filters/effects to apply to this sound.
 
@@ -54,7 +54,7 @@ const filters = [new Tone.FeedbackDelay("8n", 0.5)];
 
 > `optional` **muted?**: `boolean`
 
-Defined in: [src/sound/interfaces/SoundOptions.ts:64](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/sound/interfaces/SoundOptions.ts#L64)
+Defined in: [src/sound/interfaces/SoundOptions.ts:64](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/sound/interfaces/SoundOptions.ts#L64)
 
 Whether the channel starts muted.
 
@@ -70,7 +70,7 @@ false
 
 > `optional` **pan?**: `number`
 
-Defined in: [src/sound/interfaces/SoundOptions.ts:76](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/sound/interfaces/SoundOptions.ts#L76)
+Defined in: [src/sound/interfaces/SoundOptions.ts:76](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/sound/interfaces/SoundOptions.ts#L76)
 
 The stereo pan position for this channel in the range [-1, 1].
 -1 is full left, 0 is centre, 1 is full right.
@@ -82,7 +82,7 @@ Defaults to 0.
 
 > `optional` **volume?**: `number`
 
-Defined in: [src/sound/interfaces/SoundOptions.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/sound/interfaces/SoundOptions.ts#L21)
+Defined in: [src/sound/interfaces/SoundOptions.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/sound/interfaces/SoundOptions.ts#L21)
 
 The volume of this sound in the linear range [0, 1], where 0 is silence
 and 1 is full volume.  This is converted to decibels internally before

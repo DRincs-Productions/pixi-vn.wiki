@@ -6,43 +6,72 @@
 
 # Function: tvIn()
 
-> **tvIn**(`alias`, `component?`, `props?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
+## Call Signature
 
-Defined in: [src/canvas/functions/canvas-transition.ts:2945](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/functions/canvas-transition.ts#L2945)
+> **tvIn**(`target`, `props?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
+
+Defined in: [src/canvas/functions/canvas-transition.ts:3226](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/functions/canvas-transition.ts#L3226)
 
 Show a image in the canvas like an old TV turning on: a bright dot stretches into a glowing
 horizontal line, which then opens up into the full image, with CRT scanlines. The scale animates
 around the component's own anchor/pivot, so a centered anchor looks best. See
 [TvInOutProps](../../../interfaces/TvInOutProps.md).
 
-## Parameters
+### Parameters
 
-### alias
+#### target
 
-`string`
+[`TransitionTarget`](../../../type-aliases/TransitionTarget.md)
 
-The unique alias of the image. You can use this alias to refer to this image
+The alias of the canvas element, which is also the asset to show, or `{ alias, component }` to show a different asset (an asset alias or URL, an array of them for an [ImageContainer](../../../classes/ImageContainer.md), or an existing canvas element) under that alias. A video URL adds a [VideoSprite](../../../classes/VideoSprite.md).
 
-### component?
+#### props?
 
-`TComponent`
-
-The imageUrl, array of imageUrl or the canvas component. If you don't provide the component, then the alias is used as the url.
-
-### props?
-
-[`TvInOutProps`](../../../interfaces/TvInOutProps.md) = `{}`
+[`TvInOutProps`](../../../interfaces/TvInOutProps.md)
 
 The properties of the effect
 
-### priority?
+#### priority?
 
 `UPDATE_PRIORITY`
 
 The priority of the effect
 
-## Returns
+### Returns
 
 `Promise`\<`string`[] \| `undefined`\>
 
 A promise that contains the ids of the tickers that are used in the effect. The promise is resolved when the image is loaded.
+
+## Call Signature
+
+> **tvIn**(`alias`, `component?`, `props?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
+
+Defined in: [src/canvas/functions/canvas-transition.ts:3235](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/functions/canvas-transition.ts#L3235)
+
+### Parameters
+
+#### alias
+
+`string`
+
+#### component?
+
+[`TransitionComponent`](../../../type-aliases/TransitionComponent.md)
+
+#### props?
+
+[`TvInOutProps`](../../../interfaces/TvInOutProps.md)
+
+#### priority?
+
+`UPDATE_PRIORITY`
+
+### Returns
+
+`Promise`\<`string`[] \| `undefined`\>
+
+### Deprecated
+
+Use `tvIn({ alias, component }, props, priority)`, or `tvIn(alias, props, priority)`
+when the alias is also the asset.

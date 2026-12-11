@@ -6,9 +6,11 @@
 
 # Function: flashIn()
 
-> **flashIn**(`alias`, `component?`, `props?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
+## Call Signature
 
-Defined in: [src/canvas/functions/canvas-transition.ts:1929](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/functions/canvas-transition.ts#L1929)
+> **flashIn**(`target`, `props?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
+
+Defined in: [src/canvas/functions/canvas-transition.ts:2126](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/functions/canvas-transition.ts#L2126)
 
 Show a image in the canvas with a flash effect, with a configurable solid-color overlay (not
 limited to a white flash). White reads as a camera/explosion-like flash, black as a blink/cut, and
@@ -20,36 +22,61 @@ and back out over it. If `alias` already has a component, the *current* content 
 (so the content change itself is invisible), and the new content then fades back down from `color`
 to normal - see flashReplace.
 
-## Parameters
+### Parameters
 
-### alias
+#### target
 
-`string`
+[`TransitionTarget`](../../../type-aliases/TransitionTarget.md)
 
-The unique alias of the image. You can use this alias to refer to this image
+The alias of the canvas element, which is also the asset to show, or `{ alias, component }` to show a different asset (an asset alias or URL, an array of them for an [ImageContainer](../../../classes/ImageContainer.md), or an existing canvas element) under that alias. A video URL adds a [VideoSprite](../../../classes/VideoSprite.md).
 
-### component?
+#### props?
 
-`TComponent`
-
-The imageUrl, array of imageUrl or the canvas component. If imageUrl is a video, then the [VideoSprite](../../../classes/VideoSprite.md) is added to the canvas.
-If imageUrl is an array, then the [ImageContainer](../../../classes/ImageContainer.md) is added to the canvas.
-If you don't provide the component, then the alias is used as the url.
-
-### props?
-
-[`FlashInOutProps`](../../../interfaces/FlashInOutProps.md) = `{}`
+[`FlashInOutProps`](../../../interfaces/FlashInOutProps.md)
 
 The properties of the effect
 
-### priority?
+#### priority?
 
 `UPDATE_PRIORITY`
 
 The priority of the effect
 
-## Returns
+### Returns
 
 `Promise`\<`string`[] \| `undefined`\>
 
 A promise that contains the ids of the tickers that are used in the effect. The promise is resolved when the image is loaded.
+
+## Call Signature
+
+> **flashIn**(`alias`, `component?`, `props?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
+
+Defined in: [src/canvas/functions/canvas-transition.ts:2135](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/functions/canvas-transition.ts#L2135)
+
+### Parameters
+
+#### alias
+
+`string`
+
+#### component?
+
+[`TransitionComponent`](../../../type-aliases/TransitionComponent.md)
+
+#### props?
+
+[`FlashInOutProps`](../../../interfaces/FlashInOutProps.md)
+
+#### priority?
+
+`UPDATE_PRIORITY`
+
+### Returns
+
+`Promise`\<`string`[] \| `undefined`\>
+
+### Deprecated
+
+Use `flashIn({ alias, component }, props, priority)`, or `flashIn(alias, props, priority)`
+when the alias is also the asset.

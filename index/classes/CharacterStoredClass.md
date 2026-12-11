@@ -6,7 +6,7 @@
 
 # Class: CharacterStoredClass
 
-Defined in: [src/characters/classes/CharacterStoredClass.ts:5](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/characters/classes/CharacterStoredClass.ts#L5)
+Defined in: [src/characters/classes/CharacterStoredClass.ts:5](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/characters/classes/CharacterStoredClass.ts#L5)
 
 StoredClassModel is a abstract class that contains the methods to store a class in the game.
 I suggest you extend this class to create your own stored class.
@@ -51,7 +51,7 @@ export class CharacterBaseModel extends StoredClassModel implements CharacterBas
 
 > **new CharacterStoredClass**(`id`, `emotion?`): `CharacterStoredClass`
 
-Defined in: [src/characters/classes/CharacterStoredClass.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/characters/classes/CharacterStoredClass.ts#L7)
+Defined in: [src/characters/classes/CharacterStoredClass.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/characters/classes/CharacterStoredClass.ts#L7)
 
 #### Parameters
 
@@ -77,7 +77,7 @@ Defined in: [src/characters/classes/CharacterStoredClass.ts:7](https://github.co
 
 > `readonly` **id**: `string`
 
-Defined in: [src/storage/classes/StoredClassModel.ts:63](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/storage/classes/StoredClassModel.ts#L63)
+Defined in: [src/storage/classes/StoredClassModel.ts:63](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/storage/classes/StoredClassModel.ts#L63)
 
 Is id of the stored class. is unique for this class.
 
@@ -91,7 +91,7 @@ Is id of the stored class. is unique for this class.
 
 > **getStorageProperty**\<`T`\>(`propertyName`): `T` \| `undefined`
 
-Defined in: [src/characters/classes/CharacterStoredClass.ts:16](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/characters/classes/CharacterStoredClass.ts#L16)
+Defined in: [src/characters/classes/CharacterStoredClass.ts:16](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/characters/classes/CharacterStoredClass.ts#L16)
 
 Get a property from the storage.
 
@@ -131,7 +131,7 @@ this.id
 
 > `protected` **migrateOldStorage**(`oldCategoryId?`): `void`
 
-Defined in: [src/storage/classes/StoredClassModel.ts:43](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/storage/classes/StoredClassModel.ts#L43)
+Defined in: [src/storage/classes/StoredClassModel.ts:43](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/storage/classes/StoredClassModel.ts#L43)
 
 #### Parameters
 
@@ -153,7 +153,7 @@ Defined in: [src/storage/classes/StoredClassModel.ts:43](https://github.com/DRin
 
 > `protected` **setStorageProperty**(`propertyName`, `value`): `void`
 
-Defined in: [src/storage/classes/StoredClassModel.ts:70](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/storage/classes/StoredClassModel.ts#L70)
+Defined in: [src/storage/classes/StoredClassModel.ts:70](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/storage/classes/StoredClassModel.ts#L70)
 
 Update a property in the storage.
 

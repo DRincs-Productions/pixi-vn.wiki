@@ -8,12 +8,12 @@
 
 > **TimingOptions** = `Omit`\<`TimerOptions`, `"duration"` \| `"delay"` \| `"autoplay"` \| `"loopDelay"`\> & `object`
 
-Defined in: [src/animejs/interfaces/AnimationOptions.ts:20](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/animejs/interfaces/AnimationOptions.ts#L20)
+Defined in: [src/animejs/interfaces/AnimationOptions.ts:20](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/animejs/interfaces/AnimationOptions.ts#L20)
 
 The [Anime.js timer options](https://animejs.com/documentation/timer/timer-playback-settings) Pixi'VN accepts
 (`loop`, `loopDelay`, `alternate`, `reversed`, `playbackRate`, `priority`, ...), restricted to plain,
 JSON-serializable data so a running animation can be saved and restored. Times are in **seconds**, like everywhere
-else in Pixi'VN (Pixi'VN converts them to the milliseconds of Anime.js).
+else in Pixi'VN (the Anime.js engine is set to seconds).
 
 ## Type Declaration
 

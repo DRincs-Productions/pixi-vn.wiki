@@ -4,11 +4,11 @@
 
 [@drincs/pixi-vn](../../modules.md) / [index](../index.md) / Segment
 
-# Type Alias: Segment\<T\>
+# ~~Type Alias: Segment\<T\>~~
 
 > **Segment**\<`T`\> = \[[`Keyframes`](Keyframes.md)\<`T`\>\]
 
-Defined in: [src/animejs/interfaces/AnimationOptions.ts:84](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/animejs/interfaces/AnimationOptions.ts#L84)
+Defined in: [src/animejs/interfaces/AnimationOptions.ts:145](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/animejs/interfaces/AnimationOptions.ts#L145)
 
 A segment of the sequence form of `animejs.animate` (and `canvas.animate`): the properties to animate.
 
@@ -17,3 +17,7 @@ A segment of the sequence form of `animejs.animate` (and `canvas.animate`): the 
 ### T
 
 `T` = [`CanvasBaseInterface`](../interfaces/CanvasBaseInterface.md)\<`any`\>
+
+## Deprecated
+
+The sequence form is deprecated: use `canvas.timeline(...).add(...)` and [TimelineSegment](TimelineSegment.md).

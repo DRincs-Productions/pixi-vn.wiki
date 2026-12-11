@@ -6,7 +6,7 @@
 
 # Interface: SwayEffectProps
 
-Defined in: [src/canvas/interfaces/effect-props.ts:119](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/interfaces/effect-props.ts#L119)
+Defined in: [src/canvas/interfaces/effect-props.ts:119](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/interfaces/effect-props.ts#L119)
 
 Shared options for the generic, repeated articulated-animation effects ([BounceEffectProps](BounceEffectProps.md),
 [HopEffectProps](HopEffectProps.md), [WiggleEffectProps](WiggleEffectProps.md), [NodEffectProps](NodEffectProps.md), SwayEffectProps):
@@ -22,7 +22,7 @@ a number of cycles, each one shrinking towards rest by [decay](DecayingEffectPro
 
 > `optional` **aliasToRemoveAfter?**: `string` \| `string`[]
 
-Defined in: [src/tickers/types/CommonTickerProps.ts:6](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/tickers/types/CommonTickerProps.ts#L6)
+Defined in: [src/tickers/types/CommonTickerProps.ts:6](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/tickers/types/CommonTickerProps.ts#L6)
 
 An array of strings containing the aliases of the canvas components to remove after the animation completes.
 
@@ -54,7 +54,7 @@ Defined in: node\_modules/.bun/animejs@5.0.0/node\_modules/animejs/dist/modules/
 
 > `optional` **angle?**: `number`
 
-Defined in: [src/canvas/interfaces/effect-props.ts:130](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/interfaces/effect-props.ts#L130)
+Defined in: [src/canvas/interfaces/effect-props.ts:130](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/interfaces/effect-props.ts#L130)
 
 The rotational drift (in degrees) away from the component's current angle, on the first
 repetition.
@@ -71,7 +71,7 @@ repetition.
 
 > `optional` **autoplay?**: `boolean`
 
-Defined in: [src/animejs/interfaces/AnimationOptions.ts:28](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/animejs/interfaces/AnimationOptions.ts#L28)
+Defined in: [src/animejs/interfaces/AnimationOptions.ts:28](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/animejs/interfaces/AnimationOptions.ts#L28)
 
 If `false`, the animation is created paused and starts only when it is played.
 
@@ -91,7 +91,7 @@ true
 
 > `optional` **axis?**: `"horizontal"` \| `"vertical"`
 
-Defined in: [src/canvas/interfaces/effect-props.ts:135](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/interfaces/effect-props.ts#L135)
+Defined in: [src/canvas/interfaces/effect-props.ts:135](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/interfaces/effect-props.ts#L135)
 
 The axis the positional drift moves along.
 
@@ -107,7 +107,7 @@ The axis the positional drift moves along.
 
 > `optional` **completeOnContinue?**: `boolean`
 
-Defined in: [src/canvas/interfaces/transition-props.ts:11](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/interfaces/transition-props.ts#L11)
+Defined in: [src/canvas/interfaces/transition-props.ts:50](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/interfaces/transition-props.ts#L50)
 
 If true, the transition will be completed before the next step.
 For example, if the transition is a dissolve transition, the "alpha" of the texture will be 1 before the next step.
@@ -128,7 +128,7 @@ true
 
 > `optional` **decay?**: `number`
 
-Defined in: [src/canvas/interfaces/effect-props.ts:35](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/interfaces/effect-props.ts#L35)
+Defined in: [src/canvas/interfaces/effect-props.ts:35](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/interfaces/effect-props.ts#L35)
 
 How much each successive cycle shrinks relative to the previous one (`1` = no decay/constant
 amplitude, `0` = the second cycle onward has no amplitude at all).
@@ -149,7 +149,7 @@ amplitude, `0` = the second cycle onward has no amplitude at all).
 
 > `optional` **delay?**: `number`
 
-Defined in: [src/animejs/interfaces/AnimationOptions.ts:24](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/animejs/interfaces/AnimationOptions.ts#L24)
+Defined in: [src/animejs/interfaces/AnimationOptions.ts:24](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/animejs/interfaces/AnimationOptions.ts#L24)
 
 Delay before the animation starts, in seconds.
 
@@ -163,7 +163,7 @@ Delay before the animation starts, in seconds.
 
 > `optional` **distance?**: `number`
 
-Defined in: [src/canvas/interfaces/effect-props.ts:124](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/interfaces/effect-props.ts#L124)
+Defined in: [src/canvas/interfaces/effect-props.ts:124](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/interfaces/effect-props.ts#L124)
 
 The distance (in pixels) of the positional drift, on the first repetition.
 
@@ -179,7 +179,7 @@ The distance (in pixels) of the positional drift, on the first repetition.
 
 > `optional` **duration?**: `number`
 
-Defined in: [src/animejs/interfaces/AnimationOptions.ts:22](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/animejs/interfaces/AnimationOptions.ts#L22)
+Defined in: [src/animejs/interfaces/AnimationOptions.ts:22](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/animejs/interfaces/AnimationOptions.ts#L22)
 
 Duration of one iteration, in seconds.
 
@@ -193,7 +193,7 @@ Duration of one iteration, in seconds.
 
 > `optional` **ease?**: `string` & `object` \| `EaseStringParamNames` \| \[`number`, `number`, `number`, `number`\]
 
-Defined in: [src/animejs/interfaces/AnimationOptions.ts:34](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/animejs/interfaces/AnimationOptions.ts#L34)
+Defined in: [src/animejs/interfaces/AnimationOptions.ts:34](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/animejs/interfaces/AnimationOptions.ts#L34)
 
 The name of an [Anime.js ease](https://animejs.com/documentation/easings) (`"linear"`, `"outQuad"`,
 `"inOutSine"`, `"out(3)"`, `"outBack(2)"`, ...), or the four control points of a cubic Bézier curve
@@ -245,7 +245,7 @@ Defined in: node\_modules/.bun/animejs@5.0.0/node\_modules/animejs/dist/modules/
 
 > `optional` **loopDelay?**: `number`
 
-Defined in: [src/animejs/interfaces/AnimationOptions.ts:26](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/animejs/interfaces/AnimationOptions.ts#L26)
+Defined in: [src/animejs/interfaces/AnimationOptions.ts:26](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/animejs/interfaces/AnimationOptions.ts#L26)
 
 Pause between two iterations of a loop, in seconds.
 
@@ -295,7 +295,7 @@ Defined in: node\_modules/.bun/animejs@5.0.0/node\_modules/animejs/dist/modules/
 
 > `optional` **repetitions?**: `number`
 
-Defined in: [src/canvas/interfaces/effect-props.ts:140](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/interfaces/effect-props.ts#L140)
+Defined in: [src/canvas/interfaces/effect-props.ts:140](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/interfaces/effect-props.ts#L140)
 
 The number of repetitions.
 
@@ -323,7 +323,7 @@ Defined in: node\_modules/.bun/animejs@5.0.0/node\_modules/animejs/dist/modules/
 
 > `optional` **spring?**: `SpringParams`
 
-Defined in: [src/animejs/interfaces/AnimationOptions.ts:39](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/animejs/interfaces/AnimationOptions.ts#L39)
+Defined in: [src/animejs/interfaces/AnimationOptions.ts:39](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/animejs/interfaces/AnimationOptions.ts#L39)
 
 Uses an Anime.js spring as ease (overrides [ease](#ease)). The animation lasts as long as the spring takes to
 settle. Its `duration` (the perceived duration) is in seconds too.
@@ -338,7 +338,7 @@ settle. Its `duration` (the perceived duration) is in seconds too.
 
 > `optional` **tickerAliasToResume?**: `string` \| `string`[]
 
-Defined in: [src/tickers/types/CommonTickerProps.ts:16](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/tickers/types/CommonTickerProps.ts#L16)
+Defined in: [src/tickers/types/CommonTickerProps.ts:16](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/tickers/types/CommonTickerProps.ts#L16)
 
 If you want to resume tickers that were previously paused, provide the aliases of the canvas components whose tickers should be resumed.
 
@@ -358,7 +358,7 @@ If you want to resume tickers that were previously paused, provide the aliases o
 
 > `optional` **tickerIdToResume?**: `string` \| `string`[]
 
-Defined in: [src/tickers/types/CommonTickerProps.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/tickers/types/CommonTickerProps.ts#L21)
+Defined in: [src/tickers/types/CommonTickerProps.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/tickers/types/CommonTickerProps.ts#L21)
 
 A string containing the ticker ID to resume after the animation completes.
 

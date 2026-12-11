@@ -8,7 +8,7 @@
 
 > **exportGameState**(): `Promise`\<[`GameState`](../../../interfaces/GameState.md)\>
 
-Defined in: [src/index.ts:570](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/index.ts#L570)
+Defined in: [src/index.ts:571](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/index.ts#L571)
 
 Get all the game data. It can be used to save the game.
 Handlers registered with [addOnExportGameState](addOnExportGameState.md) run on the result before it is returned.

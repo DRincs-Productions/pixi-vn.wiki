@@ -6,44 +6,71 @@
 
 # Function: wipeIn()
 
-> **wipeIn**(`alias`, `component?`, `props?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
+## Call Signature
 
-Defined in: [src/canvas/functions/canvas-transition.ts:1229](https://github.com/DRincs-Productions/pixi-vn/blob/7defa306ed48369b7d29fdbd5eda5b6241ee2633/src/canvas/functions/canvas-transition.ts#L1229)
+> **wipeIn**(`target`, `props?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
+
+Defined in: [src/canvas/functions/canvas-transition.ts:1347](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/functions/canvas-transition.ts#L1347)
 
 Show a image in the canvas with a wipe effect: the image is progressively revealed by a moving
 boundary. The direction/angle and inversion are all configurable, so the same primitive can
 produce horizontal, vertical, or diagonal reveals - see [WipeInOutProps](../../../interfaces/WipeInOutProps.md).
 
-## Parameters
+### Parameters
 
-### alias
+#### target
 
-`string`
+[`TransitionTarget`](../../../type-aliases/TransitionTarget.md)
 
-The unique alias of the image. You can use this alias to refer to this image
+The alias of the canvas element, which is also the asset to show, or `{ alias, component }` to show a different asset (an asset alias or URL, an array of them for an [ImageContainer](../../../classes/ImageContainer.md), or an existing canvas element) under that alias. A video URL adds a [VideoSprite](../../../classes/VideoSprite.md).
 
-### component?
+#### props?
 
-`TComponent`
-
-The imageUrl, array of imageUrl or the canvas component. If imageUrl is a video, then the [VideoSprite](../../../classes/VideoSprite.md) is added to the canvas.
-If imageUrl is an array, then the [ImageContainer](../../../classes/ImageContainer.md) is added to the canvas.
-If you don't provide the component, then the alias is used as the url.
-
-### props?
-
-[`WipeInOutProps`](../../../interfaces/WipeInOutProps.md) = `{}`
+[`WipeInOutProps`](../../../interfaces/WipeInOutProps.md)
 
 The properties of the effect
 
-### priority?
+#### priority?
 
 `UPDATE_PRIORITY`
 
 The priority of the effect
 
-## Returns
+### Returns
 
 `Promise`\<`string`[] \| `undefined`\>
 
 A promise that contains the ids of the tickers that are used in the effect. The promise is resolved when the image is loaded.
+
+## Call Signature
+
+> **wipeIn**(`alias`, `component?`, `props?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
+
+Defined in: [src/canvas/functions/canvas-transition.ts:1356](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/functions/canvas-transition.ts#L1356)
+
+### Parameters
+
+#### alias
+
+`string`
+
+#### component?
+
+[`TransitionComponent`](../../../type-aliases/TransitionComponent.md)
+
+#### props?
+
+[`WipeInOutProps`](../../../interfaces/WipeInOutProps.md)
+
+#### priority?
+
+`UPDATE_PRIORITY`
+
+### Returns
+
+`Promise`\<`string`[] \| `undefined`\>
+
+### Deprecated
+
+Use `wipeIn({ alias, component }, props, priority)`, or `wipeIn(alias, props, priority)`
+when the alias is also the asset.
