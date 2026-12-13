@@ -8,7 +8,7 @@
 
 > **zoomOut**(`alias`, `props?`, `priority?`): `string`[] \| `undefined`
 
-Defined in: [src/canvas/functions/canvas-transition.ts:1105](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/functions/canvas-transition.ts#L1105)
+Defined in: [src/canvas/functions/canvas-transition.ts:1105](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/canvas/functions/canvas-transition.ts#L1105)
 
 Remove a image from the canvas with a zoom effect. The image is zoomed out to the center of the canvas.
 If there is a/more ticker(s) with the same alias, then the ticker(s) is/are paused.

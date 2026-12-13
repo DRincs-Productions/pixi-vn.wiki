@@ -10,7 +10,7 @@
 
 > **moveIn**(`target`, `props?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
 
-Defined in: [src/canvas/functions/canvas-transition.ts:718](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/functions/canvas-transition.ts#L718)
+Defined in: [src/canvas/functions/canvas-transition.ts:718](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/canvas/functions/canvas-transition.ts#L718)
 
 Show a image in the canvas with a move effect. The image is moved from outside the canvas to the x and y position of the image.
 If there is a/more ticker(s) with the same alias, then the ticker(s) is/are paused.
@@ -45,7 +45,7 @@ A promise that contains the ids of the tickers that are used in the effect. The 
 
 > **moveIn**(`alias`, `component?`, `props?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
 
-Defined in: [src/canvas/functions/canvas-transition.ts:727](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/functions/canvas-transition.ts#L727)
+Defined in: [src/canvas/functions/canvas-transition.ts:727](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/canvas/functions/canvas-transition.ts#L727)
 
 ### Parameters
 

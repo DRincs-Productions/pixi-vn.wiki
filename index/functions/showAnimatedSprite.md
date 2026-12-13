@@ -10,7 +10,7 @@
 
 > **showAnimatedSprite**(`alias`, `options?`): `Promise`\<[`AnimatedSprite`](../classes/AnimatedSprite.md)\>
 
-Defined in: [src/canvas/functions/animated-sprite-utility.ts:131](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/functions/animated-sprite-utility.ts#L131)
+Defined in: [src/canvas/functions/animated-sprite-utility.ts:131](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/canvas/functions/animated-sprite-utility.ts#L131)
 
 Add and show an animated sprite in the canvas, using `alias` as the spritesheet alias. The animation starts playing, unless `autoPlay: false` is passed.
 
@@ -49,7 +49,7 @@ await showAnimatedSprite("fighter", { align: 0.5, animationSpeed: 0.4 });
 
 > **showAnimatedSprite**(`alias`, `source?`, `options?`): `Promise`\<[`AnimatedSprite`](../classes/AnimatedSprite.md)\>
 
-Defined in: [src/canvas/functions/animated-sprite-utility.ts:154](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/functions/animated-sprite-utility.ts#L154)
+Defined in: [src/canvas/functions/animated-sprite-utility.ts:154](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/canvas/functions/animated-sprite-utility.ts#L154)
 
 Add and show an animated sprite in the canvas. This function is a combination of [addAnimatedSprite](addAnimatedSprite.md) and [AnimatedSprite.load](../classes/AnimatedSprite.md#load).
 The animation starts playing, unless `autoPlay: false` is passed in the options.

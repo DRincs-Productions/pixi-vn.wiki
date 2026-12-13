@@ -6,7 +6,7 @@
 
 # Interface: CanvasTimeline
 
-Defined in: [src/canvas/interfaces/CanvasTimeline.ts:18](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/interfaces/CanvasTimeline.ts#L18)
+Defined in: [src/canvas/interfaces/CanvasTimeline.ts:18](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/canvas/interfaces/CanvasTimeline.ts#L18)
 
 Builds a timeline of animations on canvas elements, in the style of Anime.js `createTimeline()`, and plays it
 with [play](#play). Everything is plain data so the timeline can be saved: there is no `call`, `sync` or callback.
@@ -29,7 +29,7 @@ canvas
 
 > **add**\<`T`\>(`elements`, `parameters`, `position?`): `this`
 
-Defined in: [src/canvas/interfaces/CanvasTimeline.ts:27](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/interfaces/CanvasTimeline.ts#L27)
+Defined in: [src/canvas/interfaces/CanvasTimeline.ts:27](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/canvas/interfaces/CanvasTimeline.ts#L27)
 
 Adds an animation to the timeline.
 
@@ -71,7 +71,7 @@ starts when the previous one ends.
 
 > **label**(`name`, `position?`): `this`
 
-Defined in: [src/canvas/interfaces/CanvasTimeline.ts:37](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/interfaces/CanvasTimeline.ts#L37)
+Defined in: [src/canvas/interfaces/CanvasTimeline.ts:37](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/canvas/interfaces/CanvasTimeline.ts#L37)
 
 Names a point of the timeline, usable as `position` by the following steps.
 
@@ -99,7 +99,7 @@ Where the label is (by default, the end of the previous step).
 
 > **play**(): [`AnimationControls`](AnimationControls.md) \| `undefined`
 
-Defined in: [src/canvas/interfaces/CanvasTimeline.ts:42](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/interfaces/CanvasTimeline.ts#L42)
+Defined in: [src/canvas/interfaces/CanvasTimeline.ts:42](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/canvas/interfaces/CanvasTimeline.ts#L42)
 
 Starts the timeline.
 

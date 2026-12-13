@@ -6,7 +6,7 @@
 
 # Interface: HistoryManagerInterface
 
-Defined in: [src/history/interfaces/HistoryManagerInterface.ts:13](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/history/interfaces/HistoryManagerInterface.ts#L13)
+Defined in: [src/history/interfaces/HistoryManagerInterface.ts:13](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/history/interfaces/HistoryManagerInterface.ts#L13)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/history/interfaces/HistoryManagerInterface.ts:13](https://githu
 
 > **back**: (`props`, `options?`) => `Promise`\<[`StepLabelResultType`](../type-aliases/StepLabelResultType.md)\>
 
-Defined in: [src/history/interfaces/HistoryManagerInterface.ts:73](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/history/interfaces/HistoryManagerInterface.ts#L73)
+Defined in: [src/history/interfaces/HistoryManagerInterface.ts:73](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/history/interfaces/HistoryManagerInterface.ts#L73)
 
 Go back to the last step and add it to the history.
 
@@ -52,7 +52,7 @@ The number of steps to go back. Must be greater than 0.
 
 > `readonly` **canGoBack**: `boolean`
 
-Defined in: [src/history/interfaces/HistoryManagerInterface.ts:107](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/history/interfaces/HistoryManagerInterface.ts#L107)
+Defined in: [src/history/interfaces/HistoryManagerInterface.ts:107](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/history/interfaces/HistoryManagerInterface.ts#L107)
 
 Return true if it is possible to go back.
 
@@ -62,7 +62,7 @@ Return true if it is possible to go back.
 
 > `readonly` **currentLabelHistory**: [`NarrationHistory`](NarrationHistory.md)[]
 
-Defined in: [src/history/interfaces/HistoryManagerInterface.ts:40](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/history/interfaces/HistoryManagerInterface.ts#L40)
+Defined in: [src/history/interfaces/HistoryManagerInterface.ts:40](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/history/interfaces/HistoryManagerInterface.ts#L40)
 
 Get the history of the latest steps belonging to the current label and its child labels.
 
@@ -79,7 +79,7 @@ the history of the dialogues, choices and steps
 
 > `readonly` **currentPageParagraphs**: [`NarrationHistory`](NarrationHistory.md)[][]
 
-Defined in: [src/history/interfaces/HistoryManagerInterface.ts:50](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/history/interfaces/HistoryManagerInterface.ts#L50)
+Defined in: [src/history/interfaces/HistoryManagerInterface.ts:50](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/history/interfaces/HistoryManagerInterface.ts#L50)
 
 Get the current page ([HistoryManagerInterface.currentLabelHistory](#currentlabelhistory)) split into paragraphs.
 
@@ -97,7 +97,7 @@ the current page as an ordered list of paragraphs, each one a list of steps
 
 > `readonly` **diffMap**: [`CachedMap`](../classes/CachedMap.md)\<`number`, `Difference`[]\>
 
-Defined in: [src/history/interfaces/HistoryManagerInterface.ts:167](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/history/interfaces/HistoryManagerInterface.ts#L167)
+Defined in: [src/history/interfaces/HistoryManagerInterface.ts:167](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/history/interfaces/HistoryManagerInterface.ts#L167)
 
 Map that contains all the differences between the steps in the history.
 The differences will be used to restore a step.
@@ -110,7 +110,7 @@ The differences will be used to restore a step.
 
 > **goBackMode**: [`HistoryGoBackModeType`](../type-aliases/HistoryGoBackModeType.md)
 
-Defined in: [src/history/interfaces/HistoryManagerInterface.ts:26](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/history/interfaces/HistoryManagerInterface.ts#L26)
+Defined in: [src/history/interfaces/HistoryManagerInterface.ts:26](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/history/interfaces/HistoryManagerInterface.ts#L26)
 
 How often a go-back-able checkpoint is recorded.
 
@@ -132,7 +132,7 @@ How often a go-back-able checkpoint is recorded.
 
 > `readonly` **lastKey**: `number` \| `null`
 
-Defined in: [src/history/interfaces/HistoryManagerInterface.ts:136](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/history/interfaces/HistoryManagerInterface.ts#L136)
+Defined in: [src/history/interfaces/HistoryManagerInterface.ts:136](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/history/interfaces/HistoryManagerInterface.ts#L136)
 
 Get the last key (id) of the history.
 
@@ -142,7 +142,7 @@ Get the last key (id) of the history.
 
 > `readonly` **narrationMap**: [`CachedMap`](../classes/CachedMap.md)\<`number`, [`NarrationHistory`](NarrationHistory.md)\>
 
-Defined in: [src/history/interfaces/HistoryManagerInterface.ts:173](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/history/interfaces/HistoryManagerInterface.ts#L173)
+Defined in: [src/history/interfaces/HistoryManagerInterface.ts:173](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/history/interfaces/HistoryManagerInterface.ts#L173)
 
 Map that contains all the narration history.
 
@@ -154,7 +154,7 @@ Map that contains all the narration history.
 
 > `readonly` **narrativeHistory**: [`NarrationHistory`](NarrationHistory.md)[]
 
-Defined in: [src/history/interfaces/HistoryManagerInterface.ts:31](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/history/interfaces/HistoryManagerInterface.ts#L31)
+Defined in: [src/history/interfaces/HistoryManagerInterface.ts:31](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/history/interfaces/HistoryManagerInterface.ts#L31)
 
 Get the narrative history.
 
@@ -168,7 +168,7 @@ the history of the dialogues, choices and steps
 
 > `readonly` **size**: `number`
 
-Defined in: [src/history/interfaces/HistoryManagerInterface.ts:132](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/history/interfaces/HistoryManagerInterface.ts#L132)
+Defined in: [src/history/interfaces/HistoryManagerInterface.ts:132](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/history/interfaces/HistoryManagerInterface.ts#L132)
 
 Number of items in the history.
 
@@ -178,7 +178,7 @@ Number of items in the history.
 
 > **stepLimitSaved**: `number`
 
-Defined in: [src/history/interfaces/HistoryManagerInterface.ts:61](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/history/interfaces/HistoryManagerInterface.ts#L61)
+Defined in: [src/history/interfaces/HistoryManagerInterface.ts:61](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/history/interfaces/HistoryManagerInterface.ts#L61)
 
 The number of steps to keep in the history into the save file.
 
@@ -195,7 +195,7 @@ If you want to keep all steps in the history, you can set this value to Infinity
 
 > `readonly` **stepsInfoMap**: [`CachedMap`](../classes/CachedMap.md)\<`number`, `Omit`\<[`HistoryStep`](HistoryStep.md), `"diff"`\>\>
 
-Defined in: [src/history/interfaces/HistoryManagerInterface.ts:160](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/history/interfaces/HistoryManagerInterface.ts#L160)
+Defined in: [src/history/interfaces/HistoryManagerInterface.ts:160](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/history/interfaces/HistoryManagerInterface.ts#L160)
 
 Map that contains all information about the steps in the history.
 
@@ -207,7 +207,7 @@ Map that contains all information about the steps in the history.
 
 > **add**(`historyInfo?`, `opstions?`): `Promise`\<`void`\>
 
-Defined in: [src/history/interfaces/HistoryManagerInterface.ts:116](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/history/interfaces/HistoryManagerInterface.ts#L116)
+Defined in: [src/history/interfaces/HistoryManagerInterface.ts:116](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/history/interfaces/HistoryManagerInterface.ts#L116)
 
 Add a step to the history.
 
@@ -239,7 +239,7 @@ If true, the step will not be added to the history if the current step is the sa
 
 > **blockGoBack**(): `void`
 
-Defined in: [src/history/interfaces/HistoryManagerInterface.ts:85](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/history/interfaces/HistoryManagerInterface.ts#L85)
+Defined in: [src/history/interfaces/HistoryManagerInterface.ts:85](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/history/interfaces/HistoryManagerInterface.ts#L85)
 
 Block the go back function.
 
@@ -253,7 +253,7 @@ Block the go back function.
 
 > **clear**(): `void`
 
-Defined in: [src/history/interfaces/HistoryManagerInterface.ts:128](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/history/interfaces/HistoryManagerInterface.ts#L128)
+Defined in: [src/history/interfaces/HistoryManagerInterface.ts:128](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/history/interfaces/HistoryManagerInterface.ts#L128)
 
 Clear the history.
 
@@ -267,7 +267,7 @@ Clear the history.
 
 > **delete**(`stepIndex`): `void`
 
-Defined in: [src/history/interfaces/HistoryManagerInterface.ts:154](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/history/interfaces/HistoryManagerInterface.ts#L154)
+Defined in: [src/history/interfaces/HistoryManagerInterface.ts:154](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/history/interfaces/HistoryManagerInterface.ts#L154)
 
 Remove a step from the history.
 
@@ -291,7 +291,7 @@ True if the step was removed, false if it was not found.
 
 > **export**(): `Promise`\<[`HistoryGameState`](HistoryGameState.md)\>
 
-Defined in: [src/history/interfaces/HistoryManagerInterface.ts:181](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/history/interfaces/HistoryManagerInterface.ts#L181)
+Defined in: [src/history/interfaces/HistoryManagerInterface.ts:181](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/history/interfaces/HistoryManagerInterface.ts#L181)
 
 Export the history to an object.
 
@@ -307,7 +307,7 @@ The history in an object.
 
 > **get**(`stepIndex`): [`NarrationHistory`](NarrationHistory.md) \| `undefined`
 
-Defined in: [src/history/interfaces/HistoryManagerInterface.ts:148](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/history/interfaces/HistoryManagerInterface.ts#L148)
+Defined in: [src/history/interfaces/HistoryManagerInterface.ts:148](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/history/interfaces/HistoryManagerInterface.ts#L148)
 
 Get a step from the history.
 
@@ -333,7 +333,7 @@ The step.
 
 > **keys**(): `MapIterator`\<`number`\>
 
-Defined in: [src/history/interfaces/HistoryManagerInterface.ts:140](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/history/interfaces/HistoryManagerInterface.ts#L140)
+Defined in: [src/history/interfaces/HistoryManagerInterface.ts:140](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/history/interfaces/HistoryManagerInterface.ts#L140)
 
 Get all the keys (id) of the history.
 
@@ -347,7 +347,7 @@ Get all the keys (id) of the history.
 
 > **removeNarrativeHistory**(`itemsNumber?`): `void`
 
-Defined in: [src/history/interfaces/HistoryManagerInterface.ts:66](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/history/interfaces/HistoryManagerInterface.ts#L66)
+Defined in: [src/history/interfaces/HistoryManagerInterface.ts:66](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/history/interfaces/HistoryManagerInterface.ts#L66)
 
 Delete the narrative history.
 
@@ -369,7 +369,7 @@ The number of items to delete. If undefined, all items will be deleted.
 
 > **restore**(`data`): `Promise`\<`void`\>
 
-Defined in: [src/history/interfaces/HistoryManagerInterface.ts:186](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/history/interfaces/HistoryManagerInterface.ts#L186)
+Defined in: [src/history/interfaces/HistoryManagerInterface.ts:186](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/history/interfaces/HistoryManagerInterface.ts#L186)
 
 Restore the history from an object.
 
@@ -391,7 +391,7 @@ The history in an object.
 
 > **rewindUntil**(`isValid`): `Promise`\<`GameStepState` \| `undefined`\>
 
-Defined in: [src/history/interfaces/HistoryManagerInterface.ts:98](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/history/interfaces/HistoryManagerInterface.ts#L98)
+Defined in: [src/history/interfaces/HistoryManagerInterface.ts:98](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/history/interfaces/HistoryManagerInterface.ts#L98)
 
 Walk the recorded history backwards, checkpoint by checkpoint, applying the diffs in memory
 only (nothing is restored in the live game), until `isValid` accepts a state. Used when

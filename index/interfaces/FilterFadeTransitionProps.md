@@ -6,7 +6,7 @@
 
 # Interface: FilterFadeTransitionProps
 
-Defined in: [src/canvas/interfaces/transition-props.ts:265](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/interfaces/transition-props.ts#L265)
+Defined in: [src/canvas/interfaces/transition-props.ts:265](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/canvas/interfaces/transition-props.ts#L265)
 
 Shared options for the filter-based reveal/conceal transitions ([GlitchInOutProps](GlitchInOutProps.md),
 [TwistInOutProps](TwistInOutProps.md), [WarpInOutProps](WarpInOutProps.md), [RippleInOutProps](RippleInOutProps.md),
@@ -33,7 +33,7 @@ Shared options for the filter-based reveal/conceal transitions ([GlitchInOutProp
 
 > `optional` **aliasToRemoveAfter?**: `string` \| `string`[]
 
-Defined in: [src/tickers/types/CommonTickerProps.ts:6](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/tickers/types/CommonTickerProps.ts#L6)
+Defined in: [src/tickers/types/CommonTickerProps.ts:6](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/tickers/types/CommonTickerProps.ts#L6)
 
 An array of strings containing the aliases of the canvas components to remove after the animation completes.
 
@@ -65,7 +65,7 @@ Defined in: node\_modules/.bun/animejs@5.0.0/node\_modules/animejs/dist/modules/
 
 > `optional` **animateOldComponentOut?**: `boolean`
 
-Defined in: [src/canvas/interfaces/transition-props.ts:64](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/interfaces/transition-props.ts#L64)
+Defined in: [src/canvas/interfaces/transition-props.ts:64](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/canvas/interfaces/transition-props.ts#L64)
 
 If true, the component being replaced leaves with the matching out animation (`moveOut`, `wipeOut`,
 ...), started at the same time as the in animation. If false, it stays untouched under the new
@@ -82,7 +82,7 @@ The default depends on the transition: `false` for `moveIn`/`zoomIn`, `true` for
 
 > `optional` **autoplay?**: `boolean`
 
-Defined in: [src/animejs/interfaces/AnimationOptions.ts:28](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/animejs/interfaces/AnimationOptions.ts#L28)
+Defined in: [src/animejs/interfaces/AnimationOptions.ts:28](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/animejs/interfaces/AnimationOptions.ts#L28)
 
 If `false`, the animation is created paused and starts only when it is played.
 
@@ -102,7 +102,7 @@ true
 
 > `optional` **completeOnContinue?**: `boolean`
 
-Defined in: [src/canvas/interfaces/transition-props.ts:50](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/interfaces/transition-props.ts#L50)
+Defined in: [src/canvas/interfaces/transition-props.ts:50](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/canvas/interfaces/transition-props.ts#L50)
 
 If true, the transition will be completed before the next step.
 For example, if the transition is a dissolve transition, the "alpha" of the texture will be 1 before the next step.
@@ -123,7 +123,7 @@ true
 
 > `optional` **delay?**: `number`
 
-Defined in: [src/animejs/interfaces/AnimationOptions.ts:24](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/animejs/interfaces/AnimationOptions.ts#L24)
+Defined in: [src/animejs/interfaces/AnimationOptions.ts:24](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/animejs/interfaces/AnimationOptions.ts#L24)
 
 Delay before the animation starts, in seconds.
 
@@ -137,7 +137,7 @@ Delay before the animation starts, in seconds.
 
 > `optional` **duration?**: `number`
 
-Defined in: [src/animejs/interfaces/AnimationOptions.ts:22](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/animejs/interfaces/AnimationOptions.ts#L22)
+Defined in: [src/animejs/interfaces/AnimationOptions.ts:22](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/animejs/interfaces/AnimationOptions.ts#L22)
 
 Duration of one iteration, in seconds.
 
@@ -151,7 +151,7 @@ Duration of one iteration, in seconds.
 
 > `optional` **ease?**: `string` & `object` \| `EaseStringParamNames` \| \[`number`, `number`, `number`, `number`\]
 
-Defined in: [src/animejs/interfaces/AnimationOptions.ts:34](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/animejs/interfaces/AnimationOptions.ts#L34)
+Defined in: [src/animejs/interfaces/AnimationOptions.ts:34](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/animejs/interfaces/AnimationOptions.ts#L34)
 
 The name of an [Anime.js ease](https://animejs.com/documentation/easings) (`"linear"`, `"outQuad"`,
 `"inOutSine"`, `"out(3)"`, `"outBack(2)"`, ...), or the four control points of a cubic Bézier curve
@@ -167,7 +167,7 @@ The name of an [Anime.js ease](https://animejs.com/documentation/easings) (`"lin
 
 > `optional` **fadeComponent?**: `boolean`
 
-Defined in: [src/canvas/interfaces/transition-props.ts:274](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/interfaces/transition-props.ts#L274)
+Defined in: [src/canvas/interfaces/transition-props.ts:274](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/canvas/interfaces/transition-props.ts#L274)
 
 Whether the component itself also fades in (`xIn`) or out (`xOut`) alongside the filter effect,
 at a quarter of the effect's own duration, mirrored to the start of `xIn` or the end of `xOut`
@@ -215,7 +215,7 @@ Defined in: node\_modules/.bun/animejs@5.0.0/node\_modules/animejs/dist/modules/
 
 > `optional` **loopDelay?**: `number`
 
-Defined in: [src/animejs/interfaces/AnimationOptions.ts:26](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/animejs/interfaces/AnimationOptions.ts#L26)
+Defined in: [src/animejs/interfaces/AnimationOptions.ts:26](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/animejs/interfaces/AnimationOptions.ts#L26)
 
 Pause between two iterations of a loop, in seconds.
 
@@ -277,7 +277,7 @@ Defined in: node\_modules/.bun/animejs@5.0.0/node\_modules/animejs/dist/modules/
 
 > `optional` **spring?**: `SpringParams`
 
-Defined in: [src/animejs/interfaces/AnimationOptions.ts:39](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/animejs/interfaces/AnimationOptions.ts#L39)
+Defined in: [src/animejs/interfaces/AnimationOptions.ts:39](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/animejs/interfaces/AnimationOptions.ts#L39)
 
 Uses an Anime.js spring as ease (overrides [ease](#ease)). The animation lasts as long as the spring takes to
 settle. Its `duration` (the perceived duration) is in seconds too.
@@ -292,7 +292,7 @@ settle. Its `duration` (the perceived duration) is in seconds too.
 
 > `optional` **tickerAliasToResume?**: `string` \| `string`[]
 
-Defined in: [src/tickers/types/CommonTickerProps.ts:16](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/tickers/types/CommonTickerProps.ts#L16)
+Defined in: [src/tickers/types/CommonTickerProps.ts:16](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/tickers/types/CommonTickerProps.ts#L16)
 
 If you want to resume tickers that were previously paused, provide the aliases of the canvas components whose tickers should be resumed.
 
@@ -312,7 +312,7 @@ If you want to resume tickers that were previously paused, provide the aliases o
 
 > `optional` **tickerIdToResume?**: `string` \| `string`[]
 
-Defined in: [src/tickers/types/CommonTickerProps.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/tickers/types/CommonTickerProps.ts#L21)
+Defined in: [src/tickers/types/CommonTickerProps.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/tickers/types/CommonTickerProps.ts#L21)
 
 A string containing the ticker ID to resume after the animation completes.
 

@@ -6,7 +6,7 @@
 
 # Interface: RgbaColorType
 
-Defined in: [src/canvas/types/ColorType.ts:6](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/types/ColorType.ts#L6)
+Defined in: [src/canvas/types/ColorType.ts:6](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/canvas/types/ColorType.ts#L6)
 
 ## Extends
 
@@ -18,7 +18,7 @@ Defined in: [src/canvas/types/ColorType.ts:6](https://github.com/DRincs-Producti
 
 > **a**: `number`
 
-Defined in: [src/canvas/types/ColorType.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/types/ColorType.ts#L7)
+Defined in: [src/canvas/types/ColorType.ts:7](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/canvas/types/ColorType.ts#L7)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [src/canvas/types/ColorType.ts:7](https://github.com/DRincs-Producti
 
 > **b**: `number`
 
-Defined in: [src/canvas/types/ColorType.ts:4](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/types/ColorType.ts#L4)
+Defined in: [src/canvas/types/ColorType.ts:4](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/canvas/types/ColorType.ts#L4)
 
 #### Inherited from
 
@@ -38,7 +38,7 @@ Defined in: [src/canvas/types/ColorType.ts:4](https://github.com/DRincs-Producti
 
 > **g**: `number`
 
-Defined in: [src/canvas/types/ColorType.ts:3](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/types/ColorType.ts#L3)
+Defined in: [src/canvas/types/ColorType.ts:3](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/canvas/types/ColorType.ts#L3)
 
 #### Inherited from
 
@@ -50,7 +50,7 @@ Defined in: [src/canvas/types/ColorType.ts:3](https://github.com/DRincs-Producti
 
 > **r**: `number`
 
-Defined in: [src/canvas/types/ColorType.ts:2](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/types/ColorType.ts#L2)
+Defined in: [src/canvas/types/ColorType.ts:2](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/canvas/types/ColorType.ts#L2)
 
 #### Inherited from
 

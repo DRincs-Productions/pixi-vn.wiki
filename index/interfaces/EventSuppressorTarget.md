@@ -6,7 +6,7 @@
 
 # Interface: EventSuppressorTarget\<Event, Args\>
 
-Defined in: [src/canvas/components/EventSuppressor.ts:4](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/components/EventSuppressor.ts#L4)
+Defined in: [src/canvas/components/EventSuppressor.ts:4](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/canvas/components/EventSuppressor.ts#L4)
 
 Anything that can emit an event with the given arguments, like a PixiJS container.
 
@@ -26,7 +26,7 @@ Anything that can emit an event with the given arguments, like a PixiJS containe
 
 > **emit**(`event`, ...`args`): `boolean`
 
-Defined in: [src/canvas/components/EventSuppressor.ts:8](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/components/EventSuppressor.ts#L8)
+Defined in: [src/canvas/components/EventSuppressor.ts:8](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/canvas/components/EventSuppressor.ts#L8)
 
 #### Parameters
 

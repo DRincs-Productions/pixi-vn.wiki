@@ -10,7 +10,7 @@
 
 > **showWithDissolve**(`target`, `props?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
 
-Defined in: [src/canvas/functions/canvas-transition.ts:474](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/functions/canvas-transition.ts#L474)
+Defined in: [src/canvas/functions/canvas-transition.ts:474](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/canvas/functions/canvas-transition.ts#L474)
 
 Show a image in the canvas with a disolve effect.
 Disolve effect is a effect that the image is shown with a fade in.
@@ -46,7 +46,7 @@ A promise that contains the ids of the tickers that are used in the effect. The 
 
 > **showWithDissolve**(`alias`, `component?`, `props?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
 
-Defined in: [src/canvas/functions/canvas-transition.ts:483](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/functions/canvas-transition.ts#L483)
+Defined in: [src/canvas/functions/canvas-transition.ts:483](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/canvas/functions/canvas-transition.ts#L483)
 
 ### Parameters
 

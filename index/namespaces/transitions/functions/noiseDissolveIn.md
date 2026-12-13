@@ -10,7 +10,7 @@
 
 > **noiseDissolveIn**(`target`, `props?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
 
-Defined in: [src/canvas/functions/canvas-transition.ts:3100](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/functions/canvas-transition.ts#L3100)
+Defined in: [src/canvas/functions/canvas-transition.ts:3100](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/canvas/functions/canvas-transition.ts#L3100)
 
 Show a image in the canvas with a noise dissolve: the image appears in organic, noise-shaped
 blotches (or a cloudy fade with `edge: "soft"`) - the classic visual-novel image dissolve. See
@@ -46,7 +46,7 @@ A promise that contains the ids of the tickers that are used in the effect. The 
 
 > **noiseDissolveIn**(`alias`, `component?`, `props?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
 
-Defined in: [src/canvas/functions/canvas-transition.ts:3109](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/functions/canvas-transition.ts#L3109)
+Defined in: [src/canvas/functions/canvas-transition.ts:3109](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/canvas/functions/canvas-transition.ts#L3109)
 
 ### Parameters
 

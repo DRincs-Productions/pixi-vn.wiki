@@ -10,7 +10,7 @@
 
 > **flashIn**(`target`, `props?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
 
-Defined in: [src/canvas/functions/canvas-transition.ts:2126](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/functions/canvas-transition.ts#L2126)
+Defined in: [src/canvas/functions/canvas-transition.ts:2126](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/canvas/functions/canvas-transition.ts#L2126)
 
 Show a image in the canvas with a flash effect, with a configurable solid-color overlay (not
 limited to a white flash). White reads as a camera/explosion-like flash, black as a blink/cut, and
@@ -52,7 +52,7 @@ A promise that contains the ids of the tickers that are used in the effect. The 
 
 > **flashIn**(`alias`, `component?`, `props?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
 
-Defined in: [src/canvas/functions/canvas-transition.ts:2135](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/functions/canvas-transition.ts#L2135)
+Defined in: [src/canvas/functions/canvas-transition.ts:2135](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/canvas/functions/canvas-transition.ts#L2135)
 
 ### Parameters
 

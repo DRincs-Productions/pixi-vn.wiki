@@ -10,7 +10,7 @@
 
 > **wipeIn**(`target`, `props?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
 
-Defined in: [src/canvas/functions/canvas-transition.ts:1347](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/functions/canvas-transition.ts#L1347)
+Defined in: [src/canvas/functions/canvas-transition.ts:1347](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/canvas/functions/canvas-transition.ts#L1347)
 
 Show a image in the canvas with a wipe effect: the image is progressively revealed by a moving
 boundary. The direction/angle and inversion are all configurable, so the same primitive can
@@ -46,7 +46,7 @@ A promise that contains the ids of the tickers that are used in the effect. The 
 
 > **wipeIn**(`alias`, `component?`, `props?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
 
-Defined in: [src/canvas/functions/canvas-transition.ts:1356](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/functions/canvas-transition.ts#L1356)
+Defined in: [src/canvas/functions/canvas-transition.ts:1356](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/canvas/functions/canvas-transition.ts#L1356)
 
 ### Parameters
 

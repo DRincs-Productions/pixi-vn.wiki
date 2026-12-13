@@ -8,7 +8,7 @@
 
 > **showText**(`alias`, `text`, `options?`): [`Text`](../classes/Text.md)
 
-Defined in: [src/canvas/functions/text-utility.ts:14](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/functions/text-utility.ts#L14)
+Defined in: [src/canvas/functions/text-utility.ts:14](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/canvas/functions/text-utility.ts#L14)
 
 Add and show a text in the canvas.
 

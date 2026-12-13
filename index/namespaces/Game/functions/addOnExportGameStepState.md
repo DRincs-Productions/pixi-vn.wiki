@@ -8,7 +8,7 @@
 
 > **addOnExportGameStepState**(`handler`): () => `void`
 
-Defined in: [src/index.ts:486](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/index.ts#L486)
+Defined in: [src/index.ts:486](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/index.ts#L486)
 
 Register a handler that runs every time the state of a step is recorded in the go-back
 history. It receives the step state and can add properties to it: they are then rewound by

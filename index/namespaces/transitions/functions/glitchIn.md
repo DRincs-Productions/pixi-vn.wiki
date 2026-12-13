@@ -10,7 +10,7 @@
 
 > **glitchIn**(`target`, `props?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
 
-Defined in: [src/canvas/functions/canvas-transition.ts:2689](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/functions/canvas-transition.ts#L2689)
+Defined in: [src/canvas/functions/canvas-transition.ts:2689](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/canvas/functions/canvas-transition.ts#L2689)
 
 Show a image in the canvas with a glitch effect: the image materializes out of jittery bursts of
 digital-corruption slices with red/blue fringing, which settle as it appears. See
@@ -47,7 +47,7 @@ A promise that contains the ids of the tickers that are used in the effect. The 
 
 > **glitchIn**(`alias`, `component?`, `props?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
 
-Defined in: [src/canvas/functions/canvas-transition.ts:2698](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/functions/canvas-transition.ts#L2698)
+Defined in: [src/canvas/functions/canvas-transition.ts:2698](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/canvas/functions/canvas-transition.ts#L2698)
 
 ### Parameters
 

@@ -10,7 +10,7 @@
 
 > **tvIn**(`target`, `props?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
 
-Defined in: [src/canvas/functions/canvas-transition.ts:3226](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/functions/canvas-transition.ts#L3226)
+Defined in: [src/canvas/functions/canvas-transition.ts:3226](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/canvas/functions/canvas-transition.ts#L3226)
 
 Show a image in the canvas like an old TV turning on: a bright dot stretches into a glowing
 horizontal line, which then opens up into the full image, with CRT scanlines. The scale animates
@@ -47,7 +47,7 @@ A promise that contains the ids of the tickers that are used in the effect. The 
 
 > **tvIn**(`alias`, `component?`, `props?`, `priority?`): `Promise`\<`string`[] \| `undefined`\>
 
-Defined in: [src/canvas/functions/canvas-transition.ts:3235](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/functions/canvas-transition.ts#L3235)
+Defined in: [src/canvas/functions/canvas-transition.ts:3235](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/canvas/functions/canvas-transition.ts#L3235)
 
 ### Parameters
 

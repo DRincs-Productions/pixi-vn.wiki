@@ -8,7 +8,7 @@
 
 > **setVariable**(`prefix`, `key`, `value`): `void`
 
-Defined in: [src/storage/StorageRegistry.ts:31](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/storage/StorageRegistry.ts#L31)
+Defined in: [src/storage/StorageRegistry.ts:31](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/storage/StorageRegistry.ts#L31)
 
 ## Parameters
 

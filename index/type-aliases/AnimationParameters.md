@@ -8,7 +8,7 @@
 
 > **AnimationParameters**\<`T`\> = [`Keyframes`](Keyframes.md)\<`T`\> & [`AnimationOptions`](AnimationOptions.md)
 
-Defined in: [src/animejs/interfaces/AnimationOptions.ts:64](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/animejs/interfaces/AnimationOptions.ts#L64)
+Defined in: [src/animejs/interfaces/AnimationOptions.ts:64](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/animejs/interfaces/AnimationOptions.ts#L64)
 
 The parameters of `canvas.animate`/`animejs.animate`, in the style of Anime.js: the properties to animate
 and the options (timing in seconds, ease, Pixi'VN ticker options) in the same object. The keys of

@@ -6,7 +6,7 @@
 
 # Interface: TickersSequence
 
-Defined in: [src/tickers/interfaces/TickersSequence.ts:26](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/tickers/interfaces/TickersSequence.ts#L26)
+Defined in: [src/tickers/interfaces/TickersSequence.ts:26](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/tickers/interfaces/TickersSequence.ts#L26)
 
 The steps of the tickers
 
@@ -16,7 +16,7 @@ The steps of the tickers
 
 > **currentStepNumber**: `number`
 
-Defined in: [src/tickers/interfaces/TickersSequence.ts:30](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/tickers/interfaces/TickersSequence.ts#L30)
+Defined in: [src/tickers/interfaces/TickersSequence.ts:30](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/tickers/interfaces/TickersSequence.ts#L30)
 
 The step number
 
@@ -26,6 +26,6 @@ The step number
 
 > **steps**: `TickersStep`\<`any`\>[]
 
-Defined in: [src/tickers/interfaces/TickersSequence.ts:34](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/tickers/interfaces/TickersSequence.ts#L34)
+Defined in: [src/tickers/interfaces/TickersSequence.ts:34](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/tickers/interfaces/TickersSequence.ts#L34)
 
 The steps of the tickers

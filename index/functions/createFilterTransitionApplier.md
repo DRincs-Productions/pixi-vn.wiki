@@ -8,7 +8,7 @@
 
 > **createFilterTransitionApplier**(`alias`, `config`): `object`
 
-Defined in: [src/canvas/functions/canvas-filter-transition-utility.ts:280](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/functions/canvas-filter-transition-utility.ts#L280)
+Defined in: [src/canvas/functions/canvas-filter-transition-utility.ts:280](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/canvas/functions/canvas-filter-transition-utility.ts#L280)
 
 Builds the `apply`/`cleanup` pair that drives a mask-based transition (wipe/iris/split) on the
 component registered under `alias`, from nothing but plain, serializable data. It's the single place

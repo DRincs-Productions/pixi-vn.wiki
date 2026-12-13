@@ -8,7 +8,7 @@
 
 > **migrateGameState**(`save`, `options`): `void`
 
-Defined in: [src/utils/game-state-migration.ts:63](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/utils/game-state-migration.ts#L63)
+Defined in: [src/utils/game-state-migration.ts:63](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/utils/game-state-migration.ts#L63)
 
 Migrates a save made with an older version of the game, so that it can be loaded by the current
 one: renames the ids of labels, characters, canvas components, tickers and filters everywhere

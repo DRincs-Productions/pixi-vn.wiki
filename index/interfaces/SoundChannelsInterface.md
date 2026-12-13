@@ -6,7 +6,7 @@
 
 # Interface: SoundChannelsInterface
 
-Defined in: [src/sound/interfaces/SoundChannelsInterface.ts:4](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/sound/interfaces/SoundChannelsInterface.ts#L4)
+Defined in: [src/sound/interfaces/SoundChannelsInterface.ts:4](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/sound/interfaces/SoundChannelsInterface.ts#L4)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/sound/interfaces/SoundChannelsInterface.ts:4](https://github.co
 
 > `readonly` **values**: [`AudioChannelInterface`](AudioChannelInterface.md)[]
 
-Defined in: [src/sound/interfaces/SoundChannelsInterface.ts:15](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/sound/interfaces/SoundChannelsInterface.ts#L15)
+Defined in: [src/sound/interfaces/SoundChannelsInterface.ts:15](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/sound/interfaces/SoundChannelsInterface.ts#L15)
 
 All registered audio channels.
 
@@ -24,7 +24,7 @@ All registered audio channels.
 
 > **add**(`alias`, `options?`): [`AudioChannelInterface`](AudioChannelInterface.md) \| `undefined`
 
-Defined in: [src/sound/interfaces/SoundChannelsInterface.ts:9](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/sound/interfaces/SoundChannelsInterface.ts#L9)
+Defined in: [src/sound/interfaces/SoundChannelsInterface.ts:9](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/sound/interfaces/SoundChannelsInterface.ts#L9)
 
 Add a new audio channel.
 Returns the created channel, or `undefined` if the alias already exists.
@@ -49,7 +49,7 @@ Returns the created channel, or `undefined` if the alias already exists.
 
 > **find**(`alias`): [`AudioChannelInterface`](AudioChannelInterface.md)
 
-Defined in: [src/sound/interfaces/SoundChannelsInterface.ts:13](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/sound/interfaces/SoundChannelsInterface.ts#L13)
+Defined in: [src/sound/interfaces/SoundChannelsInterface.ts:13](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/sound/interfaces/SoundChannelsInterface.ts#L13)
 
 Find the channel for the given alias, creating it if it does not yet exist.
 

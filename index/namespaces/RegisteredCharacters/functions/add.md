@@ -8,7 +8,7 @@
 
 > **add**(...`characters`): `void`
 
-Defined in: [src/characters/decorators/RegisteredCharacters.ts:51](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/characters/decorators/RegisteredCharacters.ts#L51)
+Defined in: [src/characters/decorators/RegisteredCharacters.ts:51](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/characters/decorators/RegisteredCharacters.ts#L51)
 
 Is a function that saves the character. If the character already exists, it will be overwritten.
 

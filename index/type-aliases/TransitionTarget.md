@@ -8,7 +8,7 @@
 
 > **TransitionTarget** = `string` \| \{ `alias`: `string`; `component?`: [`TransitionComponent`](TransitionComponent.md); \}
 
-Defined in: [src/canvas/interfaces/transition-props.ts:35](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/interfaces/transition-props.ts#L35)
+Defined in: [src/canvas/interfaces/transition-props.ts:35](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/canvas/interfaces/transition-props.ts#L35)
 
 The first argument of an entrance transition: the alias of the canvas element, which is also the asset
 to show, or `{ alias, component }` to show a different asset (or an existing canvas element) under that

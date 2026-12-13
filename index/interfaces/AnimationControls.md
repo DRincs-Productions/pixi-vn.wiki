@@ -6,7 +6,7 @@
 
 # Interface: AnimationControls
 
-Defined in: [src/canvas/interfaces/AnimationControls.ts:11](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/interfaces/AnimationControls.ts#L11)
+Defined in: [src/canvas/interfaces/AnimationControls.ts:11](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/canvas/interfaces/AnimationControls.ts#L11)
 
 Controls a running animation, like the object Anime.js returns from `animate()` and `createTimeline()`, but
 through the Pixi'VN ticker of the animation: pausing, resuming and completing it are saved with the game state.
@@ -27,7 +27,7 @@ await lift?.complete();
 
 > `readonly` **id**: `string`
 
-Defined in: [src/canvas/interfaces/AnimationControls.ts:13](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/interfaces/AnimationControls.ts#L13)
+Defined in: [src/canvas/interfaces/AnimationControls.ts:13](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/canvas/interfaces/AnimationControls.ts#L13)
 
 The id of the ticker that runs the animation (the one used by `tickers.*`).
 
@@ -37,7 +37,7 @@ The id of the ticker that runs the animation (the one used by `tickers.*`).
 
 > `readonly` **paused**: `boolean`
 
-Defined in: [src/canvas/interfaces/AnimationControls.ts:15](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/interfaces/AnimationControls.ts#L15)
+Defined in: [src/canvas/interfaces/AnimationControls.ts:15](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/canvas/interfaces/AnimationControls.ts#L15)
 
 `true` while the animation is paused (`tickers.find(id)?.paused`).
 
@@ -47,7 +47,7 @@ Defined in: [src/canvas/interfaces/AnimationControls.ts:15](https://github.com/D
 
 > **complete**(): `Promise`\<`void`\>
 
-Defined in: [src/canvas/interfaces/AnimationControls.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/interfaces/AnimationControls.ts#L21)
+Defined in: [src/canvas/interfaces/AnimationControls.ts:21](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/canvas/interfaces/AnimationControls.ts#L21)
 
 Jumps to the end of the animation and runs its completion (`tickers.forceCompletion(id)`).
 
@@ -61,7 +61,7 @@ Jumps to the end of the animation and runs its completion (`tickers.forceComplet
 
 > **pause**(): `this`
 
-Defined in: [src/canvas/interfaces/AnimationControls.ts:17](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/interfaces/AnimationControls.ts#L17)
+Defined in: [src/canvas/interfaces/AnimationControls.ts:17](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/canvas/interfaces/AnimationControls.ts#L17)
 
 Pauses the animation (`tickers.pause({ id })`).
 
@@ -75,7 +75,7 @@ Pauses the animation (`tickers.pause({ id })`).
 
 > **remove**(): `void`
 
-Defined in: [src/canvas/interfaces/AnimationControls.ts:23](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/interfaces/AnimationControls.ts#L23)
+Defined in: [src/canvas/interfaces/AnimationControls.ts:23](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/canvas/interfaces/AnimationControls.ts#L23)
 
 Stops the animation and removes its ticker, without completing it (`tickers.remove(id)`).
 
@@ -89,7 +89,7 @@ Stops the animation and removes its ticker, without completing it (`tickers.remo
 
 > **resume**(): `this`
 
-Defined in: [src/canvas/interfaces/AnimationControls.ts:19](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/interfaces/AnimationControls.ts#L19)
+Defined in: [src/canvas/interfaces/AnimationControls.ts:19](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/canvas/interfaces/AnimationControls.ts#L19)
 
 Resumes the animation (`tickers.resume({ id })`).
 

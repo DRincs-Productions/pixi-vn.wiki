@@ -6,7 +6,7 @@
 
 # Interface: OnEventsHandlers
 
-Defined in: [src/canvas/components/ListenerExtension.ts:33](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/canvas/components/ListenerExtension.ts#L33)
+Defined in: [src/canvas/components/ListenerExtension.ts:33](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/canvas/components/ListenerExtension.ts#L33)
 
 ## Indexable
 

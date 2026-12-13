@@ -8,7 +8,7 @@
 
 > **removeOnExportGameState**(`handler`): `void`
 
-Defined in: [src/index.ts:386](https://github.com/DRincs-Productions/pixi-vn/blob/e728006e6cc5b0b9f8f48ad09ad77827e9f650c5/src/index.ts#L386)
+Defined in: [src/index.ts:386](https://github.com/DRincs-Productions/pixi-vn/blob/3cec582be6fe7b14caef70a3a7cbcfa560fc103a/src/index.ts#L386)
 
 Remove a handler previously registered with [addOnExportGameState](addOnExportGameState.md). Other handlers stay
 registered.
